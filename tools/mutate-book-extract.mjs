@@ -20,7 +20,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const f = (...p) => path.join(ROOT, ...p);
 const X = f("tools", "content", "extract-book.mjs"), BT = f("tools", "content", "book-text.json");
 const S3 = f("tools", "content", "block3-spells.mjs"), B1 = f("tools", "content", "block1.mjs"), C6 = f("tools", "content", "block6-common.mjs");
-const SRC = process.env.EA_BOOK_MD ?? path.resolve(ROOT, "..", "..", "ea-src", "v16", "ea.md");
+const SRC = process.env.EA_BOOK_MD ?? path.resolve(ROOT, "..", "..", "ea-src", "v18", "ea.md");
 const SIDEBARS = path.join(path.dirname(SRC), "ea-sidebars.md");
 if (!fs.existsSync(SRC) || !fs.existsSync(SIDEBARS)) { console.error(`mutate-book-extract: needs the v1.6 source (EA_BOOK_MD); ${SRC} not found.`); process.exit(2); }
 
@@ -29,12 +29,20 @@ const EXTRACTOR = [
   { name: "\"Requirement\" is not a label (Rippling Gaze)", file: X, from: "\"Requirements\", \"Requirement\", \"Progression", to: "\"Requirements\", \"Progression" },
   { name: "a bold comma cuts the Tradition again (EA-m127)", file: X, from: "  .replace(/\\*\\*([,;.])\\*\\*/g, \"$1\")\n", to: "" },
   { name: "a separator opening a bold run hides the label (Steelbinding, m45)", file: X, from: "\n  .replace(/\\*\\*([,;]\\s*)([^*]+?)\\*\\*/g, \"$1**$2**\");", to: ";" },
-  { name: "the field lines' labels are not recorded", file: X, from: "      cur.labels.push(...boldLabelsOf(t));\n", to: "" },
+  { name: "the field lines' labels are not recorded", file: X, from: "      cur.labels.push(...boldLabelsOf(boldTrailingLabels(t)));\n", to: "" },
   // Equivalent while every label is known, so paired with a dropped one: "Target" is lost and hidden.
-  { name: "\"Target\" is dropped and only known labels are recorded (hidden from A)", file: X, from: "      cur.labels.push(...boldLabelsOf(t));", to: "      cur.labels.push(...boldLabelsOf(t).filter((l) => LABELS.includes(l)));", also: [{ from: "\"Targets\", \"Target\", \"Area\"", to: "\"Targets\", \"Area\"" }] }
+  { name: "\"Target\" is dropped and only known labels are recorded (hidden from A)", file: X, from: "      cur.labels.push(...boldLabelsOf(boldTrailingLabels(t)));", to: "      cur.labels.push(...boldLabelsOf(boldTrailingLabels(t)).filter((l) => LABELS.includes(l)));", also: [{ from: "\"Targets\", \"Target\", \"Area\"", to: "\"Targets\", \"Area\"" }] }
+];
+// v1.8's formatting (Block 12): caught by the re-cut from the source.
+const V18 = [
+  { name: "v1.8 plain traits lines are read as headings again", file: X, from: "Object.keys(cur.fields).length && isPlainTraits(t, n)) {", to: "Object.keys(cur.fields).length && false) {" },
+  { name: "a plain traits line needs every word known again (ARTIFICER is never bold)", file: X, from: "t.split(/\\s+/).every((w) => TRAIT_WORDS.has(w)) || /", to: "t.split(/\\s+/).every((w) => TRAIT_WORDS.has(w)) && /" },
+  { name: "v1.8's unbolded second field stays in the first", file: X, from: "line = boldTrailingLabels(unboldPunctuation(line));", to: "line = unboldPunctuation(line);" },
+  { name: "Mechanised Assistant's Progression is cut as a feat", file: X, from: "{ skip: [\"PROGRESSION\", \"IF DESTROYED\"] }", to: "{ skip: [\"IF DESTROYED\"] }" }
 ];
 const MUTATIONS = [
   ...EXTRACTOR.map((m) => ({ ...m, name: `${m.name} (source re-cut)` })),
+  ...V18.map((m) => ({ ...m, name: `${m.name} (source re-cut)` })),
   ...EXTRACTOR.map((m) => ({ ...m, name: `${m.name} (re-extracted, no source)`, extract: true, noSource: true })),
   { name: "book-text.json loses Paradox Weave's Target (no source)", file: BT, from: "    \"Target\": \"1 willing creature\",\n", to: "", noSource: true },
   { name: "book-text.json loses Paradox Weave's Target (with source)", file: BT, from: "    \"Target\": \"1 willing creature\",\n", to: "" },

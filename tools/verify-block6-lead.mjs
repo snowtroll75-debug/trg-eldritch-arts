@@ -96,7 +96,12 @@ void eSrc;
 
 /* E — the packs ------------------------------------------------------- */
 const packs = await import("./content/packs.mjs");
-const want = [...common.bookNames("archetype"), ...common.bookNames("class")].map(common.titleCase).sort();
+// v1.8 prints Block 11's thirteen Artificer and Runemage feats (and Quick Swap)
+// among the class feats; they are built in Block 11's pack, not here.
+const b11 = await import("./content/block11.mjs");
+const B11_NAMES = new Set([...b11.FEATS_B11, ...b11.ABILITIES_B11].map((f) => f.name));
+const want = [...common.bookNames("archetype"), ...common.bookNames("class")].map(common.titleCase).filter((n) => !B11_NAMES.has(n)).sort();
+equal("E …the class feats v1.8 adds are Block 11's, each built there", [...common.bookNames("class")].map(common.titleCase).filter((n) => B11_NAMES.has(n)).length, 14);
 equal("E the feats pack carries every archetype and class feat the book prints, once", packs.FEATS_B6.map((f) => f.name).sort(), want);
 const featsPack = packs.PACKS.find((p) => p.name === "ea-feats");
 // Block 11 (0.18.0) adds the Feat Additions' 17 to the pack; verify-block11 holds them.

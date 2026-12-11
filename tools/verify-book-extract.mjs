@@ -9,7 +9,7 @@
  *   B  the 16 "Target" lines of §6, Rippling Gaze's "Requirement", the three
  *      bold-comma Tradition lines (EA-m127), Steelbinding's "; Requirements"
  *      (m45), Spirit Arrow's standalone Target line
- *   C  the source, when it is on disk (EA_BOOK_MD, else ../../ea-src/v16/ea.md):
+ *   C  the source, when it is on disk (EA_BOOK_MD, else ../../ea-src/v18/ea.md):
  *      re-cut into a scratch file, the extract is identical to book-text.json;
  *      and every field line in each entry's span has each bold label in `fields`
  *   D  shipped: Paradox Weave's "Target 1 willing creature" (card and
@@ -86,14 +86,15 @@ const KNOWN = new Set(ALL.flatMap(([, e]) => Object.keys(e.fields)));
   ok("B no field value keeps a bold run's asterisks", ALL.every(([, e]) => Object.values(e.fields).every((v) => !/\*\*/.test(v))));
   const steel = book.sections.classFeats.find((e) => e.name === "STEELBINDING");
   equal("B STEELBINDING: '+2**; Requirements**' reads both (m45)", steel?.fields, { Prerequisites: "Iron Ward", "PP Cost": "+2", Requirements: "your spell targets a creature wearing metal armour who is within 30-ft." });
-  equal("B counts unchanged: 87 Grimoire, 41 specialist", [book.grimoire.length, book.specialist.length], [87, 41]);
+  // v1.8 adds twelve Grimoire spells (Block 12); the specialist chapter is unchanged.
+  equal("B counts: 99 Grimoire (v1.8), 41 specialist", [book.grimoire.length, book.specialist.length], [99, 41]);
 }
 
 /* ----------------------------------------------------------------- */
 /* C  against the source                                               */
 /* ----------------------------------------------------------------- */
 {
-  const SRC = process.env.EA_BOOK_MD ?? path.resolve(ROOT, "..", "..", "ea-src", "v16", "ea.md");
+  const SRC = process.env.EA_BOOK_MD ?? path.resolve(ROOT, "..", "..", "ea-src", "v18", "ea.md");
   const SIDEBARS = path.join(path.dirname(SRC), "ea-sidebars.md");
   if (!fs.existsSync(SRC) || !fs.existsSync(SIDEBARS)) {
     console.log(`verify-book-extract: source not on disk (${SRC}); C skipped.`);
@@ -128,7 +129,7 @@ const KNOWN = new Set(ALL.flatMap(([, e]) => Object.keys(e.fields)));
     }
     equal("C every bold label on a source field line reaches fields", missed, []);
     ok("C the source scan saw the field lines", fieldLines > 400, `${fieldLines}`);
-    for (const [n, want] of [[6358, "**Target** 1 creature"], [8525, "**Target** 1 willing creature"], [7518, "**Requirement** you are touching a body of water"], [6420, "**Tradition** divinity**,** ethereal"], [7881, "**Tradition** arcane**,** divinity, ethereal"], [7941, "**Tradition** arcane**,** ethereal"]]) {
+    for (const [n, want] of /* v1.8 line numbers (v1.6: 6358, 8525, 7518, 6420, 7881, 7941). */ [[6634, "**Target** 1 creature"], [9091, "**Target** 1 willing creature"], [8006, "**Requirement** you are touching a body of water"], [6696, "**Tradition** divinity**,** ethereal"], [8413, "**Tradition** arcane**,** divinity, ethereal"], [8507, "**Tradition** arcane**,** ethereal"]]) {
       ok(`C ea.md L${n} still prints ${want}`, (L[n - 1] ?? "").includes(want), L[n - 1]);
     }
   }

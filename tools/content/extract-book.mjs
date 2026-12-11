@@ -59,7 +59,7 @@ function boldLabelsOf(line) {
 
 /** Split "**A** x; **B** y" field lines into {A: x, B: y}. */
 function fieldsOf(line) {
-  line = unboldPunctuation(line);
+  line = boldTrailingLabels(unboldPunctuation(line));
   const out = {};
   const re = /\*\*([^*]+?)\*\*:?\s*([^*]*?)(?=\s*;?\s*\*\*|$)/g;
   let m;
@@ -69,6 +69,31 @@ function fieldsOf(line) {
   }
   return out;
 }
+
+/**
+ * v1.8 prints some second fields unbolded after a semicolon ("**Range** 60
+ * feet; Area 15-foot radius"). A known label opening a "; "-separated part of
+ * a bold-led field line is read as bold, so the field reaches its own key.
+ */
+const TRAILING_LABEL = new RegExp(`;\\s+(${["Saving Throw", "Base Damage", "Duration", "Area", "Targets", "Target", "Range"].join("|")})\\s`, "g");
+function boldTrailingLabels(line) {
+  return line.startsWith("**") ? line.replace(TRAILING_LABEL, (_, label) => `; **${label}** `) : line;
+}
+
+/**
+ * Every word the book prints on a bold traits line (an ALL-CAPS bold-only
+ * line). v1.8 prints the traits of its new feats in plain text ("ARTIFICER
+ * PREPARED"); a plain line straight after an entry's heading is that entry's
+ * traits, not the next heading, when it is made only of these words or the
+ * entry's flavour or first field follows it ("ARTIFICER" is never bold).
+ */
+const TRAIT_WORDS = new Set(LINES.flatMap((l) => {
+  const m = /^\*\*([A-Z][A-Z\- ]+)\*\*$/.exec(l.trim());
+  return m ? m[1].trim().split(/\s+/) : [];
+}));
+const nextText = (n) => { for (let k = n + 1; k <= LINES.length; k += 1) if (at(k).trim()) return at(k).trim(); return ""; };
+const isPlainTraits = (t, n) => /^[A-Z][A-Z\- ]+$/.test(t)
+  && (t.split(/\s+/).every((w) => TRAIT_WORDS.has(w)) || /^\*[^*]|^\*\*(Prerequisites|Action|Trigger|Frequency)\*\*/.test(nextText(n)));
 
 /**
  * Entries in a feat-style section: a plain ALL-CAPS heading line, then an
@@ -81,6 +106,10 @@ function entries(from, to, { headingRe = PLAIN_HEADING, skip = [] } = {}) {
   for (let n = from; n < to; n += 1) {
     const t = at(n).trim();
     if (!t) continue;
+    if (cur && !cur.traits.length && !cur.lines.length && !cur.flavour && !Object.keys(cur.fields).length && isPlainTraits(t, n)) {
+      cur.traits = t.split(/\s+/);
+      continue;
+    }
     if (headingRe.test(t) && !skip.includes(t) && at(n - 1).trim() === "") {
       cur = { line: n, name: t, traits: [], fields: {}, labels: [], flavour: "", lines: [] };
       out.push(cur);
@@ -98,7 +127,7 @@ function entries(from, to, { headingRe = PLAIN_HEADING, skip = [] } = {}) {
       Object.assign(cur.fields, f);
       // Every bold label the field line prints, kept or not, so verify-book-extract
       // can see one the parse dropped (EA Block 7 audit §6: "Target", "Requirement").
-      cur.labels.push(...boldLabelsOf(t));
+      cur.labels.push(...boldLabelsOf(boldTrailingLabels(t)));
       continue;
     }
     cur.lines.push(t);
@@ -106,7 +135,7 @@ function entries(from, to, { headingRe = PLAIN_HEADING, skip = [] } = {}) {
   return out;
 }
 
-const book = { source: "TRG_Prime_Eldritch_Arts_1_4.docx (v1.4), pandoc gfm, img tags stripped", sections: {} };
+const book = { source: "TRG_Prime_Eldritch_Arts_1_8.docx (v1.8), pandoc gfm, img tags stripped", sections: {} };
 
 /*
  * Chapter 2 (Block 1): the four races, their heritages and abilities, and
@@ -212,7 +241,8 @@ const GENERAL = find(/^## GENERAL FEATS$/);
 const CH6 = find(/^# CHAPTER 6 - GEAR$/);
 book.sections.racialFeats = entries(RACIAL + 1, EXISTING_R);
 book.sections.archetypeFeats = entries(ARCH + 1, CLASSF);
-book.sections.classFeats = entries(CLASSF + 1, GENERAL);
+// v1.8: Mechanised Assistant's two sub-headings are part of the feat.
+book.sections.classFeats = entries(CLASSF + 1, GENERAL, { skip: ["PROGRESSION", "IF DESTROYED"] });
 book.sections.generalFeats = entries(GENERAL + 1, CH6);
 book.sections.existingRacialFeats = (() => {
   const out = {};
@@ -488,8 +518,8 @@ for (const [k, v] of Object.entries(book.sections)) {
   const SPECIALIST = find(/^SPECIALIST SPELLS$|^\*\*SPECIALIST SPELLS\*\*$|^## SPECIALIST SPELLS$/, CH8);
   book.grimoire = entries(CH8 + 1, SPECIALIST, { headingRe: /^\*\*[A-Z’' ,\-]+ PP \d+\*\*$/ })
     .map((e) => { const m = /^\*\*(.+?) PP (\d+)\*\*$/.exec(e.name); return { ...e, name: m[1].trim(), pp: Number(m[2]) }; });
-  // v1.6: 87 (Dragon Wings added, Graham's M2 response).
-  if (book.grimoire.length !== 87) throw new Error(`extract: ${book.grimoire.length} Grimoire spells, expected 87`);
+  // v1.6: 87 (Dragon Wings added, Graham's M2 response); v1.8: 99 (twelve earth spells).
+  if (book.grimoire.length !== 99) throw new Error(`extract: ${book.grimoire.length} Grimoire spells, expected 99`);
 }
 
 /*
