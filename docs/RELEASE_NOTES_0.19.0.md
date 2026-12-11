@@ -48,7 +48,7 @@ All twelve are EARTH spells and uncommon. The audit, `docs/ELDRITCH_ARTS_BLOCK12
 - **Q12-1** (Boulder Lance from you), **Q12-4**, **Q12-5** and **Q12-7:** confirmed as built.
 - **Q12-2 Deep Listening:** Tremorsense as a **tertiary, Wisdom-based** sense (the printed 30 ft removed). It is now the core's granted sense, shown in Senses; each range option adds 15 ft.
 - **Q12-3 Graven Clutch:** a Fumble is **Immobilised**, not restrained or grabbed.
-- **Q12-6 Base Damage:** the lines are listed in the audit (§4) for Graham. Unchanged until he answers.
+- **Q12-6 Base Damage:** correct as printed. Base Damage is the die for criticals and metamagic, not the damage, as built.
 
 ## Checked
 

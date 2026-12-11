@@ -12,7 +12,7 @@ Runs on **TRG Prime 3.694.0** or later; verified on **3.721.42**. The Warp? dial
   - Soilwright, Understone Seal, Landwright, Mend the Land (D, cards).
   - Mantle of the Deep grants the **Mantle of the Deep: Discharge** ability for its minute.
 - **The Feat Additions** v1.8 now prints were built in 0.18.0. v1.8 changes no rule in them (audit §2).
-- **Graham's rulings (Q12-1 to Q12-7, audit §4):** Deep Listening is a tertiary, Wisdom-based Tremorsense; Graven Clutch's Fumble is Immobilised; Q12-6 (Base Damage) is located for him and still open.
+- **Graham's rulings (Q12-1 to Q12-7, audit §4):** Deep Listening is a tertiary, Wisdom-based Tremorsense; Graven Clutch's Fumble is Immobilised; Q12-6: Base Damage is the critical and metamagic die, as built.
 - **Harness:**
   - new: `verify-block12` 194, `mutate-block12` 46;
   - against v1.8: `verify-book-extract` 66, `mutate-book-extract` 24;

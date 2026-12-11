@@ -66,7 +66,7 @@ The "(maximum …)" and "once only" caps are the core's per-option `maxTimes`, s
 | **Q12-3** | Graven Clutch: "restrained instead of grabbed"; there is no Restrained condition. | "Should be immobilised and not restrained" | A Fumble lays **Immobilised**, not Grabbed, at the cast and on a Sustain's repeat. |
 | **Q12-4** | Do the cast's own saves count as that round's save? | "Correct" | As built. |
 | **Q12-5** | Is the discharge a granted ability, used once? | "Correct" | As built. |
-| **Q12-6** | The Base Damage line beside larger damage. | Asked where it is: see below | Unchanged until answered. |
+| **Q12-6** | The Base Damage line beside larger damage. | "Base damage is usually a single die … the base damage is what is applied to critical and metamagic" (Fireball: Base Damage 1d6, 6d6 printed; Minor 7d6, Serious 8d6, Deadly 9d6) | **As built:** the printed damage is rolled; the Base Damage die is what a critical adds (Boulder Lance, Silt Vortex and the Discharge pass it to the core's basic save). |
 | **Q12-7** | Fault Pulse: you ignore your own terrain. | "Correct" | As built. |
 
 ### Q12-6, located (book v1.8, `ea.md` lines)
@@ -82,7 +82,7 @@ Every Grimoire spell prints a **Base Damage** line. TRG Prime uses that die for 
 
 Fault Pulse (L7238 against L7244) and Silt Vortex (L8108 against L8114) print 1d6 for both, so they agree.
 
-**The question:** in these four, is the Base Damage line the die size the damage is built from (3d6 is three of the 1d6), as built? Or should it print the full damage?
+**Answered (11 December):** the lines are correct as printed. The damage is the text's; Base Damage is the die for criticals and metamagic.
 
 **Book notes (no rule):**
 - **m-v18-1:** "+2-item bonus" (Emergency Contraption), "+2-circumstance bonus" (Arcane Preparation, Heritage of the First Weave): a stray hyphen.
