@@ -114,14 +114,15 @@ const SPEC = {
   "GRAVEN CLUTCH": {
     key: R.KEYS.gravenClutch, grade: "B", category: "save",
     effects: [
-      cond("grabbed", { onSave: ["partial", "failure", "fumble"], duration: "until the end of its next turn" }),
+      cond("grabbed", { onSave: ["partial", "failure"], duration: "until the end of its next turn" }),
+      cond(R.RESTRAINED_AS, { onSave: ["fumble"], duration: "until the end of its next turn" }),
       { kind: "saveLadder", target: "targets", damageType: R.GRAVEN_TYPE, ladder: { critical: "", success: "", partial: "", failure: R.GRAVEN_DICE, fumble: R.GRAVEN_DICE } },
       mark(R.KEYS.gravenClutch, "Graven Clutch", { onSave: ["partial", "failure", "fumble"] }),
-      note("On a Fumble the target is restrained instead of grabbed: TRG Prime has no Restrained condition, so it is Grabbed (Q12-3). The spell ends if the creature Escapes, leaves its space or loses contact with the ground.")
+      note("On a Fumble the target is immobilised instead of grabbed (the book's \"restrained\"; Graham's ruling, Q12-3). The spell ends if the creature Escapes, leaves its space or loses contact with the ground.")
     ],
     warpMods: [{ rungDice: { failure: "1d6", fumble: "1d6" } }, { maxTimes: 1 }],
-    what: "Fortitude: Partial grabbed to the end of its next turn, Failure also 2d6 bludgeoning, Fumble 'restrained' (built as Grabbed, Q12-3) and 2d6; your first Sustain each round, while it is still held, rolls the save again (the new result replaces the old; a Success or better ends the spell); +1d6 a warp; Large-or-smaller and its ground contact by hand",
-    text: `${CHOICE} the target rolls a Fortitude save at your Save DC. **Critical** or **Success**: the spell ends. **Partial**: **grabbed** until the end of its next turn or until it Escapes. **Failure**: grabbed and 2d6 bludgeoning. **Fumble**: restrained and 2d6 bludgeoning — TRG Prime has no Restrained condition, so it is **Grabbed** (which carries Immobilised and Flat-footed) until a ruling names one (Q12-3). The first time each round you Sustain the Spell while it is still grabbed, it rolls the save again: the new result replaces the last (its grab is laid afresh), damage is dealt on each Failure or Fumble, and a Critical or Success ends the spell. Each damage option adds 1d6 to the Failure and Fumble. *By hand:* that the target is Large or smaller (Huge with the +4 PP option) and on earth or stone, and the spell's end when it leaves the space or the ground (end the spell from your sheet).`
+    what: "Fortitude: Partial grabbed to the end of its next turn, Failure also 2d6 bludgeoning, Fumble immobilised instead (the book's 'restrained', Q12-3) and 2d6; your first Sustain each round, while it is still held, rolls the save again (the new result replaces the old; a Success or better ends the spell); +1d6 a warp; Large-or-smaller and its ground contact by hand",
+    text: `${CHOICE} the target rolls a Fortitude save at your Save DC. **Critical** or **Success**: the spell ends. **Partial**: **grabbed** until the end of its next turn or until it Escapes. **Failure**: grabbed and 2d6 bludgeoning. **Fumble**: **immobilised** instead of grabbed and 2d6 bludgeoning (the book's "restrained": TRG Prime has no such condition, and Graham ruled it Immobilised, Q12-3). The first time each round you Sustain the Spell while it is still grabbed, it rolls the save again: the new result replaces the last (its grab is laid afresh), damage is dealt on each Failure or Fumble, and a Critical or Success ends the spell. Each damage option adds 1d6 to the Failure and Fumble. *By hand:* that the target is Large or smaller (Huge with the +4 PP option) and on earth or stone, and the spell's end when it leaves the space or the ground (end the spell from your sheet).`
   },
   "MANTLE OF THE DEEP": {
     key: R.KEYS.mantleOfTheDeep, grade: "B", category: "utility", defence: "",
@@ -138,11 +139,14 @@ const SPEC = {
 
   /* ============================ Utility ============================ */
   "DEEP LISTENING": {
-    key: R.KEYS.deepListening, grade: "C", category: "utility", defence: "",
-    effects: [mark(R.KEYS.deepListening, "Deep Listening: Tremorsense", { target: "self" })],
-    warpMods: [{ bonusValue: R.DEEP_LISTENING_STEP, maxTimes: 2 }, { durationText: "1 hour", maxTimes: 1 }],
-    what: "an effect on you for the duration naming the sense: Tremorsense, secondary, 30 ft (+15 a warp, 60 at most), while you touch the ground; what it detects is the GM's; 1 hour with the duration option",
-    text: `${PARTLY} for the duration you carry an effect, **Deep Listening: Tremorsense (N ft, secondary)**, naming its range: 30 feet, +15 feet for each range option (60 at most). *By hand:* what the sense detects — TRG Prime derives every sense's range from Wisdom and has no fixed-range granted Tremorsense, so the sheet's Senses list does not show it (Q12-2); you must touch the ground, it reveals no colour, inscriptions or motionless creatures, and it does not see through solid material. The duration option makes it 1 hour, once.`
+    key: R.KEYS.deepListening, grade: "B", category: "utility", defence: "",
+    effects: [
+      { kind: "sense", target: "self", category: "tertiary", detects: "creatures and objects in contact with the ground", rollWith: "Perception", note: R.DEEP_LISTENING_SENSE },
+      note("You must touch the ground. It reveals no colour, inscriptions or creatures taking no physical actions, and does not see through solid material.")
+    ],
+    warpMods: [{ bonusValue: R.DEEP_LISTENING_STEP, maxTimes: R.DEEP_LISTENING_WARP_MAX }, { durationText: "1 hour", maxTimes: 1 }],
+    what: "Tremorsense as a tertiary sense for the duration (the core's: 30 ft + 5 per Wisdom), +15 ft a range option (twice at most); 1 hour with the duration option; touching the ground and what it cannot reveal by hand",
+    text: `${CHOICE} for the duration you have **Tremorsense** as a tertiary sense — the core's granted sense (Detect Life's shape), its range a tertiary sense's, 30 feet plus 5 per Wisdom (Graham's ruling: the printed 30 feet is removed, Q12-2). It shows in your sheet's Senses. Each range option adds 15 feet to it (twice at most); the duration option makes it 1 hour, once. *By hand:* you must touch the ground, and it reveals no colour, inscriptions or motionless creatures, nor sees through solid material.`
   },
   "UNDERSTONE SEAL": {
     key: R.KEYS.understoneSeal, grade: "D", category: "utility", defence: "",

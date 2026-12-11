@@ -26,7 +26,7 @@ const SYSTEM_ROOT = path.resolve(process.env.TRG_PRIME_ROOT ?? path.resolve(ROOT
 const sys = (...p) => new URL(`file://${path.join(SYSTEM_ROOT, ...p)}`).href;
 const read = (...p) => fs.readFileSync(path.join(ROOT, ...p), "utf8");
 
-const EXPECTED_CHECKS = 190;
+const EXPECTED_CHECKS = 194;
 let checks = 0;
 const failures = [];
 function ok(label, condition, detail = "") { checks += 1; if (!condition) failures.push(`${label}${detail ? ` — ${detail}` : ""}`); }
@@ -116,7 +116,7 @@ for (const n of NAMES) {
   const opener = { A: "Automated (0.19.0):", B: "Automated, with a choice (0.19.0):", C: "Partly automated (0.19.0):", D: "Not automated:" }[grade];
   ok(`A ${n}: the card opens its paragraph with its grade (${grade})`, Boolean(opener) && String(s.system.description ?? "").includes(opener));
 }
-equal("A grades: two A-free (Fault Pulse B), B 6, C 2, D 4", Object.values(C.SPELL_AUTOMATION_B12).map((v) => v.grade).sort().join(""), "BBBBBBCCDDDD");
+equal("A grades: B 7, C 1, D 4", Object.values(C.SPELL_AUTOMATION_B12).map((v) => v.grade).sort().join(""), "BBBBBBBCDDDD");
 equal("A the unbolded second fields reach their own keys (v1.8: Area, Targets, Duration)", [byName("DUNE CURRENT").system.area, byName("DUNE CURRENT").system.defence, byName("GRAVEN CLUTCH").system.targets, byName("UNDERSTONE SEAL").system.duration],
   ["15-foot radius", "Reflex", "1 Large or smaller creature on earth or stone", "10 minutes"]);
 equal("A sustained: Dune Current, Graven Clutch, Silt Vortex", C.SPELLS_B12.filter((s) => s.system.sustained).map((s) => s.name).sort(), ["Dune Current", "Graven Clutch", "Silt Vortex"]);
@@ -134,19 +134,25 @@ equal("B Landwright (twelve cubes from four: 4), Mend the Land (50 ft from 20: 3
 const agg = (n, form) => W.aggregateWarpSelection(byName(n).system.warps, form);
 equal("B Boulder Lance: three damage options → 3d6 more, 6 PP", [agg("BOULDER LANCE", { "warp-0": 3 }).mods.damageDice, agg("BOULDER LANCE", { "warp-0": 3 }).ppSpent], ["3d6", 6]);
 equal("B Graven Clutch: two damage options → 2d6 on Failure and Fumble (rung dice)", agg("GRAVEN CLUTCH", { "warp-0": 2 }).mods.rungDice, { failure: "2d6", fumble: "2d6" });
-equal("B Deep Listening: two range options → +30 (60 ft)", R.deepListeningFeet(agg("DEEP LISTENING", { "warp-0": 2 }).mods.bonusValue), 60);
+equal("B Deep Listening: two range options → +30 ft on the sense", R.deepListeningBonusFeet(agg("DEEP LISTENING", { "warp-0": 2 }).mods.bonusValue), 30);
 equal("B Deep Listening's hour", agg("DEEP LISTENING", { "warp-1": 1 }).mods.durationText, "1 hour");
 equal("B Mantle: burrow +10, discharge +1d6", [agg("MANTLE OF THE DEEP", { "warp-0": 2 }).mods.bonusValue, agg("MANTLE OF THE DEEP", { "warp-1": 1 }).mods.damageDice], [10, "1d6"]);
 equal("B the authored caps the book prints as \"once only\" or \"(maximum …)\": Silt radius 1, Deep Listening hour 1, Understone hour 1, Graven Huge 1", [byName("SILT VORTEX").system.warps[1].maxTimes, byName("DEEP LISTENING").system.warps[1].maxTimes, byName("UNDERSTONE SEAL").system.warps[1].maxTimes, byName("GRAVEN CLUTCH").system.warps[1].maxTimes], [1, 1, 1, 1]);
 equal("B Fault Pulse's options: +1d6; +5 ft to 20 (twice)", [byName("FAULT PULSE").system.warps[0].mods.damageDice, byName("FAULT PULSE").system.warps[1].mods.areaGrowth, byName("FAULT PULSE").system.warps[1].mods.areaMax, maxOf("FAULT PULSE", 1)], ["1d6", 5, 20, 2]);
 equal("B Dune Current's area option grows 5 ft to 25", [byName("DUNE CURRENT").system.warps[0].mods.areaGrowth, byName("DUNE CURRENT").system.warps[0].mods.areaMax], [5, 25]);
 const markRows = C.SPELLS_B12.flatMap((s) => (s.system.effects ?? []).filter((e) => e.kind === "moduleMark"));
-equal("B the two module marks read as the core reads them", markRows.map((r) => MM.normaliseModuleMark(r)?.key), [R.KEYS.gravenClutch, R.KEYS.deepListening]);
+equal("B the module mark reads as the core reads it (Graven Clutch's)", markRows.map((r) => MM.normaliseModuleMark(r)?.key), [R.KEYS.gravenClutch]);
+const SN = await import(sys("module", "senses.mjs"));
+const senseRow = byName("DEEP LISTENING").system.effects.find((e) => e.kind === "sense");
+const block = SN.grantedSenseBlock(senseRow);
+equal("B Deep Listening grants the core's tertiary sense, not special (Q12-2: Wisdom-based, no fixed 30 ft)", [block?.category, Boolean(block?.special), senseRow.target], ["tertiary", false, "self"]);
+const grantedItem = { type: "ability", name: "Deep Listening (Tremorsense)", flags: { "trg-prime": { creatureAbility: { derives: { sense: block } }, senseRangeBonus: { sense: "Deep Listening (Tremorsense)", feet: 15 } } }, system: {} };
+equal("B …its range the core's (30 + 5 per Wisdom), +15 from a range option", SN.sensesOf([grantedItem], 3).map((x) => [x.name, x.rangeFeet]), [["Deep Listening (Tremorsense)", 60]]);
 const grant = byName("MANTLE OF THE DEEP").system.effects.find((e) => e.kind === "grantAbility");
 ok("B Mantle's grant reads as a granted ability", Boolean(GA.normaliseGrantedAbility(grant)));
 equal("B …and names the Discharge in the abilities pack", grant.uuid, `Compendium.${MOD}.ea-abilities.Item.${C.DISCHARGE_ITEM._id}`);
 equal("B Fault Pulse: prone on Failure and Fumble; difficult terrain", byName("FAULT PULSE").system.effects.filter((e) => e.kind === "condition" || e.kind === "difficultTerrain").map((e) => [e.kind, e.condition ?? "", (e.onSave ?? []).join("/")]), [["condition", "prone", "failure/fumble"], ["difficultTerrain", "", ""]]);
-equal("B Graven Clutch: grabbed on Partial to Fumble; 2d6 on Failure and Fumble", [byName("GRAVEN CLUTCH").system.effects.find((e) => e.kind === "condition")?.onSave, byName("GRAVEN CLUTCH").system.effects.find((e) => e.kind === "saveLadder")?.ladder], [["partial", "failure", "fumble"], { critical: "", success: "", partial: "", failure: "2d6", fumble: "2d6" }]);
+equal("B Graven Clutch: grabbed on Partial and Failure, immobilised on a Fumble; 2d6 on Failure and Fumble", [byName("GRAVEN CLUTCH").system.effects.filter((e) => e.kind === "condition").map((e) => [e.condition, e.onSave.join("/")]), byName("GRAVEN CLUTCH").system.effects.find((e) => e.kind === "saveLadder")?.ladder], [[["grabbed", "partial/failure"], ["immobilised", "fumble"]], { critical: "", success: "", partial: "", failure: "2d6", fumble: "2d6" }]);
 equal("B Dune Current: immobilised on Failure and Fumble, prone on Fumble", byName("DUNE CURRENT").system.effects.filter((e) => e.kind === "condition").map((e) => [e.condition, e.onSave.join("/")]), [["immobilised", "failure/fumble"], ["prone", "fumble"]]);
 equal("B Silt Vortex: its cloud conceals (a zone), 1d6 bludgeoning basic Fortitude", [byName("SILT VORTEX").system.effects[0].kind, byName("SILT VORTEX").system.effects[0].condition, byName("SILT VORTEX").system.damage.formula, byName("SILT VORTEX").system.defence], ["zone", "concealed", "1d6", "Basic Fortitude"]);
 equal("B Mantle: physical (adamantine) resistance and Burrow 10, on you", byName("MANTLE OF THE DEEP").system.effects.slice(0, 2).map((e) => [e.target, e.value ?? e.key, e.feet ?? ""]), [["self", "physical (adamantine)", ""], ["self", "burrow", 10]]);
@@ -161,10 +167,10 @@ equal("C lancePath: Criticals pass, the first other result stops it", R.lancePat
 equal("C lancePath: a Success stops it too (any other result)", R.lancePath(["success", "fumble"]).length, 1);
 equal("C lancePath: all Critical, none struck", R.lancePath(["critical", "critical"]).filter((p) => p.hit).length, 0);
 equal("C withDice", [R.withDice("3d6", ""), R.withDice("3d6", "2d6")], ["3d6", "3d6 + 2d6"]);
-equal("C deepListeningFeet: 30, 45, 60, capped", [0, 15, 30, 60].map(R.deepListeningFeet), [30, 45, 60, 60]);
+equal("C deepListeningBonusFeet: 0, 15, 30, capped at two options", [0, 15, 30, 60].map(R.deepListeningBonusFeet), [0, 15, 30, 30]);
 equal("C duneRung tags", ["critical", "success", "partial", "failure", "fumble", "blunder"].map((d) => R.duneRung(d).tags.map((t) => t.key).join("+")), ["", "", "", "immobilised", "immobilised+prone", "immobilised+prone"]);
-equal("C gravenRung", ["critical", "success", "partial", "failure", "fumble"].map((d) => { const r = R.gravenRung(d); return `${r.ends}|${r.tags.map((t) => t.key).join("+")}|${r.dice}`; }), ["true||", "true||", "false|grabbed|", "false|grabbed|2d6", "false|grabbed|2d6"]);
-equal("C …a Fumble says restrained (built as Grabbed, Q12-3)", [R.gravenRung("fumble").restrained, R.RESTRAINED_AS], [true, "grabbed"]);
+equal("C gravenRung", ["critical", "success", "partial", "failure", "fumble"].map((d) => { const r = R.gravenRung(d); return `${r.ends}|${r.tags.map((t) => t.key).join("+")}|${r.dice}`; }), ["true||", "true||", "false|grabbed|", "false|grabbed|2d6", "false|immobilised|2d6"]);
+equal("C …a Fumble's \"restrained\" is Immobilised (Q12-3, Graham's ruling)", [R.gravenRung("fumble").restrained, R.RESTRAINED_AS], [true, "immobilised"]);
 equal("C siltPushFeet", ["success", "partial", "failure", "fumble", "blunder"].map(R.siltPushFeet), [0, 0, 5, 10, 10]);
 equal("C saveOnceThisRound: first yes, again no, next round yes", [Boolean(R.saveOnceThisRound({}, "a", 2)), R.saveOnceThisRound({ a: 2 }, "a", 2), R.saveOnceThisRound({ a: 2 }, "a", 3)], [true, null, { a: 3 }]);
 equal("C mantleEjectDice: 2d6 a 5 ft, 10d6 at most", [5, 10, 12, 50].map(R.mantleEjectDice), ["2d6", "4d6", "6d6", "10d6"]);
@@ -266,6 +272,10 @@ const spellDoc = (n) => ({ name: byName(n).name, flags: byName(n).flags, type: "
   held.effects = [markFx]; globalThis.game.combat.round = 4;
   await A.onSpellSustainedB12({ actor: caster, castId, spellName: "Graven Clutch" });
   equal("D …no longer held: no save", calls.checks.length, 2);
+  globalThis.game.combat.round = 9; checkDegree = "fumble"; held.effects = [markFx, grabFx];
+  const before = calls.conditions.length;
+  await A.onSpellSustainedB12({ actor: caster, castId, spellName: "Graven Clutch" });
+  equal("D …a Fumble on the repeat: Immobilised, not Grabbed (Q12-3), and its damage", [calls.conditions.slice(before).map((c) => c.tags.join()), rolled.at(-1)], [["immobilised"], "2d6 + 1d6"]);
   reset();
   caster.items.push({ id: "s2", type: "spell", name: "Dune Current", flags: byName("DUNE CURRENT").flags });
   await A.onSpellSustainedB12({ actor: caster, castId: "x", spellName: "Dune Current" });
@@ -294,10 +304,13 @@ const spellDoc = (n) => ({ name: byName(n).name, flags: byName(n).flags, type: "
 {
   reset();
   const caster = actor("Caster");
-  const markFx = { id: "dl", flags: { [MOD]: { [R.KEYS.deepListening]: {} } }, name: "Deep Listening: Tremorsense", async update(u) { Object.assign(this, u); } };
-  caster.effects = [markFx];
-  await A.onSpellSettledB12({ actor: caster, spell: spellDoc("DEEP LISTENING"), cast: true, warpMods: { bonusValue: 15 } });
-  equal("D Deep Listening: its effect names the range", markFx.name, "Deep Listening: Tremorsense (45 ft, secondary)");
+  const sensed = { id: "dl", type: "ability", name: "Deep Listening (Tremorsense)", flags: {}, async setFlag(m, k, v) { this.flags[m] = { ...(this.flags[m] ?? {}), [k]: v }; } };
+  caster.items.push(sensed);
+  await A.onSpellSettledB12({ actor: caster, spell: { ...spellDoc("DEEP LISTENING"), name: "Deep Listening" }, cast: true, warpMods: { bonusValue: 15 } });
+  equal("D Deep Listening: a range option adds 15 ft to the granted sense (the core's declared bonus)", sensed.flags[SYS]?.senseRangeBonus, { sense: "Deep Listening (Tremorsense)", feet: 15 });
+  sensed.flags = {};
+  await A.onSpellSettledB12({ actor: caster, spell: { ...spellDoc("DEEP LISTENING"), name: "Deep Listening" }, cast: true, warpMods: {} });
+  equal("D …no option: no bonus written", sensed.flags[SYS]?.senseRangeBonus, undefined);
   reset();
   await A.onSpellSettledB12({ actor: caster, spell: { name: "Fireball", flags: {} }, cast: true });
   equal("D another spell: nothing", [cards.length, calls.saves.length], [0, 0]);

@@ -245,12 +245,12 @@
     "effect": "Increase the maximum target size to Huge (once only)."
    }
   ],
-  "mechanics": "Fortitude: Partial grabbed to the end of its next turn, Failure also 2d6 bludgeoning, Fumble 'restrained' (built as Grabbed, Q12-3) and 2d6; your first Sustain each round, while it is still held, rolls the save again (the new result replaces the old; a Success or better ends the spell); +1d6 a warp; Large-or-smaller and its ground contact by hand",
+  "mechanics": "Fortitude: Partial grabbed to the end of its next turn, Failure also 2d6 bludgeoning, Fumble immobilised instead (the book's 'restrained', Q12-3) and 2d6; your first Sustain each round, while it is still held, rolls the save again (the new result replaces the old; a Success or better ends the spell); +1d6 a warp; Large-or-smaller and its ground contact by hand",
   "references": [
    "Grimoire (book v1.8)",
    "Block 12 (0.19.0)"
   ],
-  "automation": "B — Fortitude: Partial grabbed to the end of its next turn, Failure also 2d6 bludgeoning, Fumble 'restrained' (built as Grabbed, Q12-3) and 2d6; your first Sustain each round, while it is still held, rolls the save again (the new result replaces the old; a Success or better ends the spell); +1d6 a warp; Large-or-smaller and its ground contact by hand"
+  "automation": "B — Fortitude: Partial grabbed to the end of its next turn, Failure also 2d6 bludgeoning, Fumble immobilised instead (the book's 'restrained', Q12-3) and 2d6; your first Sustain each round, while it is still held, rolls the save again (the new result replaces the old; a Success or better ends the spell); +1d6 a warp; Large-or-smaller and its ground contact by hand"
  },
  {
   "line": 7526,
@@ -323,12 +323,12 @@
     "effect": "Increase the duration to 1 hour (once only)."
    }
   ],
-  "mechanics": "an effect on you for the duration naming the sense: Tremorsense, secondary, 30 ft (+15 a warp, 60 at most), while you touch the ground; what it detects is the GM's; 1 hour with the duration option",
+  "mechanics": "Tremorsense as a tertiary sense for the duration (the core's: 30 ft + 5 per Wisdom), +15 ft a range option (twice at most); 1 hour with the duration option; touching the ground and what it cannot reveal by hand",
   "references": [
    "Grimoire (book v1.8)",
    "Block 12 (0.19.0)"
   ],
-  "automation": "C — an effect on you for the duration naming the sense: Tremorsense, secondary, 30 ft (+15 a warp, 60 at most), while you touch the ground; what it detects is the GM's; 1 hour with the duration option"
+  "automation": "B — Tremorsense as a tertiary sense for the duration (the core's: 30 ft + 5 per Wisdom), +15 ft a range option (twice at most); 1 hour with the duration option; touching the ground and what it cannot reveal by hand"
  },
  {
   "line": 8435,

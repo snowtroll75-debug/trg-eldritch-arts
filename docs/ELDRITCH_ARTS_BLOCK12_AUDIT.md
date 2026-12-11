@@ -48,26 +48,41 @@ Each is built as Blocks 7 and 8 built theirs. The card is the book's text, then 
 | **Silt Vortex** | 4 | B | Basic Fortitude against 1d6 bludgeoning at the cast and when a creature starts its turn inside (once a round); the cloud conceals (a zone); +1d6 (3d6 at most); 10 ft once. | The push (5 ft, 10 on a Fumble) from the centre; moving the vortex 15 ft on Sustain (the card reminds). |
 | **Monolith Ascendant** | 12 | C | Reflex for each creature in a chosen square: prone on a Failure, prone and 2d6 on a Fumble. The card gives the pillar's numbers. | The pillars, lifting (elevation), a Success's free step, the warps' pillars and height. |
 | **Dune Current** | 6 | B | The radius is difficult terrain; Reflex at the cast and when a creature starts its turn inside (once a round): Failure immobilised to the end of its turn, Fumble also prone; +5 ft radius (25 at most). | The 5-ft move on Partial to Fumble; a Critical's terrain freedom; the 10-ft shift on Sustain (the card reminds). |
-| **Graven Clutch** | 4 | B | Fortitude: Partial grabbed to the end of its next turn, Failure also 2d6, Fumble "restrained" (Q12-3) and 2d6. The first Sustain each round, while it is still held, rolls again; the new result replaces the old, and a Success or better ends the spell. +1d6 to Failure and Fumble a warp. | Its size (Huge with +4 PP) and ground contact; ending it when it leaves the space. |
+| **Graven Clutch** | 4 | B | Fortitude: Partial grabbed to the end of its next turn, Failure also 2d6, Fumble **immobilised** instead (the book's "restrained", Q12-3) and 2d6. The first Sustain each round, while it is still held, rolls again; the new result replaces the old, and a Success or better ends the spell. +1d6 to Failure and Fumble a warp. | Its size (Huge with +4 PP) and ground contact; ending it when it leaves the space. |
 | **Mantle of the Deep** | 14 | B | Physical resistance (adamantine); Burrow 10 (+5 a warp, 20 at most); the **Discharge** ability for the cast. Its Use (2 AP) asks every other creature within 10 ft for a basic Reflex save against 4d6 (+1d6 a warp), prone on a Failure or Fumble; once, and the mantle stays. | Earth-only terrain, breath, the ejection's damage. |
-| **Deep Listening** | 4 | C | An effect on you naming the sense, "Tremorsense (30/45/60 ft, secondary)"; 1 hour with the option. | What it detects (Q12-2). |
+| **Deep Listening** | 4 | B | The core's granted sense: **Tremorsense as a tertiary sense**, its range Wisdom-based (30 ft + 5 per Wisdom), shown in Senses; +15 ft a range option (twice at most); 1 hour with the option. | Touching the ground; what it cannot reveal. |
 | **Understone Seal** | 4 | D | Card with the printed Fortitude ladder; area and hour warps. | Everything: burrowing is below the map. |
 | **Landwright** | 12 | D | Card; up to twelve cubes. | The earthworks. |
 | **Mend the Land** | 14 | D | Card; radius to 50 ft. | The repair; deleting the terrain Regions it removes. |
 
 The "(maximum …)" and "once only" caps are the core's per-option `maxTimes`, so the Warp? dialog stops at the printed limit.
 
-## 4. Questions for Graham (the reading built is the proposal)
+## 4. Graham's answers (11 December 2026)
 
-| # | Question | Built (proposed) |
+| # | Question | Answer | Built (0.19.0) |
+|---|---|---|---|
+| **Q12-1** | Boulder Lance: "starting with the closest to its point of origin", and TRG Prime cannot place the stone. | "Fine" | Nearest **you** first. |
+| **Q12-2** | Deep Listening: "Tremorsense (30 feet) as a secondary sense". TRG Prime derives sense ranges from Wisdom. | "removed the 30 ft should be tertiary and wisdom based" | **Tertiary, Wisdom-based:** the core's `sense` row, as Detect Life. A range option adds 15 ft to it (the core's `senseRangeBonus`), twice at most. The effect-only version is gone. |
+| **Q12-3** | Graven Clutch: "restrained instead of grabbed"; there is no Restrained condition. | "Should be immobilised and not restrained" | A Fumble lays **Immobilised**, not Grabbed, at the cast and on a Sustain's repeat. |
+| **Q12-4** | Do the cast's own saves count as that round's save? | "Correct" | As built. |
+| **Q12-5** | Is the discharge a granted ability, used once? | "Correct" | As built. |
+| **Q12-6** | The Base Damage line beside larger damage. | Asked where it is: see below | Unchanged until answered. |
+| **Q12-7** | Fault Pulse: you ignore your own terrain. | "Correct" | As built. |
+
+### Q12-6, located (book v1.8, `ea.md` lines)
+
+Every Grimoire spell prints a **Base Damage** line. TRG Prime uses that die for a critical's extra damage and for per-die bonuses, not as the spell's damage. Four of the new spells print a Base Damage that differs from the damage their text deals:
+
+| Spell | Base Damage printed | Damage in the text |
 |---|---|---|
-| **Q12-1** | **Boulder Lance:** "starting with the closest to its point of origin". The origin is the stone, which TRG Prime cannot place. | Nearest **you** first; the line runs away from you through the stone. |
-| **Q12-2** | **Deep Listening:** "Tremorsense (30 feet) as a secondary sense". TRG Prime derives every sense's range from Wisdom (a secondary sense is 50 + 10 per Wisdom), so a fixed 30 feet cannot be a real sense on the sheet. | An effect naming the sense and its range; the GM applies what it detects. The alternative: the core's secondary sense at its derived range (a core change, and a different number). |
-| **Q12-3** | **Graven Clutch:** "restrained instead of grabbed". TRG Prime has no Restrained condition. (The Vhalendar drafts turned "Restrained" into Immobilised, but here it is meant to be worse than Grabbed, which already includes Immobilised.) | **Grabbed**, with the card saying so. Name a condition (or a Grabbed plus something) and it is one constant (`RESTRAINED_AS`). |
-| **Q12-4** | **Dune Current and Silt Vortex:** do the cast's own saves count as that round's save, so a creature caught at the cast doesn't save again if its turn begins later in the same round? | Yes ("saves no more than once per round against this casting"). |
-| **Q12-5** | **Mantle of the Deep's discharge:** "once per casting … 2 AP (concentrate)". | A granted ability, removed once used. |
-| **Q12-6** | **Boulder Lance** prints Base Damage 1d6 and deals 3d6; **Fault Pulse, Graven Clutch, Mantle of the Deep, Monolith Ascendant and Silt Vortex** likewise print Base Damage 1d6 beside larger damage. | Read as the die a critical's extra damage uses (as every Grimoire spell), not as the damage. |
-| **Q12-7** | **Fault Pulse:** "difficult terrain for all creatures except you". | The core's terrain slows everyone; you ignore it yourself (the card says so). |
+| Boulder Lance | L6610: "**Base Damage** 1d6" | L6616: "a Basic Reflex saving throw against **3d6** bludgeoning damage" |
+| Graven Clutch | L7374: "**Saving Throw** Fortitude; Base Damage 1d6" | L7388 and L7390: Failure and Fumble "**2d6** bludgeoning" |
+| Mantle of the Deep | L7534: "**Saving Throw** Basic Reflex (see text); Base Damage 1d6" | L7542: the discharge's "**4d6** bludgeoning"; L7544: "**2d6** … for every 5 feet moved" |
+| Monolith Ascendant | L7698: "**Saving Throw** Reflex; Base Damage 1d6" | L7712: Fumble "**2d6** bludgeoning" |
+
+Fault Pulse (L7238 against L7244) and Silt Vortex (L8108 against L8114) print 1d6 for both, so they agree.
+
+**The question:** in these four, is the Base Damage line the die size the damage is built from (3d6 is three of the 1d6), as built? Or should it print the full damage?
 
 **Book notes (no rule):**
 - **m-v18-1:** "+2-item bonus" (Emergency Contraption), "+2-circumstance bonus" (Arcane Preparation, Heritage of the First Weave): a stray hyphen.
@@ -76,8 +91,8 @@ The "(maximum …)" and "once only" caps are the core's per-option `maxTimes`, s
 
 ## 5. The harness
 
-- **`verify-block12`: 190 checks.** The spells against the book; the data through the core's own readers (effect kinds handled, `warpMaxTimes`, `aggregateWarpSelection`, module marks, the granted ability); the pure rules; the Foundry side with fakes (Boulder Lance's order and stop, the turn-start saves once a round, Graven Clutch's Sustain, the Discharge, the settled records); the wiring.
-- **`mutate-block12`: 43 mutations**, all caught.
+- **`verify-block12`: 194 checks.** The spells against the book; the data through the core's own readers (effect kinds handled, `warpMaxTimes`, `aggregateWarpSelection`, module marks, the granted ability); the pure rules; the Foundry side with fakes (Boulder Lance's order and stop, the turn-start saves once a round, Graven Clutch's Sustain, the Discharge, the settled records); the wiring.
+- **`mutate-block12`: 46 mutations**, all caught.
 - **Re-pinned for 0.19.0:**
   - the manifest version (eleven suites);
   - the spells pack's size (142, including Block 12's 12);

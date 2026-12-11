@@ -34,29 +34,24 @@ All twelve are EARTH spells and uncommon. The audit, `docs/ELDRITCH_ARTS_BLOCK12
   - Failure: immobilised. Fumble: immobilised and prone.
   - On a Sustain, the card reminds you to shift the area.
 - **Graven Clutch (B).**
-  - Fortitude: grabbed, with 2d6 damage on a Failure or Fumble.
+  - Fortitude: grabbed (a Fumble immobilised instead), with 2d6 damage on a Failure or Fumble.
   - Your first Sustain each round re-rolls the save; a Success ends the spell.
 - **Mantle of the Deep (B).**
   - Physical resistance (adamantine) and Burrow 10.
   - The **Discharge** ability: once, 2 AP, a basic Reflex save against 4d6 for everyone within 10 feet, who fall prone on a Failure or Fumble.
 - **Monolith Ascendant (C).** The saves and their prone and damage. You place the pillars and lift creatures yourself.
-- **Deep Listening (C).** An effect on you that names the Tremorsense range. What the sense detects is the GM's.
+- **Deep Listening (B).** Tremorsense as a tertiary sense, its range Wisdom-based, +15 ft for each range option.
 - **Soilwright, Understone Seal, Landwright, Mend the Land (D).** Cards only.
 
-## Readings to confirm
+## Graham's rulings (11 December 2026)
 
-Each item below is built as proposed. A different ruling changes one constant or one row.
-
-- **Q12-1:** Boulder Lance's order is measured from you.
-- **Q12-2:** Deep Listening's fixed-range sense is shown as an effect.
-- **Q12-3:** Restrained is built as Grabbed.
-- **Q12-4:** the cast's save counts as that round's save.
-- **Q12-5:** the Discharge is a granted ability.
-- **Q12-6:** Base Damage is a critical's die.
-- **Q12-7:** you ignore Fault Pulse's terrain yourself.
+- **Q12-1** (Boulder Lance from you), **Q12-4**, **Q12-5** and **Q12-7:** confirmed as built.
+- **Q12-2 Deep Listening:** Tremorsense as a **tertiary, Wisdom-based** sense (the printed 30 ft removed). It is now the core's granted sense, shown in Senses; each range option adds 15 ft.
+- **Q12-3 Graven Clutch:** a Fumble is **Immobilised**, not restrained or grabbed.
+- **Q12-6 Base Damage:** the lines are listed in the audit (§4) for Graham. Unchanged until he answers.
 
 ## Checked
 
 - Every verify suite passes on TRG Prime 3.721.42, the book checks included, against v1.8.
-- **Mutation suites:** `mutate-block12` 43/43 and `mutate-book-extract` 24/24.
+- **Mutation suites:** `mutate-block12` 46/46 and `mutate-book-extract` 24/24.
 - **Not yet live-tested in Foundry.** Install and test it in the Test world on request.

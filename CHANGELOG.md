@@ -7,14 +7,14 @@ Runs on **TRG Prime 3.694.0** or later; verified on **3.721.42**. The Warp? dial
 
 - **The book is now v1.8.** `book-text.json` is re-cut from it. Every entry the module was built from reads the same; only each document's `eaBookLine` page reference moved. The cutter reads v1.8's plain traits lines and unbolded second fields.
 - **Twelve new Grimoire spells (Block 12), all uncommon:**
-  - Boulder Lance, Fault Pulse, Silt Vortex, Dune Current, Graven Clutch, Mantle of the Deep (B);
-  - Monolith Ascendant, Deep Listening (C);
+  - Boulder Lance, Fault Pulse, Silt Vortex, Dune Current, Graven Clutch, Mantle of the Deep, Deep Listening (B);
+  - Monolith Ascendant (C);
   - Soilwright, Understone Seal, Landwright, Mend the Land (D, cards).
   - Mantle of the Deep grants the **Mantle of the Deep: Discharge** ability for its minute.
 - **The Feat Additions** v1.8 now prints were built in 0.18.0. v1.8 changes no rule in them (audit §2).
-- **Seven readings to confirm** (Q12-1 to Q12-7, audit §4). Each is built as proposed.
+- **Graham's rulings (Q12-1 to Q12-7, audit §4):** Deep Listening is a tertiary, Wisdom-based Tremorsense; Graven Clutch's Fumble is Immobilised; Q12-6 (Base Damage) is located for him and still open.
 - **Harness:**
-  - new: `verify-block12` 190, `mutate-block12` 43;
+  - new: `verify-block12` 194, `mutate-block12` 46;
   - against v1.8: `verify-book-extract` 66, `mutate-book-extract` 24;
   - eleven suites re-pinned to 0.19.0.
 

@@ -204,7 +204,7 @@ async function repeatClutch(caster, held, castId) {
   }
   const applied = await h().applyConditionTagsTo(target, rung.tags.map((t) => ({ ...t })), { castId, endsAtTurnEndOf: { of: target.uuid, castTurn: turnKeyNow() } });
   const said = await h().formatAppliedTags?.(applied);
-  lines.push(line(`${rung.restrained ? "Restrained (built as <strong>Grabbed</strong>, Q12-3)" : "<strong>Grabbed</strong>"} until the end of its next turn or until it Escapes.${said ? ` ${said}` : ""}`));
+  lines.push(line(`${rung.restrained ? "<strong>Immobilised</strong> (the book's \"restrained\", Q12-3)" : "<strong>Grabbed</strong>"} until the end of its next turn or until it Escapes.${said ? ` ${said}` : ""}`));
   if (rung.dice) {
     const dice = R.withDice(rung.dice, held.mark.flags?.[MODULE_ID]?.[CLUTCH_FLAG] ?? "");
     const roll = await new Roll(dice).evaluate();
@@ -272,10 +272,12 @@ export async function onSpellSettledB12(ctx = {}) {
     case R.KEYS.mantleOfTheDeep:
       return actor.setFlag(MODULE_ID, MANTLE_FLAG, { dc: int(ctx.saveDC), damageDice: String(ctx.warpMods?.damageDice ?? ""), castId: activeCastId(actor, ctx.spell?.name) });
     case R.KEYS.deepListening: {
-      const feet = R.deepListeningFeet(ctx.warpMods?.bonusValue);
-      const markFx = effects(actor).filter((e) => e.flags?.[MODULE_ID]?.[R.KEYS.deepListening]).at(-1);
-      if (markFx) await markFx.update({ name: `Deep Listening: Tremorsense (${feet} ft, secondary)` });
-      return card(actor, "Deep Listening", [line(`You hear the ground: <strong>Tremorsense ${feet} feet</strong> (secondary), while you touch it. What it detects is the GM's.`)]);
+      // THE CORE GRANTS THE SENSE (its `sense` row: tertiary, Wisdom-based);
+      // a range option adds 15 feet to it as the core's declared sense bonus.
+      const feet = R.deepListeningBonusFeet(ctx.warpMods?.bonusValue);
+      const granted = items(actor).filter((i) => i.type === "ability" && norm(i.name) === norm(`${ctx.spell?.name} ${R.DEEP_LISTENING_SENSE}`)).at(-1);
+      if (granted && feet) await granted.setFlag(SYSTEM_ID, "senseRangeBonus", { sense: granted.name, feet });
+      return card(actor, "Deep Listening", [line(`You hear the ground: <strong>Tremorsense</strong> as a tertiary sense (its range from your Wisdom${feet ? `, +${feet} feet` : ""}), while you touch it.`)]);
     }
     default: return;
   }

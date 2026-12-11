@@ -81,11 +81,16 @@ export function lancePath(degrees = []) {
 
 /* ------------------------------ Deep Listening ----------------------------- */
 
-/** "Tremorsense (30 feet)"; +15 feet a +2 PP option (maximum 60 feet). */
-export const DEEP_LISTENING_FEET = 30;
+/**
+ * Tremorsense as a TERTIARY sense, its range the core's Wisdom-based one
+ * (Graham, 11 December 2026, Q12-2: "should be tertiary and wisdom based";
+ * the printed 30 feet is removed). Each +2 PP range option adds 15 feet to
+ * it, twice at most, as the core's declared sense bonus (`senseRangeBonus`).
+ */
+export const DEEP_LISTENING_SENSE = "(Tremorsense)";
 export const DEEP_LISTENING_STEP = 15;
-export const DEEP_LISTENING_MAX = 60;
-export const deepListeningFeet = (bonusValue = 0) => Math.min(DEEP_LISTENING_MAX, DEEP_LISTENING_FEET + Math.max(0, int(bonusValue)));
+export const DEEP_LISTENING_WARP_MAX = 2;
+export const deepListeningBonusFeet = (bonusValue = 0) => Math.min(DEEP_LISTENING_STEP * DEEP_LISTENING_WARP_MAX, Math.max(0, int(bonusValue)));
 
 /* ------------------------------ Dune Current ------------------------------- */
 
@@ -131,12 +136,12 @@ export const SILT_SHIFT_FEET = 15;
  *   Partial   grabbed until the end of its next turn (or Escapes)
  *   Failure   as Partial, and 2d6 bludgeoning
  *   Fumble    restrained instead of grabbed, and 2d6 bludgeoning
- * "Restrained" is no TRG Prime condition (Q12-3): built as Grabbed, which
- * carries Immobilised and Flat-footed, until Graham names one.
+ * "Restrained" is no TRG Prime condition. Graham, 11 December 2026 (Q12-3):
+ * "Should be immobilised and not restrained" — Immobilised, not Grabbed.
  */
 export const GRAVEN_DICE = "2d6";
 export const GRAVEN_TYPE = "bludgeoning";
-export const RESTRAINED_AS = "grabbed";
+export const RESTRAINED_AS = "immobilised";
 export function gravenRung(degree) {
   const d = norm(degree);
   if (["heroic", "critical", "success"].includes(d)) return freeze({ ends: true, tags: [], dice: "" });

@@ -7,8 +7,8 @@ _Generated from `tools/inventory/inventory.txt`, `justifications.json` and `stat
 | Class | With the core dependencies | Module only (no core changes) |
 |---|---|---|
 | A (Full) | 382 | 317 |
-| B (Interactive) | 265 | 248 |
-| C (Partial) | 46 | 128 |
+| B (Interactive) | 266 | 249 |
+| C (Partial) | 45 | 127 |
 | D (Manual) | 44 | 44 |
 | **Total** | 737 | 737 |
 
@@ -38,7 +38,7 @@ _Generated from `tools/inventory/inventory.txt`, `justifications.json` and `stat
 | GOODS & TOOLS (Ch6) — 31 | 2 | 25 | 1 | 3 |
 | CATALYSTS (Ch6) — 24 | 24 | 0 | 0 | 0 |
 | GRIMOIRE (Ch8) — 88 | 17 | 38 | 16 | 17 |
-| GRIMOIRE: BOOK v1.8 ADDITIONS (Ch8) — 12 | 0 | 6 | 2 | 4 |
+| GRIMOIRE: BOOK v1.8 ADDITIONS (Ch8) — 12 | 0 | 7 | 1 | 4 |
 | SPECIALIST SPELLS, HEXES AND ARMOUR (Ch8, Ch9) — 66 | 35 | 22 | 7 | 2 |
 | CHARGED ITEMS, WEAPONS (Ch9) — 49 | 31 | 17 | 1 | 0 |
 | RELICS, SENTIENT ITEMS, APPENDIX (Ch9) — 37 | 13 | 10 | 3 | 11 |
@@ -105,7 +105,6 @@ _Generated from `tools/inventory/inventory.txt`, `justifications.json` and `stat
 - **S-080 Veilfracture** (D) — D — planar portal narrative
 - **S-082 Veil Severing** (D) — D — portal narrative; outcomes wrong
 - **S-083 Wall Of Sand** (C) — C — wall template + section HP
-- **S-088 Deep Listening** (C) — C — an effect on you for the duration naming the sense: Tremorsense, secondary, 30 ft (+15 a warp, 60 at most), while you touch the ground; what it detects is the GM's; 1 hour with the duration option
 - **S-092 Landwright** (D) — D — card only: the earthworks are the GM's (two more 10-ft cubes a warp, twelve at most)
 - **S-094 Mend The Land** (D) — D — card only: repairing the ground is the GM's (delete the difficult terrain it removes); +10 ft radius a warp (50 at most)
 - **S-095 Monolith Ascendant** (C) — C — Reflex for each creature wholly in a chosen square: Critical or Success may step to an adjacent empty square at no AP cost, Partial lifted, Failure lifted and prone, Fumble also 2d6 bludgeoning; the pillars (DB 0, Hardness 14, 50 HP, Climb DC 20), the lifting and the warps' extra pillars and height by hand
