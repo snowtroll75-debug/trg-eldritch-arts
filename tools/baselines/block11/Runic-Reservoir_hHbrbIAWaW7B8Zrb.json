@@ -1,0 +1,51 @@
+{
+  "_id": "hHbrbIAWaW7B8Zrb",
+  "name": "Runic Reservoir",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Linguistics 8 ranks, Prepared Sigil",
+    "active": true,
+    "description": "<p><strong>RUNEMAGE</strong></p>\n<p><strong>Prerequisites</strong> Linguistics 8 ranks, Prepared Sigil</p>\n<p><em>Your equipment becomes a library of dormant spell-script—runes sleeping upon buckles, pages, charms and skin until your will awakens them.</em></p>\n<p>During your daily preparation, you may create three Prepared Sigils instead of one. Each Prepared Sigil must contain a different spell and otherwise follows all the normal rules for Prepared Sigil.</p>\n<p>You may activate only one Prepared Sigil per round, regardless of how many you have available.</p>\n<p><em>Automated (0.9.0):</em> Prepared Sigil's Use inscribes up to three sigils, each a different spell, each spent separately. Only one sigil may be activated a round: in combat, one a round; out of combat, one in any 6 seconds of world time. A second activation is not offered.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Runemage",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "runicReservoir",
+      "eaBlock": 6,
+      "eaBookLine": 4010
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!hHbrbIAWaW7B8Zrb"
+}

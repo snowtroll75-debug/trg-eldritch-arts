@@ -1,0 +1,51 @@
+{
+  "_id": "13NFYmz7uRTRi2LB",
+  "name": "Prepared Sigil",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Linguistics 4 ranks",
+    "active": true,
+    "description": "<p><strong>RUNEMAGE</strong></p>\n<p><strong>Prerequisites</strong> Linguistics 4 ranks</p>\n<p><em>You no longer wait until the moment of casting to shape every rune. Some symbols are too useful not to have waiting.</em></p>\n<p>During your daily preparation, select one spell that you are able to cast that day. You carefully inscribe the Symbol for that spell onto your skin, clothing, casting focus, spellbook or another item that you carry. Once before your next daily preparation, when you cast the selected spell, you may activate the Prepared Sigil instead of drawing its Symbol normally.</p>\n<p>When doing so:</p>\n<p>- You do not require room to draw the Symbol.</p>\n<p>- Reduce the spell's casting time by 1 AP (minimum 1 AP).</p>\n<p>- The spell otherwise functions normally, and you expend PP as usual.</p>\n<p>- Any Somatic component is unaffected.</p>\n<p>Once activated, the Prepared Sigil fades and cannot be used again until your next daily preparation.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0; Graham's Q123, Q124):</em> daily preparation clears yesterday's sigil and says so; then <strong>Use</strong> (once until your next daily preparation) inscribes it: choose one spell you can cast today (the core's own availability), not an innate spell, and one with a component the Symbol replaces (verbal, material or focus). When you cast that spell from the sheet you are asked \"Activate your Prepared Sigil?\": yes casts it through the core's prepared-Symbol cast — no free hand for the Symbol and no room to draw, 1 AP less casting time (never below 1 AP; it stacks with Quicken), PP and the Runemage DCs as usual, a Somatic component still needs its hand, focus or implement. The sigil fades when that cast settles (a Fumble too); a cast cancelled or refused before it settles, or called off at the target picker, keeps it. A cast made through another route (a reaction, a ritual, a Strike, an item) is not asked.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Runemage",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "preparedSigil",
+      "eaBlock": 6,
+      "eaBookLine": 3906
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!13NFYmz7uRTRi2LB"
+}

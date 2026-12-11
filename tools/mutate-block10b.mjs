@@ -31,8 +31,8 @@ const MUTATIONS = [
   { name: "the design page not after Sentient Items", file: B, from: "  pages.splice(pages.findIndex((p) => p.name === \"Sentient Items\") + 1, 0, {", to: "  pages.push({" },
   { name: "the table links name a wrong pack", file: B, from: "@UUID[Compendium.${MODULE_ID}.ea-tables.RollTable.${t._id}]", to: "@UUID[Compendium.${MODULE_ID}.ea-rules.RollTable.${t._id}]" },
   { name: "the automation notes dropped", file: B, from: "${PAGE_NOTES[p.title] ? `\\n<p><em>${esc(PAGE_NOTES[p.title])}</em></p>` : \"\"}", to: "" },
-  { name: "the planes page stops short", file: X, from: "    page(\"Planes of Existence\", PLANES, INDEX)", to: "    page(\"Planes of Existence\", PLANES, INDEX - 40)" },
-  { name: "the sentient page runs into the tables", file: X, from: "    page(\"Sentient Items\", SENT, TABLES),", to: "    page(\"Sentient Items\", SENT, TABLES + 40)," },
+  { name: "the planes page stops short", file: X, needsBook: true, from: "    page(\"Planes of Existence\", PLANES, INDEX)", to: "    page(\"Planes of Existence\", PLANES, INDEX - 40)" },
+  { name: "the sentient page runs into the tables", file: X, needsBook: true, from: "    page(\"Sentient Items\", SENT, TABLES),", to: "    page(\"Sentient Items\", SENT, TABLES + 40)," },
   { name: "RollTables keyed as items", file: BP, from: "  if (type === \"RollTable\") {", to: "  if (false) {" },
   { name: "the tables pack not in the folder", file: MANIFEST, from: "        \"ea-relics\",\n        \"ea-tables\",", to: "        \"ea-relics\"," },
   { name: "the journal not shipped", file: PK, from: "BLOCK10_PACKS, BLOCK10B_PACKS, BLOCK11_PACKS);", to: "BLOCK10_PACKS, BLOCK11_PACKS);" },
@@ -59,7 +59,13 @@ function run() {
 const results = [];
 try {
   if (!run()) { console.error("mutate-block10b: verify-block10b already fails on an unmodified tree."); process.exit(2); }
+  // THE PAGE CUTS ARE CHECKED ONLY AGAINST THE BOOK (0.18.4). The extractor's
+  // page boundaries are re-cut and compared in verify-block10b's section C,
+  // which runs only when EA_BOOK_MD names the book's markdown. Without it those
+  // mutations cannot be caught, so they are reported as not run, not survived.
+  const haveBook = Boolean(process.env.EA_BOOK_MD && fs.existsSync(process.env.EA_BOOK_MD));
   for (const m of MUTATIONS) {
+    if (m.needsBook && !haveBook) { results.push({ name: m.name, state: "skipped", note: "needs EA_BOOK_MD" }); continue; }
     const original = originals.get(m.file);
     const n = original.split(m.from).length - 1;
     if (n !== 1) { results.push({ name: m.name, state: n ? `ANCHOR AMBIGUOUS (${n})` : "ANCHOR MISSING" }); continue; }
@@ -69,7 +75,9 @@ try {
     results.push({ name: m.name, state: survived ? "SURVIVED" : "caught" });
   }
 } finally { restore(); }
-const bad = results.filter((r) => r.state !== "caught");
-for (const r of results) console.log(`  ${r.state === "caught" ? "caught  " : r.state.padEnd(8)}  ${r.name}`);
-console.log(bad.length ? `\nmutate-block10b: FAILED — ${bad.length} of ${results.length} not caught.` : `\nmutate-block10b: OK — all ${results.length} mutations caught, tree restored.`);
+const bad = results.filter((r) => r.state !== "caught" && r.state !== "skipped");
+const skipped = results.filter((r) => r.state === "skipped");
+for (const r of results) console.log(`  ${r.state === "caught" ? "caught  " : r.state.padEnd(8)}  ${r.name}${r.note ? ` (${r.note})` : ""}`);
+const ran = results.length - skipped.length;
+console.log(bad.length ? `\nmutate-block10b: FAILED — ${bad.length} of ${ran} not caught.` : `\nmutate-block10b: OK — all ${ran} mutations run were caught${skipped.length ? `; ${skipped.length} need the book (EA_BOOK_MD) and were not run` : ""}, tree restored.`);
 if (bad.length) process.exitCode = 1;

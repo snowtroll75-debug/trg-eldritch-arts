@@ -102,10 +102,16 @@ for (const n of R.EXISTING_RUNEMAGE_FEATS) {
   const now = byName(feats, n)[0];
   ok(`A12 ${n} is still present`, Boolean(now));
   const was = (() => {
-    try { return JSON.parse(execFileSync("git", ["-C", ROOT, "show", `HEAD:packs-source/ea-feats/${n.replace(/[^A-Za-z0-9]+/g, "-").replace(/^-|-$/g, "")}_${now?._id}.json`], { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] })); } catch { return null; }
+    const file = `${n.replace(/[^A-Za-z0-9]+/g, "-").replace(/^-|-$/g, "")}_${now?._id}.json`;
+    try { return JSON.parse(execFileSync("git", ["-C", ROOT, "show", `HEAD:packs-source/ea-feats/${file}`], { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] })); } catch { /* not a git checkout: the stored baseline */ }
+    // THE SHIPPED COPY, KEPT IN THE MODULE (11 Dec 2026). Until that day the
+    // source was not a git checkout (the repository held only the release
+    // ZIPs), so HEAD was never readable and A13 always failed. These are the
+    // five feats as shipped in 0.18.3, for a copy of the module outside git.
+    try { return JSON.parse(fs.readFileSync(path.join(ROOT, "tools", "baselines", "block11", file), "utf8")); } catch { return null; }
   })();
   if (was) equal(`A13 ${n} is byte-for-byte unchanged by Block 11`, now, was);
-  else ok(`A13 ${n}: the baseline copy is readable in git`, false, "no HEAD copy (run from the module's git checkout)");
+  else ok(`A13 ${n}: a baseline copy is readable (git HEAD, or tools/baselines/block11)`, false, "no baseline copy");
 }
 const qs = byName(abilities, "Quick Swap");
 equal("A14 Quick Swap: one ability, not a feat", [qs.length, byName(feats, "Quick Swap").length], [1, 0]);

@@ -1,0 +1,51 @@
+{
+  "_id": "dnDM5ItoX7DmsY6L",
+  "name": "Living Script",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Linguistics 14 ranks, Runic Reservoir",
+    "active": true,
+    "description": "<p><strong>RUNEMAGE</strong></p>\n<p><strong>Prerequisites</strong> Linguistics 14 ranks, Runic Reservoir</p>\n<p><em>Your runes are no longer dead marks awaiting expenditure. They remember their shape, drawing power back into themselves after their magic is released.</em></p>\n<p>Your Prepared Sigils no longer disappear permanently when activated. After you activate a Prepared Sigil, its markings fade and become unusable for 1 minute. At the end of this time, the Symbol reforms and may be activated again.</p>\n<p>Furthermore, if you gain a Heroic result when casting a spell through a Prepared Sigil, that sigil immediately reforms and does not become inactive.</p>\n<p>Be aware that you may still activate only one Prepared Sigil per round.</p>\n<p><em>Automated (0.9.0):</em> an activated sigil is not lost: it is unusable for 1 minute, then ready again — after 10 rounds of the same combat or 60 seconds of world time, whichever comes first. A Heroic result on the sigil's cast keeps it ready at once. The one-a-round limit still holds.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Runemage",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "livingScript",
+      "eaBlock": 6,
+      "eaBookLine": 3738
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!dnDM5ItoX7DmsY6L"
+}
