@@ -1,6 +1,23 @@
 # Changelog
 
 
+## 0.19.0 — 11 December 2026 (book v1.8: the twelve earth spells)
+
+Runs on **TRG Prime 3.694.0** or later; verified on **3.721.42**. The Warp? dialog's "once only" and "(maximum …)" caps need 3.721.11. See `docs/RELEASE_NOTES_0.19.0.md` and `docs/ELDRITCH_ARTS_BLOCK12_AUDIT.md`.
+
+- **The book is now v1.8.** `book-text.json` is re-cut from it. Every entry the module was built from reads the same; only each document's `eaBookLine` page reference moved. The cutter reads v1.8's plain traits lines and unbolded second fields.
+- **Twelve new Grimoire spells (Block 12), all uncommon:**
+  - Boulder Lance, Fault Pulse, Silt Vortex, Dune Current, Graven Clutch, Mantle of the Deep (B);
+  - Monolith Ascendant, Deep Listening (C);
+  - Soilwright, Understone Seal, Landwright, Mend the Land (D, cards).
+  - Mantle of the Deep grants the **Mantle of the Deep: Discharge** ability for its minute.
+- **The Feat Additions** v1.8 now prints were built in 0.18.0. v1.8 changes no rule in them (audit §2).
+- **Seven readings to confirm** (Q12-1 to Q12-7, audit §4). Each is built as proposed.
+- **Harness:**
+  - new: `verify-block12` 190, `mutate-block12` 43;
+  - against v1.8: `verify-book-extract` 66, `mutate-book-extract` 24;
+  - eleven suites re-pinned to 0.19.0.
+
 ## 0.18.3 — 25 November 2026 (Scout Optics' Survival)
 
 Needs **TRG Prime 3.713.1**. See `docs/RELEASE_NOTES_0.18.3.md`, which also holds the 0.18.2 live test.

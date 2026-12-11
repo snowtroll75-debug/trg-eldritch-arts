@@ -108,7 +108,7 @@ const MUTATIONS = [
   { name: "a card still waits", file: S, from: "    text: \"*Automated (0.6.0, TRG Prime 3.681.0):* when an enemy within 30 feet hits", to: "    text: \"*Waits for Block 3b (TRG Prime 3.681.0):* when an enemy within 30 feet hits" },
   { name: "Resist Magic's card still waits", file: C, from: "${note(\"*Automated (0.6.0, TRG Prime 3.681.0):* when a spell (cast from anything)", to: "${note(\"*Waits for Block 3b (TRG Prime 3.681.0):* when a spell (cast from anything)" },
   { name: "the system version is not required", file: SCRIPT, from: "export const REQUIRED_SYSTEM = \"3.694.0\";", to: "export const REQUIRED_SYSTEM = \"3.680.0\";" },
-  { name: "the module version is not raised", file: MANIFEST, from: "\"version\": \"0.18.3\"", to: "\"version\": \"0.6.0\"" }
+  { name: "the module version is not raised", file: MANIFEST, from: "\"version\": \"0.19.0\"", to: "\"version\": \"0.6.0\"" }
 ];
 
 const originals = new Map();

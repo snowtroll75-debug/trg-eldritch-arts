@@ -224,8 +224,8 @@ ok("F Chrono: Quickened for a Strike only while it runs; the turn-end Exhaustion
 
 const manifest = JSON.parse(read("module.json"));
 equal("Z the manifest: 0.15.0 on TRG Prime 3.690.0, its two packs, the script asks for 3.690.0",
-  [manifest.version, manifest.relationships.systems[0].compatibility.minimum, ["ea-runes", "ea-specific-items"].every((n) => manifest.packs.some((p) => p.name === n)), /REQUIRED_SYSTEM = "3\.694\.0"/.test(read("scripts", "eldritch-arts.mjs")), manifest.download.includes("v0.18.3")],
-  ["0.18.3", "3.694.0", true, true, true]);
+  [manifest.version, manifest.relationships.systems[0].compatibility.minimum, ["ea-runes", "ea-specific-items"].every((n) => manifest.packs.some((p) => p.name === n)), /REQUIRED_SYSTEM = "3\.694\.0"/.test(read("scripts", "eldritch-arts.mjs")), manifest.download.includes("v0.19.0")],
+  ["0.19.0", "3.694.0", true, true, true]);
 
 if (failures.length) { for (const f of failures) console.log(`  ✗ ${f}`); console.log(`verify-block9b: ${checks} checks, ${failures.length} failure(s).`); process.exit(1); }
 console.log(`verify-block9b: ${checks} checks, 0 failure(s).`);

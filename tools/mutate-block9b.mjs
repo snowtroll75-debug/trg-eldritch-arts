@@ -88,7 +88,7 @@ const MUTATIONS = [
   { name: "Veil asked twice for one blow", file: A, from: "    if (!R.veilTriggers({ hp: Number(hp.value), max: Number(hp.max) })) await offerVeil(", to: "    await offerVeil(" },
   { name: "Nullflare takes the module's own effect", file: A, from: "!e.disabled && !e.flags?.[MODULE_ID]?.source && originSpell(e)", to: "!e.disabled && originSpell(e)" },
   { name: "Sanguine's count carries between encounters", file: A, from: "const idle = (rec.combatId === combatId ? int(rec.idle) : 0) + 1;", to: "const idle = int(rec.idle) + 1;" },
-  { name: "Block 9b's packs not built", file: f("tools", "content", "packs.mjs"), from: "BLOCK9A_PACKS, BLOCK9B_PACKS, BLOCK9C_PACKS, BLOCK10_PACKS, BLOCK10B_PACKS, BLOCK11_PACKS);", to: "BLOCK9A_PACKS, BLOCK9C_PACKS, BLOCK10_PACKS, BLOCK10B_PACKS, BLOCK11_PACKS);" },
+  { name: "Block 9b's packs not built", file: f("tools", "content", "packs.mjs"), from: "BLOCK9A_PACKS, BLOCK9B_PACKS, BLOCK9C_PACKS, BLOCK10_PACKS, BLOCK10B_PACKS, BLOCK11_PACKS, BLOCK12_PACKS);", to: "BLOCK9A_PACKS, BLOCK9C_PACKS, BLOCK10_PACKS, BLOCK10B_PACKS, BLOCK11_PACKS, BLOCK12_PACKS);" },
   { name: "Chrono's end leaves the core's timer", file: A, from: "  const stopped = await coreApi()?.stopItemTimer?.(actor, weapon, CHRONO_STATE());", to: "  const stopped = false;" },
   { name: "becoming Fatigued does not end Chrono", file: A, from: "  const fatigue = isFatiguedEffect(effect);", to: "  const fatigue = false;" },
   { name: "any condition ends Chrono", file: A, from: "const isFatiguedEffect = (effect) => effect?.flags", to: "const isFatiguedEffect = (effect) => true || effect?.flags" },
@@ -98,7 +98,7 @@ const MUTATIONS = [
   { name: "any rune's timer is stopped while Fatigued", file: A, from: "  const chronoTimer = Boolean(timer && timer.state === CHRONO_STATE());", to: "  const chronoTimer = Boolean(timer);" },
   { name: "a rested wielder's Chrono timer is stopped", file: A, from: "  if (!actor?.hasCondition?.(\"fatigued\")) return;\n  const { actsFor }", to: "  const { actsFor }" },
   { name: "the timer watcher not hooked", file: SCRIPT, from: "Hooks.on(\"createActiveEffect\", (effect) => { onChronoTimerCreatedB9b(effect)", to: "Hooks.on(\"createActiveEffectX\", (effect) => { onChronoTimerCreatedB9b(effect)" },
-  { name: "the version is not raised", file: MANIFEST, from: "\"version\": \"0.18.3\",", to: "\"version\": \"0.13.2\"," }
+  { name: "the version is not raised", file: MANIFEST, from: "\"version\": \"0.19.0\",", to: "\"version\": \"0.13.2\"," }
 ];
 
 const originals = new Map();

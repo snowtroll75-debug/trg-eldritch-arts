@@ -1,0 +1,108 @@
+{
+  "_id": "AQyI0FUvo3dw5GII",
+  "name": "Mantle of the Deep",
+  "img": "systems/trg-prime/assets/spells/alteration.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 14,
+    "castAP": 3,
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "1 minute (D)",
+    "defence": "",
+    "baseDamage": "1d6",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "defence",
+        "target": "self",
+        "field": "resistance",
+        "value": "physical (adamantine)"
+      },
+      {
+        "kind": "speedGrant",
+        "target": "self",
+        "key": "burrow",
+        "feet": 10
+      },
+      {
+        "kind": "grantAbility",
+        "target": "self",
+        "uuid": "Compendium.trg-eldritch-arts.ea-abilities.Item.Ip5bwYQ2dUutGktE",
+        "label": "Mantle of the Deep: Discharge"
+      },
+      {
+        "kind": "note",
+        "text": "You ignore difficult terrain made by natural earth, stone or rubble, leave no tunnel, and must hold your breath underground. If the spell ends while you are inside solid material you are moved to the nearest open space on the surface, taking 2d6 bludgeoning for every 5 feet moved (10d6 at most)."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Increase Burrow Speed by 5 feet (maximum 20 feet).",
+        "mods": {
+          "bonusValue": 5
+        },
+        "maxTimes": 2
+      },
+      {
+        "ppCost": 2,
+        "text": "Increase the discharge damage by 1d6.",
+        "mods": {
+          "damageDice": "1d6"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Alteration, Earth, Save, Warding",
+    "description": "<p><strong>ALTERATION EARTH SAVE WARDING</strong></p>\n<p><strong>Tradition</strong> arcane, verdant</p>\n<p><strong>Cast</strong> 3 AP (material, somatic, verbal)</p>\n<p><strong>Saving Throw</strong> Basic Reflex (see text)</p>\n<p><strong>Base Damage</strong> 1d6</p>\n<p><strong>Duration</strong> 1 minute (D)</p>\n<p>You gain physical resistance (adamantine) and ignore difficult terrain caused by natural earth, stone or rubble. You also gain a Burrow Speed of 10 feet through non-magical earth and stone, as Earth Glide. You leave no tunnel and must hold your breath underground. You retain your form, equipment and ability to act normally.</p>\n<p>Once per casting, you may use 2 AP (concentrate) while standing on earth or stone to release the mantle’s stored force. All other creatures standing on the ground in a 10-foot emanation take 4d6 bludgeoning damage (basic Reflex); creatures that Fail or Fumble fall prone. The mantle remains active after this discharge.</p>\n<p>If the spell ends while you are inside solid material, you are moved to the nearest unoccupied space that can accommodate you on the surface, taking 2d6 bludgeoning damage for every 5 feet moved (maximum 10d6).</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Increase Burrow Speed by 5 feet (maximum 20 feet).</p>\n<p><strong>+2 PP:</strong> Increase the discharge damage by 1d6.</p>\n<p><em>Automated, with a choice (0.19.0):</em> for the minute you have physical resistance (adamantine) (Stoneskin's) and a Burrow Speed of 10 feet (Earth Glide's; +5 feet each option, 20 at most). You gain the <strong>Mantle of the Deep: Discharge</strong> ability for the cast: its Use (2 AP, concentrate) asks every other creature within 10 feet of you for a basic Reflex save at the Save DC the spell was cast with, against 4d6 bludgeoning (+1d6 each damage option); a Failure or Fumble also knocks it <strong>prone</strong>. It can be used once; the mantle stays. <em>By hand:</em> that you and they stand on earth or stone; ignoring difficult terrain made by natural earth, stone or rubble (the core does not tell it from other difficult terrain); holding your breath underground; and, if the spell ends while you are inside solid material, the move to the surface and its 2d6 bludgeoning per 5 feet (10d6 at most).</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "mantleOfTheDeep"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!AQyI0FUvo3dw5GII"
+}

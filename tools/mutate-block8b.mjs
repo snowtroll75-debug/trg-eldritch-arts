@@ -170,7 +170,7 @@ const MUTATIONS = [
   { name: "Leyline Anchor asks for a creature", file: C, from: "    key: \"leylineAnchor\", grade: \"B\", category: \"utility\", targetsObject: true,", to: "    key: \"leylineAnchor\", grade: \"B\", category: \"utility\"," },
   { name: "Concord's grade claims B", file: C, from: "    key: \"concordOfStone\", area: \"\", grade: \"C\",", to: "    key: \"concordOfStone\", area: \"\", grade: \"B\"," },
   { name: "Army's permanent option locks nothing", file: C, from: "warpMods: [{ unlocks: [UNLOCK.armyHalf] }, { unlocks: [UNLOCK.armyPermanent], durationText: \"permanent\" }],", to: "warpMods: [{ unlocks: [UNLOCK.armyHalf] }, { unlocks: [UNLOCK.armyPermanent] }]," },
-  { name: "the 17 are not packed", file: PACKS, from: "BLOCK8A_PACKS, BLOCK8B_PACKS, BLOCK9A_PACKS, BLOCK9B_PACKS, BLOCK9C_PACKS, BLOCK10_PACKS, BLOCK10B_PACKS, BLOCK11_PACKS);", to: "BLOCK8A_PACKS, BLOCK9A_PACKS, BLOCK9B_PACKS, BLOCK9C_PACKS, BLOCK10_PACKS, BLOCK10B_PACKS, BLOCK11_PACKS);" },
+  { name: "the 17 are not packed", file: PACKS, from: "BLOCK8A_PACKS, BLOCK8B_PACKS, BLOCK9A_PACKS, BLOCK9B_PACKS, BLOCK9C_PACKS, BLOCK10_PACKS, BLOCK10B_PACKS, BLOCK11_PACKS, BLOCK12_PACKS);", to: "BLOCK8A_PACKS, BLOCK9A_PACKS, BLOCK9B_PACKS, BLOCK9C_PACKS, BLOCK10_PACKS, BLOCK10B_PACKS, BLOCK11_PACKS, BLOCK12_PACKS);" },
   // the wiring
   { name: "the settle is not wired", file: SCRIPT, from: "Hooks.on(\"trgPrimeSpellSettled\", (ctx) => { onSpellSettledB8b(ctx)", to: "Hooks.on(\"trgPrimeSpellSettledOff\", (ctx) => { onSpellSettledB8b(ctx)" },
   { name: "a Region's creation is not wired (the review)", file: SCRIPT, from: "Hooks.on(\"createRegion\", (region) => { onRegionCreatedB8b(region)", to: "Hooks.on(\"createRegionOff\", (region) => { onRegionCreatedB8b(region)" },

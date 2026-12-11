@@ -1,0 +1,126 @@
+{
+  "_id": "R7jGzSXUJoLiEkh1",
+  "name": "Graven Clutch",
+  "img": "systems/trg-prime/assets/spells/alteration.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, verdant",
+    "category": "save",
+    "level": 0,
+    "ppCost": 4,
+    "castAP": 2,
+    "range": "30 feet",
+    "area": "",
+    "targets": "1 Large or smaller creature on earth or stone",
+    "duration": "sustained (1 minute)",
+    "defence": "Fortitude",
+    "baseDamage": "1d6",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "condition",
+        "target": "targets",
+        "condition": "grabbed",
+        "onSave": [
+          "partial",
+          "failure",
+          "fumble"
+        ],
+        "duration": "until the end of its next turn"
+      },
+      {
+        "kind": "saveLadder",
+        "target": "targets",
+        "damageType": "bludgeoning",
+        "ladder": {
+          "critical": "",
+          "success": "",
+          "partial": "",
+          "failure": "2d6",
+          "fumble": "2d6"
+        }
+      },
+      {
+        "kind": "moduleMark",
+        "target": "targets",
+        "module": "trg-eldritch-arts",
+        "key": "gravenClutch",
+        "label": "Graven Clutch",
+        "onSave": [
+          "partial",
+          "failure",
+          "fumble"
+        ]
+      },
+      {
+        "kind": "note",
+        "text": "On a Fumble the target is restrained instead of grabbed: TRG Prime has no Restrained condition, so it is Grabbed (Q12-3). The spell ends if the creature Escapes, leaves its space or loses contact with the ground."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Increase the damage by 1d6.",
+        "mods": {
+          "rungDice": {
+            "failure": "1d6",
+            "fumble": "1d6"
+          }
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "Increase the maximum target size to Huge (once only).",
+        "mods": {},
+        "maxTimes": 1
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Alteration, Earth, Save",
+    "description": "<p><strong>ALTERATION EARTH SAVE</strong></p>\n<p><strong>Tradition</strong> arcane, verdant</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 30 feet</p>\n<p><strong>Targets</strong> 1 Large or smaller creature on earth or stone</p>\n<p><strong>Saving Throw</strong> Fortitude</p>\n<p><strong>Base Damage</strong> 1d6</p>\n<p><strong>Duration</strong> sustained (1 minute)</p>\n<p>The ground grips the target, which must make a Fortitude save. The clutch occupies the target’s space and does not provide cover.</p>\n<p><strong>Critical</strong> The spell ends.</p>\n<p><strong>Success</strong> The target is unaffected and the spell ends.</p>\n<p><strong>Partial</strong> The target is grabbed until the end of its next turn or until it Escapes.</p>\n<p><strong>Failure</strong> As Partial, and it takes 2d6 bludgeoning damage.</p>\n<p><strong>Fumble</strong> The target is restrained instead of grabbed and takes 2d6 bludgeoning damage.</p>\n<p>The first time each round you Sustain the Spell while the target remains grabbed or restrained, it must repeat the save (replacing the previous result and duration). Damage is applied on each Failure or Fumble. The spell ends if the creature Escapes, leaves the original space, or ceases contact with the ground. No additional target can be selected.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Increase the damage by 1d6.</p>\n<p><strong>+4 PP:</strong> Increase the maximum target size to Huge (once only).</p>\n<p><em>Automated, with a choice (0.19.0):</em> the target rolls a Fortitude save at your Save DC. <strong>Critical</strong> or <strong>Success</strong>: the spell ends. <strong>Partial</strong>: <strong>grabbed</strong> until the end of its next turn or until it Escapes. <strong>Failure</strong>: grabbed and 2d6 bludgeoning. <strong>Fumble</strong>: restrained and 2d6 bludgeoning — TRG Prime has no Restrained condition, so it is <strong>Grabbed</strong> (which carries Immobilised and Flat-footed) until a ruling names one (Q12-3). The first time each round you Sustain the Spell while it is still grabbed, it rolls the save again: the new result replaces the last (its grab is laid afresh), damage is dealt on each Failure or Fumble, and a Critical or Success ends the spell. Each damage option adds 1d6 to the Failure and Fumble. <em>By hand:</em> that the target is Large or smaller (Huge with the +4 PP option) and on earth or stone, and the spell's end when it leaves the space or the ground (end the spell from your sheet).</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "gravenClutch"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!R7jGzSXUJoLiEkh1"
+}

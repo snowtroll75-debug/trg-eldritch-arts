@@ -1,0 +1,43 @@
+{
+  "_id": "Ip5bwYQ2dUutGktE",
+  "name": "Mantle of the Deep: Discharge",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Spell",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>MANTLE OF THE DEEP: DISCHARGE</strong> (granted by the spell for its minute)</p>\n<p>Once per casting, you may use 2 AP (concentrate) while standing on earth or stone to release the mantle’s stored force. All other creatures standing on the ground in a 10-foot emanation take 4d6 bludgeoning damage (basic Reflex); creatures that Fail or Fumble fall prone. The mantle remains active after this discharge.</p>\n<p><em>Automated, with a choice (0.19.0):</em> <strong>Use</strong> (2 AP) asks every other creature within 10 feet of you for a basic Reflex save at the Save DC the spell was cast with, against one roll of 4d6 bludgeoning (+1d6 for each damage option taken); a Failure or Fumble also lays <strong>prone</strong>. The ability is then removed; the mantle stays. <em>By hand:</em> that you and they stand on earth or stone — untick any that do not.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "traits": "Concentrate, Earth"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoireAbility": "mantleOfTheDeep"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Ip5bwYQ2dUutGktE"
+}

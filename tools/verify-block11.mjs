@@ -110,7 +110,10 @@ for (const n of R.EXISTING_RUNEMAGE_FEATS) {
     // five feats as shipped in 0.18.3, for a copy of the module outside git.
     try { return JSON.parse(fs.readFileSync(path.join(ROOT, "tools", "baselines", "block11", file), "utf8")); } catch { return null; }
   })();
-  if (was) equal(`A13 ${n} is byte-for-byte unchanged by Block 11`, now, was);
+  // THE BOOK LINE IS A PAGE REFERENCE, NOT THE FEAT (0.19.0): it follows the
+  // book's own edition (v1.8 moved it), so it is left out of the comparison.
+  const unpinned = (doc) => { if (!doc) return doc; const c = JSON.parse(JSON.stringify(doc)); delete c.flags?.["trg-prime"]?.eaBookLine; return c; };
+  if (was) equal(`A13 ${n} is byte-for-byte unchanged by Block 11 (its book line aside)`, unpinned(now), unpinned(was));
   else ok(`A13 ${n}: a baseline copy is readable (git HEAD, or tools/baselines/block11)`, false, "no baseline copy");
 }
 const qs = byName(abilities, "Quick Swap");
@@ -399,7 +402,7 @@ const upgradeEffect = (equipped) => ({ parent: { documentName: "Item", id: "p", 
 equal("J10 an armour upgrade counts only while equipped", [A.effectSuppressedB11(upgradeEffect(true)), A.effectSuppressedB11(upgradeEffect(false))], [false, true]);
 equal("J11 an ordinary familiar's items are not refused", A.onPreCreateItemB11({ type: "gear", parent: { flags: {}, getFlag: () => undefined, items: [] }, system: {} }), true);
 const manifest = JSON.parse(read("module.json"));
-equal("J12 the manifest is 0.18.3, verified on 3.713.1, minimum unchanged", [manifest.version, manifest.relationships.systems[0].compatibility.minimum, manifest.relationships.systems[0].compatibility.verified, manifest.download.includes("v0.18.3")], ["0.18.3", "3.694.0", "3.713.1", true]);
+equal("J12 the manifest is 0.19.0 (Block 12), verified on 3.721.42, minimum unchanged", [manifest.version, manifest.relationships.systems[0].compatibility.minimum, manifest.relationships.systems[0].compatibility.verified, manifest.download.includes("v0.19.0")], ["0.19.0", "3.694.0", "3.721.42", true]);
 ok("J13 the entry script wires Block 11's hooks", /onDailyPreparationB11|onSpellSettledB11/.test(read("scripts", "eldritch-arts.mjs")));
 ok("J14 the module ids of every pack are unchanged", ["ea-feats", "ea-abilities"].every((n) => manifest.packs.some((p) => p.name === n && p.path === `packs/${n}`)));
 

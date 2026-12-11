@@ -99,7 +99,7 @@ const MUTATIONS = [
   { name: "the area types are never registered", file: SCRIPT, from: "Hooks.once(\"init\", () => { registerAreaTypes(); registerBlock3bSettings(); });", to: "Hooks.once(\"init\", () => { registerBlock3bSettings(); });" },
   { name: "the module still expects 3.677.0", file: SCRIPT, from: "export const REQUIRED_SYSTEM = \"3.694.0\";", to: "export const REQUIRED_SYSTEM = \"3.677.0\";" },
   { name: "the manifest declares no Region Behaviours", file: MANIFEST, from: "\"documentTypes\": {", to: "\"documentTypesX\": {" },
-  { name: "the manifest's version is not 0.3.0", file: MANIFEST, from: "\"version\": \"0.18.3\",", to: "\"version\": \"0.2.0\"," },
+  { name: "the manifest's version is not 0.3.0", file: MANIFEST, from: "\"version\": \"0.19.0\",", to: "\"version\": \"0.2.0\"," },
   { name: "the end of your turn is the end of your next", file: CLOCK, from: "const round = now.currentTurn ? Number(now.round ?? 0) : Number(now.nextRound);", to: "const round = Number(now.nextRound);" }
 ];
 

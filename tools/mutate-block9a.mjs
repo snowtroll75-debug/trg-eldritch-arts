@@ -99,7 +99,7 @@ const MUTATIONS = [
   { name: "the catalyst flag is lost", file: C, from: "      [MODULE_ID]: { [CATALYST_FLAG]: key }\n", to: "      [MODULE_ID]: {}\n" },
   { name: "the printed Effect is dropped", file: C, from: "    md(`**Effect:** ${entry.fields.Effect}`),\n", to: "" },
   { name: "Eclipse Resin is A", file: C, from: "eclipseResin: { grade: \"C\",", to: "eclipseResin: { grade: \"A\"," },
-  { name: "the pack is not built", file: PACKS, from: "BLOCK8A_PACKS, BLOCK8B_PACKS, BLOCK9A_PACKS, BLOCK9B_PACKS, BLOCK9C_PACKS, BLOCK10_PACKS, BLOCK10B_PACKS, BLOCK11_PACKS);", to: "BLOCK8A_PACKS, BLOCK8B_PACKS, BLOCK9B_PACKS, BLOCK9C_PACKS, BLOCK10_PACKS, BLOCK10B_PACKS, BLOCK11_PACKS);" },
+  { name: "the pack is not built", file: PACKS, from: "BLOCK8A_PACKS, BLOCK8B_PACKS, BLOCK9A_PACKS, BLOCK9B_PACKS, BLOCK9C_PACKS, BLOCK10_PACKS, BLOCK10B_PACKS, BLOCK11_PACKS, BLOCK12_PACKS);", to: "BLOCK8A_PACKS, BLOCK8B_PACKS, BLOCK9B_PACKS, BLOCK9C_PACKS, BLOCK10_PACKS, BLOCK10B_PACKS, BLOCK11_PACKS, BLOCK12_PACKS);" },
   { name: "the pack is not in the manifest's folder", file: MANIFEST, from: "        \"ea-gear\",\n        \"ea-consumables\"", to: "        \"ea-gear\"" },
   { name: "Catalyst Crafting is graded A", file: D5, from: "\"Catalyst Crafting\": { level: \"D\",", to: "\"Catalyst Crafting\": { level: \"A\"," },
   { name: "Affinity's card loses Q191", file: D5, from: "read by every catalyst's backlash (Graham's Q191)", to: "read by every catalyst's backlash" },

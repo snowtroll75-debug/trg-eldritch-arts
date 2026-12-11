@@ -1,0 +1,84 @@
+{
+  "_id": "rgN7mfbS0A1YAEhY",
+  "name": "Soilwright",
+  "img": "systems/trg-prime/assets/spells/alteration.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 0,
+    "castAP": 2,
+    "range": "15 feet",
+    "area": "",
+    "targets": "up to 5 cubic feet of loose earth or sand",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [
+      {
+        "threshold": 4,
+        "recurring": true,
+        "damageDice": "",
+        "saveDC": 0,
+        "attack": 0,
+        "text": "the volume moved increases by 5 cubic feet (maximum 30 cubic feet)."
+      }
+    ],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Move up to 5 cubic feet of loose earth 5 feet, smooth or roughen one 5-foot square, or mark unworked earth or stone. Two effects at once; the oldest ends when a third is made. The table's."
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Alteration, Cantrip, Earth, Utility",
+    "description": "<p><strong>ALTERATION CANTRIP EARTH UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane, verdant</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 15 feet</p>\n<p><strong>Targets</strong> up to 5 cubic feet of loose earth or sand</p>\n<p>Move the material up to 5 feet along the ground into an empty space; smooth loose debris to remove difficult terrain in one 5-foot square; or roughen one empty square of loose soil into difficult terrain. Alternatively, mark the surface of unworked earth or stone.</p>\n<p>Moved soil stays in place. Other effects last 10 minutes; only two can remain active (the oldest ends when a third is created). You cannot alter worked stone, create cover or unstable ground, harm, move, expose or bury creatures, or undermine structures.</p>\n<p>CASTER LEVEL MODIFICATIONS</p>\n<p><strong>CL 4+:</strong> The volume of loose earth affected by the movement option increases by 5 cubic feet at CL 4 and every four caster levels thereafter (maximum 30 cubic feet).</p>\n<p><em>Not automated:</em> what the soil does is the table's. A roughened square is difficult terrain: draw it as a Region with the core's Difficult Terrain behaviour, and delete it after 10 minutes or when a third effect replaces it. At CL 4 and every 4 levels after, 5 cubic feet more (30 at most).</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "soilwright",
+      "targetsObject": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!rgN7mfbS0A1YAEhY"
+}

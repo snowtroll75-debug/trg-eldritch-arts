@@ -93,7 +93,7 @@ const MUTATIONS = [
   { name: "the rod's metamagic not on the item", file: C, from: "        ...(spec.metamagic ? { metamagic: { ...spec.metamagic } } : {})", to: "" },
   { name: "an item's book name not flagged", file: C, from: "    [MODULE_ID]: { charged9c: upper }", to: "    [MODULE_ID]: {}" },
   { name: "the automated note dropped", file: C, from: "spec.note ? md(`*Automated (${STAMP}):* ${spec.note}`) : \"\"", to: "\"\"" },
-  { name: "the pack not built", file: PK, from: "BLOCK9A_PACKS, BLOCK9B_PACKS, BLOCK9C_PACKS, BLOCK10_PACKS, BLOCK10B_PACKS, BLOCK11_PACKS);", to: "BLOCK9A_PACKS, BLOCK9B_PACKS, BLOCK10_PACKS, BLOCK10B_PACKS, BLOCK11_PACKS);" },
+  { name: "the pack not built", file: PK, from: "BLOCK9A_PACKS, BLOCK9B_PACKS, BLOCK9C_PACKS, BLOCK10_PACKS, BLOCK10B_PACKS, BLOCK11_PACKS, BLOCK12_PACKS);", to: "BLOCK9A_PACKS, BLOCK9B_PACKS, BLOCK10_PACKS, BLOCK10B_PACKS, BLOCK11_PACKS, BLOCK12_PACKS);" },
   { name: "the pack not declared", file: MANIFEST, from: "      \"name\": \"ea-charged-items\",", to: "      \"name\": \"ea-charged-itemz\"," },
   // REVIEW — one Rod a cast, and only the powers a cast took
   { name: "REVIEW: a second rod's power taken", file: A, from: "  return other ? `${rod?.name ?? \"That rod\"} is not used", to: "  return false ? `${rod?.name ?? \"That rod\"} is not used" },
@@ -122,7 +122,7 @@ const MUTATIONS = [
   { name: "not registered", file: REG, from: "  registerBlock9c(api, moduleId);", to: "" },
   { name: "the module asks for 3.689.0", file: SCRIPT, from: "export const REQUIRED_SYSTEM = \"3.694.0\";", to: "export const REQUIRED_SYSTEM = \"3.689.0\";" },
   { name: "the manifest's minimum 3.689.0", file: MANIFEST, from: "\"minimum\": \"3.694.0\"", to: "\"minimum\": \"3.689.0\"" },
-  { name: "the version is not raised", file: MANIFEST, from: "\"version\": \"0.18.3\",", to: "\"version\": \"0.15.0\"," }
+  { name: "the version is not raised", file: MANIFEST, from: "\"version\": \"0.19.0\",", to: "\"version\": \"0.15.0\"," }
 ];
 
 const originals = new Map();

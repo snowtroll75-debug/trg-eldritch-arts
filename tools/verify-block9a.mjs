@@ -433,7 +433,7 @@ const catalyst = (actor, name, qty = 1) => { const it = makeItem(actor, { ...byN
   ok("F registration calls registerBlock9a after 8b", /registerBlock8b\(api, moduleId\);[\s\S]*registerBlock9a\(api, moduleId\);/.test(reg) && /import \{ registerBlock9a \} from "\.\/block9a-automations\.mjs";/.test(reg));
   ok("F the entry script hooks the items and ready (the Vellum is a cast item: nothing on trgPrimeSpellSettled)", !/onSpellSettledB9a/.test(entry) && /Hooks\.on\("updateItem", \(item, change\) => \{ onItemChangedB9a\(item, change\)/.test(entry) && /Hooks\.on\("createItem", \(item\) => \{ onItemAddedOrRemovedB9a/.test(entry) && /Hooks\.on\("deleteItem", \(item\) => \{ onItemAddedOrRemovedB9a/.test(entry) && /Hooks\.once\("ready", \(\) => \{ onReadyB9a\(\)/.test(entry));
   const manifest = JSON.parse(read("module.json"));
-  equal("F the manifest: 0.15.0 on TRG Prime 3.690.0; the script asks for 3.690.0", [manifest.version, manifest.relationships.systems[0].compatibility.minimum, /REQUIRED_SYSTEM = "3\.694\.0"/.test(entry), manifest.download.includes("v0.18.3")], ["0.18.3", "3.694.0", true, true]);
+  equal("F the manifest: 0.15.0 on TRG Prime 3.690.0; the script asks for 3.690.0", [manifest.version, manifest.relationships.systems[0].compatibility.minimum, /REQUIRED_SYSTEM = "3\.694\.0"/.test(entry), manifest.download.includes("v0.19.0")], ["0.19.0", "3.694.0", true, true]);
 }
 
 if (failures.length) { for (const f of failures) console.log(`  ✗ ${f}`); console.log(`verify-block9a: ${checks} checks, ${failures.length} failure(s).`); process.exit(1); }

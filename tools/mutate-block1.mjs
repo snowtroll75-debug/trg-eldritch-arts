@@ -109,11 +109,11 @@ const MUTATIONS = [
   { name: "the module still expects 3.676.1", file: SCRIPT, from: "export const REQUIRED_SYSTEM = \"3.694.0\";", to: "export const REQUIRED_SYSTEM = \"3.676.1\";" },
   { name: "the module still reminds the GM of Null Aura (the 0.1.x hook)", file: SCRIPT, from: "Hooks.on(\"deleteCombat\", (combat) => { onCombatDeleted(combat)", to: "Hooks.on(\"trgPrimeSpellCast\", (ctx) => onSpellCastB1(ctx));\nHooks.on(\"deleteCombat\", (combat) => { onCombatDeleted(combat)" },
   { name: "the weapons pack extends gear", file: C, from: "extends: \"weapons\", docs: WEAPONS", to: "extends: \"gear\", docs: WEAPONS" },
-  { name: "the manifest's version is below 0.2.0", file: MANIFEST, from: "\"version\": \"0.18.3\",", to: "\"version\": \"0.1.1\"," },
+  { name: "the manifest's version is below 0.2.0", file: MANIFEST, from: "\"version\": \"0.19.0\",", to: "\"version\": \"0.1.1\"," },
   { name: "the manifest accepts TRG Prime 3.676.1", file: MANIFEST, from: "\"minimum\": \"3.694.0\"", to: "\"minimum\": \"3.676.1\"" },
   { name: "0.1.1's defect: no pack folder", file: MANIFEST, from: "\"packFolders\": [", to: "\"packFoldersX\": [" },
   { name: "a pack is left out of the folder", file: MANIFEST, from: "        \"ea-weapons\",\n        \"ea-gear\",\n", to: "        \"ea-weapons\",\n" },
-  { name: "the Block 1 packs are not shipped", file: PACKS, from: "export const PACKS = merged(BLOCK1_PACKS, BLOCK3_PACKS, BLOCK4_PACKS, BLOCK5_PACKS, BLOCK6_PACKS, BLOCK7_PACKS, BLOCK8A_PACKS, BLOCK8B_PACKS, BLOCK9A_PACKS, BLOCK9B_PACKS, BLOCK9C_PACKS, BLOCK10_PACKS, BLOCK10B_PACKS, BLOCK11_PACKS);", to: "export const PACKS = merged(BLOCK1_PACKS.slice(1), BLOCK3_PACKS, BLOCK4_PACKS, BLOCK5_PACKS, BLOCK6_PACKS, BLOCK7_PACKS, BLOCK8A_PACKS, BLOCK8B_PACKS, BLOCK9A_PACKS, BLOCK9B_PACKS, BLOCK9C_PACKS, BLOCK10_PACKS, BLOCK10B_PACKS, BLOCK11_PACKS);" }
+  { name: "the Block 1 packs are not shipped", file: PACKS, from: "export const PACKS = merged(BLOCK1_PACKS, BLOCK3_PACKS, BLOCK4_PACKS, BLOCK5_PACKS, BLOCK6_PACKS, BLOCK7_PACKS, BLOCK8A_PACKS, BLOCK8B_PACKS, BLOCK9A_PACKS, BLOCK9B_PACKS, BLOCK9C_PACKS, BLOCK10_PACKS, BLOCK10B_PACKS, BLOCK11_PACKS, BLOCK12_PACKS);", to: "export const PACKS = merged(BLOCK1_PACKS.slice(1), BLOCK3_PACKS, BLOCK4_PACKS, BLOCK5_PACKS, BLOCK6_PACKS, BLOCK7_PACKS, BLOCK8A_PACKS, BLOCK8B_PACKS, BLOCK9A_PACKS, BLOCK9B_PACKS, BLOCK9C_PACKS, BLOCK10_PACKS, BLOCK10B_PACKS, BLOCK11_PACKS, BLOCK12_PACKS);" }
 ];
 
 const originals = new Map();

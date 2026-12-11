@@ -441,7 +441,7 @@ const autos = api.queuedFeatAutomation();
 const B3_AUTOMATIONS = [...Object.keys((await import(new URL("../module/block3-automations.mjs", import.meta.url))).AUTOMATIONS), ...Object.keys((await import(new URL("../module/block4-automations.mjs", import.meta.url))).AUTOMATIONS_B4)].map((n) => n.toLowerCase());
 // …and Block 5 (0.8.0) its feats'; verify-block5a–d hold them.
 // …and Block 7 (0.10.0) the Elemental Strike ability's Use; verify-block7 holds it.
-const B7_NAMES = new Set(["elemental strike (strike)"]);
+const B7_NAMES = new Set(["elemental strike (strike)", "mantle of the deep: discharge"]); // …and Block 12's granted Use (0.19.0)
 // …and Block 10 (0.17.0) the Uses of the abilities a relic or Dawnshield grants (not shipped: granted); verify-block10 holds them.
 const { RELICS_10 } = await import(new URL("../module/block10-rules.mjs", import.meta.url));
 const B10_NAMES = new Set([...Object.values(RELICS_10).flatMap((r) => r.tiers.flatMap((t) => t.powers ?? [])).filter((p) => p.uses).map((p) => p.name.toLowerCase()), "dawnshield: influence (gm)"]);

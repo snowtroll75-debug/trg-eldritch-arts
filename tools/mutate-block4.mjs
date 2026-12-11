@@ -109,7 +109,7 @@ const MUTATIONS = [
   // H — the hooks and versions
   { name: "the settled hook is not wired", file: SCRIPT, from: "Hooks.on(\"trgPrimeSpellSettled\", (ctx) => { onSpellSettledB4(ctx)", to: "Hooks.on(\"trgPrimeSpellSettledX\", (ctx) => { onSpellSettledB4(ctx)" },
   { name: "the system version is not required", file: SCRIPT, from: "export const REQUIRED_SYSTEM = \"3.694.0\";", to: "export const REQUIRED_SYSTEM = \"3.681.0\";" },
-  { name: "the module version is not raised", file: MANIFEST, from: "\"version\": \"0.18.3\"", to: "\"version\": \"0.6.1\"" }
+  { name: "the module version is not raised", file: MANIFEST, from: "\"version\": \"0.19.0\"", to: "\"version\": \"0.6.1\"" }
 ];
 
 const originals = new Map();

@@ -22,6 +22,7 @@ import { FEATS_B6_E } from "./block6-e.mjs";
 import { SPELLS_B7, ABILITIES_B7 } from "./block7-spells.mjs";
 import { SPELLS_B8A } from "./block8a-spells.mjs";
 import { SPELLS_B8B } from "./block8b-spells.mjs";
+import { SPELLS_B12, ABILITIES_B12 } from "./block12-spells.mjs";
 import { BLOCK9A_PACKS } from "./block9a.mjs";
 import { BLOCK9B_PACKS } from "./block9b.mjs";
 import { BLOCK9C_PACKS } from "./block9c.mjs";
@@ -81,6 +82,12 @@ const BLOCK8B_PACKS = [
 // BLOCK10B_PACKS (0.17.1): [ea-tables (RollTable), ea-rules (JournalEntry)].
 // BLOCK11_PACKS (0.18.0): the Feat Additions — [ea-feats, ea-abilities].
 
+// Block 12 (0.19.0): book v1.8's twelve earth spells, and Mantle of the Deep's Discharge.
+const BLOCK12_PACKS = [
+  { name: "ea-spells", label: "Eldritch Arts: Spells", extends: "spells", docs: SPELLS_B12 },
+  { name: "ea-abilities", label: "Eldritch Arts: Abilities", extends: "abilities", docs: ABILITIES_B12 }
+];
+
 function merged(...lists) {
   const out = [];
   for (const pack of lists.flat()) {
@@ -91,4 +98,4 @@ function merged(...lists) {
   return out;
 }
 
-export const PACKS = merged(BLOCK1_PACKS, BLOCK3_PACKS, BLOCK4_PACKS, BLOCK5_PACKS, BLOCK6_PACKS, BLOCK7_PACKS, BLOCK8A_PACKS, BLOCK8B_PACKS, BLOCK9A_PACKS, BLOCK9B_PACKS, BLOCK9C_PACKS, BLOCK10_PACKS, BLOCK10B_PACKS, BLOCK11_PACKS);
+export const PACKS = merged(BLOCK1_PACKS, BLOCK3_PACKS, BLOCK4_PACKS, BLOCK5_PACKS, BLOCK6_PACKS, BLOCK7_PACKS, BLOCK8A_PACKS, BLOCK8B_PACKS, BLOCK9A_PACKS, BLOCK9B_PACKS, BLOCK9C_PACKS, BLOCK10_PACKS, BLOCK10B_PACKS, BLOCK11_PACKS, BLOCK12_PACKS);

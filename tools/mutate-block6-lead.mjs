@@ -34,13 +34,13 @@ const MUTATIONS = [
   { name: "every tapper's sheet gains the marker", file: B2, from: "  if (!Array.from(actor?.items ?? []).some((i) => i?.type === \"feat\" && String(i.name ?? \"\").trim().toLowerCase() === \"ley-etched symbol\")) return;\n", to: "" },
   { name: "the load-time refresh is the old world-wide sync", file: S, from: "Hooks.on(\"canvasReady\", () => { refreshFamiliarsB6E().catch(warnB6(\"Familiar range\")); });", to: "Hooks.on(\"canvasReady\", () => { refreshAllB6E().catch(warnB6(\"Familiar range\")); });" },
   { name: "Spell Surge's copies are rewritten at load again", file: D, from: "/* ------------------------------------------------------------------ */\n/* Registration", to: "export async function onReadyB6D() {}\n\n/* ------------------------------------------------------------------ */\n/* Registration" },
-  { name: "Block 6's packs are not built", file: P, from: "export const PACKS = merged(BLOCK1_PACKS, BLOCK3_PACKS, BLOCK4_PACKS, BLOCK5_PACKS, BLOCK6_PACKS, BLOCK7_PACKS, BLOCK8A_PACKS, BLOCK8B_PACKS, BLOCK9A_PACKS, BLOCK9B_PACKS, BLOCK9C_PACKS, BLOCK10_PACKS, BLOCK10B_PACKS, BLOCK11_PACKS);", to: "export const PACKS = merged(BLOCK1_PACKS, BLOCK3_PACKS, BLOCK4_PACKS, BLOCK5_PACKS, BLOCK7_PACKS, BLOCK8A_PACKS, BLOCK8B_PACKS, BLOCK9A_PACKS, BLOCK9B_PACKS, BLOCK9C_PACKS, BLOCK10_PACKS, BLOCK10B_PACKS, BLOCK11_PACKS);" },
+  { name: "Block 6's packs are not built", file: P, from: "export const PACKS = merged(BLOCK1_PACKS, BLOCK3_PACKS, BLOCK4_PACKS, BLOCK5_PACKS, BLOCK6_PACKS, BLOCK7_PACKS, BLOCK8A_PACKS, BLOCK8B_PACKS, BLOCK9A_PACKS, BLOCK9B_PACKS, BLOCK9C_PACKS, BLOCK10_PACKS, BLOCK10B_PACKS, BLOCK11_PACKS, BLOCK12_PACKS);", to: "export const PACKS = merged(BLOCK1_PACKS, BLOCK3_PACKS, BLOCK4_PACKS, BLOCK5_PACKS, BLOCK7_PACKS, BLOCK8A_PACKS, BLOCK8B_PACKS, BLOCK9A_PACKS, BLOCK9B_PACKS, BLOCK9C_PACKS, BLOCK10_PACKS, BLOCK10B_PACKS, BLOCK11_PACKS, BLOCK12_PACKS);" },
   { name: "one group's feats are left out of the pack", file: P, from: "...FEATS_B6_D, ...FEATS_B6_E];", to: "...FEATS_B6_D];" },
   { name: "the spells' image is V14's missing holy-symbol.svg again", file: BLD, from: "    img: img || spellImg(traits),", to: "    img: img || \"icons/svg/holy-symbol.svg\"," },
   { name: "a feat's default image is an icon the core never uses", file: BLD, from: "flags = {}, effects = [], img = \"icons/svg/upgrade.svg\" }) {", to: "flags = {}, effects = [], img = \"icons/svg/feat-star.svg\" }) {" },
   { name: "a note effect's image is an icon the core never uses", file: BLD, from: "{ description, img: \"icons/svg/book.svg\" });", to: "{ description, img: \"icons/svg/tome.svg\" });" },
   { name: "every spell takes the fallback image (no school picture)", file: BLD, from: "  return school ? `systems/trg-prime/assets/spells/${school}.svg` : SPELL_FALLBACK_IMG;", to: "  return SPELL_FALLBACK_IMG;" },
-  { name: "the version is not raised", file: M, from: "\"version\": \"0.18.3\"", to: "\"version\": \"0.8.0\"" }
+  { name: "the version is not raised", file: M, from: "\"version\": \"0.19.0\"", to: "\"version\": \"0.8.0\"" }
 ];
 
 const originals = new Map();

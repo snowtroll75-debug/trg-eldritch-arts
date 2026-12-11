@@ -123,7 +123,7 @@ if (process.env.EA_BOOK_MD && fs.existsSync(process.env.EA_BOOK_MD)) {
 }
 
 /* ================================================================== D */
-equal("D the manifest: 0.17.2, needs TRG Prime 3.694.0", [manifest.version, manifest.relationships.systems[0].compatibility.minimum, /REQUIRED_SYSTEM = "3\.694\.0"/.test(read("scripts", "eldritch-arts.mjs"))], ["0.18.3", "3.694.0", true]);
+equal("D the manifest: 0.17.2, needs TRG Prime 3.694.0", [manifest.version, manifest.relationships.systems[0].compatibility.minimum, /REQUIRED_SYSTEM = "3\.694\.0"/.test(read("scripts", "eldritch-arts.mjs"))], ["0.19.0", "3.694.0", true]);
 
 console.log(`verify-block10b: ${checks} checks, ${failures.length} failure(s).`);
 for (const f of failures) console.log(`  ✗ ${f}`);

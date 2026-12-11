@@ -83,7 +83,7 @@ const MUTATIONS = [
   // H — hooks and versions
   { name: "the settled hook is not wired", file: SCRIPT, from: "Hooks.on(\"trgPrimeSpellSettled\", (ctx) => { onSpellSettledB3(ctx)", to: "Hooks.on(\"trgPrimeSpellSettledX\", (ctx) => { void (ctx)" },
   { name: "the system version is not required", file: SCRIPT, from: "export const REQUIRED_SYSTEM = \"3.694.0\";", to: "export const REQUIRED_SYSTEM = \"3.679.0\";" },
-  { name: "the module version is not raised", file: MANIFEST, from: "\"version\": \"0.18.3\"", to: "\"version\": \"0.4.0\"" },
+  { name: "the module version is not raised", file: MANIFEST, from: "\"version\": \"0.19.0\"", to: "\"version\": \"0.4.0\"" },
   // 0.5.1 — found in the live test of 0.5.0
   { name: "the severed bond's fatigue is a string tag again", file: A, from: "await h().applyConditionTagsTo(actor, [{ key: \"fatigued\", value: 2 }]);", to: "await h().applyConditionTagsTo(actor, [\"fatigued 2\"]);" },
   { name: "Hexes takes one a Use again", file: A, from: "    while (hexesHeld() < owed) {", to: "    if (hexesHeld() < owed) {" },

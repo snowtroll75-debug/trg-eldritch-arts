@@ -123,7 +123,7 @@ ok("E …and every core picture named is in the core", spellDocs.filter((d) => d
 // 0.10.0 (Block 7) adds 42 spells: 38 with a school, 4 without (Chronoweave, Dragon’s Breath, Leyline Burst, Memory Eclipse).
 // 0.11.0 (Block 8a) adds 22, every one with a school.
 // 0.12.0 (Block 8b) adds 17: 10 with a school, 7 without (Essence Reforging and six High Magic spells).
-equal("E …both kinds are used (91 by school, 39 the book)", [spellDocs.filter((d) => d.img.startsWith("systems/")).length, spellDocs.filter((d) => d.img === "icons/svg/book.svg").length], [91, 39]);
+equal("E …both kinds are used (103 by school — Block 12's twelve with them — 39 the book)", [spellDocs.filter((d) => d.img.startsWith("systems/")).length, spellDocs.filter((d) => d.img === "icons/svg/book.svg").length], [103, 39]);
 // FOUNDRY'S OWN ICONS (review, 0.9.1). No Foundry V14 install is on the
 // harness, so a Foundry `icons/` path cannot be looked up on disk. What can be
 // confirmed is that each one any pack document (or its embedded items and
@@ -147,7 +147,7 @@ ok("F …only for a character who owns Ley-Etched Symbol", /async function markL
 
 /* G — the module's own version ------------------------------------------ */
 const manifest = JSON.parse(read("module.json"));
-equal("G module.json: 0.13.0 on TRG Prime 3.688.0", [manifest.version, manifest.relationships?.systems?.[0]?.compatibility?.minimum], ["0.18.3", "3.694.0"]); // RE-PINNED 0.12.0
+equal("G module.json: 0.13.0 on TRG Prime 3.688.0", [manifest.version, manifest.relationships?.systems?.[0]?.compatibility?.minimum], ["0.19.0", "3.694.0"]); // RE-PINNED 0.12.0
 
 console.log(`verify-block6-lead: ${checks} checks, ${failures} failure(s).`);
 if (failures) process.exitCode = 1;

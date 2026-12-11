@@ -75,7 +75,7 @@ const MUTATIONS = [
   { name: "Integrated Modularity grants no Quick Swap", file: FEAT("Integrated-Modularity"), from: '"grantedAbilities": "Quick Swap",', to: '"grantedAbilities": "",' },
   { name: "Ley Resonance is open to every race", file: FEAT("Ley-Resonance"), from: '"sourceRace": "Ascendan",', to: '"sourceRace": "",' },
   { name: "Power Sink loses the Prepared trait", file: FEAT("Power-Sink"), from: '"traits": "Artificer, Chance, Prepared",', to: '"traits": "Artificer, Chance",' },
-  { name: "the version is not raised", file: MANIFEST, from: '"version": "0.18.3"', to: '"version": "0.18.2"' },
+  { name: "the version is not raised", file: MANIFEST, from: '"version": "0.19.0"', to: '"version": "0.18.2"' },
   // FOUND IN LIVE TESTING (0.18.1)
   { name: "the compendium lookup goes back to the helpers (undefined)", file: AUTO, from: "for (const pack of (await api?.contentPacksFor?.(logical)) ?? []) {", to: "for (const pack of (await h().contentPacksFor?.(logical)) ?? []) {" },
   { name: "a wondrous ring is not magical again", file: RULES, from: "if (f.wondrous || f.chargedItem || f.specificItem) return true;", to: "" },

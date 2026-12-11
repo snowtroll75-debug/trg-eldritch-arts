@@ -73,5 +73,10 @@ export default {
   "VOIDBOUND RESOLVE": ["Reaction when targeted by a Will-save spell: +2 racial to the save; if that makes it succeed, caster takes 1d4 mental per 2 levels (basic Will); uses/day = class bonus", "save reaction", "B", "RX save offer + backlash", "", ""],
   "VOIDBORN WINGS": ["Fly = land speed for level + Dex rounds per use (Focus); ends on landing", "timed speed", "A", "AUTO timed fly effect with round counter", "", ""],
   "WHISPERS OF THE VOID": ["+1 racial Deception and Intimidate; Fear innate Focus", "AE + innate", "A", "AE + INNATE", "", "EA-m27"],
-  "WYRM’S CUNNING": ["+2 racial Wyrm Lore and Arcana", "AE", "A", "AE", "", ""]
+  "WYRM’S CUNNING": ["+2 racial Wyrm Lore and Arcana", "AE", "A", "AE", "", ""],
+  // v1.8 (0.19.0): the Feat Additions, now printed in the book.
+  "ARCANE PREPARATION": ["Ascendan: +2 circumstance to the next Spellcraft check to cast the prepared spell, once", "timed AE", "A", "AUTO; Block 11 (0.18.0; Feat Additions, printed in v1.8)", "", ""],
+  "HERITAGE OF THE FIRST WEAVE": ["Ascendan reaction, Focus: +2 circumstance to a save against a spell; Forbidden Magic untouched", "check reaction + Focus", "A", "AUTO reaction; Block 11 (0.18.0; Feat Additions, printed in v1.8)", "", ""],
+  "LEY RESONANCE": ["Ascendan Focus: −1 PP on a spell within 60 ft of or linked to a ley line (casting DC with it, save DC untouched)", "module metamagic", "A", "AUTO metamagic (Focus); Block 11 (0.18.0; Feat Additions, printed in v1.8)", "", ""],
+  "PERFECTED ARCANE MEMORY": ["Ley Resonance −2; spell traces recorded and revealed by degree", "traces + metamagic", "C", "PARTLY: the GM confirms the trace; Block 11 (0.18.0; Feat Additions, printed in v1.8)", "", ""]
 };

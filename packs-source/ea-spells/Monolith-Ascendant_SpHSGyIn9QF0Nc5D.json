@@ -1,0 +1,108 @@
+{
+  "_id": "SpHSGyIn9QF0Nc5D",
+  "name": "Monolith Ascendant",
+  "img": "systems/trg-prime/assets/spells/invocation.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, verdant",
+    "category": "save",
+    "level": 0,
+    "ppCost": 12,
+    "castAP": 3,
+    "range": "60 feet",
+    "area": "",
+    "targets": "creatures wholly within the chosen squares",
+    "duration": "10 minutes",
+    "defence": "Reflex",
+    "baseDamage": "1d6",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "condition",
+        "target": "targets",
+        "condition": "prone",
+        "onSave": [
+          "failure",
+          "fumble"
+        ]
+      },
+      {
+        "kind": "saveLadder",
+        "target": "targets",
+        "damageType": "bludgeoning",
+        "ladder": {
+          "critical": "",
+          "success": "",
+          "partial": "",
+          "failure": "",
+          "fumble": "2d6"
+        }
+      },
+      {
+        "kind": "note",
+        "text": "Each pillar: up to 15 feet tall, DB 0, Hardness 14, 50 HP, immune to critical hits and precision damage, provides cover, Climb DC 20. A creature lifted stands atop it (raise its token's elevation). When the spell ends, the pillars sink 15 feet a round, lowering their occupants safely."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Raise one additional pillar (maximum 5).",
+        "mods": {},
+        "maxTimes": 3
+      },
+      {
+        "ppCost": 2,
+        "text": "Increase maximum height by 10 feet (maximum 35 feet).",
+        "mods": {},
+        "maxTimes": 2
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Earth, Invocation, Save",
+    "description": "<p><strong>EARTH INVOCATION SAVE</strong></p>\n<p><strong>Tradition</strong> arcane, verdant</p>\n<p><strong>Cast</strong> 3 AP (material, somatic, verbal)</p>\n<p><strong>Range</strong> 60 feet</p>\n<p><strong>Targets</strong> up to 2 non-overlapping 5-foot squares of earth or stone</p>\n<p><strong>Saving Throw</strong> Reflex</p>\n<p><strong>Base Damage</strong> 1d6</p>\n<p><strong>Duration</strong> 10 minutes</p>\n<p>Raise a supported stone pillar up to 15 feet tall in each chosen square. A creature wholly within a square must save; larger creatures prevent the pillar forming.</p>\n<p><strong>Critical or Success</strong> The creature may move to an adjacent empty square at no AP cost; otherwise, it is lifted.</p>\n<p><strong>Partial</strong> The creature is lifted atop the pillar.</p>\n<p><strong>Failure</strong> The creature is lifted and falls prone atop the pillar.</p>\n<p><strong>Fumble</strong> As Failure, and the creature takes 2d6 bludgeoning damage.</p>\n<p>Pillars cannot crush creatures; stop 5 feet below overhead obstructions if occupied. Each has DB 0, Hardness 14, 50 HP, immunity to critical hits and precision damage, and provides cover. Climb DC 20. A destroyed pillar collapses; when the spell ends, pillars sink 15 feet per round, safely lowering occupants.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Raise one additional pillar (maximum 5).</p>\n<p><strong>+2 PP:</strong> Increase maximum height by 10 feet (maximum 35 feet).</p>\n<p><em>Partly automated (0.19.0):</em> target the creatures wholly within the squares you chose: each rolls a Reflex save at your Save DC. A <strong>Failure</strong> leaves it <strong>prone</strong> atop the pillar, a <strong>Fumble</strong> prone and 2d6 bludgeoning (Shape Stone's shape). <em>By hand:</em> raising the pillars (draw each as a 5-foot wall section: DB 0, Hardness 14, 50 HP, immune to critical hits and precision damage, cover, Climb DC 20); lifting a creature (its token's elevation, 15 feet); a Critical or Success's free move to an adjacent empty square; a creature too large for the square, which stops the pillar forming; and the options' extra pillars (5 at most) and height (35 feet at most). When the spell ends the pillars sink 15 feet a round and lower their occupants safely.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "monolithAscendant"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!SpHSGyIn9QF0Nc5D"
+}

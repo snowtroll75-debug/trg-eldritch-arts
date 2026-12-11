@@ -35,14 +35,14 @@ const MUTATIONS = [
   { name: "the sentient page runs into the tables", file: X, needsBook: true, from: "    page(\"Sentient Items\", SENT, TABLES),", to: "    page(\"Sentient Items\", SENT, TABLES + 40)," },
   { name: "RollTables keyed as items", file: BP, from: "  if (type === \"RollTable\") {", to: "  if (false) {" },
   { name: "the tables pack not in the folder", file: MANIFEST, from: "        \"ea-relics\",\n        \"ea-tables\",", to: "        \"ea-relics\"," },
-  { name: "the journal not shipped", file: PK, from: "BLOCK10_PACKS, BLOCK10B_PACKS, BLOCK11_PACKS);", to: "BLOCK10_PACKS, BLOCK11_PACKS);" },
+  { name: "the journal not shipped", file: PK, from: "BLOCK10_PACKS, BLOCK10B_PACKS, BLOCK11_PACKS, BLOCK12_PACKS);", to: "BLOCK10_PACKS, BLOCK11_PACKS, BLOCK12_PACKS);" },
   { name: "every result weighted 1", file: B, from: "      weight: rangeOf(r.range)[1] - rangeOf(r.range)[0] + 1, range:", to: "      weight: 1, range:" },
   { name: "a blank line ends a list", file: B, from: "    if (!l || l === \"<!-- -->\") continue;", to: "    if (!l || l === \"<!-- -->\") { if (list) flush(); continue; }" },
   { name: "a result's text printed twice", file: B, from: "type: \"text\", name: r.text, description: \"\", img:", to: "type: \"text\", name: r.text, description: esc(r.text), img:" },
   { name: "every page title shown", file: B, from: "    title: { show: !opensWithHeading(p.lines), level: 1 },", to: "    title: { show: true, level: 1 }," },
   { name: "the design page's title hidden", file: B, from: "title: { show: true, level: 1 }, text: { format: 1, content: designPage() }", to: "title: { show: false, level: 1 }, text: { format: 1, content: designPage() }" },
   { name: "a heading not recognised by its # marks", file: B, from: "  return /^#{1,3}\\s*\\S/.test(first) ||", to: "  return false ||" },
-  { name: "the version not raised", file: MANIFEST, from: "\"version\": \"0.18.3\",", to: "\"version\": \"0.17.1\"," }
+  { name: "the version not raised", file: MANIFEST, from: "\"version\": \"0.19.0\",", to: "\"version\": \"0.17.1\"," }
 ];
 
 const originals = new Map();

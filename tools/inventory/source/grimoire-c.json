@@ -1,0 +1,441 @@
+[
+ {
+  "line": 8122,
+  "name": "SOILWRIGHT",
+  "kind": "spell",
+  "pp": 0,
+  "traits": [
+   "ALTERATION",
+   "CANTRIP",
+   "EARTH",
+   "UTILITY"
+  ],
+  "tradition": "arcane, verdant",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "15 feet",
+  "area": "",
+  "targets": "up to 5 cubic feet of loose earth or sand",
+  "duration": "",
+  "save": "",
+  "warps": [],
+  "mechanics": "card only: moving, smoothing or roughening loose soil is the table's (difficult terrain drawn by hand)",
+  "references": [
+   "Grimoire (book v1.8)",
+   "Block 12 (0.19.0)"
+  ],
+  "automation": "D — card only: moving, smoothing or roughening loose soil is the table's (difficult terrain drawn by hand)"
+ },
+ {
+  "line": 6596,
+  "name": "BOULDER LANCE",
+  "kind": "spell",
+  "pp": 2,
+  "traits": [
+   "EARTH",
+   "INVOCATION",
+   "SAVE"
+  ],
+  "tradition": "arcane, verdant",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "30 feet",
+  "area": "30-foot line from the object",
+  "targets": "creatures and solid obstructions in the line",
+  "duration": "",
+  "save": "Basic Reflex",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "Increase the damage by 1d6 and maximum weight by 10 lbs (maximum 40 lbs)."
+   }
+  ],
+  "mechanics": "target the creatures in the line; once cast, one 3d6 bludgeoning roll (+1d6 a warp, three at most), and each target in turn, nearest you first, rolls a basic Reflex save at your Save DC: a Critical (or Heroic) lets the stone pass, the first other result takes the damage and stops it; an obstruction and the stone's weight by hand",
+  "references": [
+   "Grimoire (book v1.8)",
+   "Block 12 (0.19.0)"
+  ],
+  "automation": "B — target the creatures in the line; once cast, one 3d6 bludgeoning roll (+1d6 a warp, three at most), and each target in turn, nearest you first, rolls a basic Reflex save at your Save DC: a Critical (or Heroic) lets the stone pass, the first other result takes the damage and stops it; an obstruction and the stone's weight by hand"
+ },
+ {
+  "line": 7228,
+  "name": "FAULT PULSE",
+  "kind": "spell",
+  "pp": 2,
+  "traits": [
+   "EARTH",
+   "INVOCATION",
+   "SAVE"
+  ],
+  "tradition": "arcane, verdant",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "",
+  "area": "10-foot emanation",
+  "targets": "",
+  "duration": "until the start of your next turn (see text)",
+  "save": "Basic Reflex",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "Increase the damage by 1d6."
+   },
+   {
+    "pp": 2,
+    "effect": "Increase the emanation by 5 feet (maximum 20 feet)."
+   }
+  ],
+  "mechanics": "basic Reflex against 1d6 bludgeoning for every other creature in the 10-ft emanation, prone on a Failure or Fumble; the ground difficult terrain until the start of your next turn; +1d6, +5 ft (20 at most) by warp; ground-standing and your own exemption by hand",
+  "references": [
+   "Grimoire (book v1.8)",
+   "Block 12 (0.19.0)"
+  ],
+  "automation": "B — basic Reflex against 1d6 bludgeoning for every other creature in the 10-ft emanation, prone on a Failure or Fumble; the ground difficult terrain until the start of your next turn; +1d6, +5 ft (20 at most) by warp; ground-standing and your own exemption by hand"
+ },
+ {
+  "line": 8098,
+  "name": "SILT VORTEX",
+  "kind": "spell",
+  "pp": 4,
+  "traits": [
+   "AIR",
+   "EARTH",
+   "INVOCATION",
+   "SAVE"
+  ],
+  "tradition": "arcane, verdant",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "60 feet",
+  "area": "5-foot radius",
+  "targets": "",
+  "duration": "sustained (1 minute)",
+  "save": "Basic Fortitude",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "Increase damage by 1d6 (maximum 3d6)."
+   },
+   {
+    "pp": 2,
+    "effect": "Increase radius to 10 feet (once only)."
+   }
+  ],
+  "mechanics": "basic Fortitude against 1d6 bludgeoning in the 5-ft radius, at the cast and when a creature starts its turn inside (once a round); concealment in and out of the cloud; the push (5 ft, 10 on a Fumble) and the vortex's move named on the card, made by hand; +1d6 (3d6 at most), radius 10 ft once",
+  "references": [
+   "Grimoire (book v1.8)",
+   "Block 12 (0.19.0)"
+  ],
+  "automation": "B — basic Fortitude against 1d6 bludgeoning in the 5-ft radius, at the cast and when a creature starts its turn inside (once a round); concealment in and out of the cloud; the push (5 ft, 10 on a Fumble) and the vortex's move named on the card, made by hand; +1d6 (3d6 at most), radius 10 ft once"
+ },
+ {
+  "line": 7688,
+  "name": "MONOLITH ASCENDANT",
+  "kind": "spell",
+  "pp": 12,
+  "traits": [
+   "EARTH",
+   "INVOCATION",
+   "SAVE"
+  ],
+  "tradition": "arcane, verdant",
+  "cast": "3 AP",
+  "components": [
+   "material",
+   "somatic",
+   "verbal"
+  ],
+  "range": "60 feet",
+  "area": "",
+  "targets": "up to 2 non-overlapping 5-foot squares of earth or stone",
+  "duration": "10 minutes",
+  "save": "Reflex",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "Raise one additional pillar (maximum 5)."
+   },
+   {
+    "pp": 2,
+    "effect": "Increase maximum height by 10 feet (maximum 35 feet)."
+   }
+  ],
+  "mechanics": "Reflex for each creature wholly in a chosen square: Critical or Success may step to an adjacent empty square at no AP cost, Partial lifted, Failure lifted and prone, Fumble also 2d6 bludgeoning; the pillars (DB 0, Hardness 14, 50 HP, Climb DC 20), the lifting and the warps' extra pillars and height by hand",
+  "references": [
+   "Grimoire (book v1.8)",
+   "Block 12 (0.19.0)"
+  ],
+  "automation": "C — Reflex for each creature wholly in a chosen square: Critical or Success may step to an adjacent empty square at no AP cost, Partial lifted, Failure lifted and prone, Fumble also 2d6 bludgeoning; the pillars (DB 0, Hardness 14, 50 HP, Climb DC 20), the lifting and the warps' extra pillars and height by hand"
+ },
+ {
+  "line": 6940,
+  "name": "DUNE CURRENT",
+  "kind": "spell",
+  "pp": 6,
+  "traits": [
+   "ALTERATION",
+   "EARTH",
+   "SAVE"
+  ],
+  "tradition": "arcane, verdant",
+  "cast": "3 AP",
+  "components": [
+   "material",
+   "somatic",
+   "verbal"
+  ],
+  "range": "60 feet",
+  "area": "15-foot radius",
+  "targets": "",
+  "duration": "sustained (1 minute)",
+  "save": "Reflex",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "Increase the radius by 5 feet (maximum 25 feet)."
+   }
+  ],
+  "mechanics": "the 15-ft radius difficult terrain; Reflex at the cast and when a creature starts its turn inside (once a round): Partial moved 5 ft (by hand), Failure also immobilised to the end of its turn, Fumble also prone; the area's 10-ft shift on Sustain by hand; +5 ft radius a warp (25 at most)",
+  "references": [
+   "Grimoire (book v1.8)",
+   "Block 12 (0.19.0)"
+  ],
+  "automation": "B — the 15-ft radius difficult terrain; Reflex at the cast and when a creature starts its turn inside (once a round): Partial moved 5 ft (by hand), Failure also immobilised to the end of its turn, Fumble also prone; the area's 10-ft shift on Sustain by hand; +5 ft radius a warp (25 at most)"
+ },
+ {
+  "line": 7364,
+  "name": "GRAVEN CLUTCH",
+  "kind": "spell",
+  "pp": 4,
+  "traits": [
+   "ALTERATION",
+   "EARTH",
+   "SAVE"
+  ],
+  "tradition": "arcane, verdant",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "30 feet",
+  "area": "",
+  "targets": "1 Large or smaller creature on earth or stone",
+  "duration": "sustained (1 minute)",
+  "save": "Fortitude",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "Increase the damage by 1d6."
+   },
+   {
+    "pp": 4,
+    "effect": "Increase the maximum target size to Huge (once only)."
+   }
+  ],
+  "mechanics": "Fortitude: Partial grabbed to the end of its next turn, Failure also 2d6 bludgeoning, Fumble 'restrained' (built as Grabbed, Q12-3) and 2d6; your first Sustain each round, while it is still held, rolls the save again (the new result replaces the old; a Success or better ends the spell); +1d6 a warp; Large-or-smaller and its ground contact by hand",
+  "references": [
+   "Grimoire (book v1.8)",
+   "Block 12 (0.19.0)"
+  ],
+  "automation": "B — Fortitude: Partial grabbed to the end of its next turn, Failure also 2d6 bludgeoning, Fumble 'restrained' (built as Grabbed, Q12-3) and 2d6; your first Sustain each round, while it is still held, rolls the save again (the new result replaces the old; a Success or better ends the spell); +1d6 a warp; Large-or-smaller and its ground contact by hand"
+ },
+ {
+  "line": 7526,
+  "name": "MANTLE OF THE DEEP",
+  "kind": "spell",
+  "pp": 14,
+  "traits": [
+   "ALTERATION",
+   "EARTH",
+   "SAVE",
+   "WARDING"
+  ],
+  "tradition": "arcane, verdant",
+  "cast": "3 AP",
+  "components": [
+   "material",
+   "somatic",
+   "verbal"
+  ],
+  "range": "",
+  "area": "",
+  "targets": "",
+  "duration": "1 minute (D)",
+  "save": "Basic Reflex (see text)",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "Increase Burrow Speed by 5 feet (maximum 20 feet)."
+   },
+   {
+    "pp": 2,
+    "effect": "Increase the discharge damage by 1d6."
+   }
+  ],
+  "mechanics": "for the minute: physical resistance (adamantine), Burrow 10 ft (+5 a warp, 20 at most), and the Discharge Use once (2 AP, concentrate): every other creature within 10 ft rolls a basic Reflex save at the cast's Save DC against 4d6 bludgeoning (+1d6 a warp), prone on a Failure or Fumble; earth-only terrain, breath and the ejection by hand",
+  "references": [
+   "Grimoire (book v1.8)",
+   "Block 12 (0.19.0)"
+  ],
+  "automation": "B — for the minute: physical resistance (adamantine), Burrow 10 ft (+5 a warp, 20 at most), and the Discharge Use once (2 AP, concentrate): every other creature within 10 ft rolls a basic Reflex save at the cast's Save DC against 4d6 bludgeoning (+1d6 a warp), prone on a Failure or Fumble; earth-only terrain, breath and the ejection by hand"
+ },
+ {
+  "line": 6830,
+  "name": "DEEP LISTENING",
+  "kind": "spell",
+  "pp": 4,
+  "traits": [
+   "EARTH",
+   "INSIGHT",
+   "UTILITY"
+  ],
+  "tradition": "arcane, verdant",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "",
+  "area": "",
+  "targets": "",
+  "duration": "10 minutes",
+  "save": "",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "Increase the range by 15 feet (maximum 60 feet)."
+   },
+   {
+    "pp": 2,
+    "effect": "Increase the duration to 1 hour (once only)."
+   }
+  ],
+  "mechanics": "an effect on you for the duration naming the sense: Tremorsense, secondary, 30 ft (+15 a warp, 60 at most), while you touch the ground; what it detects is the GM's; 1 hour with the duration option",
+  "references": [
+   "Grimoire (book v1.8)",
+   "Block 12 (0.19.0)"
+  ],
+  "automation": "C — an effect on you for the duration naming the sense: Tremorsense, secondary, 30 ft (+15 a warp, 60 at most), while you touch the ground; what it detects is the GM's; 1 hour with the duration option"
+ },
+ {
+  "line": 8435,
+  "name": "UNDERSTONE SEAL",
+  "kind": "spell",
+  "pp": 4,
+  "traits": [
+   "EARTH",
+   "WARDING",
+   "SAVE"
+  ],
+  "tradition": "arcane, verdant",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "30 feet",
+  "area": "10-foot radius, extending 10 feet below ground",
+  "targets": "",
+  "duration": "10 minutes",
+  "save": "Fortitude",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "Increase the radius and depth by 5 feet (maximum 25 feet each)."
+   },
+   {
+    "pp": 2,
+    "effect": "Increase the duration to 1 hour (once only)."
+   }
+  ],
+  "mechanics": "card only: underground movement is not on the map, so the Fortitude ladder against Burrow and Earth Glide is the GM's; radius and depth +5 ft (25 at most), 1 hour, by warp",
+  "references": [
+   "Grimoire (book v1.8)",
+   "Block 12 (0.19.0)"
+  ],
+  "automation": "D — card only: underground movement is not on the map, so the Fortitude ladder against Burrow and Earth Glide is the GM's; radius and depth +5 ft (25 at most), 1 hour, by warp"
+ },
+ {
+  "line": 7440,
+  "name": "LANDWRIGHT",
+  "kind": "spell",
+  "pp": 12,
+  "traits": [
+   "ALTERATION",
+   "EARTH",
+   "UTILITY"
+  ],
+  "tradition": "arcane, verdant",
+  "cast": "10 minutes",
+  "components": [
+   "material",
+   "somatic",
+   "verbal"
+  ],
+  "range": "120 feet",
+  "area": "up to four adjacent 10-foot cubes of loose earth",
+  "targets": "",
+  "duration": "permanent (non-magical change)",
+  "save": "",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "Add two adjacent 10-foot cubes (maximum twelve cubes)."
+   }
+  ],
+  "mechanics": "card only: the earthworks are the GM's (two more 10-ft cubes a warp, twelve at most)",
+  "references": [
+   "Grimoire (book v1.8)",
+   "Block 12 (0.19.0)"
+  ],
+  "automation": "D — card only: the earthworks are the GM's (two more 10-ft cubes a warp, twelve at most)"
+ },
+ {
+  "line": 7576,
+  "name": "MEND THE LAND",
+  "kind": "spell",
+  "pp": 14,
+  "traits": [
+   "ALTERATION",
+   "EARTH",
+   "UTILITY"
+  ],
+  "tradition": "divinity, verdant",
+  "cast": "10 minutes",
+  "components": [
+   "material",
+   "somatic",
+   "verbal"
+  ],
+  "range": "120 feet",
+  "area": "20-foot radius",
+  "targets": "",
+  "duration": "permanent (non-magical change)",
+  "save": "",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "Increase the radius by 10 feet (maximum 50 feet)."
+   }
+  ],
+  "mechanics": "card only: repairing the ground is the GM's (delete the difficult terrain it removes); +10 ft radius a warp (50 at most)",
+  "references": [
+   "Grimoire (book v1.8)",
+   "Block 12 (0.19.0)"
+  ],
+  "automation": "D — card only: repairing the ground is the GM's (delete the difficult terrain it removes); +10 ft radius a warp (50 at most)"
+ }
+]

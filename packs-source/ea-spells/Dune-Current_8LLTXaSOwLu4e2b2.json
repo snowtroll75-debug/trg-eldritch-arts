@@ -1,0 +1,106 @@
+{
+  "_id": "8LLTXaSOwLu4e2b2",
+  "name": "Dune Current",
+  "img": "systems/trg-prime/assets/spells/alteration.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, verdant",
+    "category": "save",
+    "level": 0,
+    "ppCost": 6,
+    "castAP": 3,
+    "range": "60 feet",
+    "area": "15-foot radius",
+    "targets": "",
+    "duration": "sustained (1 minute)",
+    "defence": "Reflex",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "difficultTerrain",
+        "target": "area",
+        "label": "Dune Current"
+      },
+      {
+        "kind": "condition",
+        "target": "targets",
+        "condition": "immobilised",
+        "onSave": [
+          "failure",
+          "fumble"
+        ],
+        "duration": "until the end of its next turn"
+      },
+      {
+        "kind": "condition",
+        "target": "targets",
+        "condition": "prone",
+        "onSave": [
+          "fumble"
+        ]
+      },
+      {
+        "kind": "note",
+        "text": "Partial, Failure and Fumble: the caster moves the creature 5 feet within the churning ground (move the token). A Critical ignores the difficult terrain until the end of its turn. A creature that starts its turn in the area saves again (once a round). On your first Sustain each round, shift the area up to 10 feet along connected loose ground."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Increase the radius by 5 feet (maximum 25 feet).",
+        "mods": {
+          "areaGrowth": 5,
+          "areaMax": 25
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Alteration, Earth, Save",
+    "description": "<p><strong>ALTERATION EARTH SAVE</strong></p>\n<p><strong>Tradition</strong> arcane, verdant</p>\n<p><strong>Cast</strong> 3 AP (material, somatic, verbal)</p>\n<p><strong>Range</strong> 60 feet</p>\n<p><strong>Area</strong> 15-foot radius</p>\n<p><strong>Saving Throw</strong> Reflex</p>\n<p><strong>Duration</strong> sustained (1 minute)</p>\n<p>Loose earth, sand and gravel within the area churn and become difficult terrain. Each creature standing in the affected terrain when the spell is cast, or that starts its turn there, must make a Reflex save. A creature saves no more than once per round against this casting.</p>\n<p><strong>Critical</strong> The creature ignores the difficult terrain until the end of its turn.</p>\n<p><strong>Success</strong> The creature is affected only by the difficult terrain.</p>\n<p><strong>Partial</strong> As Success, and it is moved 5 feet in a direction you choose within the affected ground.</p>\n<p><strong>Failure</strong> As Partial, and the creature is immobilized until the end of its turn or until it Escapes.</p>\n<p><strong>Fumble</strong> As Failure, and the creature falls prone.</p>\n<p>The first time each round you Sustain the Spell, you may shift the centre of the area up to 10 feet along connected loose ground within range. The spell cannot move a creature into an occupied space or unsupported drop; if no legal destination exists, it stays in place.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Increase the radius by 5 feet (maximum 25 feet).</p>\n<p><em>Automated, with a choice (0.19.0):</em> the 15-foot radius is difficult terrain (the core's Region), and every creature standing in it at the cast rolls a Reflex save at your Save DC; a creature that begins its turn in it rolls again, once a round at most. <strong>Failure</strong> (and Fumble): <strong>immobilised</strong> until the end of its turn or until it Escapes; <strong>Fumble</strong>: also <strong>prone</strong>. <em>By hand:</em> on a Partial, Failure or Fumble you move the creature 5 feet within the churning ground (move the token; never into an occupied space or over a drop — if there is nowhere, it stays); a Critical ignores the difficult terrain until the end of its turn; and on your first Sustain each round you may drag the Region up to 10 feet along connected loose ground (the card reminds you). Each option adds 5 feet of radius (25 at most).</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "duneCurrent"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!8LLTXaSOwLu4e2b2"
+}

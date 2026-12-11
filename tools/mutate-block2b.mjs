@@ -116,7 +116,7 @@ const MUTATIONS = [
   { name: "Block 2b registers Spell Trickery as something else", file: REG, from: "  api.registerCastOption?.(\"spellTrickery\", spellTrickeryOption, moduleId);\n", to: "  api.registerCastOption?.(\"spellTricks\", spellTrickeryOption, moduleId);\n" },
   { name: "the settled casting is not heard", file: SCRIPT, from: "Hooks.on(\"trgPrimeSpellSettled\", (ctx) => { onSpellSettledB2b(ctx)", to: "Hooks.on(\"trgPrimeSpellSettledX\", (ctx) => { onSpellSettledB2b(ctx)" },
   { name: "the module still expects 3.678.0", file: SCRIPT, from: "export const REQUIRED_SYSTEM = \"3.694.0\";", to: "export const REQUIRED_SYSTEM = \"3.678.0\";" },
-  { name: "the manifest's version is 0.3.0", file: MANIFEST, from: "\"version\": \"0.18.3\",", to: "\"version\": \"0.3.0\"," }
+  { name: "the manifest's version is 0.3.0", file: MANIFEST, from: "\"version\": \"0.19.0\",", to: "\"version\": \"0.3.0\"," }
 ];
 
 const originals = new Map();

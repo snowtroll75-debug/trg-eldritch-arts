@@ -1028,10 +1028,10 @@ function makeScene(id) {
   }
   ok("F the card buttons are registered at ready", /Hooks\.once\("ready", \(\) => registerBlock8aCards\(\)\);/.test(script));
   const manifest = JSON.parse(read("module.json"));
-  equal("F the manifest: 0.15.0 on TRG Prime 3.690.0; the entry script asks for 3.690.0", [manifest.version, manifest.relationships.systems[0].compatibility.minimum, /REQUIRED_SYSTEM = "3\.694\.0"/.test(script), manifest.download.includes("v0.18.3")], ["0.18.3", "3.694.0", true, true]); // RE-PINNED 0.12.0
+  equal("F the manifest: 0.15.0 on TRG Prime 3.690.0; the entry script asks for 3.690.0", [manifest.version, manifest.relationships.systems[0].compatibility.minimum, /REQUIRED_SYSTEM = "3\.694\.0"/.test(script), manifest.download.includes("v0.19.0")], ["0.19.0", "3.694.0", true, true]); // RE-PINNED 0.12.0
   const packs = await import(new URL("./content/packs.mjs", import.meta.url));
   const spells = packs.PACKS.find((p) => p.name === "ea-spells").docs;
-  equal("F the spells pack holds the 22 (130 in all, Block 8b's 17 with them)", [C.SPELLS_B8A.every((s) => spells.includes(s)), spells.length], [true, 130]); // RE-PINNED 0.12.0
+  equal("F the spells pack holds the 22 (142 in all, Block 8b's 17 and Block 12's 12 with them)", [C.SPELLS_B8A.every((s) => spells.includes(s)), spells.length], [true, 142]); // RE-PINNED 0.12.0, 0.19.0
   const dir = path.join(ROOT, "packs-source", "ea-spells");
   const built = fs.readdirSync(dir).map((f) => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")));
   if (process.env.EA_MUTATING !== "1") equal("F packs-source is the build (run build-packs)", [...C.SPELLS_B8A, S["Symbol of Death"], S["Symbol of Fear"]].every((s) => JSON.stringify(built.find((b) => b._id === s._id)?.system ?? null) === JSON.stringify(s.system) && JSON.stringify(built.find((b) => b._id === s._id)?.flags ?? null) === JSON.stringify(s.flags)), true);

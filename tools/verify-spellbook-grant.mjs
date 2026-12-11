@@ -56,7 +56,7 @@ equal("B1 the grant resolves in the core gear pack", [resolved.length, unresolve
 equal("B2 ...to the spell book container", gear.find((g) => g._id === resolved[0]?.entry?._id)?.system?.spellbookContainer, true);
 
 const manifest = JSON.parse(read("module.json"));
-equal("C the manifest is 0.18.3", manifest.version, "0.18.3");
+equal("C the manifest is 0.19.0", manifest.version, "0.19.0");
 
 if (failures.length) {
   process.stderr.write(`verify-spellbook-grant: FAILED ${failures.length} of ${checks}\n`);

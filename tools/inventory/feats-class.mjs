@@ -96,5 +96,20 @@ export default {
   "WYRM ASCENDANT": ["Wings: fly = land speed for 10 minutes (Focus)", "timed AE", "A", "AUTO", "", ""],
   "XITHRA CONE": ["Xithra as a 30-ft cone, basic Reflex", "Xithra mode", "A", "Xithra AP mode (cone, basic Reflex)", "D9", ""],
   "XITHRA RECOVERY": ["Xithra usable twice before Refocus", "uses", "A", "usesPerDay 2 on Xithra", "", ""],
-  "XITHRA SPEAR": ["Xithra range 60 ft", "range", "A", "range override flag", "D9", "EA-m38"]
+  "XITHRA SPEAR": ["Xithra range 60 ft", "range", "A", "range override flag", "D9", "EA-m38"],
+  // v1.8 (0.19.0): the Feat Additions, now printed in the book.
+  "ADVANCED DESIGN": ["Artificer: +1 to two items or +2 to one; swap once a day (10 minutes)", "item allowance", "A", "AUTO; Block 11 (0.18.0; Feat Additions, printed in v1.8)", "", ""],
+  "EMERGENCY CONTRAPTION": ["Artificer reaction, Prepared: reroll a failed disable-device check with +2 item", "check reaction", "B", "AUTO for a failed check; GM step for a trap with no check; Block 11 (0.18.0; Feat Additions, printed in v1.8)", "", ""],
+  "FLASH OF INSIGHT": ["Artificer, once a day: a failed or fumbled skill check or save within 30 ft treated as a natural 20", "check reaction", "B", "AUTO with a GM step (the description); Block 11 (0.18.0; Feat Additions, printed in v1.8)", "", ""],
+  "GRAND INSCRIPTION": ["Runemage: Symbol casts save DC +2 (from +1); identify +4", "save DC part", "A", "AUTO; Block 11 (0.18.0; Feat Additions, printed in v1.8)", "", ""],
+  "INSTABILITY HARNESS": ["Artificer: Power Sink also answers a Fumble and Blunder", "reaction degrees", "A", "AUTO; Block 11 (0.18.0; Feat Additions, printed in v1.8)", "", ""],
+  "INTEGRATED MODULARITY": ["Artificer: +3 in any combination, split between attack and damage; grants Quick Swap", "item allowance", "A", "AUTO; Block 11 (0.18.0; Feat Additions, printed in v1.8)", "", ""],
+  "MECHANISED ASSISTANT": ["Artificer: a construct companion (profile sidebar), one specialty, improvements", "familiar actor", "C", "PARTLY: GM steps; Block 11 (0.18.0; Feat Additions, printed in v1.8)", "", ""],
+  "MODULAR DESIGN": ["Artificer: a +1 modular upgrade on one item", "item effect / weapon enhancement", "A", "AUTO; Block 11 (0.18.0; Feat Additions, printed in v1.8)", "C-EA11-1", ""],
+  "OVERCLOCKED WEAPONRY": ["Artificer: overclock a weapon (Plasma Edge, Gyroscopic Repeater, Impact Amplifier)", "weapon enhancement", "A", "AUTO; Block 11 (0.18.0; Feat Additions, printed in v1.8)", "C-EA11-1", ""],
+  "POWER SINK": ["Artificer reaction, Prepared: reroll a failed save against a spell or redirect a Resonance event into a carried item", "check reaction + resonance", "A", "AUTO; Block 11 (0.18.0; Feat Additions, printed in v1.8)", "", ""],
+  "QUICK SWAP": ["2 AP, Prepared: move a modular upgrade to another item", "ability", "A", "AUTO; Block 11 (0.18.0; Feat Additions, printed in v1.8)", "", ""],
+  "RUNIC ANCHOR": ["Runemage: +2 class to one Symbol-cast spell", "chosen spell", "A", "AUTO; Block 11 (0.18.0; Feat Additions, printed in v1.8)", "", ""],
+  "TINKERER PRECISION": ["Artificer: crafting time at +2 ranks, 75% value", "crafting work modifier", "A", "AUTO; Block 11 (0.18.0; Feat Additions, printed in v1.8)", "C-EA11-2", ""],
+  "TRIGGERED SIGIL": ["Runemage: a Prepared Sigil designated at daily preparation, released when struck or targeted", "sigil trigger", "B", "AUTO for struck/targeted; manual otherwise; Block 11 (0.18.0; Feat Additions, printed in v1.8)", "", ""]
 };

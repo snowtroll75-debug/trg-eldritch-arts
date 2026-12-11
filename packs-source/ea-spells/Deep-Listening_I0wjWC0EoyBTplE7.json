@@ -1,0 +1,94 @@
+{
+  "_id": "I0wjWC0EoyBTplE7",
+  "name": "Deep Listening",
+  "img": "systems/trg-prime/assets/spells/insight.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 4,
+    "castAP": 2,
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "10 minutes",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "moduleMark",
+        "target": "self",
+        "module": "trg-eldritch-arts",
+        "key": "deepListening",
+        "label": "Deep Listening: Tremorsense"
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Increase the range by 15 feet (maximum 60 feet).",
+        "mods": {
+          "bonusValue": 15
+        },
+        "maxTimes": 2
+      },
+      {
+        "ppCost": 2,
+        "text": "Increase the duration to 1 hour (once only).",
+        "mods": {
+          "durationText": "1 hour"
+        },
+        "maxTimes": 1
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Earth, Insight, Utility",
+    "description": "<p><strong>EARTH INSIGHT UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane, verdant</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Duration</strong> 10 minutes</p>\n<p>You gain Tremorsense (30 feet) as a secondary sense. You must be in contact with the ground; the normal Tremorsense rules apply. This sense does not reveal colour, inscriptions, or stationary creatures taking no physical actions, nor does it allow you to see through solid material.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Increase the range by 15 feet (maximum 60 feet).</p>\n<p><strong>+2 PP:</strong> Increase the duration to 1 hour (once only).</p>\n<p><em>Partly automated (0.19.0):</em> for the duration you carry an effect, <strong>Deep Listening: Tremorsense (N ft, secondary)</strong>, naming its range: 30 feet, +15 feet for each range option (60 at most). <em>By hand:</em> what the sense detects — TRG Prime derives every sense's range from Wisdom and has no fixed-range granted Tremorsense, so the sheet's Senses list does not show it (Q12-2); you must touch the ground, it reveals no colour, inscriptions or motionless creatures, and it does not see through solid material. The duration option makes it 1 hour, once.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "deepListening"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!I0wjWC0EoyBTplE7"
+}

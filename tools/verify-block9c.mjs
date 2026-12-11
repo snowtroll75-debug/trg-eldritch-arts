@@ -338,7 +338,7 @@ ok("F registered with the rest", /registerBlock9c\(api, moduleId\);/.test(read("
 ok("D (live test, 0.15.1) a refused hold window posts no \"cast it now\" card",
   /const armed = await h\(\)\.armHold\(actor, item, \{ capacityPP: capacity, label: `\$\{item\.name\} \(\$\{label\}\)` \}\);\n\s*if \(!armed\) return null;\n\s*await card\(/.test(auto));
 equal("F the manifest: 0.15.2 on TRG Prime 3.691.0; the script asks for 3.691.0",
-  [manifest.version, manifest.relationships.systems[0].compatibility.minimum, /REQUIRED_SYSTEM = "3\.694\.0"/.test(script), manifest.download.includes("v0.18.3")], ["0.18.3", "3.694.0", true, true]);
+  [manifest.version, manifest.relationships.systems[0].compatibility.minimum, /REQUIRED_SYSTEM = "3\.694\.0"/.test(script), manifest.download.includes("v0.19.0")], ["0.19.0", "3.694.0", true, true]);
 
 delete globalThis.game.trgPrime;
 if (failures.length) { for (const f of failures) console.log(`  ✗ ${f}`); }

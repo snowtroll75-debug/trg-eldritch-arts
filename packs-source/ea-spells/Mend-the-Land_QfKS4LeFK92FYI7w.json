@@ -1,0 +1,81 @@
+{
+  "_id": "QfKS4LeFK92FYI7w",
+  "name": "Mend the Land",
+  "img": "systems/trg-prime/assets/spells/alteration.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "divinity, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 14,
+    "castAP": "10 minutes",
+    "range": "120 feet",
+    "area": "20-foot radius",
+    "targets": "",
+    "duration": "permanent (non-magical change)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Fill cracks up to 5 feet wide and 10 feet deep, consolidate rubble and remove difficult terrain left by the damage. Delete those Regions by hand."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Increase the radius by 10 feet (maximum 50 feet).",
+        "mods": {},
+        "maxTimes": 3
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Alteration, Earth, Utility",
+    "description": "<p><strong>ALTERATION EARTH UTILITY</strong></p>\n<p><strong>Tradition</strong> divinity, verdant</p>\n<p><strong>Cast</strong> 10 minutes (material, somatic, verbal)</p>\n<p><strong>Range</strong> 120 feet</p>\n<p><strong>Area</strong> 20-foot radius</p>\n<p><strong>Duration</strong> permanent (non-magical change)</p>\n<p>You stabilise non-magical earth and stone damaged by erosion, landslides, excavations or effects such as Earthquake. You may fill cracks up to 5 feet wide and 10 feet deep, consolidate loose rubble into stable ground and remove difficult terrain resulting from that damage. Only existing earth and stone within the area may be used. The spell cannot restore buildings, conjure missing material, restore vegetation or remove active magical hazards. Occupied spaces and spaces containing buried creatures cannot be altered; the spell cannot entomb or displace a creature.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Increase the radius by 10 feet (maximum 50 feet).</p>\n<p><em>Not automated:</em> the repair is the table's: delete any difficult-terrain Region the damage left inside the area. It restores no building, conjures nothing missing, restores no vegetation and removes no active magical hazard, and it never alters an occupied space or buries a creature. Each option adds 10 feet of radius (50 at most).</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "mendTheLand"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!QfKS4LeFK92FYI7w"
+}

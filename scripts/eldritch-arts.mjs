@@ -44,6 +44,7 @@ import {
   onDailyPreparationB11, onSpellSettledB11, onItemDeletedB11, onActorUpdatedB11, onTokenMovedB11, onWorldTimeB11,
   onPreCreateItemB11, onItemCreatedB11, onSpellHealedB11, onDamageAppliedB11, onEffectCreatedB11, onEffectDeletedB11, registerBlock11Settings
 } from "../module/block11-automations.mjs";
+import { onSpellSettledB12, onCombatTurnB12, onSpellSustainedB12 } from "../module/block12-automations.mjs";
 
 export const MODULE_ID = "trg-eldritch-arts";
 export const REQUIRED_SYSTEM = "3.694.0";
@@ -302,6 +303,15 @@ Hooks.on("updateActor", (actor, change, options, userId) => { onActorUpdatedB11(
 Hooks.on("updateToken", (doc, change) => { if ("x" in change || "y" in change) onTokenMovedB11(doc).catch(warnB11("Tool Armature")); });
 Hooks.on("updateWorldTime", () => { onWorldTimeB11().catch(warnB11("a Prepared recharge")); });
 Hooks.on("createActiveEffect", (effect, options, userId) => { onEffectCreatedB11(effect, options, userId).catch(warnB11("Arcane Preparation")); });
+
+// BLOCK 12 (0.19.0): book v1.8's twelve earth spells. The settled cast (Boulder
+// Lance's saves in order, the Regions of Dune Current and Silt Vortex, the
+// Discharge's DC, Deep Listening's range), a creature's turn in the churning
+// ground or the vortex, and Graven Clutch's save on a Sustain.
+const warnB12 = (what) => (err) => console.warn(`Eldritch Arts | ${what}`, err);
+Hooks.on("trgPrimeSpellSettled", (ctx) => { onSpellSettledB12(ctx).catch(warnB12("an earth spell (settled)")); });
+Hooks.on("updateCombat", (combat, change) => { onCombatTurnB12(combat, change).catch(warnB12("Dune Current or Silt Vortex")); });
+Hooks.on("trgPrimeSpellSustained", (ctx) => { onSpellSustainedB12(ctx).catch(warnB12("Graven Clutch")); });
 Hooks.on("deleteActiveEffect", (effect) => { onEffectDeletedB11(effect).catch(warnB11("a spell's trace")); });
 
 Hooks.on("canvasReady", () => { refreshAntimagic({ announce: false }).catch((err) => console.warn("Eldritch Arts | antimagic", err)); });

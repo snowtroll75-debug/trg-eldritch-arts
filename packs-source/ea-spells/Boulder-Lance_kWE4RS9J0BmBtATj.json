@@ -1,0 +1,83 @@
+{
+  "_id": "kWE4RS9J0BmBtATj",
+  "name": "Boulder Lance",
+  "img": "systems/trg-prime/assets/spells/invocation.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 2,
+    "castAP": 2,
+    "range": "30 feet",
+    "area": "30-foot line",
+    "targets": "creatures in the line (target them, nearest first)",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "1d6",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Rolled once the cast settles: each targeted creature in turn, nearest you first, a basic Reflex save against the same 3d6 bludgeoning roll. A Critical lets the stone pass; the first creature that does not roll one is struck and the stone falls."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Increase the damage by 1d6 and maximum weight by 10 lbs (maximum 40 lbs).",
+        "mods": {
+          "damageDice": "1d6"
+        },
+        "maxTimes": 3
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Earth, Invocation, Save",
+    "description": "<p><strong>EARTH INVOCATION SAVE</strong></p>\n<p><strong>Tradition</strong> arcane, verdant</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 30 feet</p>\n<p><strong>Area</strong> 30-foot line from the object</p>\n<p><strong>Targets</strong> creatures and solid obstructions in the line</p>\n<p><strong>Saving Throw</strong> Basic Reflex</p>\n<p><strong>Base Damage</strong> 1d6</p>\n<p>Choose an unattended stone or mass of compacted earth weighing between 2 and 10 lbs within range. You propel the object in a straight line away from you. The entire line must be within 60 feet of you.</p>\n<p>Each creature in the path of the projectile, starting with the closest to its point of origin, must make a Basic Reflex saving throw against 3d6 bludgeoning damage.</p>\n<p>On a Critical saving throw, the creature completely avoids the projectile, allowing it to continue along its path. On any other saving throw result, the projectile strikes the creature, inflicting damage as determined by the Basic Saving Throw rules and falls to the ground.</p>\n<p>If the projectile strikes a solid obstruction, it inflicts its damage upon the obstruction, applying Hardness normally, before falling to the ground.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Increase the damage by 1d6 and maximum weight by 10 lbs (maximum 40 lbs).</p>\n<p><em>Automated, with a choice (0.19.0):</em> target the creatures in the line yourself (the template shows it). Once the cast settles, the damage is rolled once — 3d6 bludgeoning, +1d6 for each +2 PP option (three at most, the 40 lbs cap) — and the targets save in turn, nearest you first (Q12-1: the line runs away from you through the stone), each a basic Reflex save at your Save DC against that roll. A <strong>Critical</strong> (or Heroic) avoids the stone, which flies on to the next; the first creature that rolls anything else takes the damage by the basic save rules and the stone falls, so no one beyond it is struck. <em>By hand:</em> the stone itself (2–10 lbs, unattended, within 30 feet, the line within 60 feet of you), and a solid obstruction struck — its damage, less Hardness, is the GM's.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "boulderLance"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!kWE4RS9J0BmBtATj"
+}

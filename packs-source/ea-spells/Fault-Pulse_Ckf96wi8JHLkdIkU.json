@@ -1,0 +1,104 @@
+{
+  "_id": "Ckf96wi8JHLkdIkU",
+  "name": "Fault Pulse",
+  "img": "systems/trg-prime/assets/spells/invocation.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, verdant",
+    "category": "save",
+    "level": 0,
+    "ppCost": 2,
+    "castAP": 2,
+    "range": "",
+    "area": "10-foot emanation",
+    "targets": "",
+    "duration": "until the start of your next turn (see text)",
+    "defence": "Basic Reflex",
+    "baseDamage": "1d6",
+    "damage": {
+      "formula": "1d6",
+      "type": "bludgeoning",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "condition",
+        "target": "targets",
+        "condition": "prone",
+        "onSave": [
+          "failure",
+          "fumble"
+        ]
+      },
+      {
+        "kind": "difficultTerrain",
+        "target": "area",
+        "label": "Fault Pulse"
+      },
+      {
+        "kind": "note",
+        "text": "Only creatures standing on earth or stone are affected: the GM leaves a flying or swimming creature untargeted."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Increase the damage by 1d6.",
+        "mods": {
+          "damageDice": "1d6"
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "Increase the emanation by 5 feet (maximum 20 feet).",
+        "mods": {
+          "areaGrowth": 5,
+          "areaMax": 20
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Earth, Invocation, Save",
+    "description": "<p><strong>EARTH INVOCATION SAVE</strong></p>\n<p><strong>Tradition</strong> arcane, verdant</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Area</strong> 10-foot emanation</p>\n<p><strong>Saving Throw</strong> Basic Reflex</p>\n<p><strong>Base Damage</strong> 1d6</p>\n<p><strong>Duration</strong> until the start of your next turn (see text)</p>\n<p>All other creatures standing on earth or stone in the area take 1d6 bludgeoning damage (basic Reflex). A creature that Fails or Fumbles also falls prone. The affected ground becomes difficult terrain for all creatures except you until the spell ends. It does not damage structures or open fissures.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Increase the damage by 1d6.</p>\n<p><strong>+2 PP:</strong> Increase the emanation by 5 feet (maximum 20 feet).</p>\n<p><em>Automated, with a choice (0.19.0):</em> every other creature in the 10-foot emanation rolls a basic Reflex save at your Save DC against 1d6 bludgeoning (Localised Quake's shape; the core leaves the caster out of an emanation it centres), and a Failure or Fumble also knocks it <strong>prone</strong>. The emanation is difficult terrain until the start of your next turn. Each damage option adds 1d6; each area option 5 feet (20 at most). <em>By hand:</em> only creatures standing on earth or stone are affected: the GM leaves a flying or swimming creature untargeted. You are exempt from the difficult terrain: the core's Region slows everyone in it, so you ignore it yourself. It damages no structure and opens no fissure.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "faultPulse"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Ckf96wi8JHLkdIkU"
+}

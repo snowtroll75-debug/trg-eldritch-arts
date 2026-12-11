@@ -20,7 +20,7 @@ const MUTATIONS = [
   { name: "the Spellblade grants no book", file: BLADE, from: '"grantedGear": "Spellbook"', to: '"grantedGear": ""' },
   { name: "the Archmage grants the old name", file: ARCH, from: '"grantedGear": "Spellbook"', to: '"grantedGear": "Wizard\'s Spellbook"' },
   { name: "a non-book class grants the Spellbook", file: SORC, from: '"grantedGear": ""', to: '"grantedGear": "Spellbook"' },
-  { name: "the version is not raised", file: MANIFEST, from: '"version": "0.18.3"', to: '"version": "0.17.2"' }
+  { name: "the version is not raised", file: MANIFEST, from: '"version": "0.19.0"', to: '"version": "0.17.2"' }
 ];
 const run = () => { try { execFileSync(process.execPath, [CHECK], { stdio: "pipe", env: process.env }); return true; } catch { return false; } };
 if (!run()) { process.stderr.write("mutate-spellbook-grant: verify fails on an unmodified tree.\n"); process.exit(2); }

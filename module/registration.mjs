@@ -27,6 +27,7 @@ import { registerBlock9b } from "./block9b-automations.mjs";
 import { registerBlock9c } from "./block9c-automations.mjs";
 import { registerBlock10, registerInfluenceFor } from "./block10-automations.mjs";
 import { registerBlock11 } from "./block11-automations.mjs";
+import { registerBlock12 } from "./block12-automations.mjs";
 import { SKILL_ACTIONS as BLOCK10_ACTIONS } from "./block10-actions.mjs";
 import { SKILL_ACTIONS } from "./block1-actions.mjs";
 import { AUTOMATIONS, nullAuraGate, zhalVrynSurcharge, lingualCastingPath } from "./block1-automations.mjs";
@@ -226,5 +227,7 @@ export function registerContent(api, moduleId) {
   registerBlock10(api, moduleId);
   // BLOCK 11 (0.18.0): the Feat Additions — Artificer, Runemage and Ascendan feats.
   registerBlock11(api, moduleId);
+  // BLOCK 12 (0.19.0): book v1.8's earth spells — Mantle of the Deep's Discharge.
+  registerBlock12(api, moduleId);
   registerInfluenceFor(api, ["Dawnshield: Influence (GM)"], moduleId);
 }

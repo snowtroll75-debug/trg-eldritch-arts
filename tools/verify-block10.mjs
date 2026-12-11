@@ -506,7 +506,7 @@ ok("F registered: the ritual, the block, Dawnshield's Influence", /registerSkill
 ok("F the hooks: the ritual's degree, the daily preparation, an item updated or deleted", ["trgPrimeActionResolved\", (ctx) => { onActionResolvedB10", "trgPrimeDailyPreparation\", (ctx) => { onDailyPreparationB10", "updateItem\", (item, changed, options) => { onItemUpdatedB10", "deleteItem\", (item) => { onItemDeletedB10"].every((s) => script.includes(s)));
 ok("F the item hook skips the module's own rewrite (no loop)", /if \(options\?\.eaRelicSync\) return;/.test(auto) && /item\.update\(update, \{ eaRelicSync: true \}\)/.test(auto));
 ok("F only the acting owner writes", /!actor\.isOwner \|\| !actsFor\(actor\)\) return;/.test(auto));
-equal("F the manifest: 0.17.0, TRG Prime 3.693.0, the pack in the folder", [manifest.version, manifest.relationships.systems[0].compatibility.minimum, manifest.packs.some((p) => p.name === "ea-relics" && p.flags["trg-prime"].extends === "specific-items"), manifest.packFolders[0].packs.includes("ea-relics")], ["0.18.3", "3.694.0", true, true]);
+equal("F the manifest: 0.17.0, TRG Prime 3.693.0, the pack in the folder", [manifest.version, manifest.relationships.systems[0].compatibility.minimum, manifest.packs.some((p) => p.name === "ea-relics" && p.flags["trg-prime"].extends === "specific-items"), manifest.packFolders[0].packs.includes("ea-relics")], ["0.19.0", "3.694.0", true, true]);
 ok("F the module asks for 3.693.0", /REQUIRED_SYSTEM = "3\.694\.0"/.test(read("scripts", "eldritch-arts.mjs")));
 
 console.log(`verify-block10: ${checks} checks, ${failures.length} failure(s).`);

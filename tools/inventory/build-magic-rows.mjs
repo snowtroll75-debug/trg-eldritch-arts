@@ -66,6 +66,8 @@ function rows(files, heading, section, refLabel, filter = () => true) {
 
 const parts = [
   ["06-grimoire.txt", rows(["grimoire-a.json", "grimoire-b.json"], "GRIMOIRE (Ch8)", "", "Ch8 Grimoire")],
+  // BOOK v1.8 (0.19.0, Block 12): its twelve earth spells, numbered after the 87 so no id moves.
+  ["06b-grimoire-v18.txt", rows("grimoire-c.json", "GRIMOIRE: BOOK v1.8 ADDITIONS (Ch8)", "", "Ch8 Grimoire v1.8")],
   ["07-specialist-armour.txt", rows("specialist-armour.json", "SPECIALIST SPELLS, HEXES AND ARMOUR (Ch8, Ch9)", "", "Ch8/9")],
   ["08-items.txt", rows("items.json", "CHARGED ITEMS, WEAPONS (Ch9)", "", "Ch9 Magic items")],
   ["09-relics.txt", rows("relics.json", "RELICS, SENTIENT ITEMS, APPENDIX (Ch9)", "", "Ch9 Relics")]

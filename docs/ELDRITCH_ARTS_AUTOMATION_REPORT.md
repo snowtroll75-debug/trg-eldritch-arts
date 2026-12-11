@@ -6,11 +6,11 @@ _Generated from `tools/inventory/inventory.txt`, `justifications.json` and `stat
 
 | Class | With the core dependencies | Module only (no core changes) |
 |---|---|---|
-| A (Full) | 369 | 304 |
-| B (Interactive) | 256 | 239 |
-| C (Partial) | 42 | 124 |
-| D (Manual) | 40 | 40 |
-| **Total** | 707 | 707 |
+| A (Full) | 382 | 317 |
+| B (Interactive) | 265 | 248 |
+| C (Partial) | 46 | 128 |
+| D (Manual) | 44 | 44 |
+| **Total** | 737 | 737 |
 
 ## By section
 
@@ -28,9 +28,9 @@ _Generated from `tools/inventory/inventory.txt`, `justifications.json` and `stat
 | SKILL ACTIONS (Ch4) — 13 | 4 | 7 | 0 | 2 |
 | GEAR (Ch6) | 5 | 0 | 0 | 0 |
 | CHAPTER 7 SUBSYSTEMS | 5 | 7 | 1 | 0 |
-| RACIAL FEATS (Ch5) — 74 | 42 | 30 | 2 | 0 |
+| RACIAL FEATS (Ch5) — 78 | 45 | 30 | 3 | 0 |
 | ARCHETYPE FEATS (Ch5) — 23 | 7 | 16 | 0 | 0 |
-| CLASS FEATS (Ch5) — 97 | 51 | 40 | 6 | 0 |
+| CLASS FEATS (Ch5) — 111 | 61 | 43 | 7 | 0 |
 | GENERAL FEATS (Ch5) — 43 | 19 | 17 | 4 | 3 |
 | EXISTING CORE RACIAL FEATS OPENED (Ch5) | 7 | 0 | 0 | 0 |
 | SPECIAL MATERIALS (Ch6) — 10 | 10 | 0 | 0 | 0 |
@@ -38,6 +38,7 @@ _Generated from `tools/inventory/inventory.txt`, `justifications.json` and `stat
 | GOODS & TOOLS (Ch6) — 31 | 2 | 25 | 1 | 3 |
 | CATALYSTS (Ch6) — 24 | 24 | 0 | 0 | 0 |
 | GRIMOIRE (Ch8) — 88 | 17 | 38 | 16 | 17 |
+| GRIMOIRE: BOOK v1.8 ADDITIONS (Ch8) — 12 | 0 | 6 | 2 | 4 |
 | SPECIALIST SPELLS, HEXES AND ARMOUR (Ch8, Ch9) — 66 | 35 | 22 | 7 | 2 |
 | CHARGED ITEMS, WEAPONS (Ch9) — 49 | 31 | 17 | 1 | 0 |
 | RELICS, SENTIENT ITEMS, APPENDIX (Ch9) — 37 | 13 | 10 | 3 | 11 |
@@ -50,14 +51,16 @@ _Generated from `tools/inventory/inventory.txt`, `justifications.json` and `stat
 - **SA-08 Mysterious Script** (D) — D — the roll is automated, but its result is GM-given divination text (Augury/Divine Vision answers).
 - **SA-13 High Magic amendments to existing actions (intro)** (D) — D — the introduction promises amended core actions that the chapter never prints; nothing to automate.
 - **M7-08 Antimagic zones** (C) — C — casting is refused and spell effects suppressed inside the zone; whether a given magic item's property is 'physical form only' is resolved per item where the system models the property, the rest by the GM.
-- **FR-08 Astral Drift [AETHERIAL]** (C) — C — magical difficult terrain is a scene judgement Foundry does not model; the free Step is offered at end of turn when all 3 AP were movement.
-- **FR-70 Voidborn Grace [NYRINN]** (C) — C — Hover is applied while flying; the 60 ft/round glide after flight ends is a positioning rule the GM moves.
-- **FC-64 Reflective Warding [SPELLWARDEN]** (C) — C — the negated spell is turned back on its caster, but re-aiming another creature's spell from its caster runs as a GM-confirmed cast.
-- **FC-79 Spellthread [ADEPT METAMAGIC]** (C) — C — both spells are cast and charged as one action with the +2 PP; 'one spell for concentration and counterspell purposes' cannot be enforced against third-party counterspells, which see two casts.
-- **FC-80 Spellthread Mastery [ADEPT METAMAGIC]** (C) — C — as Spellthread.
-- **FC-81 Spellthread Unbound [ADEPT METAMAGIC]** (C) — C — as Spellthread.
-- **FC-84 Symbiotic Witch [WITCH]** (C) — C — casting from the familiar's position and the sustain hand-off are automated; 'even if out of sight' targeting is the player's and GM's call.
-- **FC-89 Versatile Binder [ADEPT METAMAGIC]** (C) — C — the binding replaces the summon in the control register; which existing creature may be bound is the GM's call.
+- **FR-09 Astral Drift [AETHERIAL]** (C) — C — magical difficult terrain is a scene judgement Foundry does not model; the free Step is offered at end of turn when all 3 AP were movement.
+- **FR-41 Perfected Arcane Memory [ASCENDAN]** (C) — C — the trace is recorded and revealed by degree; the GM confirms which trace and sets its normal DC (Block 11).
+- **FR-74 Voidborn Grace [NYRINN]** (C) — C — Hover is applied while flying; the 60 ft/round glide after flight ends is a positioning rule the GM moves.
+- **FC-63 Mechanised Assistant [ARTIFICER]** (C) — C — the assistant is built as a linked familiar with its profile, specialty and improvements; rebuilding, Injector Limb deliveries and some positioning are GM steps (Block 11).
+- **FC-75 Reflective Warding [SPELLWARDEN]** (C) — C — the negated spell is turned back on its caster, but re-aiming another creature's spell from its caster runs as a GM-confirmed cast.
+- **FC-91 Spellthread [ADEPT METAMAGIC]** (C) — C — both spells are cast and charged as one action with the +2 PP; 'one spell for concentration and counterspell purposes' cannot be enforced against third-party counterspells, which see two casts.
+- **FC-92 Spellthread Mastery [ADEPT METAMAGIC]** (C) — C — as Spellthread.
+- **FC-93 Spellthread Unbound [ADEPT METAMAGIC]** (C) — C — as Spellthread.
+- **FC-96 Symbiotic Witch [WITCH]** (C) — C — casting from the familiar's position and the sustain hand-off are automated; 'even if out of sight' targeting is the player's and GM's call.
+- **FC-103 Versatile Binder [ADEPT METAMAGIC]** (C) — C — the binding replaces the summon in the control register; which existing creature may be bound is the GM's call.
 - **FG-20 Magic Sense** (D) — D — the sense's range is never printed and the check is GM-called on GM knowledge (an aura present).
 - **FG-24 Mirrored Rebuke** (C) — C — the Dispel riders are automated; re-casting the reflected spell from the caster runs through the system's stored-cast path but its re-targeting is a choice the player makes.
 - **FG-25 Mnemonic Grasp** (D) — D — a learning/downtime shortcut with no roll the system can resolve.
@@ -102,6 +105,12 @@ _Generated from `tools/inventory/inventory.txt`, `justifications.json` and `stat
 - **S-080 Veilfracture** (D) — D — planar portal narrative
 - **S-082 Veil Severing** (D) — D — portal narrative; outcomes wrong
 - **S-083 Wall Of Sand** (C) — C — wall template + section HP
+- **S-088 Deep Listening** (C) — C — an effect on you for the duration naming the sense: Tremorsense, secondary, 30 ft (+15 a warp, 60 at most), while you touch the ground; what it detects is the GM's; 1 hour with the duration option
+- **S-092 Landwright** (D) — D — card only: the earthworks are the GM's (two more 10-ft cubes a warp, twelve at most)
+- **S-094 Mend The Land** (D) — D — card only: repairing the ground is the GM's (delete the difficult terrain it removes); +10 ft radius a warp (50 at most)
+- **S-095 Monolith Ascendant** (C) — C — Reflex for each creature wholly in a chosen square: Critical or Success may step to an adjacent empty square at no AP cost, Partial lifted, Failure lifted and prone, Fumble also 2d6 bludgeoning; the pillars (DB 0, Hardness 14, 50 HP, Climb DC 20), the lifting and the warps' extra pillars and height by hand
+- **S-097 Soilwright** (D) — D — card only: moving, smoothing or roughening loose soil is the table's (difficult terrain drawn by hand)
+- **S-098 Understone Seal** (D) — D — card only: underground movement is not on the map, so the Fortitude ladder against Burrow and Earth Glide is the GM's; radius and depth +5 ft (25 at most), 1 hour, by warp
 - **SS-009 Cloak Of The Deceiver** (C) — C — Disguise appearance is narrative; bonus automatable.
 - **SS-013 Disrupt Magic** (C) — C — Counterspell timing against an in-progress cast needs core hook.
 - **SS-015 Familiar Senses** (C) — C — Sense sharing is mostly narrative.
@@ -248,9 +257,9 @@ _Generated from `tools/inventory/inventory.txt`, `justifications.json` and `stat
 - **M7-07 Suppression backlash table (d100)** — EA-M8
 - **M7-12 Summoning circles** — EA-M9
 - **FR-03 Alchemical Purifier [FOCUS SCAELYN]** — EA-M2
-- **FR-13 Crystal Pulse [NYRINN]** — EA-M24
-- **FR-20 Elemental Breath [ELEMENTAL FOCUS INVOCATION SAVE SCAELYN]** — EA-M11
-- **FR-63 Tideweaver’s Resilience [EMBERKIN HEALING]** — EA-M12
+- **FR-14 Crystal Pulse [NYRINN]** — EA-M24
+- **FR-21 Elemental Breath [ELEMENTAL FOCUS INVOCATION SAVE SCAELYN]** — EA-M11
+- **FR-67 Tideweaver’s Resilience [EMBERKIN HEALING]** — EA-M12
 - **FA-02 Birthrager [BERSERKER]** — EA-M23
 - **FA-08 Eternal Vigil [SORCERER]** — EA-M3
 - **FA-13 Hex Weaver [ADEPT]** — EA-M19
@@ -260,14 +269,14 @@ _Generated from `tools/inventory/inventory.txt`, `justifications.json` and `stat
 - **FA-18 Shade Master [SORCERER]** — EA-M3
 - **FA-20 Spell Duellist [SPELLBLADE]** — EA-M26
 - **FA-22 Stormcaller [SORCERER]** — EA-M3
-- **FC-12 Confluence Master [LEYLINE-WEAVER]** — EA-M25
-- **FC-48 Leyline Anchor [LEYLINE-WEAVER]** — EA-M25
-- **FC-49 Leywalk [LEYLINE-WEAVER]** — EA-C7
-- **FC-60 Pact Ascendant [WARLOCK WITCH]** — EA-M2
-- **FC-61 Pact Boon [WARLOCK WITCH]** — EA-M2
-- **FC-62 Pact Channeler [METAMAGIC WARLOCK WITCH]** — EA-C2
-- **FC-78 Spellblade’s Mark [CONCENTRATE FOCUS INVOCATION SPELLBLADE]** — EA-M26
-- **FC-91 Warlock’s Hex [FOCUS WARLOCK]** — EA-C2
+- **FC-13 Confluence Master [LEYLINE-WEAVER]** — EA-M25
+- **FC-54 Leyline Anchor [LEYLINE-WEAVER]** — EA-M25
+- **FC-55 Leywalk [LEYLINE-WEAVER]** — EA-C7
+- **FC-69 Pact Ascendant [WARLOCK WITCH]** — EA-M2
+- **FC-70 Pact Boon [WARLOCK WITCH]** — EA-M2
+- **FC-71 Pact Channeler [METAMAGIC WARLOCK WITCH]** — EA-C2
+- **FC-90 Spellblade’s Mark [CONCENTRATE FOCUS INVOCATION SPELLBLADE]** — EA-M26
+- **FC-105 Warlock’s Hex [FOCUS WARLOCK]** — EA-C2
 - **FG-28 Ritual Expert** — EA-M21
 - **FG-29 Rune-Binder’s Precision** — EA-M21
 - **FG-35 Spell Surge** — EA-M20
@@ -310,6 +319,17 @@ _Generated from `tools/inventory/inventory.txt`, `justifications.json` and `stat
 - **S-082 Veil Severing** — EA-C5
 - **S-084 Word Of Pain** — EA-M58
 - **S-086 Zone Disruption** — EA-M59, EA-M60, EA-M62
+- **S-087 Boulder Lance** — EA-M30, EA-M31, EA-M40, EA-M41
+- **S-088 Deep Listening** — EA-M31, EA-M44
+- **S-089 Dune Current** — EA-M45
+- **S-090 Fault Pulse** — EA-M50
+- **S-091 Graven Clutch** — EA-M51, EA-M52, EA-M53
+- **S-093 Mantle Of The Deep** — EA-M54
+- **S-094 Mend The Land** — EA-M29, EA-M55, EA-C4, EA-M56
+- **S-095 Monolith Ascendant** — EA-M57
+- **S-096 Silt Vortex** — EA-M62
+- **S-097 Soilwright** — EA-M63, EA-M64, EA-M65
+- **S-098 Understone Seal** — EA-M71, EA-M72
 - **SS-002 Ancient Aegis** — EA-M60
 - **SS-004 Armouring** — EA-M62
 - **SS-008 Cackle** — EA-M63

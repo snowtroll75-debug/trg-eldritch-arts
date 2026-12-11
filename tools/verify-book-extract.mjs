@@ -177,7 +177,9 @@ const KNOWN = new Set(ALL.flatMap(([, e]) => Object.keys(e.fields)));
   const B8A = (await import(new URL("./content/block8a-spells.mjs", import.meta.url))).SPELLS_B8A.map((d) => d.name);
   // …AND FROM 0.12.0 (Block 8b) its 17.
   const B8B = (await import(new URL("./content/block8b-spells.mjs", import.meta.url))).SPELLS_B8B.map((d) => d.name);
-  equal("D packs-source: no other spell is uncommon (the six, Block 7's 42, Block 8a's 22 and Block 8b's 17)", [...packed.values()].filter((d) => d.system?.availability === "uncommon").map((d) => d.name).sort(), [...SIX, ...B7, ...B8A, ...B8B].sort());
+  // …AND FROM 0.19.0 (Block 12, book v1.8) its 12.
+  const B12 = (await import(new URL("./content/block12-spells.mjs", import.meta.url))).SPELLS_B12.map((d) => d.name);
+  equal("D packs-source: no other spell is uncommon (the six, Block 7's 42, Block 8a's 22, Block 8b's 17 and Block 12's 12)", [...packed.values()].filter((d) => d.system?.availability === "uncommon").map((d) => d.name).sort(), [...SIX, ...B7, ...B8A, ...B8B, ...B12].sort());
 
   // Steelbinding's repair (block6-common) now writes what the extract holds.
   const C6 = await import(new URL("./content/block6-common.mjs", import.meta.url));

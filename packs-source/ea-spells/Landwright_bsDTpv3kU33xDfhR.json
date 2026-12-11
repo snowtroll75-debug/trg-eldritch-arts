@@ -1,0 +1,81 @@
+{
+  "_id": "bsDTpv3kU33xDfhR",
+  "name": "Landwright",
+  "img": "systems/trg-prime/assets/spells/alteration.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 12,
+    "castAP": "10 minutes",
+    "range": "120 feet",
+    "area": "up to four adjacent 10-foot cubes of loose earth",
+    "targets": "",
+    "duration": "permanent (non-magical change)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Reshape loose soil in the cubes into embankments, trenches, terraces or slopes (up to 10 feet up or down); its volume is kept. The GM decides stability, terrain and cover."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Add two adjacent 10-foot cubes (maximum twelve cubes).",
+        "mods": {},
+        "maxTimes": 4
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Alteration, Earth, Utility",
+    "description": "<p><strong>ALTERATION EARTH UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane, verdant</p>\n<p><strong>Cast</strong> 10 minutes (material, somatic, verbal)</p>\n<p><strong>Range</strong> 120 feet</p>\n<p><strong>Area</strong> up to four adjacent 10-foot cubes of loose earth</p>\n<p><strong>Duration</strong> permanent (non-magical change)</p>\n<p>Relocate the loose soil within the area, depositing it in adjacent unoccupied spaces within range. Form embankments, trenches, terraces or slopes up to 10 feet above or below the original ground level. The total volume of soil is conserved. The spell cannot affect solid rock, foundations, worked masonry, metal, magical terrain or occupied spaces, or undermine a structure. The GM determines the stability and any resulting terrain or cover using the normal environmental rules.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Add two adjacent 10-foot cubes (maximum twelve cubes).</p>\n<p><em>Not automated:</em> the earthworks are the table's: the GM draws any new terrain, walls or cover. It cannot touch solid rock, foundations, masonry, metal, magical terrain or occupied spaces, or undermine a structure. Each option adds two adjacent 10-foot cubes (twelve at most).</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "landwright"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!bsDTpv3kU33xDfhR"
+}

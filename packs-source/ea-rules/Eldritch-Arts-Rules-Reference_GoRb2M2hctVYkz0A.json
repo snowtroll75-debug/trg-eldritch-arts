@@ -17,7 +17,7 @@
       },
       "flags": {
         "trg-eldritch-arts": {
-          "line": 5512
+          "line": 5758
         }
       },
       "_key": "!journal.pages!GoRb2M2hctVYkz0A.m0hKHKcRpklWoRO3"
@@ -37,7 +37,7 @@
       },
       "flags": {
         "trg-eldritch-arts": {
-          "line": 5548
+          "line": 5794
         }
       },
       "_key": "!journal.pages!GoRb2M2hctVYkz0A.lgm6fJNTfHd7x5Ny"
@@ -57,7 +57,7 @@
       },
       "flags": {
         "trg-eldritch-arts": {
-          "line": 5621
+          "line": 5867
         }
       },
       "_key": "!journal.pages!GoRb2M2hctVYkz0A.UzLhWURi28C7Xhmq"
@@ -77,7 +77,7 @@
       },
       "flags": {
         "trg-eldritch-arts": {
-          "line": 5716
+          "line": 5962
         }
       },
       "_key": "!journal.pages!GoRb2M2hctVYkz0A.K79dRfrM77AWdDWn"
@@ -97,7 +97,7 @@
       },
       "flags": {
         "trg-eldritch-arts": {
-          "line": 5794
+          "line": 6040
         }
       },
       "_key": "!journal.pages!GoRb2M2hctVYkz0A.droqp5lEH1KPhroY"
@@ -117,7 +117,7 @@
       },
       "flags": {
         "trg-eldritch-arts": {
-          "line": 5866
+          "line": 6112
         }
       },
       "_key": "!journal.pages!GoRb2M2hctVYkz0A.jBlnKx0HBJW7cJ74"
@@ -137,7 +137,7 @@
       },
       "flags": {
         "trg-eldritch-arts": {
-          "line": 5930
+          "line": 6176
         }
       },
       "_key": "!journal.pages!GoRb2M2hctVYkz0A.gxw8AtDU8bdD6Ddx"
@@ -157,7 +157,7 @@
       },
       "flags": {
         "trg-eldritch-arts": {
-          "line": 10051
+          "line": 10617
         }
       },
       "_key": "!journal.pages!GoRb2M2hctVYkz0A.LUcQrKp4J6Sdq6vq"
@@ -177,7 +177,7 @@
       },
       "flags": {
         "trg-eldritch-arts": {
-          "line": 10384
+          "line": 10950
         }
       },
       "_key": "!journal.pages!GoRb2M2hctVYkz0A.N7HGksR2zpDjaCsz"
@@ -197,7 +197,7 @@
       },
       "flags": {
         "trg-eldritch-arts": {
-          "line": 10494
+          "line": 11060
         }
       },
       "_key": "!journal.pages!GoRb2M2hctVYkz0A.whiXLmcGE0yrEuGq"
@@ -213,11 +213,11 @@
       },
       "text": {
         "format": 1,
-        "content": "<h3>NEW TRAITS</h3>\n<p>This chapter introduce some new spell traits which must be taken into consideration when casting spells. The new traits are Berserker, Highmagic, Orb, Relic, Ritual, Sentient and Summons.</p>\n<h3>BERSERKER</h3>\n<p>To utilise any ability or select any feat with this trait, you must have the Frenzy feat. In later sourcebooks, the Berserker class is introduced in Echoes of Steel.</p>\n<h3>HIGHMAGIC</h3>\n<p>Highmagic spells are relics of the first age of sorcery, forged when ley lines surged raw and unshaped. They are spells of immense power, drawn from all traditions at once, and carry risks even for the most skilled casters.</p>\n<p>All Highmagic spells are considered Uncommon. They may only be selected as follows:</p>\n<p><strong>High Magic Casters</strong> Characters who have access to High Magic through class or feat may learn and cast these spells as if they were part of their normal spell list. For them, these spells are dangerous but natural extensions of their art.</p>\n<p><strong>Other Casters</strong> Characters without the High Magic class feature may still attempt to learn and cast Highmagic spells, but doing so is inherently unstable. Attempting to learn a Highmagic spell requires a skill check against a Very Hard DC (+5).</p>\n<p>Casting such a spell also imposes a Hard DC (+2) on the spellcasting check (which applies to all High Magic).</p>\n<p>Highmagic spells count as belonging to all traditions simultaneously. They may be countered or resisted by effects targeting any tradition, but they also benefit from effects that enhance any of them.</p>\n<h3>ORB</h3>\n<p>A magical item with this trait holds magical spells. Only one item with the Orb trait may be invested by you at any one time.</p>\n<h3>RELIC</h3>\n<p>A magical item with this trait holds considerable power and can place great stress upon its wielder. Only one item with the Relic trait may be invested by you at any one time.</p>\n<h3>RITUAL</h3>\n<p>Ritual spells cannot be cast through normal spellcasting methods. They require extended time, multiple participants, or costly materials to perform, following the rules for Magic Rituals (see Ritual Casting). A spell with this trait may only be attempted as part of such a ritual, never as a standard casting action. Spells with the Ritual trait ignore the core cap that limits a ritual's result to Success.</p>\n<h3>SENTIENT</h3>\n<p>A magical item with this trait holds considerable power and can place great stress upon its wielder. Only one item with the Sentient trait may be invested by you at any one time.</p>\n<h3>SUMMONS</h3>\n<p>Summons spells call creatures or entities from beyond the caster’s immediate world. Spells with this trait always create or bring forth an independent being, whether elemental, spirit, fiend, or other entity. Summoned creatures are bound by the spell’s duration and conditions but may resist or break free if the magic falters. Casters may employ summoning circles or invoke true names to gain bonuses or ensure control when casting a Summons spell.</p>"
+        "content": "<h3>NEW TRAITS</h3>\n<p>This chapter introduce some new spell traits which must be taken into consideration when casting spells. The new traits are Berserker, Highmagic, Orb, Relic, Ritual, Sentient and Summons.</p>\n<h3>BERSERKER</h3>\n<p>To utilise any ability or select any feat with this trait, you must have the Frenzy feat. In later sourcebooks, the Berserker class is introduced in Echoes of Steel.</p>\n<h3>HIGHMAGIC</h3>\n<p>Highmagic spells are relics of the first age of sorcery, forged when ley lines surged raw and unshaped. They are spells of immense power, drawn from all traditions at once, and carry risks even for the most skilled casters.</p>\n<p>All Highmagic spells are considered Uncommon. They may only be selected as follows:</p>\n<p><strong>High Magic Casters</strong> Characters who have access to High Magic through class or feat may learn and cast these spells as if they were part of their normal spell list. For them, these spells are dangerous but natural extensions of their art.</p>\n<p><strong>Other Casters</strong> Characters without the High Magic class feature may still attempt to learn and cast Highmagic spells, but doing so is inherently unstable. Attempting to learn a Highmagic spell requires a skill check against a Very Hard DC (+5).</p>\n<p>Casting such a spell also imposes a Hard DC (+2) on the spellcasting check (which applies to all High Magic).</p>\n<p>Highmagic spells count as belonging to all traditions simultaneously. They may be countered or resisted by effects targeting any tradition, but they also benefit from effects that enhance any of them.</p>\n<h3>ORB</h3>\n<p>A magical item with this trait holds magical spells. Only one item with the Orb trait may be invested by you at any one time.</p>\n<h3>PREPARED</h3>\n<p>An ability with this trait can be replenished and used again if you take a 3 AP (manipulate) Crafting action (level-based DC). Such an ability will recharge within ten minutes if the action is not taken.</p>\n<h3>RELIC</h3>\n<p>A magical item with this trait holds considerable power and can place great stress upon its wielder. Only one item with the Relic trait may be invested by you at any one time.</p>\n<h3>RITUAL</h3>\n<p>Ritual spells cannot be cast through normal spellcasting methods. They require extended time, multiple participants, or costly materials to perform, following the rules for Magic Rituals (see Ritual Casting). A spell with this trait may only be attempted as part of such a ritual, never as a standard casting action. Spells with the Ritual trait ignore the core cap that limits a ritual's result to Success.</p>\n<h3>SENTIENT</h3>\n<p>A magical item with this trait holds considerable power and can place great stress upon its wielder. Only one item with the Sentient trait may be invested by you at any one time.</p>\n<h3>SUMMONS</h3>\n<p>Summons spells call creatures or entities from beyond the caster’s immediate world. Spells with this trait always create or bring forth an independent being, whether elemental, spirit, fiend, or other entity. Summoned creatures are bound by the spell’s duration and conditions but may resist or break free if the magic falters. Casters may employ summoning circles or invoke true names to gain bonuses or ensure control when casting a Summons spell.</p>"
       },
       "flags": {
         "trg-eldritch-arts": {
-          "line": 10710
+          "line": 11272
         }
       },
       "_key": "!journal.pages!GoRb2M2hctVYkz0A.H7mKt3okjGZZFg2n"
@@ -237,7 +237,7 @@
       },
       "flags": {
         "trg-eldritch-arts": {
-          "line": 10752
+          "line": 11318
         }
       },
       "_key": "!journal.pages!GoRb2M2hctVYkz0A.nCEfF0Z7anYmBMT8"

@@ -1,0 +1,91 @@
+{
+  "_id": "TB95AzREt9BvOVhp",
+  "name": "Understone Seal",
+  "img": "systems/trg-prime/assets/spells/warding.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 4,
+    "castAP": 2,
+    "range": "30 feet",
+    "area": "10-foot radius, extending 10 feet below ground",
+    "targets": "",
+    "duration": "10 minutes",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "A creature that Burrows or Earth Glides into the ward rolls a Fortitude save at your Save DC before its first such movement each turn: Critical normal; Success double cost; Partial cannot enter; Failure also Burrow 0 until the start of its next turn; Fumble also no Burrow until the end of its next turn. The GM rolls it."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "Increase the radius and depth by 5 feet (maximum 25 feet each).",
+        "mods": {
+          "areaGrowth": 5,
+          "areaMax": 25
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "Increase the duration to 1 hour (once only).",
+        "mods": {
+          "durationText": "1 hour"
+        },
+        "maxTimes": 1
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Earth, Warding, Save",
+    "description": "<p><strong>EARTH WARDING SAVE</strong></p>\n<p><strong>Tradition</strong> arcane, verdant</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 30 feet</p>\n<p><strong>Area</strong> 10-foot radius, extending 10 feet below ground</p>\n<p><strong>Saving Throw</strong> Fortitude</p>\n<p><strong>Duration</strong> 10 minutes</p>\n<p>Ward the earth or stone. A creature attempting to Burrow or Earth Glide through the ward must save before its first such movement action each turn; the result applies until the end of its turn unless stated otherwise.</p>\n<p><strong>Critical</strong> The creature moves normally until the end of its turn.</p>\n<p><strong>Success</strong> The movement costs double the normal amount for the protected portion.</p>\n<p><strong>Partial</strong> The creature cannot enter or move through protected material until the end of its turn.</p>\n<p><strong>Failure</strong> As Partial, and its Burrow Speed is reduced to 0 until the start of its next turn.</p>\n<p><strong>Fumble</strong> As Failure, and it cannot use a Burrow Speed until the end of its next turn.</p>\n<p>Creatures within the ward when cast may move directly toward its nearest exit without saving. Existing tunnels, ordinary movement, teleportation and incorporeal movement are unaffected.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> Increase the radius and depth by 5 feet (maximum 25 feet each).</p>\n<p><strong>+2 PP:</strong> Increase the duration to 1 hour (once only).</p>\n<p><em>Not automated:</em> burrowing happens below the map, which the core does not track, so the ward is the GM's: a creature that Burrows or Earth Glides through it rolls a Fortitude save at your Save DC before its first such movement each turn, as printed. Creatures inside when it is cast may leave by the nearest exit without saving; tunnels, ordinary movement, teleportation and incorporeal movement are unaffected. Each area option adds 5 feet of radius and depth (25 at most); the duration option makes it 1 hour, once.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "understoneSeal"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!TB95AzREt9BvOVhp"
+}
