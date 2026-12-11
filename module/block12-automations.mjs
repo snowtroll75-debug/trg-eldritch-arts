@@ -62,7 +62,7 @@ async function stampRegion(ctx, key) {
   const region = newestRegionOf(ctx.spell?.name);
   if (!region) return null;
   await region.setFlag(MODULE_ID, REGION_FLAG, {
-    key, casterUuid: ctx.actor?.uuid ?? "", dc: int(ctx.saveDC), damageDice: String(ctx.warpMods?.damageDice ?? ""),
+    key, casterUuid: ctx.actor?.uuid ?? "", dc: int(ctx.saveDC), damageDice: String(ctx.warpMods?.damageDice ?? ""), baseDiceBonus: int(ctx.warpMods?.baseDiceBonus),
     castId: activeCastId(ctx.actor, ctx.spell?.name), spellName: ctx.spell?.name ?? "",
     // THE CAST'S OWN SAVES COUNT FOR THIS ROUND (once a round, Q12-4).
     saved: Object.fromEntries((ctx.saveResults ?? []).map((r) => [r.target?.uuid, roundNow()]).filter(([u]) => u))
@@ -98,7 +98,7 @@ export async function resolveBoulderLance(actor, ctx, targets) {
   let stoppedAt = -1;
   for (let i = 0; i < ordered.length; i += 1) {
     const target = ordered[i].token.actor;
-    const hit = await h().basicSaveHit({ caster: actor, target, save: "reflex", dc, label: "Boulder Lance", amount: int(roll.total), type: R.BOULDER_TYPE, baseDamage: "1d6" });
+    const hit = await h().basicSaveHit({ caster: actor, target, save: "reflex", dc, label: "Boulder Lance", amount: int(roll.total), type: R.BOULDER_TYPE, baseDamage: R.grownBase("1d6", ctx.warpMods?.baseDiceBonus) });
     if (R.avoided(hit?.degree)) { lines.push(line(`${esc(target.name)} avoids it completely; the stone flies on.`)); continue; }
     lines.push(line(`${esc(target.name)} is struck: ${esc(hit?.line ?? "")} The stone falls.`));
     stoppedAt = i;
@@ -147,7 +147,7 @@ async function duneSave(actor, rec) {
 
 async function siltSave(actor, rec) {
   const formula = R.withDice(R.SILT_DICE, rec.damageDice);
-  const hit = await h().basicSaveHit({ caster: sourceActor(rec.casterUuid), target: actor, save: "fortitude", dc: int(rec.dc), label: "Silt Vortex", formula, type: R.SILT_TYPE, baseDamage: R.SILT_DICE });
+  const hit = await h().basicSaveHit({ caster: sourceActor(rec.casterUuid), target: actor, save: "fortitude", dc: int(rec.dc), label: "Silt Vortex", formula, type: R.SILT_TYPE, baseDamage: R.grownBase(R.SILT_DICE, rec.baseDiceBonus) });
   const lines = [line(`${esc(actor.name)} begins its turn in the vortex: ${esc(formula)} bludgeoning (basic Fortitude, DC ${int(rec.dc)}). ${esc(hit?.line ?? "")}`)];
   const push = R.siltPushFeet(hit?.degree);
   if (push) lines.push(line(`<strong>Pushed ${push} feet</strong> away from the vortex's centre — move the token.`));
@@ -231,7 +231,7 @@ const dischargeUse = {
     const roll = await new Roll(formula).evaluate();
     const lines = [line(`The mantle discharges: <strong>${esc(formula)} = ${int(roll.total)} bludgeoning</strong>, basic Reflex at DC ${int(rec.dc)}, to every other creature within ${R.MANTLE_FEET} feet standing on the ground.`)];
     for (const t of caught) {
-      const hit = await h().basicSaveHit({ caster: actor, target: t.actor, save: "reflex", dc: int(rec.dc), label: "Mantle of the Deep", amount: int(roll.total), type: "bludgeoning", baseDamage: "1d6" });
+      const hit = await h().basicSaveHit({ caster: actor, target: t.actor, save: "reflex", dc: int(rec.dc), label: "Mantle of the Deep", amount: int(roll.total), type: "bludgeoning", baseDamage: R.grownBase("1d6", rec.baseDiceBonus) });
       lines.push(line(`${esc(t.actor.name)}: ${esc(hit?.line ?? "")}`));
       if (R.failed(hit?.degree)) {
         await h().applyConditionTagsTo(t.actor, [{ key: "prone" }]);
@@ -270,7 +270,7 @@ export async function onSpellSettledB12(ctx = {}) {
       return;
     }
     case R.KEYS.mantleOfTheDeep:
-      return actor.setFlag(MODULE_ID, MANTLE_FLAG, { dc: int(ctx.saveDC), damageDice: String(ctx.warpMods?.damageDice ?? ""), castId: activeCastId(actor, ctx.spell?.name) });
+      return actor.setFlag(MODULE_ID, MANTLE_FLAG, { dc: int(ctx.saveDC), damageDice: String(ctx.warpMods?.damageDice ?? ""), baseDiceBonus: int(ctx.warpMods?.baseDiceBonus), castId: activeCastId(actor, ctx.spell?.name) });
     case R.KEYS.deepListening: {
       // THE CORE GRANTS THE SENSE (its `sense` row: tertiary, Wisdom-based);
       // a range option adds 15 feet to it as the core's declared sense bonus.

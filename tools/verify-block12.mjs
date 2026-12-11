@@ -26,7 +26,7 @@ const SYSTEM_ROOT = path.resolve(process.env.TRG_PRIME_ROOT ?? path.resolve(ROOT
 const sys = (...p) => new URL(`file://${path.join(SYSTEM_ROOT, ...p)}`).href;
 const read = (...p) => fs.readFileSync(path.join(ROOT, ...p), "utf8");
 
-const EXPECTED_CHECKS = 194;
+const EXPECTED_CHECKS = 196;
 let checks = 0;
 const failures = [];
 function ok(label, condition, detail = "") { checks += 1; if (!condition) failures.push(`${label}${detail ? ` — ${detail}` : ""}`); }
@@ -46,7 +46,7 @@ let apLeft = 6;
 const helpers = {
   line: (t) => t,
   postCard: async (actor, title, lines) => { cards.push({ actor: actor?.name, title, lines }); },
-  basicSaveHit: async (args) => { calls.saves.push({ target: args.target?.name, dc: args.dc, amount: args.amount, formula: args.formula, save: args.save, label: args.label, type: args.type }); const degree = saveDegrees.length ? saveDegrees.shift() : "failure"; return { degree, line: `(${degree})`, taken: 1 }; },
+  basicSaveHit: async (args) => { calls.saves.push({ target: args.target?.name, dc: args.dc, amount: args.amount, formula: args.formula, save: args.save, label: args.label, type: args.type, base: args.baseDamage }); const degree = saveDegrees.length ? saveDegrees.shift() : "failure"; return { degree, line: `(${degree})`, taken: 1 }; },
   rollCheck: async (cfg) => { calls.checks.push({ actor: cfg.actor?.name, subject: cfg.subject, dc: cfg.dc, saveSource: cfg.saveSource }); return { outcome: { degree: { key: checkDegree }, total: 15 } }; },
   applyConditionTagsTo: async (actor, tags, options = {}) => { calls.conditions.push({ actor: actor?.name, tags: tags.map((t) => t.key), options }); return tags; },
   formatAppliedTags: async () => "",
@@ -176,6 +176,7 @@ equal("C saveOnceThisRound: first yes, again no, next round yes", [Boolean(R.sav
 equal("C mantleEjectDice: 2d6 a 5 ft, 10d6 at most", [5, 10, 12, 50].map(R.mantleEjectDice), ["2d6", "4d6", "6d6", "10d6"]);
 equal("C failed / avoided", [R.failed("failure"), R.failed("partial"), R.avoided("heroic"), R.avoided("success")], [true, false, true, false]);
 equal("C the pillar", R.PILLAR, { db: 0, hardness: 14, hp: 50, climbDC: 20, feet: 15 });
+equal("C grownBase: Intensified's dice on the base (TRG Prime 3.721.43, R-0104)", [R.grownBase("1d6", 0), R.grownBase("1d6", 1), R.grownBase("1d6", 2), R.grownBase("1d6", undefined)], ["1d6", "2d6", "3d6", "1d6"]);
 
 /* ----------------------------------------------------------------- */
 /* D  the Foundry side                                                  */
@@ -196,6 +197,11 @@ const spellDoc = (n) => ({ name: byName(n).name, flags: byName(n).flags, type: "
   globalThis.game.user.targets = new Set();
   await A.onSpellSettledB12({ actor: caster, spell: spellDoc("BOULDER LANCE"), cast: true, saveDC: 18, warpMods: {} });
   equal("D …no target: no save, a card", [calls.saves.length, cards.length], [0, 1]);
+  reset();
+  globalThis.game.user.targets = new Set([near._token]);
+  saveDegrees = ["failure"];
+  await A.onSpellSettledB12({ actor: caster, spell: spellDoc("BOULDER LANCE"), cast: true, saveDC: 18, warpMods: { baseDiceBonus: 1 } });
+  equal("D …Intensified once: the critical's base is 2d6 (R-0104)", calls.saves.map((s) => s.base), ["2d6"]);
   reset();
   globalThis.game.user.targets = new Set([near._token]);
   await A.onSpellSettledB12({ actor: caster, spell: spellDoc("BOULDER LANCE"), cast: false, saveDC: 18 });
@@ -295,7 +301,7 @@ const spellDoc = (n) => ({ name: byName(n).name, flags: byName(n).flags, type: "
   equal("D Mantle: the cast's DC and dice kept", [caster.flags[MOD][A.MANTLE_FLAG].dc, caster.flags[MOD][A.MANTLE_FLAG].damageDice], [22, "1d6"]);
   saveDegrees = ["success", "fumble"];
   await use.use(caster, ability);
-  equal("D Discharge: every other creature within 10 ft, basic Reflex, 4d6 + 1d6 as one roll", calls.saves.map((s) => [s.target, s.save, s.dc, s.amount]), [["A", "reflex", 22, 12], ["B", "reflex", 22, 12]]);
+  equal("D Discharge: every other creature within 10 ft, basic Reflex, 4d6 + 1d6 as one roll, its critical base the printed 1d6", calls.saves.map((s) => [s.target, s.save, s.dc, s.amount, s.base]), [["A", "reflex", 22, 12, "1d6"], ["B", "reflex", 22, 12, "1d6"]]);
   equal("D …the Fumble lies prone", calls.conditions.map((c) => [c.actor, c.tags.join()]), [["B", "prone"]]);
   equal("D …it costs 2 AP in combat", calls.ap, [4]);
   equal("D …once: the ability is removed and the record cleared", [caster.items.some((i) => i.id === "ab1"), Boolean(caster.flags[MOD]?.[A.MANTLE_FLAG])], [false, false]);

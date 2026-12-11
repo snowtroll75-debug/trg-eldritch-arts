@@ -46,6 +46,19 @@ export function withDice(base, extra = "") {
   return e ? `${base} + ${e}` : base;
 }
 
+/**
+ * THE BASE DAMAGE AS THE CAST GREW IT (TRG Prime 3.721.43, R-0104: Graham's
+ * ruling on Intensified Spell): "1d6" with Intensified's `baseDiceBonus` dice
+ * added. A critical multiplies this base. On an older core the bonus is
+ * absent and the printed die stands.
+ */
+export function grownBase(base = "1d6", extra = 0) {
+  const n = Math.max(0, int(extra));
+  const m = /^(\d*)d(\d+)$/i.exec(String(base ?? "").trim());
+  if (!m || !n) return String(base ?? "");
+  return `${Math.max(1, int(m[1] || 1)) + n}d${m[2]}`;
+}
+
 /* ------------------------------ Boulder Lance ------------------------------ */
 
 /** "against 3d6 bludgeoning damage" (L6604); +1d6 a +2 PP option, three at most (40 lbs). */

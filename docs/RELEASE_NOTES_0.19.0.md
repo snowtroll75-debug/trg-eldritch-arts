@@ -53,5 +53,9 @@ All twelve are EARTH spells and uncommon. The audit, `docs/ELDRITCH_ARTS_BLOCK12
 ## Checked
 
 - Every verify suite passes on TRG Prime 3.721.42, the book checks included, against v1.8.
-- **Mutation suites:** `mutate-block12` 46/46 and `mutate-book-extract` 24/24.
+- **Mutation suites:** `mutate-block12` 48/48 and `mutate-book-extract` 24/24.
 - **Not yet live-tested in Foundry.** Install and test it in the Test world on request.
+
+## With TRG Prime 3.721.43 (R-0104)
+
+Graham ruled Intensified Spell: one base die per +4 PP, which criticals multiply. When the core's settled cast reports Intensified's dice (`warpMods.baseDiceBonus`), Boulder Lance, Silt Vortex's turn-start save and Mantle of the Deep's Discharge pass the grown base (2d6, 3d6, …) to their criticals. On an older core the printed 1d6 stands. Empower is not offered on any of the twelve that has a damage warp.

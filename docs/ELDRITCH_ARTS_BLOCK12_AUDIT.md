@@ -91,8 +91,8 @@ Fault Pulse (L7238 against L7244) and Silt Vortex (L8108 against L8114) print 1d
 
 ## 5. The harness
 
-- **`verify-block12`: 194 checks.** The spells against the book; the data through the core's own readers (effect kinds handled, `warpMaxTimes`, `aggregateWarpSelection`, module marks, the granted ability); the pure rules; the Foundry side with fakes (Boulder Lance's order and stop, the turn-start saves once a round, Graven Clutch's Sustain, the Discharge, the settled records); the wiring.
-- **`mutate-block12`: 46 mutations**, all caught.
+- **`verify-block12`: 196 checks.** The spells against the book; the data through the core's own readers (effect kinds handled, `warpMaxTimes`, `aggregateWarpSelection`, module marks, the granted ability); the pure rules; the Foundry side with fakes (Boulder Lance's order and stop, the turn-start saves once a round, Graven Clutch's Sustain, the Discharge, the settled records); the wiring.
+- **`mutate-block12`: 48 mutations**, all caught.
 - **Re-pinned for 0.19.0:**
   - the manifest version (eleven suites);
   - the spells pack's size (142, including Block 12's 12);

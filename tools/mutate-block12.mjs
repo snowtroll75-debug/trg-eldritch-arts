@@ -39,6 +39,8 @@ const MUTATIONS = [
   { name: "Graven Clutch's Fumble also grabbed (both rows)", file: SPELLS, from: 'cond("grabbed", { onSave: ["partial", "failure"]', to: 'cond("grabbed", { onSave: ["partial", "failure", "fumble"]' },
   { name: "Deep Listening's range option is never written", file: AUTO, from: '      if (granted && feet) await granted.setFlag(SYSTEM_ID, "senseRangeBonus", { sense: granted.name, feet });\n', to: "" },
   { name: "Deep Listening writes a bonus with no option", file: AUTO, from: "if (granted && feet) await", to: "if (granted) await" },
+  { name: "Intensified's dice never reach the base", file: RULES, from: "  if (!m || !n) return String(base ?? \"\");", to: "  return String(base ?? \"\");" },
+  { name: "Boulder Lance's critical ignores Intensified", file: AUTO, from: 'baseDamage: R.grownBase("1d6", ctx.warpMods?.baseDiceBonus) });', to: 'baseDamage: "1d6" });' },
   // The data
   { name: "Fault Pulse lays prone on a Partial", file: SPELLS, from: 'cond("prone", { onSave: ["failure", "fumble"] }),\n      { kind: "difficultTerrain", target: "area", label: "Fault Pulse" },', to: 'cond("prone", { onSave: ["partial", "failure", "fumble"] }),\n      { kind: "difficultTerrain", target: "area", label: "Fault Pulse" },' },
   { name: "Fault Pulse's area grows to 25", file: SPELLS, from: "{ areaGrowth: 5, areaMax: 20 }", to: "{ areaGrowth: 5, areaMax: 25 }" },
