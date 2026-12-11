@@ -26,7 +26,7 @@ const SYSTEM_ROOT = path.resolve(process.env.TRG_PRIME_ROOT ?? path.resolve(ROOT
 const sys = (...p) => new URL(`file://${path.join(SYSTEM_ROOT, ...p)}`).href;
 const read = (...p) => fs.readFileSync(path.join(ROOT, ...p), "utf8");
 
-const EXPECTED_CHECKS = 199;
+const EXPECTED_CHECKS = 200;
 let checks = 0;
 const failures = [];
 function ok(label, condition, detail = "") { checks += 1; if (!condition) failures.push(`${label}${detail ? ` — ${detail}` : ""}`); }
@@ -194,6 +194,16 @@ const spellDoc = (n) => ({ name: byName(n).name, flags: byName(n).flags, type: "
   equal("D …one roll, the same amount for each, at the cast's DC, Reflex", calls.saves.map((s) => [s.amount, s.dc, s.save, s.type]), [[12, 18, "reflex", "bludgeoning"], [12, 18, "reflex", "bludgeoning"]]);
   ok("D …the card names the warped dice and who was spared", cards.at(-1)?.lines.join(" ").includes("3d6 + 1d6") && cards.at(-1)?.lines.join(" ").includes("Far"));
   ok("D …the core's save line keeps its own markup, not escaped (0.19.0 live test)", cards.at(-1)?.lines.join(" ").includes("<strong>partial</strong>") && !cards.at(-1)?.lines.join(" ").includes("&lt;"));
+  reset();
+  // THE PLACED LINE WINS OVER THE TARGETS (0.19.0 live test): only Mid and Far are inside it.
+  const line12 = { name: "Boulder Lance Area", flags: {} };
+  globalThis.canvas.scene.regions = [line12];
+  const insideNow = (region, c) => region === line12 && [mid._token, far._token].some((t) => t.document.x + 50 === c?.x);
+  const was = helpers.regionContains; helpers.regionContains = async (region, c) => insideNow(region, c);
+  saveDegrees = ["failure"];
+  await A.onSpellSettledB12({ actor: caster, spell: spellDoc("BOULDER LANCE"), cast: true, saveDC: 18, warpMods: {} });
+  equal("D …the creatures inside the placed line are the path, nearest first", calls.saves.map((s) => s.target), ["Mid"]);
+  helpers.regionContains = was; globalThis.canvas.scene.regions = [];
   reset();
   globalThis.game.user.targets = new Set();
   await A.onSpellSettledB12({ actor: caster, spell: spellDoc("BOULDER LANCE"), cast: true, saveDC: 18, warpMods: {} });

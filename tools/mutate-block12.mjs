@@ -72,6 +72,7 @@ const MUTATIONS = [
   { name: "Boulder Lance escapes the core's save line", file: AUTO, from: "lines.push(line(`${esc(target.name)} is struck: ${hit?.line ?? \"\"} The stone falls.`));", to: "lines.push(line(`${esc(target.name)} is struck: ${esc(hit?.line ?? \"\")} The stone falls.`));" },
   { name: "the Discharge names each creature twice and escapes its line", file: AUTO, from: "lines.push(line(String(hit?.line ?? esc(t.actor.name))));", to: "lines.push(line(`${esc(t.actor.name)}: ${esc(hit?.line ?? \"\")}`));" },
   { name: "the repeat prints the condition writer's result", file: AUTO, from: "until the end of its next turn or until it Escapes.`));", to: "until the end of its next turn or until it Escapes. ${undefined}`));" },
+  { name: "Boulder Lance ignores the placed line", file: AUTO, from: "return resolveBoulderLance(actor, ctx, inLine ?? targets);", to: "return resolveBoulderLance(actor, ctx, targets);" },
   // The wiring
   { name: "the entry script does not hook the turn", file: ENTRY, from: 'Hooks.on("updateCombat", (combat, change) => { onCombatTurnB12(combat, change)', to: 'Hooks.on("updateCombatX", (combat, change) => { onCombatTurnB12(combat, change)' },
   { name: "Block 12 is never registered", file: REG, from: "  registerBlock12(api, moduleId);\n", to: "" }

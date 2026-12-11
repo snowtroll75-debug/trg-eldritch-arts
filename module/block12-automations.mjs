@@ -78,6 +78,15 @@ function activeCastId(actor, spellName) {
   return castIdOf(fx.at(-1));
 }
 
+/** The creatures (not the caster) inside the newest Region the core drew for this spell, or null with none. */
+async function creaturesInNewestRegion(spellName, caster) {
+  const region = newestRegionOf(spellName);
+  if (!region) return null;
+  const out = [];
+  for (const t of tokens()) if (t.actor !== caster && (await inside(region, t))) out.push(t);
+  return out;
+}
+
 /* ================================================================== */
 /* Boulder Lance                                                         */
 /* ================================================================== */
@@ -254,7 +263,12 @@ export async function onSpellSettledB12(ctx = {}) {
   if (!key || !Object.values(R.KEYS).includes(key) || !ctx.cast || ctx.refunded || !actor?.isOwner) return;
   const targets = Array.from(globalThis.game?.user?.targets ?? []).filter((t) => t?.actor && t.actor !== actor);
   switch (key) {
-    case R.KEYS.boulderLance: return resolveBoulderLance(actor, ctx, targets);
+    case R.KEYS.boulderLance: {
+      // THE LINE IS THE PATH (0.19.0 live test): the creatures inside the line the
+      // core placed, when it placed one; otherwise the creatures you targeted.
+      const inLine = await creaturesInNewestRegion(ctx.spell?.name, actor);
+      return resolveBoulderLance(actor, ctx, inLine ?? targets);
+    }
     case R.KEYS.duneCurrent:
     case R.KEYS.siltVortex: return stampRegion(ctx, key);
     case R.KEYS.gravenClutch: {

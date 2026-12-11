@@ -19,7 +19,7 @@
 
 All twelve are EARTH spells and uncommon. The audit, `docs/ELDRITCH_ARTS_BLOCK12_AUDIT.md` §3, lists what each one does.
 
-- **Boulder Lance (B).**
+- **Boulder Lance (B).** The creatures inside the placed line are its path (or those you target, with no line).
   - Target the creatures in the line. Once cast, the stone is rolled once.
   - Each creature saves in turn, nearest you first. A Critical lets the stone pass; the first creature that doesn't roll one is struck, and the stone falls.
 - **Fault Pulse (B).**
@@ -53,7 +53,7 @@ All twelve are EARTH spells and uncommon. The audit, `docs/ELDRITCH_ARTS_BLOCK12
 ## Checked
 
 - Every verify suite passes on TRG Prime 3.721.42, the book checks included, against v1.8.
-- **Mutation suites:** `mutate-block12` 51/51 and `mutate-book-extract` 24/24.
+- **Mutation suites:** `mutate-block12` 52/52 and `mutate-book-extract` 24/24.
 - **Not yet live-tested in Foundry.** Install and test it in the Test world on request.
 
 ## With TRG Prime 3.721.43 (R-0104)
