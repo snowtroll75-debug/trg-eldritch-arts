@@ -429,6 +429,8 @@ export const B7_ACTION = "eaBlock7";
 // 0.12.0 (Block 8b): Soul Confluence's links, deleted by the caster's client when the spell ends.
 export const OWN_SOURCES = Object.freeze(["argentReversal", "spectralAegis", "mirrorReprise", "metamagicResonance", "chronoweave", "primalSnapSpeed", "bouncyBody", "bound8a", "confluenceLink8b"]);
 // 0.12.0 (Block 8b): Soul Confluence's shared pool, taken down by a participant's damage.
+/** Module marks the module deletes itself once read: an instant cast has no active entry to end them with. */
+export const SWEPT_MARKS = Object.freeze(["trg-eldritch-arts.boulderLance"]);
 export const FLAG_KEYS = Object.freeze(["spectralAegis", "mirrorReprise", "argentReversal", "soulConfluence8b"]);
 /** The pools a relayed write may take down by any amount (never up), by flag key. */
 export const FLAG_DRAINS = Object.freeze({ soulConfluence8b: "pool" });
@@ -486,6 +488,8 @@ export function writeRefusal(op = {}, effectsOfActor = [], actor = null) {
       const e = effectsOfActor.find((x) => x.id === id);
       if (!e) return true;
       if (OWN_SOURCES.includes(e.flags?.[MODULE_ID]?.source)) return true;
+      // A one-cast module mark the module itself sweeps once read (Boulder Lance's line, 0.19.0).
+      if (SWEPT_MARKS.includes(String(e.flags?.[SYSTEM_ID]?.moduleMark ?? ""))) return true;
       const c = e.flags?.[SYSTEM_ID]?.castId;
       return Boolean(c) && casts.has(String(c));
     });

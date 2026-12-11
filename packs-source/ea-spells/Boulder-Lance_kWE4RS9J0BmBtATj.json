@@ -23,8 +23,15 @@
     "casterLevelMods": [],
     "effects": [
       {
+        "kind": "moduleMark",
+        "target": "targets",
+        "module": "trg-eldritch-arts",
+        "key": "boulderLance",
+        "label": "Boulder Lance: in the line"
+      },
+      {
         "kind": "note",
-        "text": "Rolled once the cast settles: each targeted creature in turn, nearest you first, a basic Reflex save against the same 3d6 bludgeoning roll. A Critical lets the stone pass; the first creature that does not roll one is struck and the stone falls."
+        "text": "Rolled once the cast settles: each creature in the line in turn, nearest you first, a basic Reflex save against the same 3d6 bludgeoning roll. A Critical lets the stone pass; the first creature that does not roll one is struck and the stone falls."
       }
     ],
     "warps": [

@@ -26,7 +26,7 @@ const SYSTEM_ROOT = path.resolve(process.env.TRG_PRIME_ROOT ?? path.resolve(ROOT
 const sys = (...p) => new URL(`file://${path.join(SYSTEM_ROOT, ...p)}`).href;
 const read = (...p) => fs.readFileSync(path.join(ROOT, ...p), "utf8");
 
-const EXPECTED_CHECKS = 200;
+const EXPECTED_CHECKS = 201;
 let checks = 0;
 const failures = [];
 function ok(label, condition, detail = "") { checks += 1; if (!condition) failures.push(`${label}${detail ? ` — ${detail}` : ""}`); }
@@ -141,7 +141,7 @@ equal("B the authored caps the book prints as \"once only\" or \"(maximum …)\"
 equal("B Fault Pulse's options: +1d6; +5 ft to 20 (twice)", [byName("FAULT PULSE").system.warps[0].mods.damageDice, byName("FAULT PULSE").system.warps[1].mods.areaGrowth, byName("FAULT PULSE").system.warps[1].mods.areaMax, maxOf("FAULT PULSE", 1)], ["1d6", 5, 20, 2]);
 equal("B Dune Current's area option grows 5 ft to 25", [byName("DUNE CURRENT").system.warps[0].mods.areaGrowth, byName("DUNE CURRENT").system.warps[0].mods.areaMax], [5, 25]);
 const markRows = C.SPELLS_B12.flatMap((s) => (s.system.effects ?? []).filter((e) => e.kind === "moduleMark"));
-equal("B the module mark reads as the core reads it (Graven Clutch's)", markRows.map((r) => MM.normaliseModuleMark(r)?.key), [R.KEYS.gravenClutch]);
+equal("B the module marks read as the core reads them (the line's creatures; Graven Clutch's hold)", markRows.map((r) => MM.normaliseModuleMark(r)?.key), [R.KEYS.boulderLance, R.KEYS.gravenClutch]);
 const SN = await import(sys("module", "senses.mjs"));
 const senseRow = byName("DEEP LISTENING").system.effects.find((e) => e.kind === "sense");
 const block = SN.grantedSenseBlock(senseRow);
@@ -195,15 +195,16 @@ const spellDoc = (n) => ({ name: byName(n).name, flags: byName(n).flags, type: "
   ok("D …the card names the warped dice and who was spared", cards.at(-1)?.lines.join(" ").includes("3d6 + 1d6") && cards.at(-1)?.lines.join(" ").includes("Far"));
   ok("D …the core's save line keeps its own markup, not escaped (0.19.0 live test)", cards.at(-1)?.lines.join(" ").includes("<strong>partial</strong>") && !cards.at(-1)?.lines.join(" ").includes("&lt;"));
   reset();
-  // THE PLACED LINE WINS OVER THE TARGETS (0.19.0 live test): only Mid and Far are inside it.
-  const line12 = { name: "Boulder Lance Area", flags: {} };
-  globalThis.canvas.scene.regions = [line12];
-  const insideNow = (region, c) => region === line12 && [mid._token, far._token].some((t) => t.document.x + 50 === c?.x);
-  const was = helpers.regionContains; helpers.regionContains = async (region, c) => insideNow(region, c);
+  // THE PLACED LINE WINS OVER THE TARGETS (0.19.0 live test): the core marked Mid and Far as caught.
+  const lineMark = (castId, at) => ({ id: `m-${castId}`, disabled: false, _stats: { createdTime: at }, flags: { [MOD]: { [R.KEYS.boulderLance]: { casterUuid: caster.uuid } }, [SYS]: { castId, moduleMark: `${MOD}.${R.KEYS.boulderLance}` } } });
+  // An older line's mark on Near, listed after the others: the newest cast's still wins.
+  mid.effects = [lineMark("c2", 200)]; far.effects = [lineMark("c2", 201)]; near.effects = [lineMark("c1", 100)];
+  tokenList = [token(caster, 0), token(far, 600), token(mid, 400), token(near, 200)];
   saveDegrees = ["failure"];
   await A.onSpellSettledB12({ actor: caster, spell: spellDoc("BOULDER LANCE"), cast: true, saveDC: 18, warpMods: {} });
-  equal("D …the creatures inside the placed line are the path, nearest first", calls.saves.map((s) => s.target), ["Mid"]);
-  helpers.regionContains = was; globalThis.canvas.scene.regions = [];
+  equal("D …the creatures the placed line caught are the path (the newest cast's marks), nearest first", calls.saves.map((s) => s.target), ["Mid"]);
+  equal("D …and that cast's marks are deleted once read (an instant cast has no entry to end); the older line's stays", [calls.deleted.filter((d) => d.type === "ActiveEffect").map((d) => [d.actor, d.ids.join()]).sort(), calls.ended.length, near.effects.length], [[["Far", "m-c2"], ["Mid", "m-c2"]], 0, 1]);
+  mid.effects = []; far.effects = []; near.effects = [];
   reset();
   globalThis.game.user.targets = new Set();
   await A.onSpellSettledB12({ actor: caster, spell: spellDoc("BOULDER LANCE"), cast: true, saveDC: 18, warpMods: {} });

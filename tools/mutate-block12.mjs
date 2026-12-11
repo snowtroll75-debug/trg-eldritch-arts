@@ -72,7 +72,12 @@ const MUTATIONS = [
   { name: "Boulder Lance escapes the core's save line", file: AUTO, from: "lines.push(line(`${esc(target.name)} is struck: ${hit?.line ?? \"\"} The stone falls.`));", to: "lines.push(line(`${esc(target.name)} is struck: ${esc(hit?.line ?? \"\")} The stone falls.`));" },
   { name: "the Discharge names each creature twice and escapes its line", file: AUTO, from: "lines.push(line(String(hit?.line ?? esc(t.actor.name))));", to: "lines.push(line(`${esc(t.actor.name)}: ${esc(hit?.line ?? \"\")}`));" },
   { name: "the repeat prints the condition writer's result", file: AUTO, from: "until the end of its next turn or until it Escapes.`));", to: "until the end of its next turn or until it Escapes. ${undefined}`));" },
-  { name: "Boulder Lance ignores the placed line", file: AUTO, from: "return resolveBoulderLance(actor, ctx, inLine ?? targets);", to: "return resolveBoulderLance(actor, ctx, targets);" },
+  { name: "Boulder Lance ignores the placed line", file: AUTO, from: "const out = await resolveBoulderLance(actor, ctx, inLine.length ? inLine : targets);", to: "const out = await resolveBoulderLance(actor, ctx, targets);" },
+  { name: "the line's marks outlive the cast", file: AUTO, from: "      if (castId) await sweepLineMarks(actor, castId);\n", to: "" },
+  { name: "the sweep takes every line's marks", file: AUTO, from: "e?.flags?.[MODULE_ID]?.[R.KEYS.boulderLance] && castIdOf(e) === String(castId)", to: "e?.flags?.[MODULE_ID]?.[R.KEYS.boulderLance]" },
+  { name: "the relay refuses the line's marks", file: "module/block7-automations.mjs", from: "      if (SWEPT_MARKS.includes(String(e.flags?.[SYSTEM_ID]?.moduleMark ?? \"\"))) return true;\n", to: "" },
+  { name: "an older line's marks join the path", file: AUTO, from: "tokens: found.filter((f) => !castId || f.castId === castId).map((f) => f.token)", to: "tokens: found.map((f) => f.token)" },
+  { name: "the line's cast is the last listed, not the newest", file: AUTO, from: "const castId = [...found].sort((a, b) => a.at - b.at).map((f) => f.castId)", to: "const castId = [...found].map((f) => f.castId)" },
   // The wiring
   { name: "the entry script does not hook the turn", file: ENTRY, from: 'Hooks.on("updateCombat", (combat, change) => { onCombatTurnB12(combat, change)', to: 'Hooks.on("updateCombatX", (combat, change) => { onCombatTurnB12(combat, change)' },
   { name: "Block 12 is never registered", file: REG, from: "  registerBlock12(api, moduleId);\n", to: "" }

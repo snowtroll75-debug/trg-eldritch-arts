@@ -21,6 +21,7 @@
 import { MODULE_ID, SYSTEM_ID } from "./effects-clock.mjs";
 import { norm, int, esc, h, line, card, warn, tokenOf, tokenCentre, spendAP, feetBetween } from "./block1-automations.mjs";
 import { actsFor } from "./block3-automations.mjs";
+import { writeOn } from "./block7-automations.mjs";
 import * as R from "./block12-rules.mjs";
 
 const items = (actor) => Array.from(actor?.items ?? []);
@@ -78,13 +79,31 @@ function activeCastId(actor, spellName) {
   return castIdOf(fx.at(-1));
 }
 
-/** The creatures (not the caster) inside the newest Region the core drew for this spell, or null with none. */
-async function creaturesInNewestRegion(spellName, caster) {
-  const region = newestRegionOf(spellName);
-  if (!region) return null;
-  const out = [];
-  for (const t of tokens()) if (t.actor !== caster && (await inside(region, t))) out.push(t);
-  return out;
+/** Delete this cast's Boulder Lance marks from every creature carrying one. */
+export async function sweepLineMarks(caster, castId) {
+  for (const t of tokens()) {
+    const ids = effects(t.actor).filter((e) => e?.flags?.[MODULE_ID]?.[R.KEYS.boulderLance] && castIdOf(e) === String(castId)).map((e) => e.id);
+    if (ids.length) await writeOn(t.actor, { kind: "deleteEffects", ids });
+  }
+}
+
+/**
+ * The creatures the core marked as caught in this caster's newest Boulder Lance
+ * line (its `moduleMark` row, applied to the area's creatures), and that cast's id.
+ */
+export function lineMarked(caster) {
+  const found = [];
+  for (const t of tokens()) {
+    if (t.actor === caster) continue;
+    for (const e of effects(t.actor)) {
+      const rec = e?.flags?.[MODULE_ID]?.[R.KEYS.boulderLance];
+      if (!rec || e.disabled || (rec.casterUuid && rec.casterUuid !== caster?.uuid)) continue;
+      found.push({ token: t, castId: castIdOf(e) || String(rec.castId ?? ""), at: Number(e?._stats?.createdTime ?? 0) });
+    }
+  }
+  // THE NEWEST CAST'S MARKS: an older line's are normally gone, as each cast ends its own.
+  const castId = [...found].sort((a, b) => a.at - b.at).map((f) => f.castId).filter(Boolean).at(-1) ?? "";
+  return { tokens: found.filter((f) => !castId || f.castId === castId).map((f) => f.token), castId };
 }
 
 /* ================================================================== */
@@ -264,10 +283,16 @@ export async function onSpellSettledB12(ctx = {}) {
   const targets = Array.from(globalThis.game?.user?.targets ?? []).filter((t) => t?.actor && t.actor !== actor);
   switch (key) {
     case R.KEYS.boulderLance: {
-      // THE LINE IS THE PATH (0.19.0 live test): the creatures inside the line the
-      // core placed, when it placed one; otherwise the creatures you targeted.
-      const inLine = await creaturesInNewestRegion(ctx.spell?.name, actor);
-      return resolveBoulderLance(actor, ctx, inLine ?? targets);
+      // THE LINE IS THE PATH (0.19.0 live test): the core marks every creature its
+      // placed line caught (the spell's moduleMark row; an instant area's Region is
+      // gone by now). Those are the path; with no line, the creatures you targeted.
+      const { tokens: inLine, castId } = lineMarked(actor);
+      const out = await resolveBoulderLance(actor, ctx, inLine.length ? inLine : targets);
+      // THE MARKS GO ONCE READ: an instant cast has no active entry for endSpellOf to
+      // end, so they are deleted here (through the GM relay for a creature this client
+      // does not own).
+      if (castId) await sweepLineMarks(actor, castId);
+      return out;
     }
     case R.KEYS.duneCurrent:
     case R.KEYS.siltVortex: return stampRegion(ctx, key);
