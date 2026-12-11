@@ -1,0 +1,103 @@
+{
+  "_id": "hUMNiEVhKgFpQUmY",
+  "name": "Dragon Wings",
+  "img": "systems/trg-prime/assets/spells/alteration.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 6,
+    "castAP": 2,
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "10 minutes",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "speedGrant",
+        "target": "self",
+        "key": "fly",
+        "landPlus": 10
+      },
+      {
+        "kind": "note",
+        "text": "The wings cannot be used while bound, restrained or otherwise unable to move freely. If you are airborne when the spell ends, you fall."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "increase your fly Speed by an additional 10 feet (max +50 feet).",
+        "mods": {
+          "bonusValue": 10,
+          "bonusMax": 50
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "duration increases to 1 hour.",
+        "mods": {
+          "durationText": "1 hour"
+        }
+      },
+      {
+        "ppCost": 6,
+        "text": "duration becomes until next daily preparation.",
+        "mods": {
+          "durationText": "until your next daily preparations"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Alteration, Morph, Utility",
+    "description": "<p><strong>ALTERATION MORPH UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane, verdant</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Duration</strong> 10 minutes</p>\n<p>A pair of powerful draconic wings erupts from your back, tearing harmlessly through clothing and armour as they manifest. Their colour and appearance are determined when you learn the spell and usually reflect a particular draconic lineage.</p>\n<p>You gain a fly Speed equal to your land Speed +10 feet.</p>\n<p>The wings are physical manifestations and require sufficient room to spread and beat. You cannot use your fly Speed while the wings are bound, restrained or otherwise prevented from moving freely.</p>\n<p>When the spell ends, is countered or suppressed, the wings immediately disappear. If you are airborne, you fall normally.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> increase your fly Speed by an additional 10 feet (max +50 feet).</p>\n<p><strong>+2 PP:</strong> duration increases to 1 hour.</p>\n<p><strong>+6 PP:</strong> duration becomes until next daily preparation.</p>\n<p><em>Automated (0.10.0, TRG Prime 3.685.0):</em> you gain a fly Speed equal to your land Speed + 10 feet, read against your land Speed as it is (H4). Each +2 PP option adds 10 feet, to at most your land Speed + 50 in all: four options (Graham's ruling, \"Max +50, four warps\"; a fifth adds nothing). +2 PP: 1 hour. +6 PP: until your next daily preparation. If you are airborne when it ends, you fall (the core's falling rules). <em>By hand:</em> wings that are bound or have no room to beat.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "dragonWings"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!hUMNiEVhKgFpQUmY"
+}

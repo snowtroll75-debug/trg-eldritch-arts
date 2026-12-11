@@ -1,0 +1,60 @@
+{
+  "_id": "jvSx52meC8hB3LEh",
+  "name": "Rod of Soul’s Echo",
+  "img": "icons/svg/lightning.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 2,
+    "price": 1200,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Magical, Rod",
+    "description": "<p><strong>ROD OF SOUL’S ECHO</strong> (INVESTED, MAGICAL, ROD)</p>\n<p><strong>Level</strong> 6; <strong>Price</strong> 1,200 gp; <strong>Usage</strong> held in 1 hand; <strong>Weight</strong> 2 lbs; <strong>Activate</strong> Cast a Spell; <strong>Action</strong> Free; <strong>Effect</strong> You may expend a PP from this rod when casting a spell. The spell's save DC is increased by 2 for undead targets of this casting.</p>\n<p><em>Forged of grave iron capped with a luminous amethyst, this rod resonates with whispers of the dead.</em></p>\n<p><strong>Power Points</strong> 10; <strong>Recharge</strong> 1 per day</p>\n<p><em>Automated (0.15.0, TRG Prime 3.690.0):</em> On a spell with a save: a casting option, 1 PP from the rod; each undead target's Save DC is 2 higher.</p>",
+    "slot": "",
+    "uses": 10,
+    "itemSize": "medium",
+    "itemLevel": 6,
+    "heldHands": 1,
+    "formulae": "",
+    "spellbookContainer": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "chargedItem": {
+        "kind": "rod",
+        "maximumPP": 10,
+        "flexible": false,
+        "recharge": 1,
+        "printedRecharge": 1,
+        "printedPowerPoints": 10,
+        "correctedFromPrinted": false,
+        "spells": []
+      }
+    },
+    "trg-eldritch-arts": {
+      "charged9c": "ROD OF SOUL’S ECHO"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.690.0",
+    "createdTime": 1785700000000,
+    "modifiedTime": 1785700000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!jvSx52meC8hB3LEh"
+}

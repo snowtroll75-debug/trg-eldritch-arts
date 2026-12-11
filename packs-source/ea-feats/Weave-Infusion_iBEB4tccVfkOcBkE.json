@@ -1,0 +1,51 @@
+{
+  "_id": "iBEB4tccVfkOcBkE",
+  "name": "Weave Infusion",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BSB +6",
+    "active": true,
+    "description": "<p><strong>ADEPT</strong></p>\n<p><strong>Prerequisites</strong> BSB +6</p>\n<p><em>You do not rely solely on the stored power of wands, rods, or staves. Instead, you force the Weave itself through these vessels, using your own energy to awaken the magic within. Few can endure the strain — but you thrive on it.</em></p>\n<p>When activating a charged item (wand, rod, staff, etc.), you may spend your own PP instead of expending those of the item.</p>\n<p>If you attempt to use a charged item in this way that has no charges, you must roll on the Item Depletion table after the spell has been cast with disadvantage</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> Cast from Item offers a tick, \"pay from your own PP\": ticked, the degree's price leaves your own pool and the item is untouched. An item with no PP left may be used so; then Charge Depletion is rolled once the spell has been cast, with disadvantage — two d100, the lower kept, because low is worse on that table (Q131).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Adept",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "weaveInfusion",
+      "eaBlock": 6,
+      "eaBookLine": 4262
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!iBEB4tccVfkOcBkE"
+}

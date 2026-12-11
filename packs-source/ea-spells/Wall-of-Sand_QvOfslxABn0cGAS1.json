@@ -1,0 +1,117 @@
+{
+  "_id": "QvOfslxABn0cGAS1",
+  "name": "Wall of Sand",
+  "img": "systems/trg-prime/assets/spells/translocation.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 8,
+    "castAP": 3,
+    "range": "50 feet",
+    "area": "",
+    "targets": "",
+    "duration": "10 minutes",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "wall",
+        "target": "area",
+        "length": 20,
+        "height": 10,
+        "thickness": "1 inch",
+        "snap": "border",
+        "block": {
+          "move": "none",
+          "sight": "limited",
+          "light": "none",
+          "sound": "none"
+        },
+        "unobstructed": true,
+        "sections": {
+          "size": 5,
+          "db": 0,
+          "hardness": 5,
+          "hp": 20
+        }
+      },
+      {
+        "kind": "note",
+        "text": "Crossing costs double movement and obscures vision; it blocks line of effect and mundane projectiles; immune to critical hits and precision damage; a destroyed part reforms at the start of your next turn — by hand."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "the HP of each section increase by 5.",
+        "mods": {
+          "wallHp": 5
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "increase the length of the wall by 10 feet (this option's first choice)",
+        "mods": {
+          "wallLength": 10
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "increase the height of the wall by 5 feet (this option's other choice, in place of the length)",
+        "mods": {
+          "wallHeight": 5
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Earth, Translocation, Utility",
+    "description": "<p><strong>EARTH TRANSLOCATION UTILITY</strong></p>\n<p><strong>Tradition</strong> verdant</p>\n<p><strong>Cast</strong> 3 AP (material, somatic, verbal)</p>\n<p><strong>Range</strong> 50 feet</p>\n<p><strong>Duration</strong> 10 minutes</p>\n<p>You raise a wall of sand. This wall can be up to 20 feet long, 10 feet high, and 1 inch thick. You have control over the path of the wall, allowing you to position each 5-foot section along the borders between spaces. The wall blocks line of effect but can be passed through by creatures, though doing so costs double movement and obscures vision. The wall provides Concealment for those behind it and blocks mundane projectiles such as arrows. Each 5-foot-by-5-foot section of the wall has a DB of 0, Hardness of 5, and 20 HP. The wall is immune to critical hits and precision damage. Any part of the wall that is destroyed immediately reforms at the beginning of your next turn.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> the HP of each section increase by 5.</p>\n<p><strong>+2 PP:</strong> increase the length of the wall by 10 feet or its height by 5 feet.</p>\n<p><em>Partly automated (0.11.0, TRG Prime 3.686.0):</em> the core's wall (as Wall Of Stone): 20 feet long and 10 high, drawn along the borders between squares, limiting sight (concealment for those behind it) and not blocking movement. Each 5-foot section has DB 0, Hardness 5 and 20 HP (+5 per +2 PP option). The other +2 PP option is offered as its two choices: 10 feet more length, or 5 feet more height. <em>By hand:</em> crossing it costs double movement and obscures vision, it blocks line of effect and mundane projectiles, it is immune to critical hits and precision damage, its HP (tracked by hand, R9), and a destroyed part reforming at the start of your next turn.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "wallOfSand"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!QvOfslxABn0cGAS1"
+}

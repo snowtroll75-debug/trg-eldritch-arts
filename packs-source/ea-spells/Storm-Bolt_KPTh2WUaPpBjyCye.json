@@ -1,0 +1,80 @@
+{
+  "_id": "KPTh2WUaPpBjyCye",
+  "name": "Storm Bolt",
+  "img": "systems/trg-prime/assets/spells/invocation.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "attack",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": 2,
+    "range": "30 feet",
+    "area": "",
+    "targets": "1 creature",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "1d12",
+    "damage": {
+      "formula": "1d12",
+      "type": "electricity",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "damageTypeChoice",
+        "damageTypes": [
+          "acid",
+          "cold",
+          "electricity",
+          "fire"
+        ],
+        "label": "Storm Bolt",
+        "printSource": true
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Storm",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Attack, Elemental, Invocation, Utility",
+    "description": "<p><strong>ATTACK ELEMENTAL INVOCATION UTILITY</strong></p>\n<p><strong>Birthright</strong> Storm</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 30 feet</p>\n<p><strong>Targets</strong> 1 creature</p>\n<p><strong>Base Damage</strong> 1d12</p>\n<p>You draw upon the elemental energy around and release a bolt of energy dealing 1d12 damage which is relevant to your current location. In an arctic area you may release a bolt of cold, underground acid or fire and in a storm electricity (GM discretion).</p>\n<p><em>Automated (TRG Prime 3.680.0):</em> a spell attack for 1d12 damage; the type is chosen at the cast from cold, acid, fire and electricity, as Energy Bolt's is. Which fits your location is the GM's call.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBirthright": "Storm"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!KPTh2WUaPpBjyCye"
+}

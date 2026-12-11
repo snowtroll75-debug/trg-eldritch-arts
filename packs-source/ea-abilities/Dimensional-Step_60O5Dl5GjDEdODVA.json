@@ -1,0 +1,50 @@
+{
+  "_id": "60O5Dl5GjDEdODVA",
+  "name": "Dimensional Step",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Spellblade 1st level",
+    "active": true,
+    "description": "<p><strong>FOCUS TELEPORTATION TRANSLOCATION</strong></p>\n<p><strong>Action</strong> 1 AP</p>\n<p>You may teleport up to 10 ft per 2 levels (minimum of 10 ft).</p>\n<p><em>Automated (0.7.0):</em> press Use (1 AP) and click where you teleport: up to 10 feet per 2 Spellblade levels, at least 10 (Q51). No Spatial Awareness check (it is not a spell; as Gale Step). A Focus ability: one use, restored by Refocus or daily preparation (Q36).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Spellblade",
+    "traits": "Focus, Teleportation, Translocation",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Spellblade",
+        "level": 1
+      },
+      "eaSpellbladePath": "Path of the Ethereal Strider"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!60O5Dl5GjDEdODVA"
+}

@@ -1,0 +1,96 @@
+{
+  "_id": "rPyRutNLloCFczTW",
+  "name": "Whispers of the Void",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5",
+    "active": true,
+    "description": "<p><strong>NYRINN</strong></p>\n<p><strong>Prerequisites</strong> Level 5</p>\n<p><em>The silence between worlds speaks to you, carrying truths and lies alike. Those who meet your gaze often hear echoes of voices that should not be there.</em></p>\n<p>You gain a +1 racial bonus to all Deception and Intimidate skill checks. Furthermore, you may cast Fear as an innate spell with the focus trait.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> +1 racial to Deception and Intimidate. The core's <strong>Fear</strong> is granted as an innate spell with the Focus trait (PP 2).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Nyrinn",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Fear",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "ErIy6lSjpJDkFksj",
+      "name": "Whispers of the Void: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.deception.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.intimidate.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 racial bonus to Deception and Intimidate checks.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!rPyRutNLloCFczTW.ErIy6lSjpJDkFksj"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantInnate": true,
+      "eaBlock": 5,
+      "eaBookLine": 2850
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!rPyRutNLloCFczTW"
+}

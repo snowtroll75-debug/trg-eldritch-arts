@@ -1,0 +1,97 @@
+{
+  "_id": "dtMFZD4LxKIyr8NA",
+  "name": "Magical Artisan",
+  "img": "icons/svg/book.svg",
+  "type": "background",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Background",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>You are a craftsman of magical wonders, forging enchanted items and weaving subtle enchantments into tools and weapons. Your hands blend artistry with arcane precision, making your creations prized among mages and warriors alike. You can imbue items with minor magical effects that bolster their power and utility.</p>\n<p><strong>BONUS FEAT</strong></p>\n<p>Magical Crafting</p>\n<p><strong>SKILL BONUSES</strong></p>\n<p>Artistry, Crafting, Linguistics</p>\n<p><strong>SPECIALIST SKILL</strong></p>\n<p>Enchantment Craft</p>\n<p><strong>WEALTH</strong></p>\n<p>1</p>\n<p><em>Applied automatically:</em> the bonus feat, the skill bonuses and the specialist skill are granted when the background is added, as the core's backgrounds' are; the wealth is Chapter 6's Background Wealth.</p>",
+    "grantedFeats": "Magical Crafting",
+    "grantedSpells": "",
+    "skillBonuses": "Artistry, Crafting, Linguistics",
+    "specialistSkill": "Enchantment Craft",
+    "special": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": "",
+    "wealth": "1"
+  },
+  "effects": [
+    {
+      "_id": "99dKlI9Wy0Ksk5Qt",
+      "name": "Magical Artisan: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.artistry.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.crafting.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.linguistics.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 class bonus to Artistry, Crafting, Linguistics.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!dtMFZD4LxKIyr8NA.99dKlI9Wy0Ksk5Qt"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantedSpecialistSkills": "Enchantment Craft"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!dtMFZD4LxKIyr8NA"
+}

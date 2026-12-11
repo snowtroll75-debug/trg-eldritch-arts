@@ -1,0 +1,53 @@
+{
+  "_id": "M2GHDrCtgvqMDmjh",
+  "name": "Runeblade",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 2",
+    "active": true,
+    "description": "<p><strong>SPELLBLADE</strong></p>\n<p><strong>Prerequisites</strong> Level 2</p>\n<p><strong>Progression Requirements</strong> +10 levels.</p>\n<p><em>Where other Spellblades etch runes equal to their growing skill, you have mastered the lost art of true runeforging. You carve symbols not bound by ordinary limits, layering secret glyphs atop your blade. Each strike becomes more than steel — it is spell-script in motion, rewriting the battlefield with every swing.</em></p>\n<p>In addition to the runes, you can normally inscribe (equal in total levels to your Spellblade level), you may inscribe one special Runeblade Rune during daily preparations.</p>\n<p>This rune is separate from and does not count against your normal rune maximum.</p>\n<p>Choose one of the following runes each day during your daily preparation:</p>\n<p><em>Acidic I, Bane, Defending I, Flaming I, Frost I, Returning, Shock I, Thundering I</em></p>\n<p>Furthermore, you may add any one of the above runes to your book of infusions as well as the Weapon Potency I rune.</p>\n<p><em>Automated (0.9.0):</em> when the feat is added you are asked which Runeblade Rune goes into your Book of Infusions, beside Weapon Potency I (added too); Bane is not offered there, because the Book of Infusions (Block 4) keeps no creature kind — it is offered for the day's runes below. Each time you infuse a weapon (Infuse Weapon, at daily preparation) you are then asked for your Runeblade Rune — two with Twinflare Rune, three with Living Sigil — from Acidic I, Bane (its creature kind asked), Flaming I, Frost I, Returning, Shock I and Thundering I; they are added to that weapon's infused runes, outside your rune levels, for the day. <strong>Use</strong> chooses them again (or for the first time today). <strong>Defending I is left off</strong> (Q117): no such rune exists in TRG Prime or this book, until Graham names the one intended. <em>Progression:</em> +10 levels — ten levels gained since you took Runeblade (G8, Q90; a character who took it before 0.9.0 passes open).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Spellblade",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": "",
+    "progressionRequirements": "+10 levels."
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "runeblade",
+      "progressionSinceTaken": true,
+      "eaBlock": 6,
+      "eaBookLine": 3088
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!M2GHDrCtgvqMDmjh"
+}

@@ -1,0 +1,88 @@
+{
+  "_id": "YmurmLhtQqPHEss5",
+  "name": "Umbryth",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>The Umbryth embrace the enigmatic and shadowed side of the Weave, weaving darkness and silence like a cloak. They dwell in the forgotten places where light barely reaches—shadowed groves, ancient crypts, and the borders of the astral void. Possessing an eerie grace, they move silently and command shadows with subtlety and precision. You gain resistance to cold damage and may cast Cloak of Greying as an innate spell with the focus trait.</p>\n<p><em>Applied automatically:</em> resistance to cold (book v1.6; EA-m4). <em>Granted:</em> Cloak of Greying as an innate spell with the Focus trait (PP 2, from 2nd level).</p>",
+    "sourceRace": "Aetherial",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "Cloak of Greying",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [
+    {
+      "_id": "o3h1jwCTpfhXbCgN",
+      "name": "Umbryth: resistances",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.combat.resistances",
+          "mode": 2,
+          "value": ", cold",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Resistance to cold.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!YmurmLhtQqPHEss5.o3h1jwCTpfhXbCgN"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantInnate": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!YmurmLhtQqPHEss5"
+}

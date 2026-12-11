@@ -1,0 +1,50 @@
+{
+  "_id": "l3LQGXT6KkjUJnA7",
+  "name": "Spell Transcription",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Scribe Scroll, Spell Recognition",
+    "active": true,
+    "description": "<p><strong>Prerequisites</strong> Scribe Scroll, Spell Recognition</p>\n<p><em>You turn quick understanding of enemy magic into lasting knowledge.</em></p>\n<p>After successfully identifying a spell with Spell Recognition, you may attempt to scribe that spell into a scroll within the next 24 hours, provided you have the appropriate materials and meet its requirements. The process follows the normal rules for Scribe Scroll.</p>\n<p>If you critically succeed at identifying the spell, the scroll creation time is halved.</p>\n<p><em>Not automated:</em> Create (Scribe Scroll) does not ask whether you know the spell, so there is no gate to open. The 24 hours, and the halved creation time after a Critical identification, are notes for you and the GM.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 5,
+      "eaBookLine": 4648
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!l3LQGXT6KkjUJnA7"
+}

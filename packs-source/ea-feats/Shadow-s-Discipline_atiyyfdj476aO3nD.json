@@ -1,0 +1,51 @@
+{
+  "_id": "atiyyfdj476aO3nD",
+  "name": "Shadow’s Discipline",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>KORNARGON</strong></p>\n<p><em>Your discipline in the ways of shadow deepens until you blur the line between flesh and the planar energies that birthed your kind.</em></p>\n<p>While in Shadow Stance, your body resonates with planar shadow. You gain a +2 racial bonus to Reflex saves. If you move at least 10 feet during your turn while in Shadow Stance, you may also roll a Stealth check to Hide even without traditional cover or concealment, as the Shadow Plane veils you.</p>\n<p><em>Automated (0.8.0):</em> while your Shadow Stance is up, +2 racial to Reflex saves, laid and lifted with the stance. <em>Partly automated:</em> once you have moved 10 feet on your turn in the stance (C17), a card says you may Hide without cover or concealment. The core asks for neither (cover for Hide is the GM's), except that it refuses Hide from Lesser Cover, which this feat does not lift: the GM allows that one.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Kornargon",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "shadowsDiscipline",
+      "eaBlock": 5,
+      "eaBookLine": 2632
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!atiyyfdj476aO3nD"
+}

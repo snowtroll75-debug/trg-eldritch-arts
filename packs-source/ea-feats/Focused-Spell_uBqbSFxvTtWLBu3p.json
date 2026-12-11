@@ -1,0 +1,51 @@
+{
+  "_id": "uBqbSFxvTtWLBu3p",
+  "name": "Focused Spell",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>ADEPT METAMAGIC</strong></p>\n<p><strong>PP Cost</strong> +3</p>\n<p>You steady your breath, align your essence, and let the Weave hum in harmony — sharpening the arc of your next incantation. You gain advantage on your spellcraft check.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> an option in the spell's own <strong>Warp?</strong> dialog: <strong>+3 PP</strong>, advantage on the Spellcraft check (a spell attack's check is its attack, so the one roll has advantage). Its PP raise the Casting DC, count against your maximum PP per cast and are refunded by degree, as any metamagic's. Not offered on a cast that rolls no Spellcraft check (an innate or a charged item's spell) nor on a cantrip (Q94). The Rods of Focused Spell are Block 9.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Adept, Metamagic",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "focusedSpell",
+      "eaBlock": 6,
+      "eaBookLine": 3538
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!uBqbSFxvTtWLBu3p"
+}

@@ -1,0 +1,145 @@
+{
+  "_id": "ZMPCVgBwsshtLRX5",
+  "name": "Nyrinn",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "race",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Race",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><em>The Nyrinn are enigmatic, tiny creatures believed to be born from the shadows between magical energies. They inhabit the cracks between realities where magic weakens and unravels. Nyrinn have a natural aversion to magic’s overwhelming flow and possess innate abilities to disrupt and siphon arcane power from their surroundings.</em></p>\n<p>Feared and misunderstood by many, Nyrinn are often found near sites of great magical turmoil or where ley lines intersect erratically. Their presence often causes spells to falter and magical devices to sputter, earning them the title “Wards of the Void” among some arcane scholars.</p>\n<p>Despite their small stature, Nyrinn are clever survivors, using their magic-draining gifts to protect themselves and manipulate their environment. They tend to avoid direct conflict, instead using subtlety and cunning to outmanoeuvre threats.</p>\n<p><strong>DESCRIPTION</strong></p>\n<p>Nyrinn are diminutive beings standing only about 18 to 24 inches tall and weighing between 6 to 10 pounds. Their bodies are slender and agile, covered with smooth, almost obsidian-black skin that seems to absorb rather than reflect light, giving them an uncanny shadowy appearance. This light-absorbing quality makes them appear as fleeting silhouettes, especially in dim or magical environments. Their limbs are long and delicate, ending in slender fingers that seem designed for deft manipulation rather than brute strength. Nyrinn faces are sharp and angular, with high cheekbones and narrow jaws, framed by wisps of silvery hair that often float as if stirred by unseen breezes. Their large almond-shaped eyes glow softly with a pale silver or blue luminescence, revealing the magical energies they continuously draw from their surroundings. Nyrinn mature quickly compared to many other races, reaching full adulthood by around 8 years of age. However, their lifespans tend to be relatively short, rarely exceeding 60 years in natural conditions. This brevity is attributed to their delicate bodies and the constant magical strain they endure from their innate magic-draining abilities.</p>\n<p><strong>RACIAL MECHANICS</strong></p>\n<p><strong>Ability Modifiers</strong> Str -3, Con -1, Dex +4, Cha +2; <strong>Size:</strong> Tiny; <strong>Speed:</strong> 25 feet <strong>Power Points:</strong> -1</p>\n<p><strong>LANGUAGES</strong></p>\n<p><strong>Core Languages:</strong> Low Tongue & Nyxian; <strong>Additional Languages:</strong> Choose from any common or regional language.</p>\n<p><strong>SPECIALIST SKILLS</strong></p>\n<p>You gain Spell Lore & Nyrinn Lore as a specialist skill.</p>\n<p><strong>OTHER ABILITIES</strong></p>\n<p><strong>Magic Drain:</strong> You gain the Magic Drain ability (see below).</p>\n<p><strong>Null Aura:</strong> You emit a 5-foot radius aura that suppresses magic. This allows you to add your class bonus to all saving throws and DB vs magical effects. Furthermore, all Spellcraft checks made within this aura (including your own) have their casting DC increased by the same amount. Your aura also disrupts beneficial spells cast upon you by other casters, and you must make a successful Will saving throw against the spell DC to benefit from them.</p>\n<p><strong>Darkvision:</strong> You can see in darkness without the need of a light source, though your vision in darkness is in black and white.</p>\n<p><em>Granted when the race is added:</em> Magic Drain, Null Aura and Darkvision as ability items; Spell Lore and Nyrinn Lore as specialist skills. Power Points −1 per level. <em>Size:</em> Tiny. The race item carries Str −1 and Dex +2, and the core's Tiny row adds −2 and +2, so your sheet shows the printed Str −3 and Dex +4.</p>",
+    "abilityModifiers": "Str -3, Con -1, Dex +4, Cha +2",
+    "maximumSize": "",
+    "languages": "Core: Low Tongue, Nyxian. Additional: common, regional.",
+    "coreLanguages": "Low Tongue, Nyxian",
+    "additionalLanguages": "common, regional",
+    "languageChoices": "",
+    "grantedFeats": "",
+    "racialAbilities": "Magic Drain, Null Aura, Darkvision",
+    "grantedWeapons": "",
+    "grantedSpells": "",
+    "specialistSkills": "Spell Lore, Nyrinn Lore"
+  },
+  "effects": [
+    {
+      "_id": "3u9gDJBbSJNGNuCB",
+      "name": "Nyrinn: ability modifiers",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.attributes.strength.racial",
+          "mode": 2,
+          "value": "-1",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.constitution.racial",
+          "mode": 2,
+          "value": "-1",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.dexterity.racial",
+          "mode": 2,
+          "value": "2",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.charisma.racial",
+          "mode": 2,
+          "value": "2",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Str -1, Con -1, Dex +2, Cha +2",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!ZMPCVgBwsshtLRX5.3u9gDJBbSJNGNuCB"
+    },
+    {
+      "_id": "bGHaBCMqdgSgBeJV",
+      "name": "Nyrinn: size and speed",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.identity.size",
+          "mode": 5,
+          "value": "tiny",
+          "priority": 10
+        },
+        {
+          "key": "system.combat.movement.land",
+          "mode": 5,
+          "value": "25",
+          "priority": 10
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Tiny size and a base land speed of 25 feet.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!ZMPCVgBwsshtLRX5.bGHaBCMqdgSgBeJV"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ZMPCVgBwsshtLRX5"
+}

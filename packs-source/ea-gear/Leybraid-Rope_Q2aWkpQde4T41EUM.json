@@ -1,0 +1,66 @@
+{
+  "_id": "Q2aWkpQde4T41EUM",
+  "name": "Leybraid Rope",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 4,
+    "price": 130,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p><strong>LEYBRAID ROPE</strong></p>\n<p>Rope woven with strands of copper and dyed in shifting colours that resemble Leyline energies. While no stronger than hemp rope, it resists distortion in Wild Magic zones and can be used as a stable focus in certain rituals. Provides advantage on Climb checks in magical areas.</p>\n<p><em>Table:</em> 130 gp, size M, level 2, 4 lbs. Advantage on Climb checks to climb or secure in magical areas.</p>\n<p><em>Offered while carried:</em> a tick on the roll; tick it when the situation fits. Advantage on Climbing.</p>",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "M",
+    "itemLevel": 2,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Goods",
+    "gearCategoryInferred": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "goodsConditionals": [
+        {
+          "kind": "advantage",
+          "label": "magical areas",
+          "scope": "Climbing or securing the rope in a magical area",
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "climbing"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Q2aWkpQde4T41EUM"
+}

@@ -1,0 +1,90 @@
+{
+  "_id": "awsaKSPlkJeqXMTB",
+  "name": "Phase Door",
+  "img": "systems/trg-prime/assets/spells/translocation.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 14,
+    "castAP": 2,
+    "range": "touch",
+    "area": "",
+    "targets": "",
+    "duration": "1 hour",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "The passage, who may use it, and its dispelling are the table's."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 1,
+        "text": "take an additional creature.",
+        "mods": {}
+      },
+      {
+        "ppCost": 1,
+        "text": "increase passage length by 10 feet.",
+        "mods": {}
+      },
+      {
+        "ppCost": 2,
+        "text": "phase through any material.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Translocation, Utility",
+    "description": "<p><strong>TRANSLOCATION UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> touch</p>\n<p><strong>Duration</strong> 1 hour</p>\n<p>You create an 8 ft. by 5 ft. by 30 ft deep ethereal passage through wooden, plaster, or stone walls, but not other materials. The phase door is invisible and inaccessible to all creatures except you, and only you can use the passage. You disappear when you enter the phase door and appear when you exit. If you desire, you can take one other creature (Medium or smaller) through the door. The door does not allow light, sound, or spell effects through it, nor can you see through it without using it.</p>\n<p>A phase door is subject to dispel. If anyone is within the passage when it is dispelled, they are harmlessly ejected.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+1 PP:</strong> take an additional creature.</p>\n<p><strong>+1 PP:</strong> increase passage length by 10 feet.</p>\n<p><strong>+2 PP:</strong> phase through any material.</p>\n<p><em>Not automated:</em> the ethereal passage, who passes through it and its dispelling are the table's (R12).</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "phaseDoor"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!awsaKSPlkJeqXMTB"
+}

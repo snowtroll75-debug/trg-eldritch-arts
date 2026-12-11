@@ -1,0 +1,107 @@
+{
+  "_id": "3UNXrxpZXiU1XmCP",
+  "name": "Orb of Shifting Currents",
+  "img": "icons/svg/lightning.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 2,
+    "price": 750,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Magical, Orb",
+    "description": "<p><strong>ORB OF SHIFTING CURRENTS</strong> (INVESTED, MAGICAL, ORB)</p>\n<p><strong>Level</strong> 4; <strong>Price</strong> 750 gp; <strong>Usage</strong> held in 1 hand; <strong>Weight</strong> 2 lbs; <strong>Activate</strong> Cast a Spell; <strong>Effect</strong> You expend the required PP to cast a spell from its list.</p>\n<p><em>This pale-blue crystal sphere seems to shimmer like running water, its surface rippling as though liquid flows just beneath the glassy exterior. The Orb hums softly when near a ley line, and faint motes of mist drift from it when activated. Crafted by Numari artisans experimenting with unstable elemental fonts, the Orb is prized for its balance of control and volatility.</em></p>\n<p>The orb grants you a +1-item bonus to all checks related to ley lines.</p>\n<p>Furthermore, while the Orb has at least 3 PP, you gain a +1-item bonus to Acrobatics checks.</p>\n<p><strong>Spells</strong> <em>Orb of Water (0), Gust (2), Shield (2), Obscuring Mist (2)</em></p>\n<p><strong>Power Points</strong> 12</p>\n<p><strong>Craft Requirements</strong> Supply one casting of all listed spells at the indicated PP cost.</p>\n<p><em>Automated (0.15.0, TRG Prime 3.690.0):</em> +1 item to Acrobatics while it holds 3 PP or more.</p>",
+    "slot": "",
+    "uses": 12,
+    "itemSize": "medium",
+    "itemLevel": 4,
+    "heldHands": 1,
+    "formulae": "",
+    "spellbookContainer": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "chargedItem": {
+        "kind": "orb",
+        "maximumPP": 12,
+        "flexible": false,
+        "recharge": 0,
+        "printedRecharge": 0,
+        "printedPowerPoints": 12,
+        "correctedFromPrinted": false,
+        "spells": [
+          {
+            "name": "Orb of Water",
+            "pp": 0
+          },
+          {
+            "name": "Gust",
+            "pp": 2
+          },
+          {
+            "name": "Shield",
+            "pp": 2
+          },
+          {
+            "name": "Obscuring Mist",
+            "pp": 2
+          }
+        ]
+      },
+      "wondrous": {
+        "abilities": [
+          {
+            "kind": "skillBonus",
+            "skill": "acrobatics",
+            "target": "system.skills.acrobatics.bonus",
+            "value": 1,
+            "bonusType": "item",
+            "minItemPP": 3,
+            "label": "Orb of Shifting Currents"
+          }
+        ]
+      },
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "value": 1,
+          "type": "item",
+          "label": "Orb of Shifting Currents (ley lines)",
+          "scope": "Ley Sense, Tap Ley Line and Channel Ley Line, while held",
+          "when": {
+            "actions": [
+              "leySense",
+              "tapLeyLine",
+              "channelLeyLine"
+            ]
+          },
+          "auto": true
+        }
+      ]
+    },
+    "trg-eldritch-arts": {
+      "charged9c": "ORB OF SHIFTING CURRENTS"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.690.0",
+    "createdTime": 1785700000000,
+    "modifiedTime": 1785700000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!3UNXrxpZXiU1XmCP"
+}

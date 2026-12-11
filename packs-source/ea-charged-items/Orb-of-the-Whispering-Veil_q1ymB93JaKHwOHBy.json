@@ -1,0 +1,108 @@
+{
+  "_id": "q1ymB93JaKHwOHBy",
+  "name": "Orb of the Whispering Veil",
+  "img": "icons/svg/lightning.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 5,
+    "price": 2000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Magical, Orb",
+    "description": "<p><strong>ORB OF THE WHISPERING VEIL</strong> (INVESTED, MAGICAL, ORB)</p>\n<p><strong>Level</strong> 6; <strong>Price</strong> 2,000 gp; <strong>Usage</strong> held in 1 hand; <strong>Weight</strong> 5 lbs; <strong>Activate</strong> Cast a Spell; <strong>Effect</strong> You expend the required PP to cast a spell from its list.</p>\n<p><em>This orb is a translucent sphere of smoky quartz shot through with faint strands of silver mist. When gazed upon, ghostly whispers echo faintly in the mind, half-heard words from the Shadescape.</em></p>\n<p>The orb grants you a +1-item bonus to all checks related to ley lines.</p>\n<p>Furthermore, while the Orb has at least 3 PP remaining, you gain a +2-item bonus to Hide (Stealth) checks.</p>\n<p><strong>Spells</strong> <em>Ghost Sound (0), Face Shifting (2), Cloak of Greying (2), Invisibility (4)</em></p>\n<p><strong>Power Points</strong> 18</p>\n<p><strong>Craft Requirements</strong> Supply one casting of all listed spells at the indicated PP cost.</p>\n<p><em>Automated (0.15.0, TRG Prime 3.690.0):</em> +2 item to Hide (Stealth) while it holds 3 PP or more.</p>",
+    "slot": "",
+    "uses": 18,
+    "itemSize": "medium",
+    "itemLevel": 6,
+    "heldHands": 1,
+    "formulae": "",
+    "spellbookContainer": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "chargedItem": {
+        "kind": "orb",
+        "maximumPP": 18,
+        "flexible": false,
+        "recharge": 0,
+        "printedRecharge": 0,
+        "printedPowerPoints": 18,
+        "correctedFromPrinted": false,
+        "spells": [
+          {
+            "name": "Ghost Sound",
+            "pp": 0
+          },
+          {
+            "name": "Face Shifting",
+            "pp": 2
+          },
+          {
+            "name": "Cloak of Greying",
+            "pp": 2
+          },
+          {
+            "name": "Invisibility",
+            "pp": 4
+          }
+        ]
+      },
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "value": 1,
+          "type": "item",
+          "label": "Orb of the Whispering Veil (ley lines)",
+          "scope": "Ley Sense, Tap Ley Line and Channel Ley Line, while held",
+          "when": {
+            "actions": [
+              "leySense",
+              "tapLeyLine",
+              "channelLeyLine"
+            ]
+          },
+          "auto": true
+        },
+        {
+          "kind": "modifier",
+          "value": 2,
+          "type": "item",
+          "label": "Orb of the Whispering Veil",
+          "scope": "Hide (Stealth), while it holds 3 PP or more",
+          "when": {
+            "actions": [
+              "hide"
+            ]
+          },
+          "auto": true,
+          "minItemPP": 3
+        }
+      ]
+    },
+    "trg-eldritch-arts": {
+      "charged9c": "ORB OF THE WHISPERING VEIL"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.690.0",
+    "createdTime": 1785700000000,
+    "modifiedTime": 1785700000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!q1ymB93JaKHwOHBy"
+}

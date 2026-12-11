@@ -1,0 +1,88 @@
+{
+  "_id": "rSPjirO2fCrakZC4",
+  "name": "Gravemeld Shirt",
+  "img": "icons/svg/statue.svg",
+  "type": "armour",
+  "system": {
+    "quantity": 1,
+    "weight": 31,
+    "price": 21150,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 63,
+      "max": 63
+    },
+    "traits": "Metal, Grave Iron, Lightweight, Reinforced, Master, Potency II, Quickbind",
+    "category": "Medium",
+    "coversTorso": true,
+    "coversArms": false,
+    "coversLegs": false,
+    "isHelmet": false,
+    "speedPenalty": 0,
+    "material": "graveiron",
+    "dr": 4,
+    "hardness": 0,
+    "penalty": -1,
+    "proficiency": "",
+    "maxDexBonus": 6,
+    "itemLevel": 12,
+    "quality": "master",
+    "superiorTraits": "",
+    "runes": "Potency II, Swiftbind",
+    "description": "<p><strong>GRAVEMELD SHIRT</strong> (ALTERATION, INVESTED)</p>\n<p><strong>Level</strong> 12; <strong>Price</strong> 21,150 gp; <strong>Usage</strong> worn armour; <strong>Weight</strong> 31 lbs</p>\n<p><em>Forged of grave iron links that seem unnaturally heavy until worn, this chain shirt cinches itself instantly about the body at the rune’s command, as though eager to serve.</em></p>\n<p>This Graveiron chain shirt has the following statistics:</p>\n<p><strong>ACP</strong> -1; <strong>MAX DEX</strong> 6; <strong>DR</strong> 4; <strong>CR</strong> 1; <strong>DB</strong> +2; <strong>HP</strong> 63</p>\n<p><strong>Traits</strong> Metal, Grave Iron, Lightweight, Reinforced, Master, Potency II, Quickbind</p>\n<p>The armour grants a +1-item bonus to Fortitude saves against disease, paralysis, and soul drain, +1 DR vs slashing. Furthermore, the armour only requires a 2 AP interact action to don.</p>\n<p><em>Automated (0.14.0, TRG Prime 3.689.0):</em> Graveiron armour's +1 item to Fortitude saves against disease, paralysis and soul drain (Eldritch Arts' material); the Reinforced trait's +1 DR against slashing (TRG Prime's trait); Swiftbind (the book's Quickbind): a 2 AP Interact to don.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "specificItem": {
+        "runes": [
+          {
+            "key": "potency",
+            "label": "Potency",
+            "tier": 2,
+            "printed": "Potency II"
+          },
+          {
+            "key": "eaSwiftbind",
+            "label": "Swiftbind",
+            "tier": 1,
+            "printed": "Swiftbind"
+          }
+        ],
+        "runeText": "Potency II, Swiftbind",
+        "traits": [
+          "Metal",
+          "Grave Iron",
+          "Lightweight",
+          "Reinforced",
+          "Master",
+          "Potency II",
+          "Quickbind"
+        ],
+        "quality": "master",
+        "material": "graveiron",
+        "printedItemBonus": 2
+      }
+    },
+    "trg-eldritch-arts": {
+      "specific9b": "GRAVEMELD SHIRT"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.689.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!rSPjirO2fCrakZC4"
+}

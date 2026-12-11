@@ -1,0 +1,65 @@
+{
+  "_id": "w7YYIz6KAVg3azBc",
+  "name": "Fate’s Favour",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Sense Motive 6 ranks",
+    "active": true,
+    "description": "<p><strong>FATESPINNER</strong></p>\n<p><strong>Prerequisites</strong> Sense Motive 6 ranks</p>\n<p><em>You can see the threads of fate.</em></p>\n<p>The first time each day that you use a conviction point to gain advantage on a check; you only expend the conviction if the result of the check is a success or greater.</p>\n<p><em>Automated (TRG Prime 3.684.0, G18; Graham's Q110, read literally):</em> the first time each day you spend a conviction point for advantage on a saving throw or a skill check, the point is not expended if the result is a Partial or worse; a Success or better spends it as normal. Either way that was the day's first time. Daily preparation renews it. Inner Tempest's like-worded Adaptive Mind is unchanged (Q110).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Fatespinner",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "convictionRefund": {
+        "label": "Fate’s Favour",
+        "skills": [],
+        "degrees": [
+          "partial",
+          "failure",
+          "fumble",
+          "blunder"
+        ],
+        "checkTypes": [
+          "save",
+          "skill"
+        ],
+        "frequency": "daily"
+      },
+      "eaBlock": 6,
+      "eaBookLine": 3528
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!w7YYIz6KAVg3azBc"
+}

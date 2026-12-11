@@ -1,0 +1,82 @@
+{
+  "_id": "6C9rNo6bOOB4jsOt",
+  "name": "Shielding Strike",
+  "img": "systems/trg-prime/assets/spells/warding.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": 2,
+    "range": "see text",
+    "area": "",
+    "targets": "",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "On a Success or better, a melee Strike is made as part of the spell, and you gain a +2 status bonus to DB until the start of your next turn (+1 per warp, max +5)."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "increase the bonus by +1 (max +5).",
+        "mods": {
+          "bonusValue": 1,
+          "bonusMax": 5
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Spellblade",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": false,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Spellblade, Utility, Warding",
+    "description": "<p><strong>SPELLBLADE UTILITY WARDING</strong></p>\n<p><strong>Cast</strong> 2 AP (verbal)</p>\n<p>As you attack a foe, warding magic transforms your momentum into action and surrounds you with a shield of energy. Make a melee Strike as a free action. The attack is resolved as normal, and you are granted a +2-status bonus to DB until the start of your next turn.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> increase the bonus by +1 (max +5).</p>\n<p><em>Automated (0.7.0, TRG Prime 3.682.0):</em> cast it (2 AP); on a Success or better a melee Strike is made as part of the spell at no further AP (Q47), and you gain a +2 status bonus to DB until the start of your next turn, whatever the Strike does. Each +2 PP option adds +1, to +5.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaSpellbladeSpell": "shieldingStrike"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!6C9rNo6bOOB4jsOt"
+}

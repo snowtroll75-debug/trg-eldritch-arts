@@ -1,0 +1,50 @@
+{
+  "_id": "iTSteyknZjI3rMrn",
+  "name": "Essence Reservoir",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Power Manipulation 4 ranks, Channel Siphoner",
+    "active": true,
+    "description": "<p><strong>Prerequisites</strong> Power Manipulation 4 ranks, Channel Siphoner</p>\n<p><em>For a brief time, you are the vessel of another’s magic.</em></p>\n<p>PP siphoned from an item by Tap Magical Energy remains stored within you for up to 1 minute, rather than expiring at the end of your next turn.</p>\n<p>You may hold a maximum of PP equal to your Power Manipulation skill ranks in this way.</p>\n<p><em>Automated (0.8.0):</em> PP you siphon with Tap Magical Energy are held for 1 minute instead of to the end of your next turn, up to your Power Manipulation ranks in all (PP already held this way count). Siphoned PP beyond that keep the normal end of your next turn. Unspent siphoned PP still dissipate when their time runs out.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 5,
+      "eaBookLine": 4434
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!iTSteyknZjI3rMrn"
+}

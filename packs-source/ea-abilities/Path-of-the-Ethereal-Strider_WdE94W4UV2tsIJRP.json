@@ -1,0 +1,58 @@
+{
+  "_id": "WdE94W4UV2tsIJRP",
+  "name": "Path of the Ethereal Strider",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Spellblade 1st level",
+    "active": true,
+    "description": "<p>You walk the edges of the seen and unseen, a warrior bound to the mysteries of the spirit world. Striders are often initiates of occult societies, lone survivors of planar catastrophes, or cursed bloodlines with an affinity for the beyond. You move like smoke and strike from impossible angles, flickering between dimensions with unnatural grace.</p>\n<p>To face you is to fight a shadow—always shifting, always slipping just out of reach. The veil is your ally, and the battlefield is yours to bend.</p>\n<p><strong>KEY ABILITY SCORE</strong></p>\n<p>Charisma (min +2)</p>\n<p><strong>BONUS SKILLS</strong></p>\n<p>Occultism & Stealth</p>\n<p><strong>DIMENSIONAL STEP</strong> FOCUS TELEPORTATION TRANSLOCATION</p>\n<p><strong>Action</strong> 1 AP</p>\n<p>You may teleport up to 10 ft per 2 levels (minimum of 10 ft).</p>\n<p><strong>PATH SPELL</strong></p>\n<p>You gain the Dimensional Assault specialist spell.</p>\n<p><em>Automated (0.7.0, TRG Prime 3.682.0):</em> Charisma is your magical ability and Ethereal your tradition (your Spellcraft, your PP's static bonus, your book's spells). Occultism and Stealth are class skills. <strong>Dimensional Step</strong> and <strong>Dimensional Assault</strong> (a specialist spell, always ready) are granted at 1st.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Spellblade",
+    "traits": "",
+    "grantedSpells": "1: Dimensional Assault",
+    "grantedAbilities": "Dimensional Step",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Spellblade",
+        "level": 1
+      },
+      "classMagic": {
+        "ability": "charisma",
+        "tradition": "ethereal"
+      },
+      "classSkills": [
+        "Occultism",
+        "Stealth"
+      ],
+      "eaSpellbladePath": "Path of the Ethereal Strider"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!WdE94W4UV2tsIJRP"
+}

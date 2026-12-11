@@ -1,0 +1,50 @@
+{
+  "_id": "svFlBGDpmcNquQkq",
+  "name": "Extra Communion",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 8",
+    "active": true,
+    "description": "<p><strong>WITCH</strong></p>\n<p><strong>Prerequisites</strong> Level 8</p>\n<p>You may use your Verdant Communion ability an additional time per day.</p>\n<p><em>Automated (TRG Prime 3.684.0, G21):</em> <strong>Verdant Communion</strong> has one more use a day (the core's declared extra uses: the sheet's maximum and the daily top-up both read it).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Witch",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 6,
+      "eaBookLine": 3502
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!svFlBGDpmcNquQkq"
+}

@@ -1,0 +1,89 @@
+{
+  "_id": "Nx5fwxzR2ec0myPt",
+  "name": "Eternity Resilience",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Sorcerer 1st level",
+    "active": true,
+    "description": "<p>You are harder to kill than others of your kind and receive a +2 bonus to Death State. Furthermore, when you take a critical hit, you may expend Conviction to grant Disadvantage on the critical roll.</p>\n<p>Be aware that you may still only use 1 conviction per turn.</p>\n<p><em>Automated (0.5.0):</em> +2 to your Death State. <em>Automated (0.6.0, TRG Prime 3.681.0):</em> when a creature deals you a critical hit, weapon or spell, you are asked before the critical roll (your player, else the GM): spend a Conviction point for disadvantage on it, which cancels a deadly critical's advantage. Not offered on a minor critical, whose roll is at disadvantage already. The core's one Conviction point a round applies (Q35).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Sorcerer",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "KUERigNYwC09AiKo",
+      "name": "Eternity Resilience: Death State +2",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.combat.deathState",
+          "mode": 2,
+          "value": "2",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Eternity Resilience: +2 to Death State.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!Nx5fwxzR2ec0myPt.KUERigNYwC09AiKo"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Sorcerer",
+        "level": 1
+      },
+      "eaBirthright": "Eternity"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Nx5fwxzR2ec0myPt"
+}

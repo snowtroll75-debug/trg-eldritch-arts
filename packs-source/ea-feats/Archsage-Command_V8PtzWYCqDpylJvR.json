@@ -1,0 +1,50 @@
+{
+  "_id": "V8PtzWYCqDpylJvR",
+  "name": "Archsage Command",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 10, Rune-Binder’s Precision",
+    "active": true,
+    "description": "<p><strong>Prerequisites</strong> Level 10, Rune-Binder’s Precision</p>\n<p><em>Knowledge bends willingly to your call, shaping the weave at your direction.</em></p>\n<p>When leading a ritual, you may treat the group as having an additional caster beyond those present. In addition, whenever you critically succeed on an Arcana check, or any check as part of a Ritual, you gain advantage on your next saving throw vs a magical effect (within 1 hour).</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> leading a ritual as its primary caster, the Magic Ritual dialog counts one more caster for you, on top of Ritual Expert's or Rune-Binder's Precision's: a primary with both counts as three (Graham's Q82). Like Ritual Expert's seat, it counts for the one-secondary requirement and the 2 PP headroom. When one of your Arcana checks, or a ritual you lead, comes out a Critical (or Heroic), you gain an effect for 1 hour: advantage on your next saving throw against a magical effect, offered as a tick on your saves (tick it on one against a magical effect, and it is spent). A secondary caster's check is entered by the primary as a degree, so a Critical there is the GM's to grant; so is a Critical reached by a reroll (a rerolled check is locked, and its result is not read again).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 5,
+      "eaBookLine": 4322
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!V8PtzWYCqDpylJvR"
+}

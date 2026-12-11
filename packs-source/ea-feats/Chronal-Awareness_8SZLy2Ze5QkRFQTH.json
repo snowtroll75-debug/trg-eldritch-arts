@@ -1,0 +1,89 @@
+{
+  "_id": "8SZLy2Ze5QkRFQTH",
+  "name": "Chronal Awareness",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Nerathis Heritage",
+    "active": true,
+    "description": "<p><strong>AETHERIAL</strong></p>\n<p><strong>Prerequisites</strong> Nerathis Heritage</p>\n<p><em>Your perception of time gives you clarity in moments of danger.</em></p>\n<p>You gain +20 racial bonus to Initiative checks.</p>\n<p><em>Automated:</em> +20 racial to Initiative (the core's Swift Reflexes key). Offered only to a Nerathis (TRG Prime 3.683.0 gates the heritage prerequisite; Q57).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Aetherial",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "w9MwY41fbhztl8bd",
+      "name": "Chronal Awareness: +20 initiative",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.combat.initiative.race",
+          "mode": 0,
+          "value": "20",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+20 racial bonus to Initiative checks.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!8SZLy2Ze5QkRFQTH.w9MwY41fbhztl8bd"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 5,
+      "eaBookLine": 2222
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!8SZLy2Ze5QkRFQTH"
+}

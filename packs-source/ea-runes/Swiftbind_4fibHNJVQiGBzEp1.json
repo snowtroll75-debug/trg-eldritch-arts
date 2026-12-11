@@ -1,0 +1,58 @@
+{
+  "_id": "4fibHNJVQiGBzEp1",
+  "name": "Swiftbind",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 2000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alteration, Invested",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 6,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "description": "<p><strong>SWIFTBIND</strong> (ALTERATION, INVESTED)</p>\n<p><strong>Level</strong> 6; <strong>Price</strong> 2,000 gp; <strong>Usage</strong> inscribed onto armour</p>\n<p><em>This rune weaves a subtle network of binding glyphs into armour straps, clasps, and plates, allowing the armour to fasten itself at the wearer’s command.</em></p>\n<p>When you don armour with the Quickbind Rune, the time is reduced to 1 AP (light), 2 AP (medium) or 3 AP (heavy) Interact; full suits +1 AP.</p>\n<p><em>Automated (0.14.0, TRG Prime 3.689.0):</em> The armour is donned with a 1 AP (light), 2 AP (medium) or 3 AP (heavy) Interact; a full suit +1 AP. The item sheet shows it. (v1.6 renamed the Quickbind rune; Gravemeld Shirt still prints the old name.)</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eaSwiftbind",
+        "tier": 1,
+        "on": [
+          "armour"
+        ],
+        "automation": "declared"
+      }
+    },
+    "trg-eldritch-arts": {
+      "rune9b": "eaSwiftbind"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.689.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!4fibHNJVQiGBzEp1"
+}

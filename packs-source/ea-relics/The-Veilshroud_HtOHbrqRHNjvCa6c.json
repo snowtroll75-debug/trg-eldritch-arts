@@ -1,0 +1,60 @@
+{
+  "_id": "HtOHbrqRHNjvCa6c",
+  "name": "The Veilshroud",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 1,
+    "price": 0,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Relic, Shadow, Translocation",
+    "description": "<p><strong>THE VEILSHROUD</strong> (INVESTED, RELIC, SHADOW, TRANSLOCATION)</p>\n<p><strong>Usage</strong> worn cloak; <strong>Weight</strong> 1 lb</p>\n<p><em>The Veilshroud is a cloak woven from strands of shadow and starlight, said to have been crafted by the Wardens of Vendrai during their earliest attempts to monitor and mend the rifts caused by the Luminex</em></p>\n<p><em>Its origin is uncertain—some claim the threads were spun in the Shadescape, others whisper that the Ascendan themselves gifted it as a safeguard to those who stood between realms.</em></p>\n<p><em>When worn, the Veilshroud ripples like liquid night. It does not merely conceal the body—it bends the edges of reality around its bearer. In the aftermath of the Fractured Veil, the cloak’s powers began to stir again, as if the garment itself sensed the rising chaos and the return of planar instability.</em></p>\n<p><em>The Veilshroud has been passed down through generations of hidden guardians. To don it is to accept a sacred charge: to stand at the crossroads of worlds, shielding the material realm from the creeping horrors beyond.</em></p>\n<p><strong>Dormant (Levels 1–4)</strong></p>\n<p>- Grants a +1-item bonus to Stealth checks.<br>- The cloak shifts unnaturally in dim light, creatures attempting to Track you by mundane means have disadvantage.<br>- Can cast Cloak of Greying as an innate spell with the focus trait.</p>\n<p><strong>Awakened (Levels 5–8)</strong></p>\n<p>- Gain Darkvision while wearing the cloak. If you already have Darkvision, you gain Perfect Darkvision instead.<br>- Gains the Veil I rune.<br>- Can cast Misty Step as an innate spell with the focus trait.<br>- The cloak’s edges ripple when planar anomalies or Luminex are near, subtly alerting its bearer.</p>\n<p><strong>Empowered (Levels 9–12)</strong></p>\n<p>- Gain resistance to essence damage.<br>- Can cast Invisibility (self only) as an innate spell with the focus trait.<br>- You may step into shadows: Once per day (2 AP, move, teleportation), teleport up to 60 ft from a space of light level 2 or lower to another such space you can see.</p>\n<p><strong>Transcendent (Levels 13–16)</strong></p>\n<p>- Gain immunity to essence damage.<br>- Can cast Dimension Door as an innate spell with the focus trait.<br>- In the Shadescape, the cloak disguises you as a native shadow-being unless you act aggressively.</p>\n<p><strong>Legendary (Levels 17–20)</strong></p>\n<p>- A Relic that awakens sentience uses its tier slots only and gains Ego as a sentient item of level = wielder level; 'semi-sentient' grants communication only, without Ego.<br>- When you would be dealt essence damage, you ignore it and instead regain HP equal to half the amount.<br>- Once per day, you cast Gate as an innate spell, though doing so risks attracting the attention of entities from beyond the Veil.</p>\n<p><em>Automated (0.17.1, TRG Prime 3.694.0):</em> Bond it with the Relic Bonding Ritual (a general skill action: the performer's trained Arcana, Nature, Occultism or Religion against the Level DC of the wielder's level; the performer pays 1 PP and 250 gp). It then awakens one tier at each of the wielder's daily preparations, up to the tier of the wielder's level. Invest Item asks the tier to invest it at (up to its awakened tier, as the free slots pay: 1 to 5 slots), and only its bonded wielder may invest it; RELIC is one-invested. Invested, its quality, superior trait and runes are rewritten to that tier, its innate spells are granted (focus trait), and its powers are granted as abilities. Uninvested, it is the plain Dormant item without powers. Tracking you at disadvantage is the tracker's roll, by hand. The planar ripples, the Shadescape disguise and the cloak's semi-sentience (communication only, Q216) are the GM's. Gate is once a day.</p>",
+    "slot": "cloak",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "T",
+    "itemLevel": 0,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Goods",
+    "gearCategoryInferred": false,
+    "runes": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-eldritch-arts": {
+      "relic": {
+        "key": "veilshroud",
+        "wielderUuid": "",
+        "wielderName": "",
+        "awakened": 0,
+        "investedTier": null,
+        "refusedUntil": 0
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.693.0",
+    "createdTime": 1789430400000,
+    "modifiedTime": 1789430400000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!HtOHbrqRHNjvCa6c"
+}

@@ -1,0 +1,213 @@
+{
+  "_id": "DD39WcQ5vcJRDUuI",
+  "name": "Sentient Item: Personality",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Personality, as printed in Eldritch Arts, Chapter 9 (Sentient Item Tables).</p>",
+  "formula": "1d12",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "NecVCwaSPEm8mCD2",
+      "type": "text",
+      "name": "Proud, demanding",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!DD39WcQ5vcJRDUuI.NecVCwaSPEm8mCD2"
+    },
+    {
+      "_id": "K6sC8xkEvmLGqmFN",
+      "type": "text",
+      "name": "Wrathful, bloodthirsty",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!DD39WcQ5vcJRDUuI.K6sC8xkEvmLGqmFN"
+    },
+    {
+      "_id": "YlDS4wxn56mFxLj9",
+      "type": "text",
+      "name": "Nurturing, protective",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!DD39WcQ5vcJRDUuI.YlDS4wxn56mFxLj9"
+    },
+    {
+      "_id": "OvhALnH0Zd9QAwrI",
+      "type": "text",
+      "name": "Manipulative, sly",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!DD39WcQ5vcJRDUuI.OvhALnH0Zd9QAwrI"
+    },
+    {
+      "_id": "6Qc4QmE31b9Pe1Fp",
+      "type": "text",
+      "name": "Curious, childlike",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!DD39WcQ5vcJRDUuI.6Qc4QmE31b9Pe1Fp"
+    },
+    {
+      "_id": "8ADsX9HEvgXbtETV",
+      "type": "text",
+      "name": "Stoic, grim",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!DD39WcQ5vcJRDUuI.8ADsX9HEvgXbtETV"
+    },
+    {
+      "_id": "xsJxkcdFFssY5KBj",
+      "type": "text",
+      "name": "Melancholic, regretful",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!DD39WcQ5vcJRDUuI.xsJxkcdFFssY5KBj"
+    },
+    {
+      "_id": "Gxcp90gU0zrxQJ6u",
+      "type": "text",
+      "name": "Paranoid, suspicious",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!DD39WcQ5vcJRDUuI.Gxcp90gU0zrxQJ6u"
+    },
+    {
+      "_id": "OKhGNuMAyoxvSJkw",
+      "type": "text",
+      "name": "Zealous crusader",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!DD39WcQ5vcJRDUuI.OKhGNuMAyoxvSJkw"
+    },
+    {
+      "_id": "VVEdssz53ZWxFPVW",
+      "type": "text",
+      "name": "Trickster, impish",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!DD39WcQ5vcJRDUuI.VVEdssz53ZWxFPVW"
+    },
+    {
+      "_id": "1MzYB6wwRSvvHiL0",
+      "type": "text",
+      "name": "Coldly logical",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!DD39WcQ5vcJRDUuI.1MzYB6wwRSvvHiL0"
+    },
+    {
+      "_id": "SvBPQyeaHWj2eVIO",
+      "type": "text",
+      "name": "Inspirational, noble",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!DD39WcQ5vcJRDUuI.SvBPQyeaHWj2eVIO"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-eldritch-arts": {
+      "printedDie": "d12",
+      "line": 10520
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.694.0",
+    "createdTime": 1789516800000,
+    "modifiedTime": 1789516800000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!tables!DD39WcQ5vcJRDUuI"
+}

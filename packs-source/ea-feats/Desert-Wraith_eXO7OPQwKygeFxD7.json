@@ -1,0 +1,68 @@
+{
+  "_id": "eXO7OPQwKygeFxD7",
+  "name": "Desert Wraith",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5, Sandstrider",
+    "active": true,
+    "description": "<p><strong>FOCUS SCAELYN</strong></p>\n<p><strong>Prerequisites</strong> Level 5, Sandstrider</p>\n<p><em>You vanish into dust and stone as if swallowed by the desert itself.</em></p>\n<p>You may cast Pass Without Trace as an innate spell with the focus trait. Furthermore, you gain advantage on all Hide (Stealth) checks when in natural terrain.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> Pass Without Trace is added as an innate spell with the Focus trait (PP 2), with its own Focus use; it leaves with the feat. Advantage is offered as a tick on Hide; tick it in natural terrain. Built as printed (Graham's Q78): advantage does not stack, so with the Dustscale's own advantage on the same Hide it adds nothing.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Scaelyn",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Pass Without Trace",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "desertWraith",
+      "grantInnate": true,
+      "conditionals": [
+        {
+          "kind": "advantage",
+          "label": "Desert Wraith",
+          "scope": "Hide (Stealth) in natural terrain — tick if you are",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "actions": [
+              "hide"
+            ]
+          }
+        }
+      ],
+      "eaBlock": 5,
+      "eaBookLine": 2262
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!eXO7OPQwKygeFxD7"
+}

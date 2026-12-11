@@ -1,0 +1,52 @@
+{
+  "_id": "IYeQodeunWZfbheh",
+  "name": "Starpetal Oil",
+  "img": "icons/svg/item-bag.svg",
+  "type": "consumable",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 55,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Consumable Rare",
+    "description": "<p><strong>STARPETAL OIL</strong> (RARE)</p>\n<p>This iridescent oil is pressed from the petals of a flower that blooms only under celestial alignments. Its sheen shifts like a rainbow across water, and even a single drop glows faintly under starlight. When anointed on a spell focus, Starpetal Oil lengthens the reach or endurance of the caster’s magic. Sages prize it for divination, while battlemages whisper that overuse can turn spells back upon the hand that wove them.</p>\n<p><strong>Effect:</strong> Extends a spell’s range or duration by 50% (choose when used).</p>\n<p><strong>Backlash:</strong> On failure, the spell misfires, applying its effect at half strength to the caster instead of the target.</p>\n<p><em>Table:</em> 55 gp, level 1. Increases spell’s range or duration by 50%. <em>Backlash:</em> Effect applies at half strength to caster.</p>\n<p><em>Automated (0.13.1, TRG Prime 3.688.1):</em> Offered on a spell whose range is in feet or whose duration is timed (not the duration of a ritual claiming Duration unaltered): its range or its duration ×1.5 (asked when both could be). Backlash on a Failure, Fumble or Blunder of the Spellcraft check: a card — the spell takes effect on you instead of its target, at half strength (Graham's Q190); applying it is the GM's. When you cast a spell, TRG Prime asks which catalyst to use (one per spell), offering only those that fit the spell; it is consumed whether the spell succeeds or fails (a cast called off and refunded spends nothing). Also offered to a ritual's primary, before the ritual check. Not offered on a cast from an item, a stored or threaded spell, an innate spell, a cast whose check is a Strike's roll, or a cantrip with no attack. A catalyst's added damage on a spell with neither an attack nor a save lands in full (no basic Reflex). Catalyst Affinity (the backlash's HP damage, recurring damage and Bleeding included, −2 per level in all; Soul Drain unchanged; condition rounds −1 to at least 1; Stunned 3 → 2), Catalyst Mastery (no backlash on a Failure) and Catalyst Conservation (a DC 15 flat check to keep it; never on a Fumble or Blunder) are read by themselves. Backlash damage is applied to you, conditions with their clocks.</p>",
+    "uses": {
+      "value": 1,
+      "max": 1
+    },
+    "activation": "",
+    "itemLevel": 1
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "consumable": {
+        "kind": "other"
+      }
+    },
+    "trg-eldritch-arts": {
+      "catalyst": "starpetalOil"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.688.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!IYeQodeunWZfbheh"
+}

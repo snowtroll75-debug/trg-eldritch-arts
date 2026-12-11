@@ -1,0 +1,130 @@
+{
+  "_id": "TrGrHa5CgJtWlbC0",
+  "name": "Storm of Unmaking",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "save",
+    "level": 0,
+    "ppCost": 20,
+    "castAP": 3,
+    "range": "200 feet",
+    "area": "60-foot radius",
+    "targets": "",
+    "duration": "1 minute",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "storm",
+        "label": "Storm of Unmaking",
+        "pick": "roll",
+        "strikes": "turnStart",
+        "modes": [
+          {
+            "key": "fire",
+            "label": "Fire",
+            "formula": "20d6",
+            "type": "fire",
+            "save": "reflex",
+            "basic": true
+          },
+          {
+            "key": "electricity",
+            "label": "Electricity",
+            "formula": "10d12",
+            "type": "electricity",
+            "save": "reflex",
+            "basic": true
+          },
+          {
+            "key": "cold",
+            "label": "Cold",
+            "formula": "30d4",
+            "type": "cold",
+            "save": "reflex",
+            "basic": true
+          },
+          {
+            "key": "acid",
+            "label": "Acid",
+            "formula": "15d8",
+            "type": "acid",
+            "save": "reflex",
+            "basic": true
+          },
+          {
+            "key": "bludgeoning",
+            "label": "Bludgeoning",
+            "formula": "20d8",
+            "type": "bludgeoning",
+            "save": "fortitude",
+            "basic": true
+          },
+          {
+            "key": "force",
+            "label": "Force",
+            "formula": "12d10",
+            "type": "force",
+            "save": "fortitude",
+            "basic": true
+          }
+        ]
+      },
+      {
+        "kind": "note",
+        "text": "A Fumble or Blunder: the storm appears above you and follows you, for 1 minute."
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Highmagic, Save",
+    "description": "<p><strong>HIGHMAGIC SAVE</strong></p>\n<p><strong>Cast</strong> 3 AP (material, somatic, verbal)</p>\n<p><strong>Range</strong> 200 feet</p>\n<p><strong>Area</strong> 60-foot radius</p>\n<p><strong>Duration</strong> 1 minute</p>\n<p><strong>Saving Throw</strong> Basic (varies)</p>\n<p><strong>Base Damage</strong> varies</p>\n<p>You call down a chaotic storm of raw essence in the area. When you initially cast the spell and then at the beginning of each of your turns, roll 1d6 to determine the type of damage that rains down:</p>\n<p>| <strong>1d6</strong> | <strong>Damage Type</strong> | <strong>Damage Die</strong> | <strong>Saving Throw</strong> |</p>\n<p>|---------|-----------------|----------------|------------------|</p>\n<p>| 1       | Fire            | 20d6           | Reflex           |</p>\n<p>| 2       | Electricity     | 10d12          | Reflex           |</p>\n<p>| 3       | Cold            | 30d4           | Reflex           |</p>\n<p>| 4       | Acid            | 15d8           | Reflex           |</p>\n<p>| 5       | Bludgeoning     | 20d8           | Fortitude        |</p>\n<p>| 6       | Force           | 12d10          | Fortitude        |</p>\n<p>If you fumble or blunder the casting of this spell, as well as the normal rules for spell failure, storm appears above you and follows you wherever you go.</p>\n<p><em>Automated (0.12.0, TRG Prime 3.687.0):</em> the storm is TRG Prime 3.687.0's (H16): a 60-foot radius you place within 200 feet, lasting 1 minute (not sustained, M56). At the cast and at the start of each of your turns it rolls 1d6: 1 fire 20d6, 2 electricity 10d12, 3 cold 30d4, 4 acid 15d8 (basic Reflex), 5 bludgeoning 20d8, 6 force 12d10 (basic Fortitude), against your Save DC, for everyone under it. A <strong>Fumble</strong> or <strong>Blunder</strong>: after the failure's own PP loss and fumble roll, the storm appears above you and follows you for the minute, striking at once and at the start of each of your turns — you included (Q182).</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "stormOfUnmaking"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!TrGrHa5CgJtWlbC0"
+}

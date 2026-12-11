@@ -1,0 +1,60 @@
+{
+  "_id": "fhDl5aRQAAr8Ksyf",
+  "name": "Rod of Wild Surges",
+  "img": "icons/svg/lightning.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 2,
+    "price": 1200,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Magical, Rod",
+    "description": "<p><strong>ROD OF WILD SURGES</strong> (INVESTED, MAGICAL, ROD)</p>\n<p><strong>Level</strong> 6; <strong>Price</strong> 1,200 gp; <strong>Usage</strong> held in 1 hand; <strong>Weight</strong> 2 lbs; <strong>Activate</strong> Cast a Spell; <strong>Action</strong> Free; <strong>Effect</strong> You may expend a PP from this rod when casting a spell to trigger a Wild Surge. Area level = the spell's PP; the spell resolves normally.</p>\n<p><em>A jagged rod of thunder glass, constantly flickering with static arcs.</em></p>\n<p><strong>Power Points</strong> 10; <strong>Recharge</strong> 1 per day</p>\n<p><em>Automated (0.15.0, TRG Prime 3.690.0):</em> A casting option, 1 PP from the rod: once the spell has resolved (a spell held in a Spellhold staff surges when it is stored), a Wild Surge with area level equal to the spell's PP, centred on you.</p>",
+    "slot": "",
+    "uses": 10,
+    "itemSize": "medium",
+    "itemLevel": 6,
+    "heldHands": 1,
+    "formulae": "",
+    "spellbookContainer": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "chargedItem": {
+        "kind": "rod",
+        "maximumPP": 10,
+        "flexible": false,
+        "recharge": 1,
+        "printedRecharge": 1,
+        "printedPowerPoints": 10,
+        "correctedFromPrinted": false,
+        "spells": []
+      }
+    },
+    "trg-eldritch-arts": {
+      "charged9c": "ROD OF WILD SURGES"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.690.0",
+    "createdTime": 1785700000000,
+    "modifiedTime": 1785700000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!fhDl5aRQAAr8Ksyf"
+}

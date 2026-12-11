@@ -1,0 +1,61 @@
+{
+  "_id": "bfNXMRosx9MpQg6r",
+  "name": "Dragon",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Sorcerer 1st level",
+    "active": true,
+    "description": "<p>Your magical abilities are drawn from the legendary great wyrms of lore. The blood of dragons flows through your ancestry, a legacy passed down by one of your forebears. Alternatively, you or your ancestors might have forged a pact with a dragon, bestowing you with this mystical power. It's even possible that you were once a dragon yourself, now reincarnated in a humanoid form with most of your former memories buried in the recesses of your mind. Regardless of how you came to possess this power, when you cast your spells, you can feel the surge of dragon magic coursing through your body.</p>\n<p><strong>KEY ABILITY SCORE</strong></p>\n<p>Intelligence (min +2), Constitution, Charisma</p>\n<p><strong>BONUS SKILLS</strong></p>\n<p>Your birthright skills are Arcana and Intimidate.</p>\n<p><strong>DRAGON CLAWS</strong></p>\n<p>You can grow vicious claws from your fingers as a 1 AP (concentrate) action. They have the agile and finesse traits and inflict 1d6 piercing damage.</p>\n<p>When attacking with your claws you may use BSB rather than your BAB when determining your attack bonus.</p>\n<p><strong>SPECIALIST SPELL</strong></p>\n<p>You gain the Draconic Infusion Specialist Spell. You may select additional specialist spells from those available to the Wizard class.</p>\n<p><strong>DRAGON TYPE</strong></p>\n<p>When you first select this birthright you must select one of the following draconic types which affects how this birthright functions. The available dragon types and their respective damage types are cave (acid), cold (cold), fire (fire), forest (poison), light (electricity), sea (sonic).</p>\n<p><strong>TRADITION SPELLS</strong></p>\n<p>These spells may be selected from the Arcane tradition.</p>\n<p><strong>ADDITIONAL SPELLS</strong></p>\n<p>You add the following spells at the indicated Sorcerer level to your spell repertoire. These spells are in addition to any spells that you select with your class picks and don’t count towards your total spells known.</p><p>Sorcerer Level — Spells (weave)</p>\n<p>1st — Light (0), Shield (2)</p>\n<p>3rd — Resist Energy (4)</p>\n<p>5th — Haste (6)</p>\n<p>7th — Spell Immunity (8)</p>\n<p>9th — Elemental Shield (10)</p>\n<p>11th — Shape of the Wyrm (12)</p>\n<p>13th — Visage of Horror (14)</p>\n<p>15th — Scintillating Pattern (16)</p>\n<p><em>Automated (0.5.0, TRG Prime 3.680.0):</em> Intelligence is your magical ability; Arcane is your tradition and the tradition of your birthright spells and cantrip. Arcana and Intimidate are class skills. <strong>Draconic Infusion</strong> is granted at 1st; the additional spells are added at the printed Sorcerer level (1: Light, 1: Shield, 3: Resist Energy, 5: Haste, 7: Spell Immunity, 9: Elemental Shield, 11: Shape of the Wyrm, 13: Visage of Horror, 15: Scintillating Pattern), outside your picks. The Specialist Spell feat also offers you the Wizard list.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Sorcerer",
+    "traits": "",
+    "grantedSpells": "1: Draconic Infusion, 1: Light, 1: Shield, 3: Resist Energy, 5: Haste, 7: Spell Immunity, 9: Elemental Shield, 11: Shape of the Wyrm, 13: Visage of Horror, 15: Scintillating Pattern",
+    "grantedAbilities": "Dragon Claws",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Sorcerer",
+        "level": 1
+      },
+      "classMagic": {
+        "ability": "intelligence",
+        "tradition": "arcane",
+        "tracks": {
+          "birthright": "arcane"
+        }
+      },
+      "classSkills": [
+        "Arcana",
+        "Intimidate"
+      ],
+      "eaBirthright": "Dragon"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!bfNXMRosx9MpQg6r"
+}

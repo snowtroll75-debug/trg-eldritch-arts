@@ -1,0 +1,955 @@
+[
+ {
+  "line": 9209,
+  "name": "Casting from an Orb",
+  "kind": "rule",
+  "activation": "Cast a Spell (spell's normal AP), orb held aloft in one hand",
+  "mechanics": "Orb holds any spell type incl. High Magic; one Orb wielded at a time; cast via Spellcraft path or tradition-skill path (below). Spend orb PP.",
+  "references": [
+   "Cast a Spell",
+   "charged item rules (Core Ch.11)",
+   "High Magic"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 9219,
+  "name": "Using Spellcraft",
+  "kind": "rule",
+  "mechanics": "Requirement: caster level covers spell PP (maxPP = CL+1). Repertoire and tradition NOT required. Spellcraft check Hard (DC +2) vs core charged items Easy (DC -2).",
+  "references": [
+   "Spellcraft",
+   "caster level"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 9229,
+  "name": "Using the School Tradition Skill",
+  "kind": "rule",
+  "mechanics": "Fallback: spell's tradition skill (Arcana/Nature/Occultism/Religion); rank must EXCEED spell PP (core: equal or greater); needs Use Magic Device; Very Hard (DC +5) vs core Hard (+2).",
+  "references": [
+   "Use Magic Device",
+   "Arcana",
+   "Nature",
+   "Occultism",
+   "Religion"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 9239,
+  "name": "Recharging an Orb",
+  "kind": "rule",
+  "mechanics": "No natural daily recharge. Recharge at ley line/nexus: 25 gp materials per PP restored (GM may vary). Or Recharge Item (Power Manipulation): PP cost 4 not 2, item requirements waived.",
+  "references": [
+   "Recharge Item (Power Manipulation)",
+   "ley line"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 9245,
+  "name": "Charge Depletion (Orbs)",
+  "kind": "rule",
+  "mechanics": "Uses core Item Depletion d100 table, except 41-65: no break; Resonant Flare = Wild Surge affecting all creatures in 20-ft radius, rolled on Wild Surge table.",
+  "references": [
+   "Item Depletion table",
+   "Resonant Flare",
+   "Wild Surge table",
+   "Wild Magic Surge table"
+  ],
+  "automation": "C",
+  "table": "Item Depletion",
+  "note": "post-flare item state and surge magnitude undefined"
+ },
+ {
+  "line": 9251,
+  "name": "Orb Level & Cost",
+  "kind": "rule",
+  "mechanics": "Level = highest contained spell PP + 2 (min 4), +1 per High Magic spell. Price = Staff/Other column of Charged Item Costs x1.25.",
+  "references": [
+   "Charged Item Costs table",
+   "High Magic"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 9259,
+  "name": "Orbs & Ley Lines",
+  "kind": "rule",
+  "mechanics": "While wielding: item bonus to ley-line checks (locate/tap/manipulate): level 1-8 +1, 9-16 +2, 17+ +3.",
+  "references": [
+   "Ley Sense",
+   "Tap Ley Line (Power Manipulation)"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 9273,
+  "name": "Wondrous Abilities (Orbs)",
+  "kind": "rule",
+  "mechanics": "Orb's extra abilities (skill bonuses, spell adders) switch off while orb has 2 PP or less.",
+  "references": [
+   "Spell Adder"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 9277,
+  "name": "Other (Orbs)",
+  "kind": "rule",
+  "mechanics": "Otherwise follow staff rules (warp to max PP = item level, somatic focus); max/initial PP = level x3 (staff x2).",
+  "references": [
+   "staff rules (Core Ch.11)"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 9285,
+  "name": "ORB OF EMBERLIGHT",
+  "kind": "orb",
+  "traits": [
+   "INVESTED",
+   "MAGICAL",
+   "ORB"
+  ],
+  "level": 8,
+  "price": "4,900 gp",
+  "slot": "held in 1 hand",
+  "activation": "Cast a Spell",
+  "mechanics": "+1 item bonus ley-line checks; at >=4 PP: fire resistance and +1 Spell Adder for fire-trait spells. Spells Orb of Fire 0, Burning Hands 2, Fire Bolt 4, Fireball 6. 24 PP.",
+  "references": [
+   "Orb of Fire",
+   "Burning Hands",
+   "Fire Bolt",
+   "Fireball",
+   "Spell Adder"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 9307,
+  "name": "ORB OF THE SHATTERED VEILS",
+  "kind": "orb",
+  "traits": [
+   "HIGHMAGIC",
+   "INVESTED",
+   "ORB"
+  ],
+  "level": 11,
+  "price": "11,250 gp",
+  "slot": "held in 1 hand",
+  "activation": "Cast a Spell",
+  "mechanics": "+2 item bonus ley-line checks; crit on Tap Ley Line grants See Invisible (+4 PP warp) 10 min. Spells Decoherence 0, Leyline Surge 2, See Invisible 4, Planar Anchor 8. 33 PP.",
+  "references": [
+   "Tap Ley Line (Power Manipulation)",
+   "See Invisible",
+   "Decoherence",
+   "Leyline Surge",
+   "Planar Anchor"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 9329,
+  "name": "ORB OF SHIFTING CURRENTS",
+  "kind": "orb",
+  "traits": [
+   "INVESTED",
+   "MAGICAL",
+   "ORB"
+  ],
+  "level": 4,
+  "price": "750 gp",
+  "slot": "held in 1 hand",
+  "activation": "Cast a Spell",
+  "mechanics": "+1 item bonus ley-line checks; at >=3 PP +1 item bonus Acrobatics. Spells Orb of Water 0, Gust 2, Shield 2, Obscuring Mist 2. 12 PP.",
+  "references": [
+   "Orb of Water",
+   "Gust",
+   "Shield",
+   "Obscuring Mist",
+   "Acrobatics"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 9351,
+  "name": "ORB OF THE VERDANT HEART",
+  "kind": "orb",
+  "traits": [
+   "INVESTED",
+   "MAGICAL",
+   "ORB"
+  ],
+  "level": 13,
+  "price": "25,000 gp",
+  "slot": "held in 1 hand",
+  "activation": "Cast a Spell",
+  "mechanics": "+2 item bonus ley-line checks; crit on Tap Ley Line: you and allies within 10 ft gain Fast Healing 2 for 1 min. Spells Tanglefoot 0, Conjure Plant 4, Entangle 4, Wall of Thorns 6, Regenerate 10. 39 PP.",
+  "references": [
+   "Tap Ley Line (Power Manipulation)",
+   "Fast Healing",
+   "Tanglefoot",
+   "Conjure Plant",
+   "Entangle",
+   "Wall of Thorns",
+   "Regenerate"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 9371,
+  "name": "ORB OF THE WHISPERING VEIL",
+  "kind": "orb",
+  "traits": [
+   "INVESTED",
+   "MAGICAL",
+   "ORB"
+  ],
+  "level": 6,
+  "price": "4,900 gp",
+  "slot": "held in 1 hand",
+  "activation": "Cast a Spell",
+  "mechanics": "+1 item bonus ley-line checks; at >=3 PP +2 item bonus Hide (Stealth). Spells Ghost Sound 0, Face Shifting 2, Cloak of Greying 2, Invisibility 4. 18 PP.",
+  "references": [
+   "Hide (Stealth)",
+   "Ghost Sound",
+   "Face Shifting",
+   "Cloak of Greying",
+   "Invisibility"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 9397,
+  "name": "ROD OF FOCUSED SPELL I",
+  "kind": "rod",
+  "traits": [
+   "INVESTED",
+   "MAGICAL",
+   "ROD"
+  ],
+  "level": 7,
+  "price": "1,800 gp",
+  "slot": "held in 1 hand",
+  "activation": "Free, when casting spell of PP 4 or less",
+  "frequency": "10 PP; recharge 1/day",
+  "mechanics": "Spend 2 rod PP to apply Focused Spell metamagic (advantage on Spellcraft) with no extra PP or DC.",
+  "references": [
+   "Focused Spell (EA metamagic feat)"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 9413,
+  "name": "ROD OF FOCUSED SPELL II",
+  "kind": "rod",
+  "traits": [
+   "INVESTED",
+   "MAGICAL",
+   "ROD"
+  ],
+  "level": 11,
+  "price": "7,000 gp",
+  "slot": "held in 1 hand",
+  "activation": "Free, when casting spell of PP 8 or less",
+  "frequency": "10 PP; recharge 1/day",
+  "mechanics": "As I, spells up to PP 8.",
+  "references": [
+   "Focused Spell"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 9429,
+  "name": "ROD OF FOCUSED SPELL III",
+  "kind": "rod",
+  "traits": [
+   "INVESTED",
+   "MAGICAL",
+   "ROD"
+  ],
+  "level": 15,
+  "price": "33,000 gp",
+  "slot": "held in 1 hand",
+  "activation": "Free, when casting spell of PP 12 or less",
+  "frequency": "10 PP; recharge 1/day",
+  "mechanics": "As I, spells up to PP 12.",
+  "references": [
+   "Focused Spell"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 9445,
+  "name": "ROD OF LEY RESONANCE",
+  "kind": "rod",
+  "traits": [
+   "INVESTED",
+   "MAGICAL",
+   "ROD"
+  ],
+  "level": 5,
+  "price": "750 gp",
+  "slot": "held in 1 hand",
+  "activation": "Cast a Spell; Free",
+  "frequency": "10 PP; recharge 1/day",
+  "range": "within 60 ft of a ley line",
+  "mechanics": "Within 60 ft of ley line, each rod PP spent on a spell counts double; personal PP not doubled. Needs ley-line proximity flag.",
+  "references": [
+   "ley line"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 9461,
+  "name": "ROD OF QUICKENING II",
+  "kind": "rod",
+  "traits": [
+   "INVESTED",
+   "MAGICAL",
+   "ROD"
+  ],
+  "level": 16,
+  "price": "50,000 gp",
+  "slot": "held in 1 hand",
+  "activation": "Free, when casting spell of PP 8 or less with AP cost 1 or 2",
+  "frequency": "10 PP; recharge 1/day",
+  "mechanics": "Spend 2 rod PP to apply Quicken Spell (-1 AP) with no extra PP or DC.",
+  "references": [
+   "Quicken Spell",
+   "Rod of Quickening I (core)"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 9479,
+  "name": "ROD OF THE BINDING SEAL",
+  "kind": "rod",
+  "traits": [
+   "INVESTED",
+   "TRANSLOCATION",
+   "ROD"
+  ],
+  "level": 7,
+  "price": "1,800 gp",
+  "slot": "held in 1 hand",
+  "activation": "Cast a Spell; Free",
+  "frequency": "10 PP; recharge 1/day",
+  "mechanics": "When casting a Summons or Binding trait spell, draw 1 rod PP to reduce casting DC by 1 (cap per cast unstated).",
+  "references": [
+   "Summons trait",
+   "Binding trait"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 9495,
+  "name": "ROD OF THE CATALYST FLOW",
+  "kind": "rod",
+  "traits": [
+   "INVESTED",
+   "MAGICAL",
+   "ROD"
+  ],
+  "level": 10,
+  "price": "5,000 gp",
+  "slot": "held in 1 hand",
+  "activation": "Cast a Spell; Free",
+  "frequency": "10 PP; recharge 1/day",
+  "mechanics": "When a catalyst is used in a cast, spend 2 rod PP so the catalyst is not expended.",
+  "references": [
+   "catalysts (EA)"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 9511,
+  "name": "ROD OF SOUL’S ECHO",
+  "kind": "rod",
+  "traits": [
+   "INVESTED",
+   "MAGICAL",
+   "ROD"
+  ],
+  "level": 6,
+  "price": "1,200 gp",
+  "slot": "held in 1 hand",
+  "activation": "Cast a Spell; Free",
+  "frequency": "10 PP; recharge 1/day",
+  "mechanics": "Spend 1 rod PP: +2 to spell save DC against undead targets.",
+  "references": [
+   "undead"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 9527,
+  "name": "ROD OF WILD SURGES",
+  "kind": "rod",
+  "traits": [
+   "INVESTED",
+   "MAGICAL",
+   "ROD"
+  ],
+  "level": 6,
+  "price": "1,200 gp",
+  "slot": "held in 1 hand",
+  "activation": "Cast a Spell; Free",
+  "frequency": "10 PP; recharge 1/day",
+  "mechanics": "Spend 1 rod PP when casting to trigger a roll on the Wild Surge table.",
+  "references": [
+   "Wild Surge table"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 9547,
+  "name": "DARKSTAFF",
+  "kind": "staff",
+  "traits": [
+   "INSIGHT",
+   "INVESTED",
+   "INVOCATION",
+   "STAFF"
+  ],
+  "level": 7,
+  "price": "2,400 gp",
+  "slot": "held in 1 hand",
+  "activation": "Cast a Spell",
+  "frequency": "14 PP; recharge 2/day",
+  "mechanics": "Spells Orb of Cold 0, Darkness 4, Darkvision 4.",
+  "references": [
+   "Orb of Cold",
+   "Darkness",
+   "Darkvision"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 9565,
+  "name": "EIDOTHRIX",
+  "kind": "staff",
+  "traits": [
+   "INVESTED",
+   "STAFF",
+   "TRANSLOCATION"
+  ],
+  "level": 6,
+  "price": "1,600 gp",
+  "slot": "held in 1 hand",
+  "activation": "Cast a Spell",
+  "frequency": "12 PP; recharge 2/day",
+  "mechanics": "+1 item bonus Spellcraft for Translocation spells. Spells Obscuring Mist 2, Phantom Steed 4.",
+  "references": [
+   "Obscuring Mist",
+   "Phantom Steed"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 9585,
+  "name": "STAFF OF FLAME",
+  "kind": "staff",
+  "traits": [
+   "INVESTED",
+   "INVOCATION",
+   "STAFF"
+  ],
+  "level": 4,
+  "price": "900 gp",
+  "slot": "held in 1 hand",
+  "activation": "Cast a Spell",
+  "frequency": "8 PP; recharge 1/day",
+  "mechanics": "Interact to ignite flammables. Spells Flame Bolt 0 (unresolved), Burning Hands 2.",
+  "references": [
+   "Flame Bolt",
+   "Burning Hands"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 9603,
+  "name": "STAFF OF HEAVEN & EARTH",
+  "kind": "staff",
+  "traits": [
+   "INVESTED",
+   "MAGIC",
+   "STAFF"
+  ],
+  "level": 11,
+  "price": "9,000 gp",
+  "slot": "held in 1 hand",
+  "activation": "Cast a Spell",
+  "frequency": "22 PP; recharge 3/day",
+  "mechanics": "Spells Gust 2, Obscuring Mist 2, Spike Stones 6, Air Walk 8 (core PP 6), Shape Stone 8.",
+  "references": [
+   "Gust",
+   "Obscuring Mist",
+   "Spike Stones",
+   "Air Walk",
+   "Shape Stone"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 9621,
+  "name": "TESRA’ ANVIR - ARCANE",
+  "kind": "staff",
+  "traits": [
+   "ARCANE",
+   "INVESTED",
+   "STAFF"
+  ],
+  "level": 18,
+  "price": "180,000 gp",
+  "slot": "held in 1 hand",
+  "activation": "Cast a Spell",
+  "frequency": "36 PP; recharge 4/day",
+  "mechanics": "+4 Spell Adder for arcane and High Magic casters; spend 8 staff PP to apply Quicken Spell free of PP/DC. Spells Shield 2, Knock 4, Eldritch Bolt 6, Eldritch Ball 10, Spell Drain 14.",
+  "references": [
+   "Spell Adder",
+   "Quicken Spell",
+   "Shield",
+   "Knock",
+   "Eldritch Bolt",
+   "Eldritch Ball",
+   "Spell Drain"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 9645,
+  "name": "THE WEAVERS DELIGHT",
+  "kind": "staff",
+  "traits": [
+   "INVESTED",
+   "STAFF",
+   "TRANSLOCATION"
+  ],
+  "level": 17,
+  "price": "102,000 gp",
+  "slot": "held in 1 hand",
+  "activation": "Cast a Spell",
+  "frequency": "34 PP; recharge 4/day",
+  "mechanics": "+1 item bonus Spellcraft for High Magic spells. Spells Invoke True Name 0, Alter Corpse 2, Chaos Shield 6, Leyline Anchor 10, Chronoweave 12, Essence Reforging 14 (ritual, 1 hour).",
+  "references": [
+   "Invoke True Name",
+   "Alter Corpse",
+   "Chaos Shield",
+   "Leyline Anchor",
+   "Chronoweave",
+   "Essence Reforging",
+   "High Magic"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 9677,
+  "name": "AETHERFANG",
+  "kind": "rune",
+  "traits": [
+   "INVESTED",
+   "SHADOW"
+  ],
+  "level": 10,
+  "price": "6,000 gp",
+  "slot": "any piercing or slashing weapon",
+  "save": "basic Fortitude",
+  "damage": "1d6 essence per critical tier; drawback 2d6 essence",
+  "mechanics": "Strikes bypass physical Resistance (not Immunity). Crit: +1d6 essence per crit severity tier (basic Fort). Fumble: wielder takes 2d6 essence (basic Fort).",
+  "references": [
+   "Resistance",
+   "Immunity",
+   "critical severity"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 9691,
+  "name": "CHRONO",
+  "kind": "rune",
+  "traits": [
+   "ALTERATION",
+   "INVESTED"
+  ],
+  "level": 13,
+  "price": "17,000 gp",
+  "slot": "any weapon",
+  "activation": "Command 0 AP",
+  "mechanics": "Gain quickened (extra AP only for attack-trait actions). End of each turn used: Exhaustion check, difficulty +1 step per consecutive round; fatigued blocks/ends it. Duration unstated.",
+  "references": [
+   "quickened",
+   "Exhaustion check",
+   "fatigued"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 9709,
+  "name": "ECHOING",
+  "kind": "rune",
+  "traits": [
+   "INVESTED",
+   "INVOCATION",
+   "SONIC"
+  ],
+  "slot": "any melee weapon",
+  "damage": "1/2/3 persistent sonic (tiers I–III, sidebar after L9717)",
+  "mechanics": "On critical hit, target takes persistent sonic damage: I 1, II 2, III 3 (sidebar). \"Persistent\" read as core recurring damage (audit). Drawback whispers audible 30 ft.",
+  "references": [
+   "persistent damage"
+  ],
+  "automation": "A",
+  "note": "tiers in sidebar after L9717",
+  "level": "5/10/15",
+  "price": "900/6,000/40,000 gp"
+ },
+ {
+  "line": 9721,
+  "name": "ESSENCEBREAKER",
+  "kind": "rune",
+  "traits": [
+   "INVESTED",
+   "WARDING"
+  ],
+  "level": 12,
+  "price": "11,000 gp",
+  "slot": "any weapon",
+  "save": "Will",
+  "duration": "until end of your next turn",
+  "mechanics": "On hit, target Will save or loses one resistance until end of your next turn. DC and choice of resistance unstated.",
+  "references": [
+   "Resistance"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 9733,
+  "name": "GRAVITAS",
+  "kind": "rune",
+  "traits": [
+   "ALTERATION",
+   "INVESTED"
+  ],
+  "level": 11,
+  "price": "8,000 gp",
+  "slot": "any bludgeoning weapon",
+  "frequency": "once per round on a critical",
+  "mechanics": "On crit, free Trip or Shove using weapon attack bonus, ignoring requirements. Drawback: weapon weight x2, FDC +2.",
+  "references": [
+   "Trip",
+   "Shove",
+   "FDC"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 9747,
+  "name": "LEYBOUND",
+  "kind": "rune",
+  "traits": [
+   "INSIGHT",
+   "INVESTED"
+  ],
+  "level": 8,
+  "price": "3,000 gp",
+  "slot": "any weapon",
+  "range": "within 30 ft of a ley line",
+  "mechanics": "Near ley line: +1 attack (bonus type unstated), +1 base damage die. Drawback: on fumble GM also rolls Wild Magic (Wild Surge) table.",
+  "references": [
+   "ley line",
+   "Wild Magic table"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 9761,
+  "name": "MINDPIERCER",
+  "kind": "rune",
+  "traits": [
+   "ENCHANTMENT",
+   "INVESTED",
+   "MENTAL",
+   "SAVE"
+  ],
+  "slot": "any weapon",
+  "save": "basic Will",
+  "damage": "mental 1d8/2d8/3d8/4d8 (tiers I–IV, sidebar after L9769)",
+  "mechanics": "On crit, target takes mental damage (basic Will): I 1d8, II 2d8, III 3d8, IV 4d8 (sidebar). Drawback -1 Perception (GM).",
+  "references": [],
+  "automation": "A",
+  "note": "tiers in sidebar after L9769",
+  "level": "6/10/14/18",
+  "price": "1,400/6,000/25,000/130,000 gp"
+ },
+ {
+  "line": 9773,
+  "name": "NULLFLARE",
+  "kind": "rune",
+  "traits": [
+   "INVESTED",
+   "SAVE",
+   "WARDING"
+  ],
+  "level": 12,
+  "price": "11,000 gp",
+  "slot": "any weapon",
+  "save": "Will (your level DC)",
+  "outcomes": [
+   "Success",
+   "Failure",
+   "Fumble",
+   "Blunder"
+  ],
+  "mechanics": "On successful Strike, Will save vs level DC or lowest-PP active magical effect nullified: Failure to start of your next turn, Fumble to end of next turn, Blunder dispelled.",
+  "references": [
+   "level DC"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 9793,
+  "name": "PYREBRAND",
+  "kind": "rune",
+  "traits": [
+   "FIRE",
+   "INVESTED",
+   "INVOCATION"
+  ],
+  "slot": "any melee weapon",
+  "activation": "Command (1 AP)",
+  "save": "basic Reflex",
+  "damage": "secondary fire 1d4/2d4/3d4; surge 1d8/2d8/3d8 (sidebar after L9803)",
+  "mechanics": "When active: secondary fire damage 1d4/2d4/3d4; natural 20: surge 1d8/2d8/3d8 fire to creatures adjacent to target (basic Reflex), wielder immune (sidebar). Drawback -2 circ Hide (Stealth) to stay unnoticed.",
+  "references": [
+   "Flaming (core)",
+   "Hide (Stealth)",
+   "unnoticed"
+  ],
+  "automation": "A",
+  "note": "tiers in sidebar after L9803",
+  "level": "5/10/15",
+  "price": "900/6,000/40,000 gp"
+ },
+ {
+  "line": 9807,
+  "name": "RIFTCLEAVER",
+  "kind": "rune",
+  "traits": [
+   "INVESTED",
+   "TELEPORTATION",
+   "TRANSLOCATION"
+  ],
+  "level": 10,
+  "price": "6,000 gp",
+  "slot": "any melee weapon",
+  "activation": "Free (0 AP), once per round after a successful strike",
+  "mechanics": "Teleport 10 ft to a seen space; if adjacent to struck target, +1 circumstance to next attack vs it before end of next turn. Fumble: random teleport 1d6x5 ft.",
+  "references": [],
+  "automation": "B"
+ },
+ {
+  "line": 9823,
+  "name": "SANGUINE",
+  "kind": "rune",
+  "traits": [
+   "INVESTED",
+   "SOUL"
+  ],
+  "level": 9,
+  "price": "4,300 gp",
+  "slot": "any slashing melee weapon",
+  "damage": "1 bleed; natural 20: 1d4 persistent bleed",
+  "mechanics": "On damage, +1 bleed; nat 20 1d4 persistent bleed. Drawback: three rounds without striking a foe, wielder bleeds 1d6.",
+  "references": [
+   "bleeding",
+   "persistent damage"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 9837,
+  "name": "SPELLHOLD",
+  "kind": "rune",
+  "traits": [
+   "ALTERATION",
+   "INVESTED"
+  ],
+  "slot": "any staff",
+  "activation": "Command (1 AP)",
+  "mechanics": "Store spells in staff ahead of time (spell check and PP at storage); capacity 6/12/24/40 PP (sidebar after L9849); no stored spell above your max PP per cast. Release action and storage duration unstated (audit).",
+  "references": [],
+  "automation": "B",
+  "note": "capacity in sidebar; release unstated",
+  "level": "5/9/13/17",
+  "price": "900/4,300/17,000/90,000 gp"
+ },
+ {
+  "line": 9851,
+  "name": "SUMMONER’S BRAND",
+  "kind": "rune",
+  "traits": [
+   "INVESTED",
+   "TRANSLOCATION"
+  ],
+  "level": 10,
+  "price": "6,000 gp",
+  "slot": "any melee weapon",
+  "mechanics": "While wielding: control levels +2; +1 item bonus to checks vs Summoned/Conjured creatures; caster level +1 for spells with those traits.",
+  "references": [
+   "control levels",
+   "Summoned trait",
+   "Conjured trait"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 9863,
+  "name": "TETHER",
+  "kind": "rune",
+  "traits": [
+   "INVESTED",
+   "SAVE",
+   "WARDING"
+  ],
+  "level": 12,
+  "price": "11,000 gp",
+  "slot": "any melee weapon",
+  "activation": "Free (0 AP), once per round after a successful strike",
+  "save": "Will (your Level DC)",
+  "duration": "1 round",
+  "mechanics": "Tether struck foe 1 round: any teleport/plane shift/translocation-trait effect needs Will save vs level DC or fails. Fumble: DC 15 flat or immobilised to start of next turn.",
+  "references": [
+   "translocation trait",
+   "immobilised",
+   "level DC"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 9879,
+  "name": "VEILSTORM",
+  "kind": "rune",
+  "traits": [
+   "FORCE",
+   "INVESTED",
+   "INVOCATION"
+  ],
+  "level": 8,
+  "price": "3,000 gp",
+  "slot": "any melee weapon",
+  "activation": "Free (0 AP), once per round after a successful strike",
+  "save": "basic Reflex",
+  "damage": "1d6 force",
+  "area": "creatures adjacent to target",
+  "mechanics": "1d6 force (basic Reflex) to creatures adjacent to target, wielder immune. Fumble: blinded until end of next turn.",
+  "references": [
+   "blinded"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 9895,
+  "name": "WARPFLARE",
+  "kind": "rune",
+  "traits": [
+   "ALTERATION",
+   "INVESTED",
+   "RARE"
+  ],
+  "level": 9,
+  "price": "4,300 gp",
+  "slot": "any weapon",
+  "damage": "5: 2d6 secondary force",
+  "mechanics": "On hit roll d6 (+1 on/near ley line): 1-4 normal; 5 +2d6 secondary force; 6 Wild Surge (wielder as source).",
+  "references": [
+   "Wild Surge table",
+   "ley line"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 9919,
+  "name": "BLEEDING CROWN",
+  "kind": "weapon",
+  "traits": [
+   "ALTERATION",
+   "INVESTED"
+  ],
+  "level": 9,
+  "price": "5,920 gp",
+  "slot": "held weapon",
+  "damage": "1d8+1 B (battle axe base is S)",
+  "mechanics": "Expert battle axe, AB +2, AR 2, Hand & a Half, Sweep, Potency II, Sanguine rune (text repeated).",
+  "references": [
+   "Battle Axe",
+   "Sanguine",
+   "Potency II"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 9941,
+  "name": "SOULREND",
+  "kind": "weapon",
+  "traits": [
+   "INVESTED",
+   "MAGICAL"
+  ],
+  "level": 14,
+  "price": "26,013 gp",
+  "slot": "held weapon",
+  "damage": "1d12+2 S",
+  "mechanics": "Master bardiche, AB +3, Reach, Versatile P, Potency III, Aetherfang and Essencebreaker runes (text repeated). Core Clumsy trait omitted.",
+  "references": [
+   "Bardiche",
+   "Aetherfang",
+   "Essencebreaker",
+   "Potency III"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 9965,
+  "name": "RITUALISTS EDGE",
+  "kind": "weapon",
+  "traits": [
+   "INVESTED",
+   "TRANSLOCATION"
+  ],
+  "level": 11,
+  "price": "8,002 gp",
+  "slot": "held weapon",
+  "damage": "1d4+1 P",
+  "mechanics": "Expert dagger, AB +2, Agile, Finesse, Thrown 10 ft, Versatile S, Potency II, Summoner's Brand (text repeated).",
+  "references": [
+   "Dagger",
+   "Summoner’s Brand",
+   "Potency II"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 9985,
+  "name": "STARFALL",
+  "kind": "weapon",
+  "traits": [
+   "ALTERATION",
+   "INVESTED"
+  ],
+  "level": 14,
+  "price": "31,200 gp",
+  "slot": "held weapon",
+  "damage": "1d10+2 S",
+  "mechanics": "Master Tel'dorin, AB +3, AR 3 (added trait), Deadly, Elf, Exotic, Finesse, Potency III, Chrono rune (text repeated).",
+  "references": [
+   "Tel’dorin",
+   "Chrono",
+   "Potency III"
+  ],
+  "automation": "B"
+ }
+]

@@ -1,0 +1,91 @@
+{
+  "_id": "VwLRG93bSgWAV2mG",
+  "name": "Hex Ward",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": 1,
+    "range": "30 feet",
+    "area": "",
+    "targets": "1 creature",
+    "duration": "sustained (1 minute)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "+1 status to DB (and, with the +2 PP option, to saving throws) against creatures of the type you designate. Applied by hand."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "increase the bonus by +1 (max +5).",
+        "mods": {}
+      },
+      {
+        "ppCost": 2,
+        "text": "also grant the bonus as a resistance bonus to saving throws.",
+        "mods": {}
+      },
+      {
+        "ppCost": 2,
+        "text": "affect an additional target.",
+        "mods": {
+          "extraTargets": 1
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": false,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Hex, Utility",
+    "description": "<p><strong>HEX UTILITY</strong></p>\n<p><strong>Cast</strong> 1 AP (somatic)</p>\n<p><strong>Range</strong> 30 feet</p>\n<p><strong>Targets</strong> 1 creature</p>\n<p><strong>Duration</strong> sustained (1 minute)</p>\n<p>You summon warding energies to protect the target against attacks from a specific type of foe. Designate any one creature type. The target gains a +1-status bonus to DB against creatures of the chosen type.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> increase the bonus by +1 (max +5).</p>\n<p><strong>+2 PP</strong> also grant the bonus as a resistance bonus to saving throws.</p>\n<p><strong>+2 PP:</strong> affect an additional target<strong>.</strong></p>\n<p><em>Not automated:</em> the bonus counts against one creature type only, and TRG Prime has no chooser for it; add it by hand against those creatures. The +2 PP option for another target applies.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaHex": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!VwLRG93bSgWAV2mG"
+}

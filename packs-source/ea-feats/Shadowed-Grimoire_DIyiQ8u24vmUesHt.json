@@ -1,0 +1,51 @@
+{
+  "_id": "DIyiQ8u24vmUesHt",
+  "name": "Shadowed Grimoire",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 3",
+    "active": true,
+    "description": "<p><strong>WARLOCK</strong></p>\n<p><strong>Prerequisites</strong> Level 3</p>\n<p><em>You have stolen or been gifted a single hidden fragment of your patron’s arcane lore.</em></p>\n<p>You learn an additional spell which may be selected from usual magical traditions.</p>\n<p>This feat may be selected multiple times, but no more than once every three levels.</p>\n<p>Each time you gain a level, you may replace this spell with a new spell</p>\n<p><em>Automated (0.9.0):</em> press <strong>Use</strong> on each copy to choose its spell: from your bonded soul's traditions, base PP no higher than your level + 1 (one more where the soul's +1 applies), as your other spells (minor 5). It is innate with the Focus trait, cast with Charisma (Q37), and leaves with that copy. After you gain a level, the Use offers to replace it. <em>Printed, not enforced:</em> \"no more than once every three levels\".</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Warlock",
+    "repeatable": true,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "shadowedGrimoire",
+      "eaBlock": 6,
+      "eaBookLine": 4052
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!DIyiQ8u24vmUesHt"
+}

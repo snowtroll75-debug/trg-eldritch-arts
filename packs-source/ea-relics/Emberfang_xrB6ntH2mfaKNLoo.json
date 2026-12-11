@@ -1,0 +1,85 @@
+{
+  "_id": "xrB6ntH2mfaKNLoo",
+  "name": "Emberfang",
+  "img": "icons/svg/sword.svg",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 4,
+    "price": 0,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Magical, Relic",
+    "description": "<p><strong>EMBERFANG</strong> (INVESTED, MAGICAL, RELIC)</p>\n<p><strong>Usage</strong> held weapon; <strong>Weight</strong> 4 lbs</p>\n<p><em>Forged in the twilight of the Draconic Age, Emberfang was said to be quenched in the molten heart of Traris by the last of the Fire Dragon Leviathan’s kin. It carried within its steel the lingering spark of that fallen titan, bound by the will of the Ahz’kal who feared Leviathan’s corruption would return</em></p>\n<p><em>For centuries, Emberfang vanished into myth. Some chronicles place it in the hands of the Knights of the Radiance during their earliest crusades against demonic incursions</em></p>\n<p><em>Others whisper it was wielded in secret by a renegade Warden of Vendrai to seal planar tears. When the Fractured Veil tore open reality, Emberfang was sighted once more, its flames burning hotter than ever, as if the disruption of the Veil rekindled its ancient purpose.</em></p>\n<p><em>It is said Emberfang does not merely burn flesh, it scorches corruption, seeking to cauterize the wounds of the world itself.</em></p>\n<p><strong>Dormant (Levels 1–4)</strong></p>\n<p>- Is an expert quality broadsword with the balanced trait.<br>- Has a Potency I weapon rune.<br>- Can cast Light as an innate spell with the focus trait.</p>\n<p><strong>Awakened (Levels 5–8)</strong></p>\n<p>- Potency rune increases to II.<br>- Gains the Flaming I rune.<br>- Can cast Burning Hands as an innate spell with the focus trait.</p>\n<p><strong>Empowered (Levels 9–12)</strong></p>\n<p>- Becomes a master quality broadsword.<br>- Potency rune increases to III<br>- Flaming rune increases to II.<br>- Wielder gains fire resistance.</p>\n<p><strong>Transcendent (Levels 13–16)</strong></p>\n<p>- Potency rune increases to IV<br>- Flaming rune increases to III.<br>- Can cast Fireball as an innate spell with the focus trait.</p>\n<p><strong>Legendary (Levels 17–20)</strong></p>\n<p>- Becomes a legendary quality broadsword.<br>- Potency rune increases to V<br>- Wielder gains fire immunity.<br>- Can cast Meteor Swarm as an innate spell with the focus trait.</p>\n<p><em>Automated (0.17.1, TRG Prime 3.694.0):</em> Bond it with the Relic Bonding Ritual (a general skill action: the performer's trained Arcana, Nature, Occultism or Religion against the Level DC of the wielder's level; the performer pays 1 PP and 250 gp). It then awakens one tier at each of the wielder's daily preparations, up to the tier of the wielder's level. Invest Item asks the tier to invest it at (up to its awakened tier, as the free slots pay: 1 to 5 slots), and only its bonded wielder may invest it; RELIC is one-invested. Invested, its quality, superior trait and runes are rewritten to that tier, its innate spells are granted (focus trait), and its powers are granted as abilities. Uninvested, it is the plain Dormant item without powers.</p>",
+    "damage": "1d8",
+    "damageType": "slashing",
+    "baseDamage": "1d8",
+    "damageTypeOverride": "",
+    "hands": 1,
+    "range": 0,
+    "armourRending": 0,
+    "proficiency": "",
+    "fumbleDC": 10,
+    "attackMode": "melee",
+    "rangeIncrement": 0,
+    "group": "Sword",
+    "category": "Martial",
+    "size": "medium",
+    "attackBonus": 0,
+    "twoHandedGrip": false,
+    "loaded": false,
+    "magazine": 0,
+    "reloadProgress": 0,
+    "usedQuickLoadThisRound": false,
+    "spinBonus": 0,
+    "attackedThisTurn": false,
+    "natural": false,
+    "itemLevel": 0,
+    "quality": "expert",
+    "material": "",
+    "superiorTraits": "balanced",
+    "runes": "Potency I"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-eldritch-arts": {
+      "relic": {
+        "key": "emberfang",
+        "wielderUuid": "",
+        "wielderName": "",
+        "awakened": 0,
+        "investedTier": null,
+        "refusedUntil": 0
+      }
+    },
+    "trg-prime": {
+      "baseCustomisation": {
+        "level": 0,
+        "price": 10,
+        "hp": 0,
+        "weight": 4,
+        "category": "Martial"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.693.0",
+    "createdTime": 1789430400000,
+    "modifiedTime": 1789430400000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!xrB6ntH2mfaKNLoo"
+}

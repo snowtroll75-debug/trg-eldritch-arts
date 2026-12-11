@@ -1,0 +1,51 @@
+{
+  "_id": "lL7hDxbv8g20i9F8",
+  "name": "Malevolent Blast",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>FOCUS WARLOCK</strong></p>\n<p><em>Your patron infuses your Xithra with lingering corruption.</em></p>\n<p>When you hit with your Xithra attack, the target must make a Will save or be Stunned 1.</p>\n<p>On a Critical Hit, the condition increases to Stunned 2.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0, G25):</em> when Xithra hits and this feat's Focus use is ready, you are asked. Yes spends the use and the target rolls a Will save against your innate save DC for Xithra (10 + Charisma + level, with your soul's +1 where it applies; Q136): on a Failure or worse it is <strong>Stunned 1</strong>, or <strong>Stunned 2</strong> if the hit was critical. Not on Xithra Cone, which rolls no attack (minor 8). Refocus or daily preparation restores the use.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus, Warlock",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "malevolentBlast",
+      "eaBlock": 6,
+      "eaBookLine": 3772
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!lL7hDxbv8g20i9F8"
+}

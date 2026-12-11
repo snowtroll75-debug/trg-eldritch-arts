@@ -1,0 +1,51 @@
+{
+  "_id": "uLWg0cZFt6E21HaC",
+  "name": "Enhanced Blast",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 2",
+    "active": true,
+    "description": "<p><strong>WARLOCK</strong></p>\n<p><strong>Prerequisites</strong> Level 2</p>\n<p>Your Xithra Blast is more powerful than most and uses a d8 for damage instead of a d6.</p>\n<p><em>Automated (0.9.0):</em> Xithra's dice are d8s: its base die and every die it gains at 4th and every 4 levels (its critical dice follow the spell's own), and Xithra Cone's too. Written onto your Xithra when the feat arrives, and put back to d6 if it leaves.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Warlock",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "enhancedBlast",
+      "eaBlock": 6,
+      "eaBookLine": 3452
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!uLWg0cZFt6E21HaC"
+}

@@ -1,0 +1,51 @@
+{
+  "_id": "x7jFZQqW5vwxWfPn",
+  "name": "Veilstride",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5, Silent Veil",
+    "active": true,
+    "description": "<p><strong>NYRINN</strong></p>\n<p><strong>Prerequisites</strong> Level 5, Silent Veil</p>\n<p><em>With each step, your form ripples like heat haze, slipping through sight and sound alike.</em></p>\n<p>When you move at least 10 ft in light level 5 (Dim Light) or less before making a melee attack, you have advantage on that attack.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> on your own turn, a melee attack you make after moving at least 10 ft of your own movement (a teleport is not moving), while the ambient light where you stand is 5 or less (Q61), has advantage, named on the roll. Only the first melee attack after that move (Q72): another needs another 10 ft.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Nyrinn",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "veilstride",
+      "eaBlock": 5,
+      "eaBookLine": 2786
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!x7jFZQqW5vwxWfPn"
+}

@@ -1,0 +1,51 @@
+{
+  "_id": "CHfh0R79zhtWEIhA",
+  "name": "Crystal Pulse",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Vir-ellian Heritage",
+    "active": true,
+    "description": "<p><strong>NYRINN</strong></p>\n<p><strong>Prerequisites</strong> Vir-ellian Heritage</p>\n<p><em>Vir-ellian hearts beat in rhythm with the faint hum of absorbed magic, releasing surges of stored brilliance in battle.</em></p>\n<p>When you release energy via your heritage’s blast, you may choose to deal electricity or force damage instead of only force. Also, as a 1 AP (focus) action, you may increase the damage by 1d4.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> your <strong>Vir-ellian Release</strong> asks force or electricity each time you release, and deals 1d4 more (Q69: part of the same 1 AP Focus release, with no extra AP or use).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Nyrinn",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "crystalPulse",
+      "eaBlock": 5,
+      "eaBookLine": 2252
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!CHfh0R79zhtWEIhA"
+}

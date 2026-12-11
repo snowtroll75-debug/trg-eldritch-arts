@@ -1,0 +1,52 @@
+{
+  "_id": "pFHJLUJvXBuQGMrP",
+  "name": "Lightning Rod",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Arcana or Survival 10 ranks, Thunderclap Aura",
+    "active": true,
+    "description": "<p><strong>METAMAGIC STORMCALLER</strong></p>\n<p><strong>Prerequisites</strong> Arcana or Survival 10 ranks, Thunderclap Aura</p>\n<p><strong>PP Cost</strong> +2</p>\n<p><em>You channel bolts of divine storm energy through your enemies, turning them into conduits.</em></p>\n<p>When you hit a creature with a spell that deals electricity damage, you may mark them as a Lightning Rod. The next time you cast a spell with the electricity trait before the end of your next turn, all enemies within 10 ft of the marked creature take splash damage equal to half the spell’s damage dice. If the marked creature is wearing or holding metal, they take a –2 penalty on their initial save.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> an option in the spell's own <strong>Warp?</strong> dialog on a spell that deals electricity damage (its own type or Elemental Spell's): <strong>+2 PP</strong>. On Elemental Spell's electricity, tick Elemental Spell with it: taken without it, the cast goes on, the card says nothing is marked, and its 2 PP are still paid. Once the cast has gone off you choose one creature it hit (a spell attack's hit, or a creature that saved against it and took the electricity), which is <strong>marked</strong> until the end of your next turn; one mark at a time, a new one replacing the old. The next time you cast a spell with the electricity trait before then, as it settles every enemy within 10 feet of the marked creature (not the creature itself) takes half that spell's damage dice, rounded down, as electricity damage with no save (Q127); the mark then ends. While marked, the creature takes −2 on its save against a spell with the electricity trait: applied by itself when it wears metal armour, offered as a tick when it only holds metal (the GM's). \"Arcana or Survival 10 ranks\" is read by the feat picker (G9).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Metamagic, Stormcaller",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "lightningRod",
+      "compoundSkillPrerequisites": true,
+      "eaBlock": 6,
+      "eaBookLine": 3716
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!pFHJLUJvXBuQGMrP"
+}

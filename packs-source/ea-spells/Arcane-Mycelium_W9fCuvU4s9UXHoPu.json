@@ -1,0 +1,139 @@
+{
+  "_id": "W9fCuvU4s9UXHoPu",
+  "name": "Arcane Mycelium",
+  "img": "systems/trg-prime/assets/spells/alteration.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 6,
+    "castAP": 2,
+    "range": "60 ft",
+    "area": "10-ft radius",
+    "targets": "",
+    "duration": "1 minute",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "difficultTerrain",
+        "target": "area",
+        "label": "Arcane Mycelium"
+      },
+      {
+        "kind": "entryCheck",
+        "target": "area",
+        "label": "Arcane Mycelium",
+        "save": "reflex",
+        "atTurnStart": true,
+        "degrees": {
+          "heroic": {
+            "unaffected": true
+          },
+          "critical": {
+            "unaffected": true
+          },
+          "success": {
+            "unaffected": true
+          },
+          "partial": {
+            "text": "is slowed 1 until the end of its next turn",
+            "rows": [
+              {
+                "kind": "condition",
+                "target": "targets",
+                "condition": "slowed",
+                "value": 1,
+                "duration": "until the end of its next turn"
+              }
+            ]
+          },
+          "failure": {
+            "text": "is slowed 1 until the end of its next turn",
+            "rows": [
+              {
+                "kind": "condition",
+                "target": "targets",
+                "condition": "slowed",
+                "value": 1,
+                "duration": "until the end of its next turn"
+              }
+            ]
+          },
+          "fumble": {
+            "text": "is slowed 2 until the end of its next turn",
+            "rows": [
+              {
+                "kind": "condition",
+                "target": "targets",
+                "condition": "slowed",
+                "value": 2,
+                "duration": "until the end of its next turn"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "the mycelium becomes reactive—when a creature in the area casts a spell, it takes 2d6 essence damage (basic Fort) as the threads leech magical energy.",
+        "mods": {
+          "unlocks": [
+            "eaMyceliumReactive"
+          ]
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": true
+    },
+    "traits": "Alteration, Save",
+    "description": "<p><strong>ALTERATION SAVE</strong></p>\n<p><strong>Tradition</strong> arcane, verdant</p>\n<p><strong>Cast</strong> 2 AP (focus, somatic, verbal)</p>\n<p><strong>Range</strong> 60 ft</p>\n<p><strong>Area</strong> 10-ft radius</p>\n<p><strong>Duration</strong> 1 minute</p>\n<p>You conjure a bloom of arcane-charged fungal threads that spread across the surface of the terrain, creating a pulsing, semi-sentient network of glowing mycelium.</p>\n<p>Creatures that enter or begin their turn in the area must succeed on a Reflex save.</p>\n<p><strong>Success</strong> target is unaffected</p>\n<p><strong>Failure</strong> target is slowed 1 until the end of their next turn.</p>\n<p><strong>Fumble</strong> target is slowed 2 until the end of their next turn.</p>\n<p>The affected area is considered Difficult Terrain and emits dim light in a colour matching your magical tradition.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> the mycelium becomes reactive—when a creature in the area casts a spell, it takes 2d6 essence damage (basic Fort) as the threads leech magical energy.</p>\n<p><em>Automated (0.16.0, TRG Prime 3.692.0):</em> the 10-foot radius is difficult terrain, and a creature that enters it or begins its turn in it rolls a Reflex save at your Save DC: Failure (and Partial, m42) slowed 1, Fumble slowed 2, until the end of its next turn (H3a). With the +2 PP option, a creature that casts a spell while inside takes 2d6 essence damage (a basic Fortitude save at your Save DC) as its casting check is about to be rolled. The area emits dim light: inside it the light level is at least Dim Light (5), as a light source gives (TRG Prime 3.692.0's Region light), so it brightens darkness and never dims a brighter place. The colour of your tradition is cosmetic and is not drawn.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "arcaneMycelium"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!W9fCuvU4s9UXHoPu"
+}

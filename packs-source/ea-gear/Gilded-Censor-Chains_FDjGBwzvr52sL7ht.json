@@ -1,0 +1,48 @@
+{
+  "_id": "FDjGBwzvr52sL7ht",
+  "name": "Gilded Censor Chains",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 1,
+    "price": 20,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p><strong>GILDED CENSOR CHAINS</strong></p>\n<p>Ornate chains fitted for suspending or swinging ritual censors. When used properly in conjunction with incense, they allow a caster to extend the censors effects (such as calming or sanctifying smoke) to a 20-foot radius instead of 10 feet.</p>\n<p><em>Table:</em> 20 gp, size M, level 0, 1 lb. Doubles censer/incense radius to 20 ft.</p>\n<p><em>Not automated:</em> a censer's smoke reaching 20 feet instead of 10 has no rolled effect; the radius is the table's.</p>",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "M",
+    "itemLevel": 0,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Goods",
+    "gearCategoryInferred": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!FDjGBwzvr52sL7ht"
+}

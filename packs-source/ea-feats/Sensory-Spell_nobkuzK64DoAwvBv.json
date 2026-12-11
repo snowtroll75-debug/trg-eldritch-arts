@@ -1,0 +1,51 @@
+{
+  "_id": "nobkuzK64DoAwvBv",
+  "name": "Sensory Spell",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>ADEPT METAMAGIC SHADOW</strong></p>\n<p><strong>PP Cost</strong> +1</p>\n<p><em>You don’t just cast spells—you announce them. With sound and spectacle, your magic becomes a stage, a message, and a weapon all at once.</em></p>\n<p>You alter the sensory experience of a spell you cast, weaving illusionary elements into its casting and effects. When you apply this metamagic, choose any number of the following sensory modifications:</p>\n<p><strong>Visual</strong> Change the spell’s colour, shape, glow, or visual intensity (e.g., a lightning bolt becomes blood-red or forms into a dragon’s maw).</p>\n<p><strong>Auditory</strong> Add dramatic sound effects like thunder, whispers, screams, chimes, or song.</p>\n<p><strong>Olfactory</strong> Emit scents (e.g., brimstone, roses, decay).</p>\n<p><strong>Ambient Flair</strong> Project your sigil, create trailing effects like feathers, embers, or mist, or add thematic overlays.</p>\n<p>These changes have no mechanical impact on the spell’s function but can be used to mislead, intimidate, or entertain. If used to enhance a Deception, Intimidate, or Perform check made as part of or immediately after the casting, you gain a +2 bonus to the roll.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> an option in the spell's own <strong>Warp?</strong> dialog: <strong>+1 PP</strong>. The visual, auditory, olfactory or ambient change is yours to describe, and has no mechanical effect. Once the cast has gone off, your next Deception, Intimidate or Perform check before the end of your turn has +2, applied by itself and then spent.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Adept, Metamagic, Shadow",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "sensorySpell",
+      "eaBlock": 6,
+      "eaBookLine": 4032
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!nobkuzK64DoAwvBv"
+}

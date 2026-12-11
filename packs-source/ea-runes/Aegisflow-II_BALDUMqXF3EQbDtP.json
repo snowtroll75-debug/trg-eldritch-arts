@@ -1,0 +1,58 @@
+{
+  "_id": "BALDUMqXF3EQbDtP",
+  "name": "Aegisflow II",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 36000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Warding",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 14,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "description": "<p><strong>AEGISFLOW</strong> (INVESTED, WARDING)</p>\n<p><strong>Usage</strong> inscribed onto armour</p>\n<p><em>This rune subtly shifts the point of impact across the wearer’s body, dispersing blows with a faint shimmer of force.</em></p>\n<p>When you are hit and your armour lacks coverage (bracers/greaves) for a location, you may apply DR based upon the level of the rune to a location not normally covered by that armour (such as unarmoured limbs).</p>\n<p><strong>AEGISFLOW II</strong> — Level 14; Price 36,000 gp. You apply all of your armours DR.</p>\n<p><em>Automated (0.14.0, TRG Prime 3.689.0):</em> On a critical to a location the armour does not cover, the armour gives that location half its DR (I) or all of it (II). A hit that is not a critical meets every worn piece's DR already.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eaAegisflow",
+        "tier": 2,
+        "on": [
+          "armour"
+        ],
+        "automation": "declared"
+      }
+    },
+    "trg-eldritch-arts": {
+      "rune9b": "eaAegisflow"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.689.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!BALDUMqXF3EQbDtP"
+}

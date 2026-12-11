@@ -1,0 +1,49 @@
+{
+  "_id": "XBZu7fB1jey2hpIY",
+  "name": "Vir-ellian",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>The Vir-ellian carry within them crystalline growths that shimmer faintly with the magic they have absorbed over countless years. These living shards of arcane energy pulse softly under their skin, a visible reminder of their power to capture and manipulate the lingering energies of the world. The Vir-ellian are often seen as the living vessels of magic’s remnants, capable of both preserving and unleashing the energies others might overlook. Their presence sparkles faintly in the gloom, a beacon of captured arcane brilliance.</p>\n<p>When using Magic Drain, you drain an additional amount of PP equal to your class bonus. Furthermore, you can release the energy as a 1 AP (concentrate, focus) action inflicting 1d4 force damage per PP to all creatures within your Magic Drain aura (basic Will).</p>\n<p><em>Automated:</em> Magic Drain drains your class bonus in PP more. <em>Granted:</em> the release, as the <strong>Vir-ellian Release</strong> ability (B1-7, B1-8).</p>",
+    "sourceRace": "Nyrinn",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "",
+    "grantedWeapons": "",
+    "racialAbilities": "Vir-ellian Release",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaMagicDrainBonus": "classBonus"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!XBZu7fB1jey2hpIY"
+}

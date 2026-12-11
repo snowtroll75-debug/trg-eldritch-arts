@@ -1,0 +1,52 @@
+{
+  "_id": "pzTBL78BNzkSYqTt",
+  "name": "Elemental Exhalation",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Arcana or Nature 8 ranks",
+    "active": true,
+    "description": "<p><strong>BLOOD-OF-THE-WYRM FOCUS INVOCATION</strong></p>\n<p><strong>Prerequisites</strong> Arcana or Nature 8 ranks</p>\n<p><strong>Action</strong> 2 AP</p>\n<p><strong>PP Cost</strong> 2</p>\n<p><em>You manifest the iconic mark of dragonkind — a devastating breath weapon. \\`</em></p>\n<p>You unleash a breath weapon in either a 30-ft cone or 60-ft line (based upon your dragon type). The breath weapon inflicts 1d6 damage per two levels. A target may make a basic Reflex save to avoid damage.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> Offered with Arcana or Nature at 8 ranks (G9). <strong>Use</strong> (2 AP, 2 PP, its Focus use): target the creatures in your breath first — a 60-ft line for cave (acid) or light (electricity), a 30-ft cone for cold, fire, forest (poison) or sea (sonic) (Q107). Each takes 1d6 per two levels (rounded down) of your dragon type's energy, plus your per-die spell damage bonuses (Q70), with a basic Reflex save against your Level DC (it is not a spell, so spell DC bonuses do not reach it). Refocus or daily preparation restores the use.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Blood of the Wyrm, Focus, Invocation",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "elementalExhalation",
+      "compoundSkillPrerequisites": true,
+      "eaBlock": 6,
+      "eaBookLine": 3460
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!pzTBL78BNzkSYqTt"
+}

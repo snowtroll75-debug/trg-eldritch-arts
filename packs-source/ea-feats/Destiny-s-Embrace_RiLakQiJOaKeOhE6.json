@@ -1,0 +1,51 @@
+{
+  "_id": "RiLakQiJOaKeOhE6",
+  "name": "Destiny’s Embrace",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Sense Motive 6 ranks",
+    "active": true,
+    "description": "<p><strong>FATESPINNER</strong></p>\n<p><strong>Prerequisites</strong> Sense Motive 6 ranks</p>\n<p><em>Your grasp of fate allows you to shield yourself or an ally from impending danger.</em></p>\n<p>You may use your Foreseen ability to force an enemy to reroll an attack check against one of your allies.</p>\n<p><em>Automated (0.9.0):</em> when a creature that is not your ally hits one of your allies within 30 feet of you with an attack, and your reaction and Foreseen Danger's Focus use are ready, you are asked: yes spends both and the attacker rerolls; the second result stands (Q114: the Focus use is still spent). Not offered on a miss, nor for an attack on you.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Fatespinner",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "destinysEmbrace",
+      "eaBlock": 6,
+      "eaBookLine": 3382
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!RiLakQiJOaKeOhE6"
+}

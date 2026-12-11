@@ -1,0 +1,52 @@
+{
+  "_id": "UzORmkRKWvsCaD1z",
+  "name": "Grave Soil",
+  "img": "icons/svg/item-bag.svg",
+  "type": "consumable",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 50,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Consumable Uncommon",
+    "description": "<p><strong>GRAVE SOIL</strong> (UNCOMMON)</p>\n<p>Damp earth harvested from ancient burial grounds, grave soil thrums with a faint, unsettling chill. Necromancers mix it into circles or scatter it in their hands to call upon death’s resonance. While it amplifies necromantic power, many priests warn that prolonged use invites spirits too restless to control.</p>\n<p><strong>Effect:</strong> Spells with the essence trait deal +1 damage die.</p>\n<p><strong>Backlash:</strong> On failure, the caster becomes Frightened 1 and hears ghostly whispers for 1d6 rounds (–2 penalty to Spellcraft checks).</p>\n<p><em>Table:</em> 50 gp, level 1. Essence spells deal +1 damage die. <em>Backlash:</em> Caster is Frightened 1 and –2 Spellcraft for 1d6 rounds.</p>\n<p><em>Automated (0.13.1, TRG Prime 3.688.1):</em> Offered on an Essence spell with damage dice: one more die of the spell's own size. Backlash on a Failure, Fumble or Blunder of the Spellcraft check: Frightened 1 for 1d6 rounds, and −2 to Spellcraft checks for as long (one roll for both, each 1 round shorter with Catalyst Affinity). When you cast a spell, TRG Prime asks which catalyst to use (one per spell), offering only those that fit the spell; it is consumed whether the spell succeeds or fails (a cast called off and refunded spends nothing). Also offered to a ritual's primary, before the ritual check. Not offered on a cast from an item, a stored or threaded spell, an innate spell, a cast whose check is a Strike's roll, or a cantrip with no attack. A catalyst's added damage on a spell with neither an attack nor a save lands in full (no basic Reflex). Catalyst Affinity (the backlash's HP damage, recurring damage and Bleeding included, −2 per level in all; Soul Drain unchanged; condition rounds −1 to at least 1; Stunned 3 → 2), Catalyst Mastery (no backlash on a Failure) and Catalyst Conservation (a DC 15 flat check to keep it; never on a Fumble or Blunder) are read by themselves. Backlash damage is applied to you, conditions with their clocks.</p>",
+    "uses": {
+      "value": 1,
+      "max": 1
+    },
+    "activation": "",
+    "itemLevel": 1
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "consumable": {
+        "kind": "other"
+      }
+    },
+    "trg-eldritch-arts": {
+      "catalyst": "graveSoil"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.688.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!UzORmkRKWvsCaD1z"
+}

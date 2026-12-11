@@ -1,0 +1,54 @@
+{
+  "_id": "GXUde8mP8621eCUu",
+  "name": "Birthrager",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Arcana skill 2 ranks",
+    "active": true,
+    "description": "<p><strong>BERSERKER</strong></p>\n<p><strong>Prerequisites</strong> Arcana skill 2 ranks</p>\n<p><strong>Progression Requirements</strong> Arcana +10 ranks</p>\n<p><em>While many ferocious combatants can tap into a deep reservoir of buried rage, birthragers have an intrinsic power that seethes within. Like Magi, birthragers’ veins surge with arcane power.</em></p>\n<p>You have a trace of Sorcerous blood inside you and can bend it to your will. You become an instinctive caster and gain a BSB equal to half your level (round up). You may select any one Sorcerer birthright and gain its associated specialist spell and cantrip (PP 0). You may also select feats which are available to the Sorcerer (Adept) class.</p>\n<p>Furthermore, whilst raging you may cast spells ignoring any usual restrictions for casting spells whilst raging and using concentrate actions.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> Offered only to a character with the Frenzy feat (BERSERKER). You become an instinctive caster, with a BSB of at least half your level rounded up (G11; a higher BSB is kept). <strong>Use</strong> chooses one Sorcerer birthright (not Wild, Q100): its specialist spell and its PP 0 cantrip are added to your spells, and if your sheet names no magical tradition the birthright's is set, so its first key ability is your magical ability and your PP pool is that tradition's (Q100). A Dragon pick also asks your dragon type, and the pick counts as that Birthright for the Sorcerer feats that ask for it. You may take feats open to the Sorcerer (Adept). While raging you may cast spells and sustain them (G10, Q104); other Concentrate actions stay barred. The specialist spell is not High Magic.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Berserker",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": "",
+    "progressionRequirements": "Arcana +10 ranks",
+    "casterStyle": "instinctive"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "birthrager",
+      "castsWhileRaging": true,
+      "eaBlock": 6,
+      "eaBookLine": 2902
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!GXUde8mP8621eCUu"
+}

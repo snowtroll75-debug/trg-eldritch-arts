@@ -1,0 +1,43 @@
+{
+  "_id": "3F3tywmwKnR2H7Ok",
+  "name": "Innate Magic",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>Innate Magic:</strong> You gain one free cantrip each day from any magical tradition. This spell is cast using your Spellcraft attribute.</p>\n<p><em>Automated:</em> <strong>Use</strong> chooses today's cantrip, from any tradition. It is added as a spell you cast with Spellcraft, not innate. Using it again replaces the pick, and daily preparation reminds you that you may choose again.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Scaelyn",
+    "sourceClass": "",
+    "traits": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "innateMagic"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!3F3tywmwKnR2H7Ok"
+}

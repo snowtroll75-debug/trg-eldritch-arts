@@ -1,0 +1,50 @@
+{
+  "_id": "JqCMLVvE4zafnqxU",
+  "name": "Dispel Power",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Power Manipulation 8 ranks, Disrupt Magic",
+    "active": true,
+    "description": "<p><strong>Prerequisites</strong> Power Manipulation 8 ranks, Disrupt Magic</p>\n<p><em>Your mastery of magic allows you to disrupt spells instinctively, forcing arcane structures to collapse through sheer will alone.</em></p>\n<p>You can use the Dispel (Power Manipulation) action without expending PP. You replace the PP cost with your caster level When making a check in this way replace the usual Dispel results with the following:</p>\n<p><strong>Critical</strong> You dispel the effect.</p>\n<p><strong>Success</strong> You suppress the effect for 1 minute, after which it resumes and finishes any remaining duration.</p>\n<p><strong>Failure</strong> You fail to dispel the effect.</p>\n<p><strong>Fumble</strong> You fail to dispel the effect and trigger a resonance event. Furthermore, you cannot attempt to dispel this effect again.</p>\n<p>Dispelling magic in this way is more difficult than making a normal Dispel action and has a Very Hard (DC +5) difficulty. Furthermore, this action has the Focus trait.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0; Graham's Q84):</em> offered as a tick on your Dispel prompt — the Dispel action, and Counter Spell's free Dispel — while its Focus use remains. Ticked, no PP is spent and the counteract value is your caster level in place of the PP declared, compared as Dispel compares. The check is Very Hard (+5), Disrupt Magic's +2 still applies, and the results are this feat's, not Dispel's: a Heroic reads as the Critical, a Partial as the Failure, a Blunder as the Fumble. On a Fumble a Resonance event is rolled. Dispelling, the 1-minute suppression and \"you cannot attempt to dispel this effect again\" are said on the card and are the GM's to apply, as Dispel's own results are. Focus: one use, restored by Refocus or daily preparation.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 5,
+      "eaBookLine": 4374
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!JqCMLVvE4zafnqxU"
+}

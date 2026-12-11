@@ -1,0 +1,51 @@
+{
+  "_id": "oB1nf6X3BB7HZ7Io",
+  "name": "Resonance Surge",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BSB +3, Wild Birthright",
+    "active": true,
+    "description": "<p><strong>FOCUS SORCERER</strong></p>\n<p><strong>Prerequisites</strong> BSB +3, Wild Birthright</p>\n<p><em>Your connection to high magic surges wildly, occasionally empowering your spells.</em></p>\n<p>You may automatically warp a spell that you are casting by 2 PP without expending the additional PP or increasing the casting DC. Such surges come at a cost however and automatically trigger a Resonance Event (which is resolved after the effects of the spell you cast).</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0, G5, G9, G25; Graham's Q148, Q100):</em> offered only to a Sorcerer with the Wild birthright. <strong>Use</strong> (its Focus use, spent as it is armed) arms your next levelled spell (not a cantrip, an innate spell, an item's, a ritual or a stored spell's release): the Warp? dialog applies <strong>Resonance Surge</strong> to it without a tick, so up to 2 PP of that spell's own warping options are free and add nothing to the Casting DC (the core's free-warp credit, through module metamagic); metamagic is not covered, an excess is paid as usual and an unused part is lost. Once that spell has resolved, a Resonance event is rolled as that cast's own (a High Magic cast's disadvantage and the suppressors apply), and the surge is spent; a cast called off at the target picker keeps it. Daily preparation disarms an unused surge.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus, Sorcerer",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "resonanceSurge",
+      "eaBlock": 6,
+      "eaBookLine": 3938
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!oB1nf6X3BB7HZ7Io"
+}

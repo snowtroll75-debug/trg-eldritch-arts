@@ -1,0 +1,75 @@
+{
+  "_id": "NqLCtUJSwiMHi7xY",
+  "name": "Alter Corpse",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 2,
+    "castAP": 2,
+    "range": "touch",
+    "area": "",
+    "targets": "1 corpse",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Decompose or Restore, chosen as it is cast; the corpse is the table's."
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Highmagic, Utility",
+    "description": "<p><strong>HIGHMAGIC UTILITY</strong></p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> touch</p>\n<p><strong>Targets</strong> 1 corpse</p>\n<p>There are two specific uses of this spell, one of which must be selected when the spell is first cast.</p>\n<p>DECOMPOSE</p>\n<p>You rapidly decompose the flesh from a single corpse of size Huge or smaller, leaving behind a perfectly cleaned skeleton.</p>\n<p>RESTORE</p>\n<p>You grow flesh on a decomposed or skeletonized corpse of a Medium or smaller creature.</p>\n<p><em>Not automated:</em> the spell targets the corpse (an object). The use — Decompose or Restore — is chosen as it is cast and said on the card; the corpse itself is the table's.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "alterCorpse",
+      "targetsObject": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!NqLCtUJSwiMHi7xY"
+}

@@ -1,0 +1,58 @@
+{
+  "_id": "hjU0PP5j8GDhXw9C",
+  "name": "Path of the Divine Arm",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Spellblade 1st level",
+    "active": true,
+    "description": "<p>You are a sacred blade in mortal form—an agent of divine will who carries the power of the gods into battle. Some Divine Arms are champions of temples and knightly orders; others are lone crusaders who serve their faith in personal, sometimes grim, ways. The gods grant you limited miracles, but your true service is in steel.</p>\n<p>Your weapon becomes a vessel of holy judgment or sacred protection. Each swing is not just a strike of metal, but a statement of purpose—guided by the divine, forged in devotion.</p>\n<p><strong>KEY ABILITY SCORE</strong></p>\n<p>Wisdom (min +2)</p>\n<p><strong>BONUS SKILLS</strong></p>\n<p>Religion & Sense Motive</p>\n<p><strong>SACRED CHANNEL</strong> FOCUS HEALING SOUL</p>\n<p>When you hit with a weapon attack, you may spend 1 PP to heal yourself of 1d8 HP. At 5<sup>th</sup> level and then every 5 levels thereafter, the amount healed increases by 1d8.</p>\n<p><strong>PATH SPELL</strong></p>\n<p>You gain the Shielding Strike specialist spell.</p>\n<p><em>Automated (0.7.0, TRG Prime 3.682.0):</em> Wisdom is your magical ability and Divinity your tradition (your Spellcraft, your PP's static bonus, your book's spells). Religion and Sense Motive are class skills. <strong>Sacred Channel</strong> and <strong>Shielding Strike</strong> (a specialist spell, always ready) are granted at 1st.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Spellblade",
+    "traits": "",
+    "grantedSpells": "1: Shielding Strike",
+    "grantedAbilities": "Sacred Channel",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Spellblade",
+        "level": 1
+      },
+      "classMagic": {
+        "ability": "wisdom",
+        "tradition": "divinity"
+      },
+      "classSkills": [
+        "Religion",
+        "Sense Motive"
+      ],
+      "eaSpellbladePath": "Path of the Divine Arm"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!hjU0PP5j8GDhXw9C"
+}

@@ -1,0 +1,59 @@
+{
+  "_id": "2GAzO9pocdkQ8V2b",
+  "name": "Transcendent",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 4200,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alteration, Invested",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 8,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "description": "<p><strong>TRANSCENDENT</strong> (ALTERATION, INVESTED)</p>\n<p><strong>Level</strong> 8; <strong>Armour/Shield Price</strong> 4,200 gp/3,000 gp; <strong>Usage</strong> inscribed onto armour or shield</p>\n<p><em>This rune harmonises armour with the magical weave, allowing spellcasters to wear armour without hindering their magic.</em></p>\n<p>This rune negates the penalty for casting spells whilst wearing armour.</p>\n<p>Be aware that it still does not allow a Druid to wear metal armour.</p>\n<p><em>Automated (0.14.0, TRG Prime 3.689.0):</em> The armour adds no casting penalty: neither its tradition's nor High Magic's DR × 4 (Graham's Q199). It still does not allow a Druid to wear metal armour.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eaTranscendent",
+        "tier": 1,
+        "on": [
+          "armour",
+          "shield"
+        ],
+        "automation": "declared"
+      }
+    },
+    "trg-eldritch-arts": {
+      "rune9b": "eaTranscendent"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.689.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!2GAzO9pocdkQ8V2b"
+}

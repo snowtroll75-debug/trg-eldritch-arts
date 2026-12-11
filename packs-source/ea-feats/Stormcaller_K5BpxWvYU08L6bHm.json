@@ -1,0 +1,52 @@
+{
+  "_id": "K5BpxWvYU08L6bHm",
+  "name": "Stormcaller",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Storm Birthright, Survival 2 ranks",
+    "active": true,
+    "description": "<p><strong>SORCERER</strong></p>\n<p><strong>Prerequisites</strong> Storm Birthright, Survival 2 ranks</p>\n<p><em>Where the wind howls and the sky rages, you thrive. The fury of the storm answers your call, and you wield the elements with terrifying precision, striking down your enemies with bolts of lightning and gusts of unrelenting wind.</em></p>\n<p>You may use Gale Step as a 0 AP action. Furthermore, when you cast Storm Bolt, it costs 1 less PP.</p>\n<p>Finally, you gain following warping option which may be applied the Storm Bolt spell:</p>\n<p><strong>+2 PP:</strong> the spell gains the Save trait and now affects all creatures in a 10’ radius. Targets may make a basic Reflex saving throw to resist.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> <strong>Gale Step</strong> is 0 AP for you (the Use asks no AP). <strong>Storm Bolt</strong> costs you 1 PP less to pay (G4; the Casting DC, cap and save DC read its PP as cast, Q93; to 0, as no minimum is printed). <em>Granted:</em> the warp as <strong>Storm Bolt (Burst)</strong>, a variant spell cast at 3 PP (1 + 2), which you pay 2: a basic Reflex save in a 10-foot radius (the audit's N9). <em>Gated (G9):</em> offered only to a Sorcerer whose birthright is Storm; <em>no later archetype</em> after it (Q91).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Sorcerer",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Storm Bolt (Burst)",
+    "grantedAbilities": "",
+    "grantedFeats": "",
+    "progressionRequirements": "cannot progress"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "stormcaller",
+      "eaBlock": 6,
+      "eaBookLine": 3178
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!K5BpxWvYU08L6bHm"
+}

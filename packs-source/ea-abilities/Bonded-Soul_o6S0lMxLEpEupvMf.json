@@ -1,0 +1,59 @@
+{
+  "_id": "o6S0lMxLEpEupvMf",
+  "name": "Bonded Soul",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Warlock 1st level",
+    "active": true,
+    "description": "<p>As a Warlock you have bound your soul to a powerful entity. This entity determines the source of your power and grants you a number of abilities (see below).</p>\n<p>You select a Bonded Soul from the below list. Your Bonded Soul grants you the following abilities:</p>\n<p><strong>BONUS SKILLS</strong></p>\n<p>You gain these skills as class skills at 1st level.</p>\n<p><strong>SPECIAL ABILITY</strong></p>\n<p>Your Bonded Soul will grant you a unique special ability as detailed here.</p>\n<p><strong>AVAILABLE SPELLS</strong></p>\n<p>Your Bonded Soul determine the traditions of magic that you may select your spells from and any additional spells which may also be available.</p>\n<p><em>Automated:</em> press Use to choose one of the eight. The soul is added to your sheet; press Use on it to choose the spells and cantrips you are owed. It is a one-off choice; to change it, delete the soul.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warlock",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Warlock",
+        "level": 1
+      },
+      "abilityChoices": [
+        "The Celestial Sentinel",
+        "The Crystal Archon",
+        "The Emberlord",
+        "The Infernal Tempter",
+        "The Pale Reaper",
+        "The Verdant Spirit Walker",
+        "The Void Seer",
+        "The Whispered Sage"
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!o6S0lMxLEpEupvMf"
+}

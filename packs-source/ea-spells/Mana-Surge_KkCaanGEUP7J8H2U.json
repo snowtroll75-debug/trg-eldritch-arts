@@ -1,0 +1,93 @@
+{
+  "_id": "KkCaanGEUP7J8H2U",
+  "name": "Mana Surge",
+  "img": "systems/trg-prime/assets/spells/alteration.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 12,
+    "castAP": 2,
+    "range": "touch",
+    "area": "",
+    "targets": "1 willing creature",
+    "duration": "1 minute",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "freeWarp",
+        "target": "targets",
+        "trait": "*",
+        "value": 1,
+        "raisesSaveDC": true
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "the duration increases to 10 minutes.",
+        "mods": {
+          "durationText": "10 minutes"
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "each spell is warped by 2 PP.",
+        "mods": {
+          "bonusValue": 1,
+          "bonusMax": 2
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Alteration, Force, Utility",
+    "description": "<p><strong>ALTERATION FORCE UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> touch</p>\n<p><strong>Target</strong> 1 creature</p>\n<p><strong>Duration</strong> 1 minute</p>\n<p>You amplify the magic coursing through a willing creature’s body, increasing the potency of their spells. All spells that the target casts for the duration of the spell are warped by 1 PP for free, without increasing the casting DC. The Save DC of the spell is increased as normal.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> the duration increases to 10 minutes.</p>\n<p><strong>+4 PP:</strong> each spell is warped by 2 PP.</p>\n<p><em>Automated (0.10.0, TRG Prime 3.685.0):</em> for the duration, the first 1 PP of warping on each spell the willing creature casts is free (the core's free warp, every spell); it does not raise the casting DC or count against its maximum PP per cast, and it does raise the Save DC \"as normal\" (Q162, H9b). The spell's own warps only, not metamagic; a cantrip cannot be warped. +2 PP: 10 minutes. +4 PP: 2 PP.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "manaSurge"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!KkCaanGEUP7J8H2U"
+}

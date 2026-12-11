@@ -1,0 +1,51 @@
+{
+  "_id": "hsOqmepCH6sFX6RI",
+  "name": "Iron Ward",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Arcana 6 ranks",
+    "active": true,
+    "description": "<p><strong>FOCUS FERROMANCER MANIPULATE</strong></p>\n<p><strong>Prerequisites</strong> Arcana 6 ranks</p>\n<p><strong>Action</strong> 1 AP</p>\n<p><em>You weave a shield of glinting shards that orbit and deflect blows.</em></p>\n<p>You weave a shield of metal shards around that grants a +2-circumstance bonus to DB until the start of your next turn.</p>\n<p><em>Automated (0.9.0):</em> <strong>Use</strong> (1 AP in combat; Manipulate, its trait asked of the core and recorded): +2 circumstance to DB until the start of your next turn (1 round out of combat). A Focus feat: one use, restored by Refocus or daily preparation.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus, Ferromancer, Manipulate",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "ironWard",
+      "eaBlock": 6,
+      "eaBookLine": 3656
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!hsOqmepCH6sFX6RI"
+}

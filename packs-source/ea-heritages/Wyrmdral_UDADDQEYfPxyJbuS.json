@@ -1,0 +1,150 @@
+{
+  "_id": "UDADDQEYfPxyJbuS",
+  "name": "Wyrmdral",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>One in every thousand Scaelyn eggs hatches differently, producing a Wyrmdral. The Wyrmdral are larger and more powerful than their smaller brethren. A Wyrmdral uses the following racial mechanics instead of those provided above:</p>\n<p><strong>Ability Modifiers</strong> Str +1, Dex -1, Int +1 Cha +1; <strong>Size:</strong> Medium; <strong>Speed:</strong> 25 feet <strong>Power Points:</strong> +1</p>\n<p>Furthermore, a Wyrmdral must select one of the following element types: <em>acid, cold, electricity, fire or poison.</em></p>\n<p>The Wyrmdral gains resistance to its element and also gains a +1 modifier to Spellcraft checks (including attack) and Spell Saving Throws when casting spells of their elemental type.</p>\n<p>Wyrmdral are usually the leaders of the Scaelyn people.</p>\n<p><em>Applied automatically:</em> Medium size and the Wyrmdral's own line, <strong>instead of</strong> the Scaelyn's. The heritage's effect sets Medium and adds Str +1, Dex −2, Con +1, Int −1, Cha +1, so race and heritage together give the printed Str +1, Dex −1, Int +1, Cha +1. The race's Power Points (+1) stand; the heritage adds none. <em>Automated:</em> this heritage's <strong>Use</strong> chooses your element (acid, cold, electricity, fire or poison). You gain resistance to it, +1 to the Spellcraft check of a spell with that trait (a learned spell's attack is that check), and +1 to that spell's save DC (B1-11).</p>",
+    "sourceRace": "Scaelyn",
+    "abilityModifiers": "Str +1, Dex -1, Int +1, Cha +1",
+    "grantedFeats": "",
+    "grantedSpells": "",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [
+    {
+      "_id": "TRYGoB7OVeSQ4sQw",
+      "name": "Wyrmdral: racial adjustments",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.attributes.strength.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.dexterity.racial",
+          "mode": 2,
+          "value": "-2",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.constitution.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.intelligence.racial",
+          "mode": 2,
+          "value": "-1",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.charisma.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Str +1, Dex -2, Con +1, Int -1, Cha +1",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!UDADDQEYfPxyJbuS.TRYGoB7OVeSQ4sQw"
+    },
+    {
+      "_id": "YZYahOHRu83Iik8q",
+      "name": "Wyrmdral: size",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.identity.size",
+          "mode": 5,
+          "value": "medium",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Medium size, instead of the race's.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!UDADDQEYfPxyJbuS.YZYahOHRu83Iik8q"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "wyrmdral"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!UDADDQEYfPxyJbuS"
+}

@@ -1,0 +1,98 @@
+{
+  "_id": "kigCOnPAfToTc472",
+  "name": "Delay Affliction",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": 2,
+    "range": "touch",
+    "area": "",
+    "targets": "1 creature",
+    "duration": "1 minute",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Choose fatigued, frightened or sickened: the target ignores it until the hex ends, once per daily preparation. Applied by hand."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "increase duration to 10 minutes.",
+        "mods": {
+          "durationText": "10 minutes"
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "add injured & doomed to the list of conditions.",
+        "mods": {}
+      },
+      {
+        "ppCost": 2,
+        "text": "add soul drain to the list of conditions.",
+        "mods": {}
+      },
+      {
+        "ppCost": 4,
+        "text": "increase the duration to 1 hour.",
+        "mods": {
+          "durationText": "1 hour"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Emotion, Healing, Hex, Utility",
+    "description": "<p><strong>EMOTION HEALING HEX UTILITY</strong></p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> touch</p>\n<p><strong>Targets</strong> 1 creature</p>\n<p><strong>Duration</strong> 1 minute</p>\n<p>You can protect the target from negative conditions. Upon casting the spell, you may choose either the fatigued, frightened, or sickened condition. The target does not suffer the effects of the specified condition until the hex ends. Once a target has benefited from this hex, they may not benefit from it again until after your next daily preparation.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> increase duration to 10 minutes.</p>\n<p><strong>+2 PP:</strong> add injured & doomed to the list of conditions.</p>\n<p><strong>+2 PP:</strong> add soul drain to the list of conditions.</p>\n<p><strong>+4 PP:</strong> increase the duration to 1 hour.</p>\n<p><em>Not automated:</em> TRG Prime has no delay of a chosen condition; keep it by hand. The duration options set the spell's duration.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaHex": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!kigCOnPAfToTc472"
+}

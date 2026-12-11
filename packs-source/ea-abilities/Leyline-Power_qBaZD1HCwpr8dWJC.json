@@ -1,0 +1,45 @@
+{
+  "_id": "qBaZD1HCwpr8dWJC",
+  "name": "Leyline Power",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>CONCENTRATE FOCUS MAGICAL</strong></p>\n<p>Action R; Trigger You gain success or higher result when using the Tap Ley Line action</p>\n<p>You regain 1d8 PP with a success and 2d8 PP on a critical.</p>\n<p><em>Automated (0.9.0):</em> when your Tap Ley Line comes out a Success or better, and your reaction and this ability's Focus use are ready, you are asked. Yes spends both and you regain 1d8 PP (2d8 on a Critical), capped at your maximum; it stacks with the Tap's own results and Ley Channeler's (EA-M25), and Confluence Master adds 1d8 when you tapped two lines. <strong>Use</strong> (while Leyline Anchor holds a line): Leyline Power without re-tapping, once a round — still your reaction and the Focus use (Q114). A Focus ability: one use, restored by Refocus or daily preparation.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "traits": "Concentrate, Focus, Magical"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 6,
+      "eaSidebar": 11,
+      "eaAutomation": "leylinePower"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!qBaZD1HCwpr8dWJC"
+}

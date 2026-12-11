@@ -1,0 +1,97 @@
+{
+  "_id": "oATTgF8CYmluOoPg",
+  "name": "Arcane Investigator",
+  "img": "icons/svg/book.svg",
+  "type": "background",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Background",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>You are a seeker of arcane truths, drawn to places where magic behaves oddly or secrets lie hidden beneath layers of enchantment. Whether unravelling a spell gone awry or exposing magical conspiracies, your sharp mind and keen senses make you a relentless pursuer of knowledge. Your expertise often places you at the forefront of magical anomalies and arcane mysteries.</p>\n<p><strong>BONUS FEAT</strong></p>\n<p>Spell Penetration</p>\n<p><strong>SKILL BONUSES</strong></p>\n<p>Arcana, Linguistics, Planes</p>\n<p><strong>SPECIALIST SKILL</strong></p>\n<p>Spell Lore</p>\n<p><strong>WEALTH</strong></p>\n<p>1</p>\n<p><em>Applied automatically:</em> the bonus feat, the skill bonuses and the specialist skill are granted when the background is added, as the core's backgrounds' are; the wealth is Chapter 6's Background Wealth.</p>",
+    "grantedFeats": "Spell Penetration",
+    "grantedSpells": "",
+    "skillBonuses": "Arcana, Linguistics, Planes",
+    "specialistSkill": "Spell Lore",
+    "special": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": "",
+    "wealth": "1"
+  },
+  "effects": [
+    {
+      "_id": "VaQSaNcr90Hd9WM9",
+      "name": "Arcane Investigator: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.arcana.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.linguistics.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.planes.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 class bonus to Arcana, Linguistics, Planes.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!oATTgF8CYmluOoPg.VaQSaNcr90Hd9WM9"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantedSpecialistSkills": "Spell Lore"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!oATTgF8CYmluOoPg"
+}

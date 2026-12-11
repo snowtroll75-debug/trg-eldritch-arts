@@ -1,0 +1,52 @@
+{
+  "_id": "Qryn0W2eP3PbjCbo",
+  "name": "Bogha Tuama",
+  "img": "systems/trg-prime/assets/weapons/longbow.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 6,
+    "price": 250,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Deadly, Volley 50 ft, Range 120, Exotic",
+    "description": "<p><strong>BOGHA TUAMA (TOMB BOW)</strong></p>\n<p>Favoured by cultists and grave guardians, the Tomb Bow is crafted from yew and bound with funerary wrappings or fragments of bone. Each shot fired from it carries an unsettling stillness, as though the arrow itself drags silence from the grave.</p>\n<p><em>Traits as printed:</em> Deadly, Volley 50 ft,Range 120.</p>",
+    "attackBonus": 0,
+    "damage": "1d10",
+    "damageType": "piercing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "120 ft",
+    "armourRending": 0,
+    "proficiency": "",
+    "fumbleDC": 8,
+    "attackMode": "missile",
+    "rangeIncrement": 120,
+    "group": "Bow",
+    "category": "Exotic",
+    "size": "large",
+    "itemLevel": 2
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Qryn0W2eP3PbjCbo"
+}

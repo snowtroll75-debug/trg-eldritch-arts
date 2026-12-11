@@ -1,0 +1,58 @@
+{
+  "_id": "XL2b69hvdoTNGSNR",
+  "name": "Pyrebrand I",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 900,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Fire, Invested, Invocation",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 5,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "description": "<p><strong>PYREBRAND</strong> (FIRE, INVESTED, INVOCATION)</p>\n<p><strong>Usage</strong> any melee weapon; <strong>Activate</strong> Command (1 AP)</p>\n<p><em>The weapon is wreathed in smouldering runes that flare with each swing.</em></p>\n<p>When active, the weapon deals additional secondary fire damage. On a natural 20 on the attack check, the fire briefly surges, inflicting fire damage to all creatures adjacent to the target (basic Reflex). The wielder is immune to this fire damage.</p>\n<p><strong>Drawback</strong> When invested, the weapon smokes faintly even when sheathed, making Hide (Stealth) checks to remain unnoticed more difficult (–2 circumstance penalty).</p>\n<p><strong>PYREBRAND I</strong> — Level 5; Price 900 gp. The weapon inflicts 1d4 secondary damage and 1d8 damage on a surge.</p>\n<p><em>Automated (0.14.0, TRG Prime 3.689.0):</em> Activate (Command, 1 AP), as an energy rune: 1d4 / 2d4 / 3d4 secondary fire on its Strikes. On a natural 20 while active: 1d8 / 2d8 / 3d8 fire to every creature adjacent to the target but you, basic Reflex against your Level DC (Q201). Drawback: −2 circumstance to Hide (Stealth), offered on the check.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eaPyrebrand",
+        "tier": 1,
+        "on": [
+          "weapon"
+        ],
+        "automation": "declared"
+      }
+    },
+    "trg-eldritch-arts": {
+      "rune9b": "eaPyrebrand"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.689.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!XL2b69hvdoTNGSNR"
+}

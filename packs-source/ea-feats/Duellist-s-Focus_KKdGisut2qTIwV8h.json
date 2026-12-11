@@ -1,0 +1,50 @@
+{
+  "_id": "KKdGisut2qTIwV8h",
+  "name": "Duellist’s Focus",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "level 5",
+    "active": true,
+    "description": "<p><strong>SPELL-DUELLIST</strong></p>\n<p><strong>Prerequisites</strong> level 5</p>\n<p><em>Your reflexes sharpen in the ebb and flow of combat.</em></p>\n<p>When you use Spellstrike Riposte, gain a +1-circumstance bonus to the attack roll. If the triggering attack was a spell attack, this bonus increases to +2.</p>\n<p><em>Automated (0.9.0):</em> Spellstrike Riposte's Strike takes +1 circumstance, or +2 when the attack that missed you was a spell attack.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Spell Duellist",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 6,
+      "eaBookLine": 3412
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!KKdGisut2qTIwV8h"
+}

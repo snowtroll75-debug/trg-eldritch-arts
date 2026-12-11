@@ -1,0 +1,74 @@
+{
+  "_id": "dTyAPTaVBbB2b7zs",
+  "name": "Rippling Gaze",
+  "img": "systems/trg-prime/assets/spells/insight.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 10,
+    "castAP": 2,
+    "range": "500 feet",
+    "area": "",
+    "targets": "",
+    "duration": "1 hour",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Requirement: you are touching a body of water. Scrying through flowing water is the table's; shifting your viewpoint is a 1 AP Concentrate action (m125)."
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Insight, Scrying, Utility, Water",
+    "description": "<p><strong>INSIGHT SCRYING UTILITY WATER</strong></p>\n<p><strong>Tradition</strong> arcane, verdant</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 500 feet</p>\n<p><strong>Requirement</strong> you are touching a body of water</p>\n<p><strong>Duration</strong> 1 hour</p>\n<p>You touch the surface of a body of water, causing ripples to expand, linking your senses to flowing water sources around you. When casting the spell, you immediately become aware of all unoccupied, flowing bodies of water with a surface area of at least 5 square feet within 500 feet. You may choose one of these sources to see and hear through for the duration of the spell, though your perspective is limited to the water's surface and flows perpendicular to it. For instance, you can look outward through a waterfall or gaze upward from the surface of a river.</p>\n<p>You may sustain the spell to shift your viewpoint to another qualifying water source or change your position along the same stream. Your face faintly reflects in the water as you gaze through it, visible to creatures that make a successful Search (Perception) check against your spell DC.</p>\n<p>If the chosen water source stops flowing—whether by a dam, turning off a faucet, freezing over, or otherwise—the spell immediately ends.</p>\n<p><em>Not automated:</em> the scrying is the table's. The Requirement (\"you are touching a body of water\") is shown on the cast. \"Sustain the spell to shift your viewpoint\" is read as a 1 AP Concentrate action (m125); a Search (Perception) against your Save DC spots your face in the water.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "ripplingGaze"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!dTyAPTaVBbB2b7zs"
+}

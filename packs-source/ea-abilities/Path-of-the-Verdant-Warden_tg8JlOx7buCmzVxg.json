@@ -1,0 +1,58 @@
+{
+  "_id": "tg8JlOx7buCmzVxg",
+  "name": "Path of the Verdant Warden",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Spellblade 1st level",
+    "active": true,
+    "description": "<p>You are one with the wild—the fury of a storm, the strength of stone, the endurance of ancient trees. Verdant Wardens are not merely protectors of nature; they are forged from it. Some train under druids, while others are chosen by primal spirits or born during elemental convergences.</p>\n<p>Your magic is instinctive, channelled through raw emotion and honed by battle. Whether wielding a thorn-laced glaive or calling thunder into your fists, you are nature’s vengeance made flesh.</p>\n<p><strong>KEY ABILITY SCORE</strong></p>\n<p>Constitution (min +2)</p>\n<p><strong>BONUS SKILLS</strong></p>\n<p>Nature & Survival</p>\n<p><strong>NATURAL RESILIENCE</strong></p>\n<p>You gain resistance to disease and poison. Furthermore, you gain an additional HP per level.</p>\n<p><strong>PATH SPELL</strong></p>\n<p>You gain the Thunderous Strike specialist spell.</p>\n<p><em>Automated (0.7.0, TRG Prime 3.682.0):</em> Constitution is your magical ability and Verdant your tradition (your Spellcraft, your PP's static bonus, your book's spells). Nature and Survival are class skills. <strong>Natural Resilience</strong> and <strong>Thunderous Strike</strong> (a specialist spell, always ready) are granted at 1st.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Spellblade",
+    "traits": "",
+    "grantedSpells": "1: Thunderous Strike",
+    "grantedAbilities": "Natural Resilience",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Spellblade",
+        "level": 1
+      },
+      "classMagic": {
+        "ability": "constitution",
+        "tradition": "verdant"
+      },
+      "classSkills": [
+        "Nature",
+        "Survival"
+      ],
+      "eaSpellbladePath": "Path of the Verdant Warden"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!tg8JlOx7buCmzVxg"
+}

@@ -1,0 +1,50 @@
+{
+  "_id": "ZJ2mBfMpkFp97dtj",
+  "name": "Catalyst Conservation",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><em>You’ve learned to steady the flow of magical energy through fragile reagents, preserving them against total consumption.</em></p>\n<p>When you use a catalyst, attempt a DC 15 flat check. On success, the catalyst is not consumed and may be reused later. On failure, it is expended normally. On a fumble or blunder result of the spellcasting check, the catalyst is always consumed regardless of the flat check.</p>\n<p><em>Automated (0.13.0, TRG Prime 3.688.0):</em> when a cast (or a ritual) has settled, a DC 15 flat check is rolled and shown on the catalyst's card: on a 15 or better the catalyst is not consumed. On a Fumble or Blunder of the Spellcraft check it is always consumed, and no check is rolled.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 5,
+      "eaBookLine": 4336
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ZJ2mBfMpkFp97dtj"
+}

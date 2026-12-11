@@ -1,0 +1,48 @@
+{
+  "_id": "jmSr5Tf10GXIPgQr",
+  "name": "Crystal Phials",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 20,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p><strong>CRYSTAL PHIALS</strong></p>\n<p>Transparent vessels reinforced with fine silver bands. Favoured for carrying rare ritual liquids or volatile components, they are resistant to cracking from magical interference. Items stored within cannot be ruined by magical damage.</p>\n<p><em>Table:</em> 20 gp, size T, level 0, -. Protect volatile ritual liquids from magical interference.</p>\n<p><em>Not automated:</em> protecting contents from magical interference has no rolled effect.</p>",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "T",
+    "itemLevel": 0,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Goods",
+    "gearCategoryInferred": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!jmSr5Tf10GXIPgQr"
+}

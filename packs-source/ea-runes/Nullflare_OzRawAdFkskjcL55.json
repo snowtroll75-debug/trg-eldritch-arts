@@ -1,0 +1,58 @@
+{
+  "_id": "OzRawAdFkskjcL55",
+  "name": "Nullflare",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 11000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Save, Warding",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 12,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "description": "<p><strong>NULLFLARE</strong> (INVESTED, SAVE, WARDING)</p>\n<p><strong>Level</strong> 12; <strong>Price</strong> 11,000 gp; <strong>Usage</strong> any weapon</p>\n<p><em>Lines of searing white runes pulse along the weapon’s edge, flaring with each strike to burn away enchantments.</em></p>\n<p>This weapon disrupts magic on impact. On a successful Strike, the target must succeed at a Will save (your level DC) or have one active magical effect nullified (the lowest-PP effect, GM breaks ties) for an amount of time based upon the result of the saving throw.</p>\n<p><strong>Success</strong> no effect.</p>\n<p><strong>Failure</strong> one effect is nullified until the beginning of your next turn.</p>\n<p><strong>Fumble</strong> one effect is nullified until the end of your next turn.</p>\n<p><strong>Blunder</strong> one effect is dispelled.</p>\n<p><em>Automated (0.14.0, TRG Prime 3.689.0):</em> On a hit: a Will save against your Level DC. Failure: the target's lowest-PP spell effect is suppressed until the beginning of your next turn; Fumble: until the end of your next turn; Blunder: it ends. A tie between effects is yours to break (the GM's, when they swing).</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eaNullflare",
+        "tier": 1,
+        "on": [
+          "weapon"
+        ],
+        "automation": "declared"
+      }
+    },
+    "trg-eldritch-arts": {
+      "rune9b": "eaNullflare"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.689.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!OzRawAdFkskjcL55"
+}

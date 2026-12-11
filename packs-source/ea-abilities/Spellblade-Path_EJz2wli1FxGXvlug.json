@@ -1,0 +1,55 @@
+{
+  "_id": "EJz2wli1FxGXvlug",
+  "name": "Spellblade Path",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Spellblade 1st level",
+    "active": true,
+    "description": "<p>You select a path from the below list. Your path grants you the following abilities:</p>\n<p><strong>KEY ABILITY SCORE</strong></p>\n<p>Your key ability score is determined by your path. This ability score also becomes your magical ability score.</p>\n<p><strong>BONUS SKILLS</strong></p>\n<p>You gain these skills as class skills at 1st level.</p>\n<p><strong>SPECIAL ABILITY</strong></p>\n<p>You also gain a unique special ability which only a member of path will possess.</p>\n<p><strong>PATH SPELL</strong></p>\n<p>Your path will grant you the ability cast a specialist spell.</p>\n<p><em>Automated:</em> press Use to choose the Arcane Duellist, the Divine Arm, the Ethereal Strider or the Verdant Warden. The path is added to your sheet with everything it grants. It is a one-off choice; to change it, delete the path.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Spellblade",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Spellblade",
+        "level": 1
+      },
+      "abilityChoices": [
+        "Path of the Arcane Duellist",
+        "Path of the Divine Arm",
+        "Path of the Ethereal Strider",
+        "Path of the Verdant Warden"
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!EJz2wli1FxGXvlug"
+}

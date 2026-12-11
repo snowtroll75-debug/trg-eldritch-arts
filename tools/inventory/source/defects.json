@@ -1,0 +1,3848 @@
+[
+  {
+    "id": "EA-m84",
+    "severity": "Minor",
+    "lines": [
+      6004,
+      6556,
+      6674
+    ],
+    "name": "Chapter-wide \"uncommon\" rule",
+    "where": "L6004 / L6556 / L6674",
+    "unsure": false
+  },
+  {
+    "id": "EA-m85",
+    "severity": "Minor",
+    "lines": [
+      6024,
+      6014
+    ],
+    "name": "Spell ordering",
+    "where": "L6024 / L6014",
+    "unsure": false
+  },
+  {
+    "id": "EA-m86",
+    "severity": "Minor",
+    "lines": [
+      6694
+    ],
+    "name": "ELDRITCH MANTLE out of order",
+    "where": "L6694",
+    "unsure": false
+  },
+  {
+    "id": "EA-m87",
+    "severity": "Minor",
+    "lines": [
+      6020
+    ],
+    "name": "Intro",
+    "where": "L6020",
+    "unsure": false
+  },
+  {
+    "id": "EA-m88",
+    "severity": "Minor",
+    "lines": [
+      6026
+    ],
+    "name": "Intro",
+    "where": "L6026",
+    "unsure": false
+  },
+  {
+    "id": "EA-M29",
+    "severity": "Major",
+    "lines": [
+      6470,
+      6772,
+      7084,
+      7630,
+      7646,
+      7871
+    ],
+    "name": "High Magic spells carrying a school trait",
+    "where": "L6470, L6772, L7084, L7630, L7646, L7871",
+    "unsure": false
+  },
+  {
+    "id": "EA-m89",
+    "severity": "Minor",
+    "lines": [
+      6062,
+      6448,
+      6470,
+      6772,
+      7020
+    ],
+    "name": "Trait spelling",
+    "where": "L6062, 6448, 6470, 6772, 7020",
+    "unsure": false
+  },
+  {
+    "id": "EA-M30",
+    "severity": "Major",
+    "lines": [
+      6292,
+      6416,
+      6486,
+      6714
+    ],
+    "name": "Ritual \"Critical\" results cannot be reached",
+    "where": "L6292 / L6416 / L6486 / L6714",
+    "unsure": false
+  },
+  {
+    "id": "EA-M31",
+    "severity": "Major",
+    "lines": [
+      6078,
+      6646,
+      6744,
+      6788,
+      6888
+    ],
+    "name": "Binding family pricing",
+    "where": "L6078 / 6646 / 6744 / 6788 / 6888",
+    "unsure": false
+  },
+  {
+    "id": "EA-m90",
+    "severity": "Minor",
+    "lines": [
+      6078,
+      6646,
+      6744,
+      6788,
+      6888
+    ],
+    "name": "Binding outcome text",
+    "where": "L6078 (and the same text at 6646, 6744, 6788, 6888)",
+    "unsure": false
+  },
+  {
+    "id": "EA-m91",
+    "severity": "Minor",
+    "lines": [
+      6938,
+      6638
+    ],
+    "name": "Condition spelling",
+    "where": "L6938, L6638",
+    "unsure": false
+  },
+  {
+    "id": "EA-M32",
+    "severity": "Major",
+    "lines": [
+      6030
+    ],
+    "name": "ACIDIC BURST",
+    "where": "L6030",
+    "unsure": false
+  },
+  {
+    "id": "EA-R8",
+    "severity": "Recommendation",
+    "lines": [
+      6036,
+      6042
+    ],
+    "name": "ACIDIC BURST",
+    "where": "L6036–6042",
+    "unsure": false
+  },
+  {
+    "id": "EA-m92",
+    "severity": "Minor",
+    "lines": [
+      6118
+    ],
+    "name": "ANIMATE MOUSTACHE",
+    "where": "L6118",
+    "unsure": false
+  },
+  {
+    "id": "EA-M33",
+    "severity": "Major",
+    "lines": [
+      6130
+    ],
+    "name": "ARCANE BASTION",
+    "where": "L6130",
+    "unsure": false
+  },
+  {
+    "id": "EA-m93",
+    "severity": "Minor",
+    "lines": [
+      6144,
+      6156
+    ],
+    "name": "ARCANE FEEDBACK",
+    "where": "L6144–6156",
+    "unsure": false
+  },
+  {
+    "id": "EA-M34",
+    "severity": "Major",
+    "lines": [
+      6182,
+      6188
+    ],
+    "name": "ARCANE MYCELIUM",
+    "where": "L6182–6188",
+    "unsure": false
+  },
+  {
+    "id": "EA-m94",
+    "severity": "Minor",
+    "lines": [
+      6198,
+      6210
+    ],
+    "name": "ARCANE POUCH",
+    "where": "L6198–6210",
+    "unsure": false
+  },
+  {
+    "id": "EA-m95",
+    "severity": "Minor",
+    "lines": [
+      6228
+    ],
+    "name": "ARCHWAY OF ANTS",
+    "where": "L6228",
+    "unsure": false
+  },
+  {
+    "id": "EA-m96",
+    "severity": "Minor",
+    "lines": [
+      6250,
+      6254
+    ],
+    "name": "ARGENT MARK",
+    "where": "L6250–6254",
+    "unsure": false
+  },
+  {
+    "id": "EA-m97",
+    "severity": "Minor",
+    "lines": [
+      6270,
+      6280
+    ],
+    "name": "ARGENT REVERSAL",
+    "where": "L6270–6280",
+    "unsure": false
+  },
+  {
+    "id": "EA-m98",
+    "severity": "Minor",
+    "lines": [
+      6302,
+      6314
+    ],
+    "name": "ARMY OF THE GRAVE",
+    "where": "L6302 / L6314",
+    "unsure": false
+  },
+  {
+    "id": "EA-M35",
+    "severity": "Major",
+    "lines": [
+      6340
+    ],
+    "name": "BLOOD BIOGRAPHY",
+    "where": "L6340",
+    "unsure": false
+  },
+  {
+    "id": "EA-m99",
+    "severity": "Minor",
+    "lines": [
+      6372,
+      6380
+    ],
+    "name": "BRITTLESKIN",
+    "where": "L6372–6380",
+    "unsure": false
+  },
+  {
+    "id": "EA-m100",
+    "severity": "Minor",
+    "lines": [
+      6396,
+      6404,
+      6406
+    ],
+    "name": "BUBBLE BUFFET",
+    "where": "L6396 / L6404–6406",
+    "unsure": false
+  },
+  {
+    "id": "EA-m101",
+    "severity": "Minor",
+    "lines": [
+      6420,
+      6430
+    ],
+    "name": "CALL OF THE ANCESTORS",
+    "where": "L6420 / L6430",
+    "unsure": false
+  },
+  {
+    "id": "EA-M36",
+    "severity": "Major",
+    "lines": [
+      6458,
+      6460
+    ],
+    "name": "CHAOS SHIELD",
+    "where": "L6458–6460",
+    "unsure": false
+  },
+  {
+    "id": "EA-M37",
+    "severity": "Major",
+    "lines": [
+      6478
+    ],
+    "name": "CHRONOWEAVE",
+    "where": "L6478",
+    "unsure": false
+  },
+  {
+    "id": "EA-M38",
+    "severity": "Major",
+    "lines": [
+      6502,
+      6508
+    ],
+    "name": "CONCORD OF STONE",
+    "where": "L6502–6508",
+    "unsure": false
+  },
+  {
+    "id": "EA-m102",
+    "severity": "Minor",
+    "lines": [
+      6528
+    ],
+    "name": "DARK WHISPERS",
+    "where": "L6528",
+    "unsure": false
+  },
+  {
+    "id": "EA-m103",
+    "severity": "Minor",
+    "lines": [
+      6548
+    ],
+    "name": "DECOHERENCE",
+    "where": "L6548",
+    "unsure": false
+  },
+  {
+    "id": "EA-m104",
+    "severity": "Minor",
+    "lines": [
+      6568
+    ],
+    "name": "DRAGON’S BREATH",
+    "where": "L6568",
+    "unsure": false
+  },
+  {
+    "id": "EA-M39",
+    "severity": "Major",
+    "lines": [
+      6588,
+      6592
+    ],
+    "name": "DREADMOTE",
+    "where": "L6588–6592",
+    "unsure": false
+  },
+  {
+    "id": "EA-m105",
+    "severity": "Minor",
+    "lines": [
+      6610,
+      6614
+    ],
+    "name": "DREARLIGHT",
+    "where": "L6610–6614",
+    "unsure": false
+  },
+  {
+    "id": "EA-M40",
+    "severity": "Major",
+    "lines": [
+      6634,
+      6644
+    ],
+    "name": "EAOG BALLS",
+    "where": "L6634–6644",
+    "unsure": false
+  },
+  {
+    "id": "EA-M41",
+    "severity": "Major",
+    "lines": [
+      6676,
+      6688
+    ],
+    "name": "ELEMENTAL STRIKE",
+    "where": "L6676–6688",
+    "unsure": false
+  },
+  {
+    "id": "EA-m106",
+    "severity": "Minor",
+    "lines": [
+      6704,
+      6712
+    ],
+    "name": "ELDRITCH MANTLE",
+    "where": "L6704 / L6712",
+    "unsure": false
+  },
+  {
+    "id": "EA-M42",
+    "severity": "Major",
+    "lines": [
+      6720,
+      6732
+    ],
+    "name": "ELEMENTAL CONVERGENCE",
+    "where": "L6720 / L6732",
+    "unsure": false
+  },
+  {
+    "id": "EA-M43",
+    "severity": "Major",
+    "lines": [
+      6774,
+      6786
+    ],
+    "name": "ESSENCE REFORGING",
+    "where": "L6774–6786",
+    "unsure": false
+  },
+  {
+    "id": "EA-m107",
+    "severity": "Minor",
+    "lines": [
+      6824,
+      6842
+    ],
+    "name": "ETERNAL INVOCATION",
+    "where": "L6824–6842",
+    "unsure": false
+  },
+  {
+    "id": "EA-m108",
+    "severity": "Minor",
+    "lines": [
+      6856
+    ],
+    "name": "FARSIGHT",
+    "where": "L6856",
+    "unsure": false
+  },
+  {
+    "id": "EA-M44",
+    "severity": "Major",
+    "lines": [
+      6928,
+      6938
+    ],
+    "name": "FLESH TO BLOSSOM",
+    "where": "L6928–6938",
+    "unsure": false
+  },
+  {
+    "id": "EA-m109",
+    "severity": "Minor",
+    "lines": [
+      6958
+    ],
+    "name": "FRESHMARK",
+    "where": "L6958",
+    "unsure": false
+  },
+  {
+    "id": "EA-m110",
+    "severity": "Minor",
+    "lines": [
+      6990,
+      6994
+    ],
+    "name": "HARMONIC RIFT",
+    "where": "L6990–6994",
+    "unsure": false
+  },
+  {
+    "id": "EA-m111",
+    "severity": "Minor",
+    "lines": [
+      7010,
+      7012
+    ],
+    "name": "INVOKE TRUE NAME",
+    "where": "L7010–7012",
+    "unsure": false
+  },
+  {
+    "id": "EA-M45",
+    "severity": "Major",
+    "lines": [
+      7032,
+      7036
+    ],
+    "name": "LEYLINE ANCHOR",
+    "where": "L7032–7036",
+    "unsure": false
+  },
+  {
+    "id": "EA-R9",
+    "severity": "Recommendation",
+    "lines": [
+      6066,
+      6076
+    ],
+    "name": "ALTER CORPSE",
+    "where": "L6066–6076",
+    "unsure": false
+  },
+  {
+    "id": "EA-m112",
+    "severity": "Minor",
+    "lines": [
+      7062
+    ],
+    "name": "LEYLINE BURST",
+    "where": "L7062",
+    "unsure": false
+  },
+  {
+    "id": "EA-m113",
+    "severity": "Minor",
+    "lines": [
+      7072,
+      7076
+    ],
+    "name": "MANA SURGE",
+    "where": "L7072/L7076",
+    "unsure": false
+  },
+  {
+    "id": "EA-M46",
+    "severity": "Major",
+    "lines": [
+      7094,
+      7102
+    ],
+    "name": "MEMORY ECLIPSE",
+    "where": "L7094–7102",
+    "unsure": false
+  },
+  {
+    "id": "EA-R10",
+    "severity": "Recommendation",
+    "lines": [
+      7110
+    ],
+    "name": "MESSAGE RUNE",
+    "where": "L7110",
+    "unsure": false
+  },
+  {
+    "id": "EA-M47",
+    "severity": "Major",
+    "lines": [
+      7142
+    ],
+    "name": "METAMAGIC RESONANCE",
+    "where": "L7142",
+    "unsure": false
+  },
+  {
+    "id": "EA-m114",
+    "severity": "Minor",
+    "lines": [
+      7134,
+      7138
+    ],
+    "name": "METAMAGIC RESONANCE",
+    "where": "L7134–7138",
+    "unsure": false
+  },
+  {
+    "id": "EA-M48",
+    "severity": "Major",
+    "lines": [
+      7160
+    ],
+    "name": "MIMIC SPELL",
+    "where": "L7160",
+    "unsure": false
+  },
+  {
+    "id": "EA-M49",
+    "severity": "Major",
+    "lines": [
+      7172
+    ],
+    "name": "MIMIC SPELL",
+    "where": "L7172",
+    "unsure": false
+  },
+  {
+    "id": "EA-m115",
+    "severity": "Minor",
+    "lines": [
+      7162
+    ],
+    "name": "MIMIC SPELL",
+    "where": "L7162",
+    "unsure": false
+  },
+  {
+    "id": "EA-m116",
+    "severity": "Minor",
+    "lines": [
+      7198
+    ],
+    "name": "MIRROR REPRISE",
+    "where": "L7198",
+    "unsure": false
+  },
+  {
+    "id": "EA-R11",
+    "severity": "Recommendation",
+    "lines": [
+      7204
+    ],
+    "name": "NECROTIC WHISPER",
+    "where": "L7204",
+    "unsure": false
+  },
+  {
+    "id": "EA-m117",
+    "severity": "Minor",
+    "lines": [
+      7222
+    ],
+    "name": "OBSERVE THE WEAVE",
+    "where": "L7222",
+    "unsure": false
+  },
+  {
+    "id": "EA-m118",
+    "severity": "Minor",
+    "lines": [
+      7238,
+      7244
+    ],
+    "name": "OBSERVE THE WEAVE",
+    "where": "L7238–7244",
+    "unsure": false
+  },
+  {
+    "id": "EA-m119",
+    "severity": "Minor",
+    "lines": [
+      7254
+    ],
+    "name": "ORB OF DUSK",
+    "where": "L7254",
+    "unsure": false
+  },
+  {
+    "id": "EA-m120",
+    "severity": "Minor",
+    "lines": [
+      7272
+    ],
+    "name": "ORB OF WATER",
+    "where": "L7272",
+    "unsure": false
+  },
+  {
+    "id": "EA-M50",
+    "severity": "Major",
+    "lines": [
+      7292,
+      7298
+    ],
+    "name": "PANIC TRANSPOSITION",
+    "where": "L7292/L7298",
+    "unsure": false
+  },
+  {
+    "id": "EA-R12",
+    "severity": "Recommendation",
+    "lines": [
+      7324
+    ],
+    "name": "PHASE DOOR",
+    "where": "L7324",
+    "unsure": false
+  },
+  {
+    "id": "EA-m121",
+    "severity": "Minor",
+    "lines": [
+      7338
+    ],
+    "name": "PLANAR ANCHOR",
+    "where": "L7338",
+    "unsure": false
+  },
+  {
+    "id": "EA-R13",
+    "severity": "Recommendation",
+    "lines": [
+      7364,
+      7853,
+      7993
+    ],
+    "name": "PLANT / UNDEAD / WYRM BINDING",
+    "where": "L7364 (also L7853, L7993)",
+    "unsure": false
+  },
+  {
+    "id": "EA-M51",
+    "severity": "Major",
+    "lines": [
+      7382,
+      7394
+    ],
+    "name": "PLEDGESHROUD",
+    "where": "L7382–7394",
+    "unsure": false
+  },
+  {
+    "id": "EA-m122",
+    "severity": "Minor",
+    "lines": [
+      7394
+    ],
+    "name": "PLEDGESHROUD",
+    "where": "L7394",
+    "unsure": false
+  },
+  {
+    "id": "EA-M52",
+    "severity": "Major",
+    "lines": [
+      7402
+    ],
+    "name": "PRIMAL SNAP",
+    "where": "L7402",
+    "unsure": false
+  },
+  {
+    "id": "EA-m123",
+    "severity": "Minor",
+    "lines": [
+      7416,
+      7418
+    ],
+    "name": "PRIMAL SNAP",
+    "where": "L7416–7418",
+    "unsure": false
+  },
+  {
+    "id": "EA-M53",
+    "severity": "Major",
+    "lines": [
+      7438
+    ],
+    "name": "PRISMATIC GUARD",
+    "where": "L7438",
+    "unsure": false
+  },
+  {
+    "id": "EA-R14",
+    "severity": "Recommendation",
+    "lines": [
+      7454,
+      7456
+    ],
+    "name": "PRISMATIC GUARD",
+    "where": "L7454–7456",
+    "unsure": false
+  },
+  {
+    "id": "EA-m124",
+    "severity": "Minor",
+    "lines": [
+      7466
+    ],
+    "name": "RECKONING GLANCE",
+    "where": "L7466",
+    "unsure": false
+  },
+  {
+    "id": "EA-m125",
+    "severity": "Minor",
+    "lines": [
+      7490,
+      7492
+    ],
+    "name": "RIPPLING GAZE",
+    "where": "L7490–7492",
+    "unsure": false
+  },
+  {
+    "id": "EA-m126",
+    "severity": "Minor",
+    "lines": [
+      7532
+    ],
+    "name": "RITE OF BINDING OATH",
+    "where": "L7532",
+    "unsure": false
+  },
+  {
+    "id": "EA-m127",
+    "severity": "Minor",
+    "lines": [
+      7516,
+      7849,
+      7909
+    ],
+    "name": "Tradition lines (formatting)",
+    "where": "L7516, L7849, L7909",
+    "unsure": false
+  },
+  {
+    "id": "EA-M54",
+    "severity": "Major",
+    "lines": [
+      7562,
+      7568
+    ],
+    "name": "RITE OF ECHOED SHADOWS",
+    "where": "L7562–7568",
+    "unsure": false
+  },
+  {
+    "id": "EA-M55",
+    "severity": "Major",
+    "lines": [
+      7590
+    ],
+    "name": "SPECTRAL AEGIS",
+    "where": "L7590",
+    "unsure": false
+  },
+  {
+    "id": "EA-m128",
+    "severity": "Minor",
+    "lines": [
+      7620,
+      7622
+    ],
+    "name": "SPIRIT ARROW",
+    "where": "L7620–7622",
+    "unsure": false
+  },
+  {
+    "id": "EA-C4",
+    "severity": "Critical",
+    "lines": [
+      7640,
+      7644
+    ],
+    "name": "SOUL CONFLUENCE",
+    "where": "L7640–7644",
+    "unsure": false
+  },
+  {
+    "id": "EA-m129",
+    "severity": "Minor",
+    "lines": [
+      7658
+    ],
+    "name": "STORM OF UNMAKING",
+    "where": "L7658",
+    "unsure": false
+  },
+  {
+    "id": "EA-M56",
+    "severity": "Major",
+    "lines": [
+      7654,
+      7668
+    ],
+    "name": "STORM OF UNMAKING",
+    "where": "L7654–7668",
+    "unsure": false
+  },
+  {
+    "id": "EA-m130",
+    "severity": "Minor",
+    "lines": [
+      7685
+    ],
+    "name": "SUN’S BENEDICTION",
+    "where": "L7685",
+    "unsure": false
+  },
+  {
+    "id": "EA-M57",
+    "severity": "Major",
+    "lines": [
+      7723,
+      7805
+    ],
+    "name": "SYMBOL family (DEATH, FEAR, INSANITY, PAIN, WEAKNESS)",
+    "where": "L7723–7805",
+    "unsure": false
+  },
+  {
+    "id": "EA-m131",
+    "severity": "Minor",
+    "lines": [
+      7723,
+      7747,
+      7771,
+      7787,
+      7811
+    ],
+    "name": "SYMBOL family",
+    "where": "L7723/L7747/L7771/L7787/L7811",
+    "unsure": false
+  },
+  {
+    "id": "EA-m132",
+    "severity": "Minor",
+    "lines": [
+      7727,
+      7731
+    ],
+    "name": "SYMBOL OF DEATH",
+    "where": "L7727/L7731",
+    "unsure": false
+  },
+  {
+    "id": "EA-m133",
+    "severity": "Minor",
+    "lines": [
+      7753,
+      7755
+    ],
+    "name": "SYMBOL OF FEAR",
+    "where": "L7753/L7755",
+    "unsure": false
+  },
+  {
+    "id": "EA-m134",
+    "severity": "Minor",
+    "lines": [
+      7771
+    ],
+    "name": "SYMBOL OF INSANITY",
+    "where": "L7771",
+    "unsure": false
+  },
+  {
+    "id": "EA-m135",
+    "severity": "Minor",
+    "lines": [
+      7791,
+      7795,
+      7823
+    ],
+    "name": "SYMBOL OF PAIN / SYMBOL OF WEAKNESS",
+    "where": "L7791–7795, L7823",
+    "unsure": false
+  },
+  {
+    "id": "EA-m136",
+    "severity": "Minor",
+    "lines": [
+      7839
+    ],
+    "name": "TRAVELLER’S CHARM",
+    "where": "L7839",
+    "unsure": false
+  },
+  {
+    "id": "EA-m137",
+    "severity": "Minor",
+    "lines": [
+      7883
+    ],
+    "name": "VEILFRACTURE",
+    "where": "L7883",
+    "unsure": false
+  },
+  {
+    "id": "EA-C5",
+    "severity": "Critical",
+    "lines": [
+      7919,
+      7937
+    ],
+    "name": "VEIL SEVERING",
+    "where": "L7919–7937",
+    "unsure": false
+  },
+  {
+    "id": "EA-m138",
+    "severity": "Minor",
+    "lines": [
+      7919
+    ],
+    "name": "VEIL SEVERING",
+    "where": "L7919",
+    "unsure": false
+  },
+  {
+    "id": "EA-m139",
+    "severity": "Minor",
+    "lines": [
+      7951
+    ],
+    "name": "WALL OF SAND",
+    "where": "L7951",
+    "unsure": false
+  },
+  {
+    "id": "EA-M58",
+    "severity": "Major",
+    "lines": [
+      7973,
+      7979
+    ],
+    "name": "WORD OF PAIN",
+    "where": "L7973–7979",
+    "unsure": false
+  },
+  {
+    "id": "EA-M59",
+    "severity": "Major",
+    "lines": [
+      8021
+    ],
+    "name": "ZONE DISRUPTION",
+    "where": "L8021",
+    "unsure": false
+  },
+  {
+    "id": "EA-m140",
+    "severity": "Minor",
+    "lines": [
+      8031
+    ],
+    "name": "ZONE DISRUPTION",
+    "where": "L8031",
+    "unsure": false
+  },
+  {
+    "id": "EA-R15",
+    "severity": "Recommendation",
+    "lines": [
+      8037
+    ],
+    "name": "ZONE DISRUPTION",
+    "where": "L8037",
+    "unsure": false
+  },
+  {
+    "id": "EA-m141",
+    "severity": "Minor",
+    "lines": [
+      8043
+    ],
+    "name": "SPECIALIST SPELLS rule",
+    "where": "L8043",
+    "unsure": false
+  },
+  {
+    "id": "EA-M60",
+    "severity": "Major",
+    "lines": [
+      8065,
+      8267,
+      8351
+    ],
+    "name": "Ancient Aegis, Evershade Veil, Ley Bolt",
+    "where": "L8065 / L8267 / L8351",
+    "unsure": false
+  },
+  {
+    "id": "EA-M61",
+    "severity": "Major",
+    "lines": [
+      1125
+    ],
+    "name": "Wild birthright",
+    "where": "L1125 (cross-check)",
+    "unsure": false
+  },
+  {
+    "id": "EA-m142",
+    "severity": "Minor",
+    "lines": [
+      8045,
+      8766
+    ],
+    "name": "ordering",
+    "where": "L8045–8766",
+    "unsure": false
+  },
+  {
+    "id": "EA-m143",
+    "severity": "Minor",
+    "lines": [
+      8495,
+      8523,
+      8541,
+      8753
+    ],
+    "name": "Prehensile Tail, Purity Hex, Second Chance, Weakened Element",
+    "where": "L8495 / L8523 / L8541 / L8753",
+    "unsure": false
+  },
+  {
+    "id": "EA-m144",
+    "severity": "Minor",
+    "lines": [
+      8051
+    ],
+    "name": "ABSORBENT BEARD",
+    "where": "L8051",
+    "unsure": false
+  },
+  {
+    "id": "EA-m145",
+    "severity": "Minor",
+    "lines": [
+      8085
+    ],
+    "name": "ARCANE SINGULARITY",
+    "where": "L8085",
+    "unsure": false
+  },
+  {
+    "id": "EA-M62",
+    "severity": "Major",
+    "lines": [
+      8107
+    ],
+    "name": "ARMOURING",
+    "where": "L8107",
+    "unsure": false
+  },
+  {
+    "id": "EA-m146",
+    "severity": "Minor",
+    "lines": [
+      8119
+    ],
+    "name": "BANEFUL MAGIC",
+    "where": "L8119",
+    "unsure": false
+  },
+  {
+    "id": "EA-m147",
+    "severity": "Minor",
+    "lines": [
+      8143
+    ],
+    "name": "BANEFUL WEAPON",
+    "where": "L8143",
+    "unsure": false
+  },
+  {
+    "id": "EA-M63",
+    "severity": "Major",
+    "lines": [
+      8171
+    ],
+    "name": "CACKLE",
+    "where": "L8171",
+    "unsure": false
+  },
+  {
+    "id": "EA-M64",
+    "severity": "Major",
+    "lines": [
+      8183
+    ],
+    "name": "CLOAK OF THE DECEIVER",
+    "where": "L8183",
+    "unsure": false
+  },
+  {
+    "id": "EA-M65",
+    "severity": "Major",
+    "lines": [
+      8209
+    ],
+    "name": "DELAY AFFLICTION",
+    "where": "L8209",
+    "unsure": false
+  },
+  {
+    "id": "EA-m148",
+    "severity": "Minor",
+    "lines": [
+      8219
+    ],
+    "name": "DIMENSIONAL ASSAULT",
+    "where": "L8219",
+    "unsure": false
+  },
+  {
+    "id": "EA-M66",
+    "severity": "Major",
+    "lines": [
+      8243
+    ],
+    "name": "DRACONIC INFUSION",
+    "where": "L8243",
+    "unsure": false
+  },
+  {
+    "id": "EA-M67",
+    "severity": "Major",
+    "lines": [
+      8255,
+      8265
+    ],
+    "name": "DISRUPT MAGIC",
+    "where": "L8255–8265",
+    "unsure": false
+  },
+  {
+    "id": "EA-m149",
+    "severity": "Minor",
+    "lines": [
+      8287
+    ],
+    "name": "EVERSHADE VEIL",
+    "where": "L8287",
+    "unsure": false
+  },
+  {
+    "id": "EA-m150",
+    "severity": "Minor",
+    "lines": [
+      8297,
+      8299
+    ],
+    "name": "FAMILIAR SENSES",
+    "where": "L8297–8299",
+    "unsure": false
+  },
+  {
+    "id": "EA-M68",
+    "severity": "Major",
+    "lines": [
+      8315,
+      8323
+    ],
+    "name": "HEMOCOVENANT",
+    "where": "L8315–8323",
+    "unsure": false
+  },
+  {
+    "id": "EA-M69",
+    "severity": "Major",
+    "lines": [
+      8363
+    ],
+    "name": "LEY BOLT",
+    "where": "L8363",
+    "unsure": false
+  },
+  {
+    "id": "EA-m151",
+    "severity": "Minor",
+    "lines": [
+      8385,
+      8391
+    ],
+    "name": "LEY SEVER",
+    "where": "L8385–8391",
+    "unsure": false
+  },
+  {
+    "id": "EA-M70",
+    "severity": "Major",
+    "lines": [
+      8399
+    ],
+    "name": "LIFE BOOST",
+    "where": "L8399",
+    "unsure": false
+  },
+  {
+    "id": "EA-m152",
+    "severity": "Minor",
+    "lines": [
+      8417
+    ],
+    "name": "MALICIOUS SHADOW",
+    "where": "L8417",
+    "unsure": false
+  },
+  {
+    "id": "EA-M71",
+    "severity": "Major",
+    "lines": [
+      8449
+    ],
+    "name": "MISSED CHANCE",
+    "where": "L8449",
+    "unsure": false
+  },
+  {
+    "id": "EA-M72",
+    "severity": "Major",
+    "lines": [
+      8461,
+      8467
+    ],
+    "name": "PARADOX WEAVE",
+    "where": "L8461–8467",
+    "unsure": false
+  },
+  {
+    "id": "EA-m153",
+    "severity": "Minor",
+    "lines": [
+      8529
+    ],
+    "name": "PURITY HEX",
+    "where": "L8529",
+    "unsure": false
+  },
+  {
+    "id": "EA-M73",
+    "severity": "Major",
+    "lines": [
+      8575
+    ],
+    "name": "SHIELDING STRIKE",
+    "where": "L8575",
+    "unsure": false
+  },
+  {
+    "id": "EA-M74",
+    "severity": "Major",
+    "lines": [
+      8609
+    ],
+    "name": "SIPHON VITAE",
+    "where": "L8609",
+    "unsure": false
+  },
+  {
+    "id": "EA-m154",
+    "severity": "Minor",
+    "lines": [
+      8645,
+      8653
+    ],
+    "name": "STORING RUNE",
+    "where": "L8645–8653",
+    "unsure": false
+  },
+  {
+    "id": "EA-M75",
+    "severity": "Major",
+    "lines": [
+      8663,
+      8673
+    ],
+    "name": "STORM BOLT",
+    "where": "L8663–8673",
+    "unsure": false
+  },
+  {
+    "id": "EA-M76",
+    "severity": "Major",
+    "lines": [
+      8679,
+      8699
+    ],
+    "name": "SHARD CLOUD",
+    "where": "L8679–8699",
+    "unsure": false
+  },
+  {
+    "id": "EA-m155",
+    "severity": "Minor",
+    "lines": [
+      8723
+    ],
+    "name": "THUNDEROUS STRIKE",
+    "where": "L8723",
+    "unsure": false
+  },
+  {
+    "id": "EA-m156",
+    "severity": "Minor",
+    "lines": [
+      8739
+    ],
+    "name": "TOUCH OF HEALING",
+    "where": "L8739",
+    "unsure": false
+  },
+  {
+    "id": "EA-m157",
+    "severity": "Minor",
+    "lines": [
+      8759
+    ],
+    "name": "WEAKENED ELEMENT",
+    "where": "L8759",
+    "unsure": false
+  },
+  {
+    "id": "EA-R16",
+    "severity": "Recommendation",
+    "lines": [
+      1464,
+      1736
+    ],
+    "name": "Hexes",
+    "where": "L1464 / L1736 (cross-check)",
+    "unsure": false
+  },
+  {
+    "id": "EA-m158",
+    "severity": "Minor",
+    "lines": [
+      8767
+    ],
+    "name": "CHAPTER 8 – MAGIC ITEMS",
+    "where": "L8767",
+    "unsure": false
+  },
+  {
+    "id": "EA-m159",
+    "severity": "Minor",
+    "lines": [
+      8881
+    ],
+    "name": "intro",
+    "where": "L8881",
+    "unsure": false
+  },
+  {
+    "id": "EA-C6",
+    "severity": "Critical",
+    "lines": [
+      8929,
+      8937
+    ],
+    "name": "CATALYST",
+    "where": "L8929–8937",
+    "unsure": false
+  },
+  {
+    "id": "EA-m160",
+    "severity": "Minor",
+    "lines": [
+      8895
+    ],
+    "name": "AEGISFLOW",
+    "where": "L8895",
+    "unsure": true
+  },
+  {
+    "id": "EA-m161",
+    "severity": "Minor",
+    "lines": [
+      8917
+    ],
+    "name": "ASTRAL ECHOES",
+    "where": "L8917",
+    "unsure": false
+  },
+  {
+    "id": "EA-m162",
+    "severity": "Minor",
+    "lines": [
+      8959
+    ],
+    "name": "COMFORT",
+    "where": "L8959",
+    "unsure": false
+  },
+  {
+    "id": "EA-M77",
+    "severity": "Major",
+    "lines": [
+      9003
+    ],
+    "name": "NULLFLOW",
+    "where": "L9003",
+    "unsure": false
+  },
+  {
+    "id": "EA-m163",
+    "severity": "Minor",
+    "lines": [
+      9015
+    ],
+    "name": "QUICKBIND",
+    "where": "L9015",
+    "unsure": false
+  },
+  {
+    "id": "EA-M78",
+    "severity": "Major",
+    "lines": [
+      9073,
+      9077,
+      9173,
+      9175
+    ],
+    "name": "VEIL (and Shadeskin)",
+    "where": "L9073–9077 / L9173–9175",
+    "unsure": false
+  },
+  {
+    "id": "EA-m164",
+    "severity": "Minor",
+    "lines": [
+      9089
+    ],
+    "name": "WILDBANE",
+    "where": "L9089",
+    "unsure": false
+  },
+  {
+    "id": "EA-M79",
+    "severity": "Major",
+    "lines": [
+      9111,
+      9115
+    ],
+    "name": "SPELLGUARD",
+    "where": "L9111–9115",
+    "unsure": false
+  },
+  {
+    "id": "EA-m165",
+    "severity": "Minor",
+    "lines": [
+      9131,
+      9137
+    ],
+    "name": "GRAVEMELD SHIRT",
+    "where": "L9131–9137",
+    "unsure": false
+  },
+  {
+    "id": "EA-m166",
+    "severity": "Minor",
+    "lines": [
+      9149,
+      9155
+    ],
+    "name": "HEARTSTRAND HARNESS",
+    "where": "L9149–9155",
+    "unsure": true
+  },
+  {
+    "id": "EA-m167",
+    "severity": "Minor",
+    "lines": [
+      9169,
+      9171
+    ],
+    "name": "SHADESKIN",
+    "where": "L9169–9171",
+    "unsure": true
+  },
+  {
+    "id": "EA-m168",
+    "severity": "Minor",
+    "lines": [
+      9187,
+      9191
+    ],
+    "name": "WHISPERING HOLLOW",
+    "where": "L9187–9191",
+    "unsure": false
+  },
+  {
+    "id": "EA-C7",
+    "severity": "Critical",
+    "lines": [
+      3718
+    ],
+    "name": "LEYWALK (feat) — Leywalker spell missing",
+    "where": "L3718",
+    "unsure": false
+  },
+  {
+    "id": "EA-M80",
+    "severity": "Major",
+    "lines": [
+      9231
+    ],
+    "name": "Using the School Tradition Skill",
+    "where": "L9231",
+    "unsure": false
+  },
+  {
+    "id": "EA-M81",
+    "severity": "Major",
+    "lines": [
+      9227
+    ],
+    "name": "Using Spellcraft (High Magic)",
+    "where": "L9227",
+    "unsure": false
+  },
+  {
+    "id": "EA-m169",
+    "severity": "Minor",
+    "lines": [
+      9215
+    ],
+    "name": "Casting from an Orb",
+    "where": "L9215",
+    "unsure": false
+  },
+  {
+    "id": "EA-R17",
+    "severity": "Recommendation",
+    "lines": [
+      9233
+    ],
+    "name": "Using the School Tradition Skill",
+    "where": "L9233",
+    "unsure": false
+  },
+  {
+    "id": "EA-m170",
+    "severity": "Minor",
+    "lines": [
+      9225
+    ],
+    "name": "Using Spellcraft",
+    "where": "L9225",
+    "unsure": false
+  },
+  {
+    "id": "EA-m171",
+    "severity": "Minor",
+    "lines": [
+      9241
+    ],
+    "name": "Recharging an Orb",
+    "where": "L9241",
+    "unsure": false
+  },
+  {
+    "id": "EA-m172",
+    "severity": "Minor",
+    "lines": [
+      9243
+    ],
+    "name": "Recharging an Orb (Recharge Item)",
+    "where": "L9243",
+    "unsure": false
+  },
+  {
+    "id": "EA-M82",
+    "severity": "Major",
+    "lines": [
+      9249
+    ],
+    "name": "Charge Depletion (Resonant Flare)",
+    "where": "L9249",
+    "unsure": false
+  },
+  {
+    "id": "EA-M83",
+    "severity": "Major",
+    "lines": [
+      9249
+    ],
+    "name": "Charge Depletion (Resonant Flare)",
+    "where": "L9249",
+    "unsure": false
+  },
+  {
+    "id": "EA-m173",
+    "severity": "Minor",
+    "lines": [
+      9249
+    ],
+    "name": "Charge Depletion",
+    "where": "L9249",
+    "unsure": false
+  },
+  {
+    "id": "EA-m174",
+    "severity": "Minor",
+    "lines": [
+      9253
+    ],
+    "name": "Orb Level & Cost",
+    "where": "L9253",
+    "unsure": false
+  },
+  {
+    "id": "EA-m175",
+    "severity": "Minor",
+    "lines": [
+      9297
+    ],
+    "name": "Orb of Emberlight",
+    "where": "L9297",
+    "unsure": false
+  },
+  {
+    "id": "EA-m176",
+    "severity": "Minor",
+    "lines": [
+      9297
+    ],
+    "name": "Orb of Emberlight",
+    "where": "L9297",
+    "unsure": false
+  },
+  {
+    "id": "EA-m177",
+    "severity": "Minor",
+    "lines": [
+      9289
+    ],
+    "name": "Orb of Emberlight",
+    "where": "L9289",
+    "unsure": false
+  },
+  {
+    "id": "EA-M84",
+    "severity": "Major",
+    "lines": [
+      9375
+    ],
+    "name": "Orb of the Whispering Veil",
+    "where": "L9375",
+    "unsure": false
+  },
+  {
+    "id": "EA-M85",
+    "severity": "Major",
+    "lines": [
+      9323
+    ],
+    "name": "Orb of the Shattered Veils",
+    "where": "L9323",
+    "unsure": false
+  },
+  {
+    "id": "EA-m178",
+    "severity": "Minor",
+    "lines": [
+      9367
+    ],
+    "name": "Orb of the Verdant Heart",
+    "where": "L9367",
+    "unsure": false
+  },
+  {
+    "id": "EA-m179",
+    "severity": "Minor",
+    "lines": [
+      9409
+    ],
+    "name": "Rod of Focused Spell I/II/III",
+    "where": "L9409",
+    "unsure": false
+  },
+  {
+    "id": "EA-M86",
+    "severity": "Major",
+    "lines": [
+      9457
+    ],
+    "name": "Rod of Ley Resonance",
+    "where": "L9457",
+    "unsure": false
+  },
+  {
+    "id": "EA-m180",
+    "severity": "Minor",
+    "lines": [
+      9491
+    ],
+    "name": "Rod of the Binding Seal",
+    "where": "L9491",
+    "unsure": false
+  },
+  {
+    "id": "EA-m181",
+    "severity": "Minor",
+    "lines": [
+      9523
+    ],
+    "name": "Rod of Soul’s Echo",
+    "where": "L9523",
+    "unsure": false
+  },
+  {
+    "id": "EA-M87",
+    "severity": "Major",
+    "lines": [
+      9539
+    ],
+    "name": "Rod of Wild Surges",
+    "where": "L9539",
+    "unsure": false
+  },
+  {
+    "id": "EA-m182",
+    "severity": "Minor",
+    "lines": [
+      9589
+    ],
+    "name": "Staff of Flame",
+    "where": "L9589",
+    "unsure": false
+  },
+  {
+    "id": "EA-M88",
+    "severity": "Major",
+    "lines": [
+      9597
+    ],
+    "name": "Staff of Flame",
+    "where": "L9597",
+    "unsure": false
+  },
+  {
+    "id": "EA-m183",
+    "severity": "Minor",
+    "lines": [
+      9615
+    ],
+    "name": "Staff of Heaven & Earth",
+    "where": "L9615",
+    "unsure": false
+  },
+  {
+    "id": "EA-m184",
+    "severity": "Minor",
+    "lines": [
+      9605
+    ],
+    "name": "Staff of Heaven & Earth",
+    "where": "L9605",
+    "unsure": false
+  },
+  {
+    "id": "EA-m185",
+    "severity": "Minor",
+    "lines": [
+      9635
+    ],
+    "name": "Tesra’ Anvir - Arcane",
+    "where": "L9635",
+    "unsure": false
+  },
+  {
+    "id": "EA-R18",
+    "severity": "Recommendation",
+    "lines": [
+      9635
+    ],
+    "name": "Tesra’ Anvir - Arcane",
+    "where": "L9635",
+    "unsure": false
+  },
+  {
+    "id": "EA-m186",
+    "severity": "Minor",
+    "lines": [
+      9625
+    ],
+    "name": "Tesra’ Anvir - Arcane",
+    "where": "L9625",
+    "unsure": false
+  },
+  {
+    "id": "EA-m187",
+    "severity": "Minor",
+    "lines": [
+      9621
+    ],
+    "name": "Tesra’ Anvir - Arcane",
+    "where": "L9621",
+    "unsure": false
+  },
+  {
+    "id": "EA-m188",
+    "severity": "Minor",
+    "lines": [
+      9647
+    ],
+    "name": "The Weavers Delight",
+    "where": "L9647",
+    "unsure": false
+  },
+  {
+    "id": "EA-m189",
+    "severity": "Minor",
+    "lines": [
+      9649
+    ],
+    "name": "The Weavers Delight",
+    "where": "L9649",
+    "unsure": false
+  },
+  {
+    "id": "EA-M89",
+    "severity": "Major",
+    "lines": [
+      9659
+    ],
+    "name": "The Weavers Delight",
+    "where": "L9659",
+    "unsure": false
+  },
+  {
+    "id": "EA-m190",
+    "severity": "Minor",
+    "lines": [
+      9671
+    ],
+    "name": "Weapons intro",
+    "where": "L9671",
+    "unsure": false
+  },
+  {
+    "id": "EA-m191",
+    "severity": "Minor",
+    "lines": [
+      9687
+    ],
+    "name": "Aetherfang (also Soulrend L9957)",
+    "where": "L9687",
+    "unsure": false
+  },
+  {
+    "id": "EA-M90",
+    "severity": "Major",
+    "lines": [
+      9701
+    ],
+    "name": "Chrono (also Starfall L10001)",
+    "where": "L9701",
+    "unsure": false
+  },
+  {
+    "id": "EA-M91",
+    "severity": "Major",
+    "lines": [
+      9717
+    ],
+    "name": "Echoing, Sanguine (L9833), Bleeding Crown (L9935)",
+    "where": "L9717",
+    "unsure": false
+  },
+  {
+    "id": "EA-m192",
+    "severity": "Minor",
+    "lines": [
+      9731
+    ],
+    "name": "Essencebreaker",
+    "where": "L9731",
+    "unsure": false
+  },
+  {
+    "id": "EA-m193",
+    "severity": "Minor",
+    "lines": [
+      9743
+    ],
+    "name": "Gravitas",
+    "where": "L9743",
+    "unsure": false
+  },
+  {
+    "id": "EA-m194",
+    "severity": "Minor",
+    "lines": [
+      9757
+    ],
+    "name": "Leybound",
+    "where": "L9757",
+    "unsure": false
+  },
+  {
+    "id": "EA-M92",
+    "severity": "Major",
+    "lines": [
+      9759
+    ],
+    "name": "Leybound",
+    "where": "L9759",
+    "unsure": false
+  },
+  {
+    "id": "EA-m195",
+    "severity": "Minor",
+    "lines": [
+      9767
+    ],
+    "name": "Mindpiercer",
+    "where": "L9767",
+    "unsure": false
+  },
+  {
+    "id": "EA-m196",
+    "severity": "Minor",
+    "lines": [
+      9783
+    ],
+    "name": "Nullflare",
+    "where": "L9783",
+    "unsure": false
+  },
+  {
+    "id": "EA-M93",
+    "severity": "Major",
+    "lines": [
+      9835
+    ],
+    "name": "Sanguine (also Bleeding Crown L9937)",
+    "where": "L9835",
+    "unsure": false
+  },
+  {
+    "id": "EA-M94",
+    "severity": "Major",
+    "lines": [
+      9837
+    ],
+    "name": "Spellhold",
+    "where": "L9837",
+    "unsure": false
+  },
+  {
+    "id": "EA-m197",
+    "severity": "Minor",
+    "lines": [
+      9849
+    ],
+    "name": "Spellhold",
+    "where": "L9849",
+    "unsure": false
+  },
+  {
+    "id": "EA-M95",
+    "severity": "Major",
+    "lines": [
+      9861
+    ],
+    "name": "Summoner’s Brand (also Ritualists Edge L9981)",
+    "where": "L9861",
+    "unsure": false
+  },
+  {
+    "id": "EA-m198",
+    "severity": "Minor",
+    "lines": [
+      9889
+    ],
+    "name": "Veilstorm",
+    "where": "L9889",
+    "unsure": false
+  },
+  {
+    "id": "EA-m199",
+    "severity": "Minor",
+    "lines": [
+      9913
+    ],
+    "name": "Warpflare",
+    "where": "L9913",
+    "unsure": false
+  },
+  {
+    "id": "EA-M96",
+    "severity": "Major",
+    "lines": [
+      9931
+    ],
+    "name": "Bleeding Crown",
+    "where": "L9931",
+    "unsure": false
+  },
+  {
+    "id": "EA-m200",
+    "severity": "Minor",
+    "lines": [
+      9955
+    ],
+    "name": "Soulrend",
+    "where": "L9955",
+    "unsure": false
+  },
+  {
+    "id": "EA-m201",
+    "severity": "Minor",
+    "lines": [
+      9969
+    ],
+    "name": "Ritualists Edge",
+    "where": "L9969",
+    "unsure": false
+  },
+  {
+    "id": "EA-m202",
+    "severity": "Minor",
+    "lines": [
+      9997
+    ],
+    "name": "Starfall",
+    "where": "L9997",
+    "unsure": false
+  },
+  {
+    "id": "EA-R19",
+    "severity": "Recommendation",
+    "lines": [
+      9207
+    ],
+    "name": "Orbs (implementation)",
+    "where": "L9207",
+    "unsure": false
+  },
+  {
+    "id": "EA-m203",
+    "severity": "Minor",
+    "lines": [
+      1830
+    ],
+    "name": "Relic Bonding Ritual",
+    "where": "L1830",
+    "unsure": false
+  },
+  {
+    "id": "EA-M97",
+    "severity": "Major",
+    "lines": [
+      1840
+    ],
+    "name": "Relic Bonding Ritual / Rules for Relics",
+    "where": "L1840",
+    "unsure": false
+  },
+  {
+    "id": "EA-m204",
+    "severity": "Minor",
+    "lines": [
+      10033
+    ],
+    "name": "Rules for Relics (Relic-Bound)",
+    "where": "L10033",
+    "unsure": false
+  },
+  {
+    "id": "EA-M98",
+    "severity": "Major",
+    "lines": [
+      10034,
+      10092
+    ],
+    "name": "Relics & Investment",
+    "where": "L10034 / L10092",
+    "unsure": false
+  },
+  {
+    "id": "EA-m205",
+    "severity": "Minor",
+    "lines": [
+      10037,
+      10094
+    ],
+    "name": "Relic Tiers tables",
+    "where": "L10037 / L10094",
+    "unsure": false
+  },
+  {
+    "id": "EA-m206",
+    "severity": "Minor",
+    "lines": [
+      10069
+    ],
+    "name": "Tier Benefits",
+    "where": "L10069",
+    "unsure": false
+  },
+  {
+    "id": "EA-M99",
+    "severity": "Major",
+    "lines": [
+      10073
+    ],
+    "name": "Scaling Guidelines vs Emberfang / Aegis",
+    "where": "L10073",
+    "unsure": false
+  },
+  {
+    "id": "EA-m207",
+    "severity": "Minor",
+    "lines": [
+      10076
+    ],
+    "name": "Scaling Guidelines",
+    "where": "L10076",
+    "unsure": false
+  },
+  {
+    "id": "EA-M100",
+    "severity": "Major",
+    "lines": [
+      10113,
+      10169,
+      10229,
+      10285
+    ],
+    "name": "all four relics",
+    "where": "L10113 / L10169 / L10229 / L10285",
+    "unsure": false
+  },
+  {
+    "id": "EA-M101",
+    "severity": "Major",
+    "lines": [
+      10129,
+      10341
+    ],
+    "name": "relic innate spells (focus trait)",
+    "where": "L10129–10341",
+    "unsure": false
+  },
+  {
+    "id": "EA-M102",
+    "severity": "Major",
+    "lines": [
+      10259
+    ],
+    "name": "Obsidian Codex (Awakened)",
+    "where": "L10259",
+    "unsure": false
+  },
+  {
+    "id": "EA-M103",
+    "severity": "Major",
+    "lines": [
+      10341
+    ],
+    "name": "Veilshroud (Legendary)",
+    "where": "L10341",
+    "unsure": false
+  },
+  {
+    "id": "EA-m208",
+    "severity": "Minor",
+    "lines": [
+      10129
+    ],
+    "name": "Aegis of Valtea (Dormant)",
+    "where": "L10129",
+    "unsure": false
+  },
+  {
+    "id": "EA-m209",
+    "severity": "Minor",
+    "lines": [
+      10141
+    ],
+    "name": "Aegis of Valtea (Awakened)",
+    "where": "L10141",
+    "unsure": false
+  },
+  {
+    "id": "EA-R20",
+    "severity": "Recommendation",
+    "lines": [
+      10147,
+      10157,
+      10267,
+      10275
+    ],
+    "name": "Aegis, Codex spell picks",
+    "where": "L10147 / L10157 / L10267 / L10275",
+    "unsure": false
+  },
+  {
+    "id": "EA-M104",
+    "severity": "Major",
+    "lines": [
+      10159
+    ],
+    "name": "Aegis of Valtea (Transcendent)",
+    "where": "L10159",
+    "unsure": false
+  },
+  {
+    "id": "EA-m210",
+    "severity": "Minor",
+    "lines": [
+      10151,
+      10211,
+      10271,
+      10327
+    ],
+    "name": "tier headings",
+    "where": "L10151 / L10211 / L10271 / L10327",
+    "unsure": false
+  },
+  {
+    "id": "EA-M105",
+    "severity": "Major",
+    "lines": [
+      10167
+    ],
+    "name": "Aegis of Valtea, Shield of Dawn",
+    "where": "L10167",
+    "unsure": false
+  },
+  {
+    "id": "EA-m211",
+    "severity": "Minor",
+    "lines": [
+      10173,
+      10289
+    ],
+    "name": "Emberfang, Veilshroud weights",
+    "where": "L10173 / L10289",
+    "unsure": false
+  },
+  {
+    "id": "EA-R21",
+    "severity": "Recommendation",
+    "lines": [
+      10171
+    ],
+    "name": "Emberfang traits",
+    "where": "L10171",
+    "unsure": false
+  },
+  {
+    "id": "EA-m212",
+    "severity": "Minor",
+    "lines": [
+      10241
+    ],
+    "name": "Obsidian Codex requirement",
+    "where": "L10241",
+    "unsure": false
+  },
+  {
+    "id": "EA-R22",
+    "severity": "Recommendation",
+    "lines": [
+      10231
+    ],
+    "name": "Obsidian Codex traits",
+    "where": "L10231",
+    "unsure": true
+  },
+  {
+    "id": "EA-m213",
+    "severity": "Minor",
+    "lines": [
+      10255,
+      10269
+    ],
+    "name": "Obsidian Codex (Awakened/Empowered)",
+    "where": "L10255 / L10269",
+    "unsure": false
+  },
+  {
+    "id": "EA-M106",
+    "severity": "Major",
+    "lines": [
+      10305
+    ],
+    "name": "Veilshroud (Dormant)",
+    "where": "L10305",
+    "unsure": false
+  },
+  {
+    "id": "EA-M107",
+    "severity": "Major",
+    "lines": [
+      10311
+    ],
+    "name": "Veilshroud (Awakened)",
+    "where": "L10311",
+    "unsure": false
+  },
+  {
+    "id": "EA-C8",
+    "severity": "Critical",
+    "lines": [
+      10313
+    ],
+    "name": "Veilshroud (Awakened)",
+    "where": "L10313",
+    "unsure": false
+  },
+  {
+    "id": "EA-M108",
+    "severity": "Major",
+    "lines": [
+      10325
+    ],
+    "name": "Veilshroud (Empowered)",
+    "where": "L10325",
+    "unsure": false
+  },
+  {
+    "id": "EA-M109",
+    "severity": "Major",
+    "lines": [
+      10329,
+      10339
+    ],
+    "name": "Veilshroud (Transcendent vs Legendary)",
+    "where": "L10329 / L10339",
+    "unsure": false
+  },
+  {
+    "id": "EA-M110",
+    "severity": "Major",
+    "lines": [
+      10337
+    ],
+    "name": "relic sentience vs Sentience & Investment",
+    "where": "L10337 / Step 4",
+    "unsure": false
+  },
+  {
+    "id": "EA-M111",
+    "severity": "Major",
+    "lines": [
+      10397,
+      10403
+    ],
+    "name": "Ego & Conflict",
+    "where": "L10397 / L10403",
+    "unsure": false
+  },
+  {
+    "id": "EA-m214",
+    "severity": "Minor",
+    "lines": [
+      10629,
+      10639
+    ],
+    "name": "Dawnshield Ego",
+    "where": "L10629 / L10639",
+    "unsure": true
+  },
+  {
+    "id": "EA-m215",
+    "severity": "Minor",
+    "lines": [
+      10391,
+      10457
+    ],
+    "name": "sentient text",
+    "where": "L10391 / L10457",
+    "unsure": false
+  },
+  {
+    "id": "EA-R23",
+    "severity": "Recommendation",
+    "lines": [
+      10419,
+      10423
+    ],
+    "name": "Sentient Item Cost & Level",
+    "where": "L10419–10423",
+    "unsure": false
+  },
+  {
+    "id": "EA-m216",
+    "severity": "Minor",
+    "lines": [
+      10459,
+      10533
+    ],
+    "name": "Sentient item tables",
+    "where": "L10459–10533",
+    "unsure": false
+  },
+  {
+    "id": "EA-m217",
+    "severity": "Minor",
+    "lines": [
+      10556
+    ],
+    "name": "Special Powers / quirks table",
+    "where": "L10556",
+    "unsure": false
+  },
+  {
+    "id": "EA-m218",
+    "severity": "Minor",
+    "lines": [
+      10599,
+      10617
+    ],
+    "name": "Dawnshield traits",
+    "where": "L10599 / L10617",
+    "unsure": false
+  },
+  {
+    "id": "EA-m219",
+    "severity": "Minor",
+    "lines": [
+      10609,
+      10613
+    ],
+    "name": "Dawnshield statistics",
+    "where": "L10609 / L10613",
+    "unsure": true
+  },
+  {
+    "id": "EA-m220",
+    "severity": "Minor",
+    "lines": [
+      10621,
+      10633,
+      10635
+    ],
+    "name": "Dawnshield senses and powers",
+    "where": "L10621 / L10633 / L10635",
+    "unsure": false
+  },
+  {
+    "id": "EA-M112",
+    "severity": "Major",
+    "lines": [
+      10643,
+      10649
+    ],
+    "name": "Dawnshield influence",
+    "where": "L10643–10649",
+    "unsure": false
+  },
+  {
+    "id": "EA-m221",
+    "severity": "Minor",
+    "lines": [
+      10671
+    ],
+    "name": "New Traits",
+    "where": "L10671",
+    "unsure": false
+  },
+  {
+    "id": "EA-m222",
+    "severity": "Minor",
+    "lines": [
+      10681
+    ],
+    "name": "Highmagic trait (Uncommon)",
+    "where": "L10681",
+    "unsure": true
+  },
+  {
+    "id": "EA-m223",
+    "severity": "Minor",
+    "lines": [
+      10701
+    ],
+    "name": "Ritual trait",
+    "where": "L10701",
+    "unsure": false
+  },
+  {
+    "id": "EA-m224",
+    "severity": "Minor",
+    "lines": [
+      10697,
+      10705
+    ],
+    "name": "Relic and Sentient traits",
+    "where": "L10697 / L10705",
+    "unsure": false
+  },
+  {
+    "id": "EA-m225",
+    "severity": "Minor",
+    "lines": [
+      11443,
+      11683,
+      11685
+    ],
+    "name": "Index",
+    "where": "L11443 / L11683–11685",
+    "unsure": false
+  },
+  {
+    "id": "EA-R24",
+    "severity": "Recommendation",
+    "lines": [
+      11731,
+      11738
+    ],
+    "name": "OGL section 15",
+    "where": "L11731–11738",
+    "unsure": false
+  },
+  {
+    "id": "EA-C1",
+    "severity": "Critical",
+    "name": "Nyrinn Null Aura: the save to benefit from allied spells has no type or DC",
+    "where": "Nyrinn, Null Aura (L255).",
+    "lines": [
+      255
+    ]
+  },
+  {
+    "id": "EA-C3",
+    "severity": "Critical",
+    "name": "Tap Magical Energy has no DC",
+    "where": "Ch4 Power Manipulation, Tap Magical Energy (L2046).",
+    "lines": [
+      2046
+    ]
+  },
+  {
+    "id": "EA-M1",
+    "severity": "Major",
+    "name": "Arcanum and Dragon birthright spell tables print half the PP",
+    "where": "L875 and L922: \"Spells (weave)\", with values 0 to 8.",
+    "lines": [
+      875,
+      922
+    ]
+  },
+  {
+    "id": "EA-M4",
+    "severity": "Major",
+    "name": "High Magic here differs from the High Magic the system already has",
+    "where": "Ch7, High Magic casting (L5590–5625).",
+    "lines": [
+      5590
+    ]
+  },
+  {
+    "id": "EA-M5",
+    "severity": "Major",
+    "name": "Ley line DCs: Chapter 4 says the GM sets them; Chapter 7 tabulates them",
+    "where": "Ley Sense (L1814) says \"The DC of the check is set by the GM\". Ch7 (L5655) gives Sense DCs 30/25/20/18/15 by ley line level. Channel and Tap use a \"DC check based upon the ley lines level\" (L2010, L2034) while naming bands (Minor to Legendary) rather than levels.",
+    "lines": [
+      1814,
+      5655,
+      2010,
+      2034
+    ]
+  },
+  {
+    "id": "EA-M6",
+    "severity": "Major",
+    "name": "Ley Line Effects: when and for how long",
+    "where": "Ch7 Ley Line Effects table (L5683).",
+    "lines": [
+      5683
+    ]
+  },
+  {
+    "id": "EA-M7",
+    "severity": "Major",
+    "name": "Wild Surge damage and radius undefined on several rows",
+    "where": "Wild Surge table (L5760).",
+    "lines": [
+      5760
+    ]
+  },
+  {
+    "id": "EA-M8",
+    "severity": "Major",
+    "name": "Magic Suppression: the backlash table has no trigger; level 20 is in two bands",
+    "where": "L5826–5852.",
+    "lines": [
+      5826
+    ]
+  },
+  {
+    "id": "EA-M9",
+    "severity": "Major",
+    "name": "Summoning circle: blood sacrifice modifier sign",
+    "where": "L5975.",
+    "lines": [
+      5975
+    ]
+  },
+  {
+    "id": "EA-M10",
+    "severity": "Major",
+    "name": "Catalysts: Dragonbone Dust",
+    "where": "L5312 and L5497.",
+    "lines": [
+      5312,
+      5497
+    ]
+  },
+  {
+    "id": "EA-M11",
+    "severity": "Major",
+    "name": "Racial ability of Elemental Breath: \"per level\" costs and redundant clause",
+    "where": "L2340–2342.",
+    "lines": [
+      2340
+    ]
+  },
+  {
+    "id": "EA-M12",
+    "severity": "Major",
+    "name": "Tideweaver's Resilience: the trigger does not match the effects",
+    "where": "L2752.",
+    "lines": [
+      2752
+    ]
+  },
+  {
+    "id": "EA-M13",
+    "severity": "Major",
+    "name": "Spellblade: \"arcane\" spells for every path",
+    "where": "L1240.",
+    "lines": [
+      1240
+    ]
+  },
+  {
+    "id": "EA-M14",
+    "severity": "Major",
+    "name": "Spellblade rune limit: Spellblade level or character level?",
+    "where": "Infuse Weapon (L1218): \"may not exceed your Spellblade level\". Runeblade (L3100): \"equal in total levels to your character level\".",
+    "lines": [
+      1218,
+      3100
+    ]
+  },
+  {
+    "id": "EA-M15",
+    "severity": "Major",
+    "name": "Witch table gives a bonus feat at 1st the text does not",
+    "where": "Witch table (L1751) shows 1 at 1st. The text (L1718) says \"At 5th level and then every 5 levels thereafter\". The Spellblade's table also shows 1 at 1st, but its text grants one (\"any one class feat\"). The Archmage's table shows 0.",
+    "lines": [
+      1751,
+      1718
+    ]
+  },
+  {
+    "id": "EA-M16",
+    "severity": "Major",
+    "name": "Archmage memorises level × 2; the core learned budget is 2 + 2 × level",
+    "where": "L689.",
+    "lines": [
+      689
+    ]
+  },
+  {
+    "id": "EA-M17",
+    "severity": "Major",
+    "name": "Classes' feat trait \"Warrior\" versus class type Martial",
+    "where": "Spellblade bonus feats (L1230): \"(Spellblade or Warrior)\". The Ch5 class-feat intro (L3210) says \"(Adept, Expert or Warrior)\".",
+    "lines": [
+      1230,
+      3210
+    ]
+  },
+  {
+    "id": "EA-M18",
+    "severity": "Major",
+    "name": "Catalysts and the spell attack: \"a basic saving throw of a type appropriate to the spell cast\"",
+    "where": "L5226.",
+    "lines": [
+      5226
+    ]
+  },
+  {
+    "id": "EA-M19",
+    "severity": "Major",
+    "name": "Unused Magic Discovery and the High Magic archetype set",
+    "where": "Warlock (L1456): \"cannot take the Magic Discovery feat from the CRB\". Ch7 (L5576): \"Members of other classes can only learn high magic spells by selecting a High Magic Archetype feat.\"",
+    "lines": [
+      1456,
+      5576
+    ]
+  },
+  {
+    "id": "EA-M20",
+    "severity": "Major",
+    "name": "Spell Surge prerequisite and \"disadvantage\" on d100 tables",
+    "where": "Spell Surge (L4630), High Magic Resonance (L5621), Ley Line Effects 66 and Wild Mage.",
+    "lines": [
+      4630,
+      5621
+    ]
+  },
+  {
+    "id": "EA-M21",
+    "severity": "Major",
+    "name": "Ritual Expert and Rune-Binder's Precision give the same benefit",
+    "where": "L4574 and L4582.",
+    "lines": [
+      4574,
+      4582
+    ]
+  },
+  {
+    "id": "EA-M22",
+    "severity": "Major",
+    "name": "Racial Null Aura and Zhal-vryn affect the Nyrinn's own allies' casting with no exemption",
+    "where": "L255 and L279.",
+    "lines": [
+      255,
+      279
+    ]
+  },
+  {
+    "id": "EA-M23",
+    "severity": "Major",
+    "name": "Birthrager: \"low PP and a low spellcraft bonus\" are not defined",
+    "where": "Birthrager archetype (L2914); BERSERKER trait (Appendix, L10675).",
+    "lines": [
+      2914,
+      10675
+    ]
+  },
+  {
+    "id": "EA-M24",
+    "severity": "Major",
+    "name": "Magic Drain: what the \"temporary magical energy\" is, and the Vir-ellian \"aura\"",
+    "where": "Sidebar after L253 (Magic Drain); Vir-ellian (L273); Crystal Pulse (L2262).",
+    "lines": [
+      253,
+      273,
+      2262
+    ]
+  },
+  {
+    "id": "EA-M25",
+    "severity": "Major",
+    "name": "Leyline Power stacks with Leyline Weaver's own Critical and Ley Channeler",
+    "where": "Sidebar after L3088 (Leyline Power); Leyline Weaver replacement ladder (L3082); Ley Channeler (L4470); Confluence Master (L3338).",
+    "lines": [
+      3088,
+      3082,
+      4470,
+      3338
+    ]
+  },
+  {
+    "id": "EA-M26",
+    "severity": "Major",
+    "name": "Spellstrike is still undefined",
+    "where": "Sidebar after L3158 (Spellstrike Riposte): \"you may also channel a cantrip through it as if using Spellstrike\"; Spellblade's Mark (L4112): \"Your Spellstrike against your Mark deals an additional +1d6\".",
+    "lines": [
+      3158,
+      4112
+    ]
+  },
+  {
+    "id": "EA-M27",
+    "severity": "Major",
+    "name": "The Appendix's Highmagic trait contradicts Chapter 7 twice",
+    "where": "Appendix, HIGHMAGIC (L10677–10689) vs Ch7 High Magic (L5566, L5576).",
+    "lines": [
+      10677,
+      5566,
+      5576
+    ]
+  },
+  {
+    "id": "EA-M28",
+    "severity": "Major",
+    "name": "Hexes: the Warlock gets one, ever",
+    "where": "Warlock, Hexes (L1462).",
+    "lines": [
+      1462
+    ]
+  },
+  {
+    "id": "EA-m1",
+    "severity": "Minor",
+    "name": "\"Racial feats … can be found … in Chapter 6\" — they are in Chapter 5",
+    "where": "L119",
+    "lines": [
+      119
+    ]
+  },
+  {
+    "id": "EA-m2",
+    "severity": "Minor",
+    "name": "Race spelled both \"Nyrinn\" and \"Nyrrin\"",
+    "where": "L117, 227, 249, 259 vs 229 onward",
+    "lines": [
+      117,
+      227,
+      249,
+      259,
+      229
+    ]
+  },
+  {
+    "id": "EA-m3",
+    "severity": "Minor",
+    "name": "Galeborne and Tidemarked both print \"Dexterity increases by 1, and your Strength",
+    "where": "L217, L225",
+    "lines": [
+      217,
+      225
+    ]
+  },
+  {
+    "id": "EA-m4",
+    "severity": "Minor",
+    "name": "Caelari and Umbryth both \"resistance to essence damage\"",
+    "where": "L165, L173",
+    "lines": [
+      165,
+      173
+    ]
+  },
+  {
+    "id": "EA-m5",
+    "severity": "Minor",
+    "name": "Glyphweave \"an additional bonus cantrip\" — one more permanent cantrip, or a seco",
+    "where": "L323",
+    "lines": [
+      323
+    ]
+  },
+  {
+    "id": "EA-m6",
+    "severity": "Minor",
+    "name": "Wyrmdral \"+1 … when casting spells of their type\" — \"type\" = damage type of thei",
+    "where": "L345",
+    "lines": [
+      345
+    ]
+  },
+  {
+    "id": "EA-m7",
+    "severity": "Minor",
+    "name": "Wild birthright: \"Wild Surge table (see chapter 6)\" — it is Ch7; heading \"WILD M",
+    "where": "L1121, L5756",
+    "lines": [
+      1121,
+      5756
+    ]
+  },
+  {
+    "id": "EA-m8",
+    "severity": "Minor",
+    "name": "\"feint white light\"",
+    "where": "L943, L1027, L1115",
+    "lines": [
+      943,
+      1027,
+      1115
+    ]
+  },
+  {
+    "id": "EA-m9",
+    "severity": "Minor",
+    "name": "Gale Step \"15 meters\" (system uses feet); no frequency (FOCUS trait implies once",
+    "where": "L1035",
+    "lines": [
+      1035
+    ]
+  },
+  {
+    "id": "EA-m10",
+    "severity": "Minor",
+    "name": "Dimensional Step: no frequency",
+    "where": "L1368",
+    "lines": [
+      1368
+    ]
+  },
+  {
+    "id": "EA-m11",
+    "severity": "Minor",
+    "name": "Warlock Bonded Soul heading \"THE WHISPERED SAGE\"; text \"Whispered Shade\" (×2)",
+    "where": "L1598 vs L1600",
+    "lines": [
+      1598,
+      1600
+    ]
+  },
+  {
+    "id": "EA-m12",
+    "severity": "Minor",
+    "name": "Void Seer has no once-per-day Xithra rider; the other seven do",
+    "where": "L1592",
+    "lines": [
+      1592
+    ]
+  },
+  {
+    "id": "EA-m13",
+    "severity": "Minor",
+    "name": "\"treated as one level higher\" — for innate spells this is the innate level (DC, ",
+    "where": "L1500, L1516 …",
+    "lines": [
+      1500,
+      1516
+    ]
+  },
+  {
+    "id": "EA-m14",
+    "severity": "Minor",
+    "name": "Borrow Spell: \"the spell slot remains available\" — no slots",
+    "where": "L1854",
+    "lines": [
+      1854
+    ]
+  },
+  {
+    "id": "EA-m15",
+    "severity": "Minor",
+    "name": "Power Manipulation intro lists \"Dispel, Recharge Item, Sense Magic and Sigil\" as",
+    "where": "L1984",
+    "lines": [
+      1984
+    ]
+  },
+  {
+    "id": "EA-m16",
+    "severity": "Minor",
+    "name": "Quickbind Failure: \"The is invested\"",
+    "where": "L1996",
+    "lines": [
+      1996
+    ]
+  },
+  {
+    "id": "EA-m17",
+    "severity": "Minor",
+    "name": "Hypnotism unwilling creature \"(Indifferent or Better Attitude)\" — contradictory ",
+    "where": "L1926",
+    "lines": [
+      1926
+    ]
+  },
+  {
+    "id": "EA-m18",
+    "severity": "Minor",
+    "name": "Chapter 5 introduction is the Inner Tempest monk/mystic/chi text (Wu Jin)",
+    "where": "L2074–2082",
+    "lines": [
+      2074,
+      2082
+    ]
+  },
+  {
+    "id": "EA-m19",
+    "severity": "Minor",
+    "name": "Draconic Immunity \"certain affects\"",
+    "where": "L2282",
+    "lines": [
+      2282
+    ]
+  },
+  {
+    "id": "EA-m20",
+    "severity": "Minor",
+    "name": "Moonlight Precision \"Wen in Dim Light\"",
+    "where": "L2486",
+    "lines": [
+      2486
+    ]
+  },
+  {
+    "id": "EA-m21",
+    "severity": "Minor",
+    "name": "Radiant Presence \"Allies with the aura\"",
+    "where": "L2542",
+    "lines": [
+      2542
+    ]
+  },
+  {
+    "id": "EA-m22",
+    "severity": "Minor",
+    "name": "Resonant Ascendance \"with 30 feet\"",
+    "where": "L2560",
+    "lines": [
+      2560
+    ]
+  },
+  {
+    "id": "EA-m23",
+    "severity": "Minor",
+    "name": "Runic Aptitude's flavour line duplicates Pyrotechnic Flair's",
+    "where": "L2586",
+    "lines": [
+      2586
+    ]
+  },
+  {
+    "id": "EA-m24",
+    "severity": "Minor",
+    "name": "Scaelyn Scholar \"+1 … to Arcane & Crafting\"",
+    "where": "L2608",
+    "lines": [
+      2608
+    ]
+  },
+  {
+    "id": "EA-m25",
+    "severity": "Minor",
+    "name": "Stonebound Bastion (Stonevein, earth/acid) carries the ELECTRICITY trait — copie",
+    "where": "L2716",
+    "lines": [
+      2716
+    ]
+  },
+  {
+    "id": "EA-m26",
+    "severity": "Minor",
+    "name": "Tideweaver's flavour names \"the Thalassyn\"",
+    "where": "L2748",
+    "lines": [
+      2748
+    ]
+  },
+  {
+    "id": "EA-m27",
+    "severity": "Minor",
+    "name": "Whispers of the Void \"Intimidation\"",
+    "where": "L2862",
+    "lines": [
+      2862
+    ]
+  },
+  {
+    "id": "EA-m28",
+    "severity": "Minor",
+    "name": "Existing feats list ends with a stray comma",
+    "where": "L2878",
+    "lines": [
+      2878
+    ]
+  },
+  {
+    "id": "EA-m29",
+    "severity": "Minor",
+    "name": "Birthrager name versus \"bloodragers\" (see EA-M23)",
+    "where": "L2910",
+    "lines": [
+      2910
+    ]
+  },
+  {
+    "id": "EA-m30",
+    "severity": "Minor",
+    "name": "Elemental Pact resistance mapping \"(air -electricity, earth – acid, fire or wate",
+    "where": "L2980",
+    "lines": [
+      2980
+    ]
+  },
+  {
+    "id": "EA-m31",
+    "severity": "Minor",
+    "name": "Leyline Weaver \"gaining is benefits\" (×2)",
+    "where": "L3084–3086",
+    "lines": [
+      3084,
+      3086
+    ]
+  },
+  {
+    "id": "EA-m32",
+    "severity": "Minor",
+    "name": "\"costs your 2 PP less\"",
+    "where": "L3136, L3122",
+    "lines": [
+      3136,
+      3122
+    ]
+  },
+  {
+    "id": "EA-m33",
+    "severity": "Minor",
+    "name": "Fatespinner \"grants increases your maximum\"",
+    "where": "L3010",
+    "lines": [
+      3010
+    ]
+  },
+  {
+    "id": "EA-m34",
+    "severity": "Minor",
+    "name": "Stormcaller \"Stormbolt\"",
+    "where": "L3190",
+    "lines": [
+      3190
+    ]
+  },
+  {
+    "id": "EA-m35",
+    "severity": "Minor",
+    "name": "\"Spellblades Mark\", \"Duellists Focus\" (heading DUELLISTS FOCUS)",
+    "where": "L3434, L3968",
+    "lines": [
+      3434,
+      3968
+    ]
+  },
+  {
+    "id": "EA-m36",
+    "severity": "Minor",
+    "name": "Last Horizon prerequisite \"Temporal Retrieve\" — the feat is Temporal Reprieve; \"",
+    "where": "L3678",
+    "lines": [
+      3678
+    ]
+  },
+  {
+    "id": "EA-m37",
+    "severity": "Minor",
+    "name": "Two different \"Draconic Claws\": birthright ability (1 AP concentrate, 1d6 pierci",
+    "where": "L3396–3404, L900",
+    "lines": [
+      3396,
+      3404,
+      900
+    ]
+  },
+  {
+    "id": "EA-m38",
+    "severity": "Minor",
+    "name": "Warlock feats call the ability \"Xithra Blast\"; Xithra Spear says \"eldritch blast",
+    "where": "L3454, L3462, L4306–4322",
+    "lines": [
+      3454,
+      3462,
+      4306,
+      4322
+    ]
+  },
+  {
+    "id": "EA-m39",
+    "severity": "Minor",
+    "name": "Stray backtick at the end of two flavour lines",
+    "where": "L3468, L4294",
+    "lines": [
+      3468,
+      4294
+    ]
+  },
+  {
+    "id": "EA-m40",
+    "severity": "Minor",
+    "name": "Extra Cantrip \"an additional casting slot\"",
+    "where": "L3502",
+    "lines": [
+      3502
+    ]
+  },
+  {
+    "id": "EA-m41",
+    "severity": "Minor",
+    "name": "Fate's Favour \"The first time each day that use … check;\"",
+    "where": "L3540",
+    "lines": [
+      3540
+    ]
+  },
+  {
+    "id": "EA-m42",
+    "severity": "Minor",
+    "name": "Grasping Shadows' ladder has no Fumble row and uses \"per 2 Sorcerer levels\"",
+    "where": "L3588",
+    "lines": [
+      3588
+    ]
+  },
+  {
+    "id": "EA-m43",
+    "severity": "Minor",
+    "name": "Ritual of Borrowed Power repeats its flavour sentence as rules text",
+    "where": "L3980",
+    "lines": [
+      3980
+    ]
+  },
+  {
+    "id": "EA-m44",
+    "severity": "Minor",
+    "name": "Spellthread Mastery and Unbound share identical flavour",
+    "where": "L4134–4146",
+    "lines": [
+      4134,
+      4146
+    ]
+  },
+  {
+    "id": "EA-m45",
+    "severity": "Minor",
+    "name": "Steelbinding \"PP Cost +2**; Requirements**\" formatting",
+    "where": "L4156",
+    "lines": [
+      4156
+    ]
+  },
+  {
+    "id": "EA-m46",
+    "severity": "Minor",
+    "name": "Temporal Reprieve \"you immediately regain heal yourself of 1d8 HP per PP expende",
+    "where": "L4200",
+    "lines": [
+      4200
+    ]
+  },
+  {
+    "id": "EA-m47",
+    "severity": "Minor",
+    "name": "Pact Ascendant: Fey and Void both \"immunity to all effects with the mental trait",
+    "where": "L3844–3856",
+    "lines": [
+      3844,
+      3856
+    ]
+  },
+  {
+    "id": "EA-m48",
+    "severity": "Minor",
+    "name": "Pact Channeler Grave \"essence damage..\"",
+    "where": "L3904",
+    "lines": [
+      3904
+    ]
+  },
+  {
+    "id": "EA-m49",
+    "severity": "Minor",
+    "name": "Dispel Power: \"You replace your caster level When making a check in this way rep",
+    "where": "L4386",
+    "lines": [
+      4386
+    ]
+  },
+  {
+    "id": "EA-m50",
+    "severity": "Minor",
+    "name": "Archsage Command \"an Arcana or Ritual check\" — Ritual is not a skill",
+    "where": "L4334",
+    "lines": [
+      4334
+    ]
+  },
+  {
+    "id": "EA-m51",
+    "severity": "Minor",
+    "name": "Circle Adept prerequisite \"Arcane\"",
+    "where": "L4376",
+    "lines": [
+      4376
+    ]
+  },
+  {
+    "id": "EA-m52",
+    "severity": "Minor",
+    "name": "Esoteric Insight Expert \"reroll on a critical failure\" vs the base feat \"when yo",
+    "where": "L4430",
+    "lines": [
+      4430
+    ]
+  },
+  {
+    "id": "EA-m53",
+    "severity": "Minor",
+    "name": "Essence Reservoir \"Tap Magical Energies\"",
+    "where": "L4446",
+    "lines": [
+      4446
+    ]
+  },
+  {
+    "id": "EA-m54",
+    "severity": "Minor",
+    "name": "Rapid Binder \"in 1 round without penalty (instead of –5)\" — Quickbind has no tim",
+    "where": "L4566",
+    "lines": [
+      4566
+    ]
+  },
+  {
+    "id": "EA-m55",
+    "severity": "Minor",
+    "name": "Runespeaker \"Linguistic ranks\"",
+    "where": "L4590",
+    "lines": [
+      4590
+    ]
+  },
+  {
+    "id": "EA-m56",
+    "severity": "Minor",
+    "name": "Spell Penetration lowers \"Spell Resilience\" — not a core term",
+    "where": "L4624",
+    "lines": [
+      4624
+    ]
+  },
+  {
+    "id": "EA-m57",
+    "severity": "Minor",
+    "name": "Piercing Insight \"Sense Power (Power Manipulation) actions\" — core action name c",
+    "where": "L4558",
+    "lines": [
+      4558
+    ]
+  },
+  {
+    "id": "EA-m58",
+    "severity": "Minor",
+    "name": "Background wealth table omits Spirit Binder (12 backgrounds, 11 rows)",
+    "where": "L4746",
+    "lines": [
+      4746
+    ]
+  },
+  {
+    "id": "EA-m59",
+    "severity": "Minor",
+    "name": "Bloodwood \"+1-item bonus to Spellcasting checks\"",
+    "where": "L4813",
+    "lines": [
+      4813
+    ]
+  },
+  {
+    "id": "EA-m60",
+    "severity": "Minor",
+    "name": "Graveiron \"Smith's note\"",
+    "where": "L4835",
+    "lines": [
+      4835
+    ]
+  },
+  {
+    "id": "EA-m61",
+    "severity": "Minor",
+    "name": "Starion is called \"star-iron\" in its own bullets",
+    "where": "L4857–4869",
+    "lines": [
+      4857,
+      4869
+    ]
+  },
+  {
+    "id": "EA-m62",
+    "severity": "Minor",
+    "name": "Claidheamh Dubh's description is the Claíomh Draíochta paragraph (a curved serra",
+    "where": "L4975",
+    "lines": [
+      4975
+    ]
+  },
+  {
+    "id": "EA-m63",
+    "severity": "Minor",
+    "name": "Bogha Tuama traits \"Piercing. Range 120\"",
+    "where": "L4954",
+    "lines": [
+      4954
+    ]
+  },
+  {
+    "id": "EA-m64",
+    "severity": "Minor",
+    "name": "Race names used as weapon traits (Emberkin, Wyrmdral, Scaelyn, Aetherial, Nyrrin",
+    "where": "L4934–4955",
+    "lines": [
+      4934,
+      4955
+    ]
+  },
+  {
+    "id": "EA-m65",
+    "severity": "Minor",
+    "name": "Gilded \"Censor\" Chains (text) vs \"Censer\" (table)",
+    "where": "L5107 vs L5190",
+    "lines": [
+      5107,
+      5190
+    ]
+  },
+  {
+    "id": "EA-m66",
+    "severity": "Minor",
+    "name": "Ritual Censer: text \"reduces the ritual's DC by 1\"; table \"+1 to ritual Spellcra",
+    "where": "L5127 vs L5195",
+    "lines": [
+      5127,
+      5195
+    ]
+  },
+  {
+    "id": "EA-m67",
+    "severity": "Minor",
+    "name": "Leybraid Rope: text \"advantage on Climb checks\"; table \"… in magical areas\"",
+    "where": "L5115 vs L5192",
+    "lines": [
+      5115,
+      5192
+    ]
+  },
+  {
+    "id": "EA-m68",
+    "severity": "Minor",
+    "name": "Ward Twine / Ward-Twine",
+    "where": "L5161 vs L5205",
+    "lines": [
+      5161,
+      5205
+    ]
+  },
+  {
+    "id": "EA-m69",
+    "severity": "Minor",
+    "name": "Catalyst headings \"FROZEN MARRROW SHARD\", \"STORMGLASSS PHIAL\"",
+    "where": "L5326, L5446",
+    "lines": [
+      5326,
+      5446
+    ]
+  },
+  {
+    "id": "EA-m70",
+    "severity": "Minor",
+    "name": "Glimmercoal \"per spell 2 PP\"; Spell Incense \"foe 1 minute\"; Verdant Sap \"as the ",
+    "where": "L5344, L5434, L5464",
+    "lines": [
+      5344,
+      5434,
+      5464
+    ]
+  },
+  {
+    "id": "EA-m71",
+    "severity": "Minor",
+    "name": "Blood-Etched Vellum backlash max 10 in text, not in table",
+    "where": "L5274 vs L5493",
+    "lines": [
+      5274,
+      5493
+    ]
+  },
+  {
+    "id": "EA-m72",
+    "severity": "Minor",
+    "name": "Spellbinder's Cord / Twilight Prism \"Concentration checks\" — the core check is S",
+    "where": "L5139, L5147",
+    "lines": [
+      5139,
+      5147
+    ]
+  },
+  {
+    "id": "EA-m73",
+    "severity": "Minor",
+    "name": "\"another spell that effects a specific school\"",
+    "where": "L5568",
+    "lines": [
+      5568
+    ]
+  },
+  {
+    "id": "EA-m74",
+    "severity": "Minor",
+    "name": "Mundane ritual: the Eligibility paragraph is printed twice",
+    "where": "L5884–5886",
+    "lines": [
+      5884,
+      5886
+    ]
+  },
+  {
+    "id": "EA-m75",
+    "severity": "Minor",
+    "name": "\"SUMMMONING\"; \"(GM Discretion\" missing bracket",
+    "where": "L5964",
+    "lines": [
+      5964
+    ]
+  },
+  {
+    "id": "EA-m76",
+    "severity": "Minor",
+    "name": "\"Invoking a true name during a summoning grants increases the Save DC\"",
+    "where": "L5986",
+    "lines": [
+      5986
+    ]
+  },
+  {
+    "id": "EA-m77",
+    "severity": "Minor",
+    "name": "\"Dragon Wings\" spell — see EA-M2",
+    "where": "L3880, Pact Boon",
+    "lines": [
+      3880
+    ]
+  },
+  {
+    "id": "EA-m78",
+    "severity": "Minor",
+    "name": "Warlock text alternates \"Bonded Soul\" (ability) and \"Bonded Soul\" (choice list) ",
+    "where": "L1442 vs L1478",
+    "lines": [
+      1442,
+      1478
+    ]
+  },
+  {
+    "id": "EA-m79",
+    "severity": "Minor",
+    "name": "\"Trigger A creature 30 feet casts a spell\" (missing \"within\"); a spell with no S",
+    "where": "Sidebar after L3146 (Counter Channel)",
+    "lines": [
+      3146
+    ]
+  },
+  {
+    "id": "EA-m80",
+    "severity": "Minor",
+    "name": "Reaction with no frequency (WARDING only, no FOCUS) — usable on every hit while ",
+    "where": "Sidebar after L990 (Resist Magic)",
+    "lines": [
+      990
+    ]
+  },
+  {
+    "id": "EA-m81",
+    "severity": "Minor",
+    "name": "Fade Step has the FOCUS trait (one use per Refocus), but Eclipse Step lets it be",
+    "where": "Sidebar after L3132 (Fade Step) + Eclipse Step (L3444)",
+    "lines": [
+      3132,
+      3444
+    ]
+  },
+  {
+    "id": "EA-m82",
+    "severity": "Minor",
+    "name": "Catalyst I–IV print \"The penalty is -2/-4/-6/-6\" (copied from Binding Sigils), a",
+    "where": "Sidebar after L8937 (Catalyst rune tiers)",
+    "lines": [
+      8937
+    ]
+  },
+  {
+    "id": "EA-m83",
+    "severity": "Minor",
+    "name": "Ley Tap and Archmage abilities use the Ley Bond range (100 ft per level), while ",
+    "where": "Sidebar after L703 (Ley Line Range)",
+    "lines": [
+      703
+    ]
+  },
+  {
+    "id": "EA-m79",
+    "severity": "Minor",
+    "name": "\"Trigger A creature 30 feet casts a spell\" (missing \"within\"); a spell with no S",
+    "where": "Sidebar after L3146 (Counter Channel)",
+    "lines": [
+      3146
+    ]
+  },
+  {
+    "id": "EA-m80",
+    "severity": "Minor",
+    "name": "Reaction with no frequency (WARDING only, no FOCUS) — usable on every hit while ",
+    "where": "Sidebar after L990 (Resist Magic)",
+    "lines": [
+      990
+    ]
+  },
+  {
+    "id": "EA-m81",
+    "severity": "Minor",
+    "name": "Fade Step has the FOCUS trait (one use per Refocus), but Eclipse Step lets it be",
+    "where": "Sidebar after L3132 (Fade Step) + Eclipse Step (L3444)",
+    "lines": [
+      3132,
+      3444
+    ]
+  },
+  {
+    "id": "EA-m82",
+    "severity": "Minor",
+    "name": "Catalyst I–IV print \"The penalty is -2/-4/-6/-6\" (copied from Binding Sigils), a",
+    "where": "Sidebar after L8937 (Catalyst rune tiers)",
+    "lines": [
+      8937
+    ]
+  },
+  {
+    "id": "EA-m83",
+    "severity": "Minor",
+    "name": "Ley Tap and Archmage abilities use the Ley Bond range (100 ft per level), while ",
+    "where": "Sidebar after L703 (Ley Line Range)",
+    "lines": [
+      703
+    ]
+  },
+  {
+    "id": "EA-R1",
+    "severity": "Recommendation",
+    "name": "Eye of the Storm deals 1d6 electricity per character level to every enemy in 30 ",
+    "where": "",
+    "lines": []
+  },
+  {
+    "id": "EA-R2",
+    "severity": "Recommendation",
+    "name": "Catalyst Affinity reduces backlash damage \"by 2 per character level\". At level 1",
+    "where": "",
+    "lines": []
+  },
+  {
+    "id": "EA-R3",
+    "severity": "Recommendation",
+    "name": "Ashen Lotus Bloom (Soul Drain 1 per PP on a failure) and Void Ash (1d4 Soul Drai",
+    "where": "",
+    "lines": []
+  },
+  {
+    "id": "EA-R4",
+    "severity": "Recommendation",
+    "name": "Unfettered Mastery quickens every High Magic spell at no PP cost. The core Quick",
+    "where": "",
+    "lines": []
+  },
+  {
+    "id": "EA-R5",
+    "severity": "Recommendation",
+    "name": "Absolute Denial: enemy spells of PP 8 or lower simply fail within 20 ft, with no",
+    "where": "",
+    "lines": []
+  },
+  {
+    "id": "EA-R6",
+    "severity": "Recommendation",
+    "name": "The Ord ua na Tuama (L4943) is level 0, 50 gp, 1d12 B, Mighty +2. That is higher",
+    "where": "",
+    "lines": [
+      4943
+    ]
+  },
+  {
+    "id": "EA-R7",
+    "severity": "Recommendation",
+    "name": "Vein of Power's spell adder (+1, +1 per 5 levels) stacks with the Witch's famili",
+    "where": "",
+    "lines": []
+  },
+  {
+    "id": "EA-M113",
+    "severity": "Major",
+    "name": "Ley Sense prints the Focus trait",
+    "where": "Part F",
+    "lines": [
+      1800
+    ]
+  },
+  {
+    "id": "EA-M114",
+    "severity": "Major",
+    "name": "Vir-ellian release has no DC",
+    "where": "Part F",
+    "lines": [
+      273
+    ]
+  },
+  {
+    "id": "EA-M115",
+    "severity": "Major",
+    "name": "Brace is two different rules",
+    "where": "Part F",
+    "lines": [
+      4927
+    ]
+  },
+  {
+    "id": "EA-M116",
+    "severity": "Major",
+    "name": "\"Elemental Language\" is not a language",
+    "where": "Part F",
+    "lines": [
+      191
+    ]
+  },
+  {
+    "id": "EA-M117",
+    "severity": "Major",
+    "name": "Elemental Symbiosis is a reaction with no trigger",
+    "where": "Part F",
+    "lines": [
+      201
+    ]
+  },
+  {
+    "id": "EA-m226",
+    "severity": "Minor",
+    "name": "Lingual Casting: no tradition skill for a spell naming none",
+    "where": "Part F",
+    "lines": [
+      1962
+    ]
+  },
+  {
+    "id": "EA-m227",
+    "severity": "Minor",
+    "name": "Hypnotism Failure retry scope",
+    "where": "Part F",
+    "lines": [
+      1944
+    ]
+  },
+  {
+    "id": "EA-m228",
+    "severity": "Minor",
+    "name": "Quickbind Failure \"The is invested\"",
+    "where": "Part F",
+    "lines": [
+      1996
+    ]
+  },
+  {
+    "id": "EA-m229",
+    "severity": "Minor",
+    "name": "Ley Sense double full stop",
+    "where": "Part F",
+    "lines": [
+      1804
+    ]
+  }
+]

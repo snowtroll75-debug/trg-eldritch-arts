@@ -1,0 +1,88 @@
+{
+  "_id": "zjRinYlH169aA7Sj",
+  "name": "Caelari",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Caelari Aetherials glow with a soft, celestial radiance that brightens the darkest places. Often found near sacred sites bathed in starlight or ancient temples, they serve as beacons of hope and protection. Their calming presence soothes allies and wards off malevolent forces. Caelari are renowned healers and guardians, frequently called upon to shield others with spells of light and warding. You gain resistance to essence damage and may cast Shield as an innate spell with the focus trait.</p>\n<p><em>Applied automatically:</em> resistance to essence. <em>Granted:</em> Shield as an innate spell with the Focus trait (PP 2, from 2nd level).</p>",
+    "sourceRace": "Aetherial",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "Shield",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [
+    {
+      "_id": "ydDyCFPLrfHWhlYN",
+      "name": "Caelari: resistances",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.combat.resistances",
+          "mode": 2,
+          "value": ", essence",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Resistance to essence.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!zjRinYlH169aA7Sj.ydDyCFPLrfHWhlYN"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantInnate": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!zjRinYlH169aA7Sj"
+}

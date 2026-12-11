@@ -1,0 +1,88 @@
+{
+  "_id": "rHQDYKrXZfKxRgze",
+  "name": "Astryn",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Astryn Aetherials are children of the stars, their forms shimmering with constellations that shift across their translucent skin. They are dreamers and seers, gazing into the cosmos to glean secrets of fate and destiny. Astryn often serve as cosmic guides or oracles, their minds always wandering the vast astral expanse. You gain resistance to force and may cast Guiding Bolt as an innate spell with the focus trait.</p>\n<p><em>Applied automatically:</em> resistance to force. <em>Granted:</em> Guiding Bolt as an innate spell with the Focus trait (PP 2, from 2nd level).</p>",
+    "sourceRace": "Aetherial",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "Guiding Bolt",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [
+    {
+      "_id": "nEkpUO8XqCGJbnIi",
+      "name": "Astryn: resistances",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.combat.resistances",
+          "mode": 2,
+          "value": ", force",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Resistance to force.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!rHQDYKrXZfKxRgze.nEkpUO8XqCGJbnIi"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantInnate": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!rHQDYKrXZfKxRgze"
+}

@@ -1,0 +1,65 @@
+{
+  "_id": "x426RvGzSM57MNXP",
+  "name": "Message Rune",
+  "img": "systems/trg-prime/assets/spells/insight.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 2,
+    "castAP": "5 minutes",
+    "range": "touch",
+    "area": "",
+    "targets": "1 flat unattended surface",
+    "duration": "1 day (D)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Insight, Linguistic, Rune, Utility",
+    "description": "<p><strong>INSIGHT LINGUISTIC RUNE UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane</p>\n<p><strong>Cast</strong> 5 minutes (material, somatic, verbal)</p>\n<p><strong>Range</strong> touch</p>\n<p><strong>Targets</strong> 1 flat unattended surface</p>\n<p><strong>Duration</strong> 1 day (D)</p>\n<p>You imbue a rune with a recorded message lasting up to 5 minutes and inscribe it on any flat, unattended surface within your reach. The appearance of the rune is your choice, but it must be visible to all and at least 2 inches in diameter. You also define a specific condition that must be met for the rune to activate. For the duration of the spell, creatures that fulfil the activation condition can touch the rune to mentally receive the message, as though you were speaking to them telepathically. You are aware when the message is heard but cannot identify the listener.</p>\n<p><em>Not automated (a Grimoire spell, built early for the Rune birthright):</em> the rune's message and its condition are the table's.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!x426RvGzSM57MNXP"
+}

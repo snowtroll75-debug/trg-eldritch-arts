@@ -1,0 +1,52 @@
+{
+  "_id": "KfVMe66zgZ4SKH1E",
+  "name": "Gaoth Shlánaithe",
+  "img": "systems/trg-prime/assets/weapons/javelin.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 4,
+    "price": 20,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Thrown 30 ft, Agile, Exotic",
+    "description": "<p><strong>GAOTH SHLÁNAITHE (WHISPER JAVELIN)</strong></p>\n<p>Named for the faint sound they make in flight, Whisper Javelins are balanced for distance and precision. They are often decorated with ribbons or carvings that carry the prayers of their wielders, said to guide the weapon unerringly.</p>\n<p><strong>Brace:</strong> A weapon with the Brace trait is designed to counter charging or fast-approaching enemies. If a foe moves into your reach using a Stride, Charge, or similar movement ability, you may use a Reaction to make a melee Strike with this weapon against that creature.</p>\n<p><em>Not yet automated — B1-12:</em> Inner Tempest also prints a Brace trait, with a different rule, and TRG Prime applies that one to every weapon carrying the trait. Until you rule which applies, the Brace trait is printed here but kept out of the weapon's trait line.</p>\n<p><em>Traits as printed:</em> Thrown 30 ft, Brace, Agile.</p>",
+    "attackBonus": 0,
+    "damage": "1d6",
+    "damageType": "piercing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "",
+    "armourRending": 0,
+    "proficiency": "",
+    "fumbleDC": 12,
+    "attackMode": "thrown",
+    "rangeIncrement": 0,
+    "group": "Spear",
+    "category": "Exotic",
+    "size": "medium",
+    "itemLevel": 0
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!KfVMe66zgZ4SKH1E"
+}

@@ -1,0 +1,84 @@
+{
+  "_id": "nsG8K1yfVkCw8Orc",
+  "name": "Necrotic Whisper",
+  "img": "systems/trg-prime/assets/spells/soul.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "divinity, ethereal",
+    "category": "attack",
+    "level": 0,
+    "ppCost": 0,
+    "castAP": 2,
+    "range": "30 feet",
+    "area": "",
+    "targets": "1 living creature",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "1d4",
+    "damage": {
+      "formula": "1d4",
+      "type": "essence",
+      "persistent": ""
+    },
+    "casterLevelMods": [
+      {
+        "threshold": 4,
+        "recurring": true,
+        "damageDice": "1d4",
+        "saveDC": 0,
+        "attack": 0,
+        "text": "the damage increases by 1d4 and 1 respectively.",
+        "secondary": 1,
+        "persistent": 0
+      }
+    ],
+    "effects": [],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Attack, Auditory, Cantrip, Soul",
+    "description": "<p><strong>ATTACK AUDITORY CANTRIP SOUL</strong></p>\n<p><strong>Tradition</strong> divinity, ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 30 feet</p>\n<p><strong>Targets</strong> 1 living creature</p>\n<p><strong>Base Damage</strong> 1d4</p>\n<p>You whisper a sliver of the Grave’s voice into the ears of a nearby foe. The sound bypasses flesh, rattling directly against the target’s soul-thread. On a hit, the target takes 1d4 essence damage and 1 secondary sonic damage.</p>\n<p>CASTER LEVEL MODIFICATIONS</p>\n<p><strong>CL 4+:</strong> the damage increases by 1d4 and 1 respectively.</p>\n<p><em>Automated (0.10.0, TRG Prime 3.685.0):</em> a spell attack; on a hit, 1d4 essence and then 1 secondary sonic damage, each against its own defences (Orb of Water's shape). At CL 4 and every 4 levels after, +1d4 and +1 secondary. <em>By hand:</em> \"1 living creature\" — the cast is not refused on an undead or construct.</p>",
+    "secondaryDamage": {
+      "formula": "1",
+      "type": "sonic"
+    },
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "necroticWhisper"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!nsG8K1yfVkCw8Orc"
+}

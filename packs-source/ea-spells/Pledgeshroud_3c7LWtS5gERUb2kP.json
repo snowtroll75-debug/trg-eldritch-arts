@@ -1,0 +1,102 @@
+{
+  "_id": "3c7LWtS5gERUb2kP",
+  "name": "Pledgeshroud",
+  "img": "systems/trg-prime/assets/spells/enchantment.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 2,
+    "castAP": 2,
+    "range": "touch",
+    "area": "",
+    "targets": "1 willing creature",
+    "duration": "1 hour",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "conditional",
+        "label": "Pledgeshroud",
+        "target": "targets",
+        "grants": [
+          {
+            "kind": "modifier",
+            "value": -2,
+            "type": "untyped",
+            "label": "Pledgeshroud",
+            "scope": "Deception checks hinting at the protected information",
+            "when": {
+              "checkTypes": [
+                "skill"
+              ],
+              "subjects": [
+                "deception"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "kind": "note",
+        "text": "The target cannot speak or write the protected information. Undetectable by Sense Magic or spells below PP 8."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "bind an additional piece of information.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Enchantment, Mental, Utility",
+    "description": "<p><strong>ENCHANTMENT MENTAL UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> touch</p>\n<p><strong>Target</strong> one creature</p>\n<p><strong>Duration</strong> 1 hour</p>\n<p>You weave a ward of secrecy around the target, binding their tongue and mind against betraying a specific spoken oath, fact, or name you choose when casting. The target is unable to speak or write the protected information, and any attempt causes them to stutter, forget, or unconsciously redirect the conversation.</p>\n<p>They are aware of the restriction but cannot wilfully bypass it without breaking the magic. The spell is not detectable by Sense Magic or other spells of less than PP 8. This spell does not prevent indirect implication, but the target takes a –2 penalty on Deception checks when attempting to do so.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> bind an additional piece of information.</p>\n<p><em>Partly automated (0.10.0, TRG Prime 3.685.0):</em> the willing target (M43, M51) carries a −2 penalty on Deception checks, offered as a tick — tick it when it tries to imply the protected information. <em>By hand:</em> the binding itself (it cannot speak or write the information), its concealment from Sense Magic and spells below PP 8, and the +2 PP option's further secret.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "pledgeshroud"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!3c7LWtS5gERUb2kP"
+}

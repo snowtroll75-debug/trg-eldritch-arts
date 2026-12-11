@@ -1,0 +1,96 @@
+{
+  "_id": "HzBwgCnt0QYmxGPT",
+  "name": "Ancient Aegis",
+  "img": "systems/trg-prime/assets/spells/warding.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 3,
+    "castAP": 2,
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "1 minute",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "tempHP",
+        "target": "self",
+        "formula": "20"
+      },
+      {
+        "kind": "note",
+        "text": "Once the barrier runs out of HP it is destroyed and the spell cannot be cast again for 10 minutes."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 1,
+        "text": "extend the duration by 1 minute.",
+        "mods": {}
+      },
+      {
+        "ppCost": 1,
+        "text": "increase the HP of the barrier by 5.",
+        "mods": {
+          "tempHPBonus": 5
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "extend the barrier to envelop an ally. The barrier still only has one amount of HP.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Sorcerer",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Aura, Sorcerer, Utility, Warding",
+    "description": "<p><strong>AURA SORCERER UTILITY WARDING</strong></p>\n<p><strong>Birthright</strong> Any</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Duration</strong> 1 minute</p>\n<p>You surround yourself with an ancient, shimmering barrier that absorbs incoming damage. The barrier has 20 HP and any attacks that hit you are applied to the barrier first. If the HP damage from an attack is reduced to 0, then the attack is negated. Once the barrier runs out of HP it is destroyed and the spell cannot be cast again for 10 minutes.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+1 PP:</strong> extend the duration by 1 minute.</p>\n<p><strong>+1 PP:</strong> increase the HP of the barrier by 5.</p>\n<p><strong>+2 PP:</strong> extend the barrier to envelop an ally. The barrier still only has one amount of HP.</p>\n<p><em>Partly automated:</em> the barrier's 20 HP are temporary hit points on you, so damage is taken from them first; each +1 PP \"increase the HP\" option adds 5. <em>Not automated:</em> the temporary hit points absorb any damage, not only attacks that hit; the 10-minute lockout once the barrier is destroyed; the +1 PP extra minute; and the +2 PP option's ally, who shares the one pool — keep these by hand.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBirthright": "Any"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!HzBwgCnt0QYmxGPT"
+}

@@ -1,0 +1,58 @@
+{
+  "_id": "ucDEfQQ4VK5j7U0u",
+  "name": "Summoner's Brand",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 6000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Translocation",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 10,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "description": "<p><strong>SUMMONER’S BRAND</strong> (INVESTED, TRANSLOCATION)</p>\n<p><strong>Level</strong> 10; <strong>Price</strong> 6,000 gp; <strong>Usage</strong> any melee weapon</p>\n<p><em>The weapon is etched with sigils that glow when rituals are cast, resonating with the names of those called from beyond.</em></p>\n<p>Whilst wielding this weapon you increase your control levels by 2. Furthermore, you gain a +1-item bonus to all checks made against creatures with the Conjured trait or summoned by a Summons spell; your caster level is +1 for spells with the Summons trait. Finally, your caster level is considered to be one higher when using spells with either of those traits.</p>\n<p><em>Automated (0.14.0, TRG Prime 3.689.0):</em> Whilst wielded: control levels +2; +1 item to checks against a creature with the Conjured trait or summoned by a Summons spell (offered on the check); your caster level is 1 higher for spells with the Summons trait — one more PP on their cap per cast (Q204: one +1, not two).</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eaSummonersBrand",
+        "tier": 1,
+        "on": [
+          "weapon"
+        ],
+        "automation": "declared"
+      }
+    },
+    "trg-eldritch-arts": {
+      "rune9b": "eaSummonersBrand"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.689.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ucDEfQQ4VK5j7U0u"
+}

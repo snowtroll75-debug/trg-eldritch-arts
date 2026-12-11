@@ -1,0 +1,153 @@
+{
+  "_id": "CIkPxXPu5tcO7YCN",
+  "name": "Sentient Item: Special Powers",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Power, as printed in Eldritch Arts, Chapter 9 (Sentient Item Tables).</p>",
+  "formula": "1d8",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "oJTZJx77z6HpIg5Z",
+      "type": "text",
+      "name": "+2 item bonus to one skill",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!CIkPxXPu5tcO7YCN.oJTZJx77z6HpIg5Z"
+    },
+    {
+      "_id": "Kh7fIDNJEKtyrEop",
+      "type": "text",
+      "name": "Advantage on checks vs one creature type",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!CIkPxXPu5tcO7YCN.Kh7fIDNJEKtyrEop"
+    },
+    {
+      "_id": "4PBcQAofE8EkSvmE",
+      "type": "text",
+      "name": "Spellcasting Abilities (based upon items level)",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!CIkPxXPu5tcO7YCN.4PBcQAofE8EkSvmE"
+    },
+    {
+      "_id": "rEcUuhiNEAaYQa58",
+      "type": "text",
+      "name": "Resistance to a damage type",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!CIkPxXPu5tcO7YCN.rEcUuhiNEAaYQa58"
+    },
+    {
+      "_id": "ozGstZSUWHKR53xy",
+      "type": "text",
+      "name": "+1 AB & DB whilst wielded",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!CIkPxXPu5tcO7YCN.ozGstZSUWHKR53xy"
+    },
+    {
+      "_id": "uXFm9b7cgjBuikTY",
+      "type": "text",
+      "name": "Additional Action (usually specific)",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!CIkPxXPu5tcO7YCN.uXFm9b7cgjBuikTY"
+    },
+    {
+      "_id": "Uvwb8szROb2naFZe",
+      "type": "text",
+      "name": "Spell Adder (1 to 3)",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!CIkPxXPu5tcO7YCN.Uvwb8szROb2naFZe"
+    },
+    {
+      "_id": "Y3Zt82qJy9G0FGbE",
+      "type": "text",
+      "name": "Summons a specific creature type",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!CIkPxXPu5tcO7YCN.Y3Zt82qJy9G0FGbE"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-eldritch-arts": {
+      "printedDie": "d8",
+      "line": 10599
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.694.0",
+    "createdTime": 1789516800000,
+    "modifiedTime": 1789516800000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!tables!CIkPxXPu5tcO7YCN"
+}

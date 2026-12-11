@@ -1,0 +1,51 @@
+{
+  "_id": "hIOF1ye87x1zd7eK",
+  "name": "Resonant Ascendance",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 10, Resonant Harmony",
+    "active": true,
+    "description": "<p><strong>AETHERIAL FOCUS METAMAGIC</strong></p>\n<p><strong>Prerequisites</strong> Level 10, Resonant Harmony</p>\n<p><strong>Action</strong> R</p>\n<p><strong>Trigger</strong> a target casts a spell that you are aware of within 30 feet.</p>\n<p><em>You are one with the song of creation, your presence stabilizing magic around you.</em></p>\n<p>You may make a Dispel (Power Manipulation) check against the spell. Regardless of the outcome, you only expend half of the normal PP for this action.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> when another creature within 30 feet casts a spell you can see (Q28: not while you are blinded), you are asked after its casting check, as for Disrupting Magic (Q33), while this feat's Focus use and your reaction are ready and you are trained in Power Manipulation. Yes rolls the core's Dispel against the spell at the PP you declare, at no AP; Success or better stops it. You pay half the PP you declared, rounded up, whatever the degree, never halved twice (Q63); the counteract roll uses the PP declared. The reaction and the Focus use are spent once the Dispel is rolled. Allies' casts are asked too: decline them.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Aetherial",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus, Metamagic",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "resonantAscendance",
+      "eaBlock": 5,
+      "eaBookLine": 2548
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!hIOF1ye87x1zd7eK"
+}

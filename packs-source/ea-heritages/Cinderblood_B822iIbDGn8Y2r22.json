@@ -1,0 +1,132 @@
+{
+  "_id": "B822iIbDGn8Y2r22",
+  "name": "Cinderblood",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Cinderblood Emberkin burn with passion and raw strength, their elemental fire giving them a bold, forceful presence. Their muscles are often corded with tension, and their steps strike with fiery purpose. This intensity fuels their combat prowess, making them natural brawlers and aggressive spellcasters. However, their burning emotions often override reason, leading them to act before thinking—impulsive, proud, and sometimes reckless. You gain resistance to fire damage and learn the Orb of Fire cantrip. Your Strength increases by 1, and your Wisdom decreases by 1.</p>\n<p><em>Applied automatically:</em> resistance to fire; the adjustment Str +1, Wis -1. <em>Granted:</em> Orb of Fire, cast with Spellcraft (the book's \"learn\"). Your element, for Elemental Symbiosis, is fire. <em>Language:</em> Ignic, your heritage's elemental tongue (B1-1).</p>",
+    "sourceRace": "Emberkin",
+    "abilityModifiers": "Str +1, Wis -1",
+    "grantedFeats": "",
+    "grantedSpells": "Orb of Fire",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "Ignic",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [
+    {
+      "_id": "WVEDJcAi1k379alg",
+      "name": "Cinderblood: racial adjustments",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.attributes.strength.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.wisdom.racial",
+          "mode": 2,
+          "value": "-1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Str +1, Wis -1",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!B822iIbDGn8Y2r22.WVEDJcAi1k379alg"
+    },
+    {
+      "_id": "4KBc4wJ6CXxWFlx5",
+      "name": "Cinderblood: resistances",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.combat.resistances",
+          "mode": 2,
+          "value": ", fire",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Resistance to fire.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!B822iIbDGn8Y2r22.4KBc4wJ6CXxWFlx5"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaElement": "fire"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!B822iIbDGn8Y2r22"
+}

@@ -1,0 +1,52 @@
+{
+  "_id": "UIWTB1qdYhMFW1Ze",
+  "name": "Tuagh Tairngire",
+  "img": "systems/trg-prime/assets/weapons/halberd.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 10,
+    "price": 120,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Reach, Sweep, Deadly, Exotic",
+    "description": "<p><strong>TUAGH TAIRNGIRE (PROPHET’S HALBERD)</strong></p>\n<p>A weapon carried by temple guards and war-prophets, its shaft is etched with runes foretelling victory or doom. In the right hands, the halberd is both a tool of battle and a proclamation of destiny, its strikes said to carry the weight of fate itself.</p>\n<p>EQUIPMENT</p>\n<p><em>The Equipment section of Eldritch Arts expands the arsenal of tools, gear, and resources available to adventurers. While the Core Rulebook provides the essentials for survival and combat, this chapter introduces items with a distinct mystical or arcane edge. Some are crafted from unusual materials found only near ley lines or in ruins of magical age, while others are practical tools developed by cultures long attuned to the ebb and flow of magic.</em></p>\n<p>Though spells and rituals may dominate the lives of casters, no mage or scholar sets out unprepared. The equipment presented in this chapter reflects the realities of a world shaped by magic: protective charms designed to withstand wild surges, instruments of delicate ritual, and mundane but essential gear adapted to environments steeped in eldritch power.</p>\n<p>This section also provides expanded starting wealth tables for the new backgrounds and classes introduced in Eldritch Arts. These adjustments ensure characters begin play with the gear most appropriate to their unique traditions and magical roles.</p>\n<p>Importantly, while this sourcebook is steeped in the study of High Magic, the equipment listed here is not limited to High Magic practitioners. Wizards, druids, warlocks, and even warriors may find use for these tools, as they embody the intersection of practicality and mystical design. Whether you seek implements to aid in ritual work, supplies to endure the hazards of wild magic zones, or equipment tied to the cultures of the new races, this section provides the tools to prepare your character for the strange and wondrous challenges ahead.</p>\n<p><strong>Brace:</strong> A weapon with the Brace trait is designed to counter charging or fast-approaching enemies. If a foe moves into your reach using a Stride, Charge, or similar movement ability, you may use a Reaction to make a melee Strike with this weapon against that creature.</p>\n<p><em>Not yet automated — B1-12:</em> Inner Tempest also prints a Brace trait, with a different rule, and TRG Prime applies that one to every weapon carrying the trait. Until you rule which applies, the Brace trait is printed here but kept out of the weapon's trait line.</p>\n<p><em>Traits as printed:</em> Reach, Brace, Sweep, Deadly.</p>",
+    "attackBonus": 0,
+    "damage": "1d10",
+    "damageType": "slashing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "",
+    "armourRending": 0,
+    "proficiency": "",
+    "fumbleDC": 10,
+    "attackMode": "melee",
+    "rangeIncrement": 0,
+    "group": "Polearm",
+    "category": "Exotic",
+    "size": "large",
+    "itemLevel": 1
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!UIWTB1qdYhMFW1Ze"
+}

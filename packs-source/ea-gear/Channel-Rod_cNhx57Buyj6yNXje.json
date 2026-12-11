@@ -1,0 +1,65 @@
+{
+  "_id": "cNhx57Buyj6yNXje",
+  "name": "Channel Rod",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 2,
+    "price": 30,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p><strong>CHANNEL ROD</strong></p>\n<p>A simple iron or wood rod capped with copper. It serves no magical purpose of its own but provides stability to casters during rituals. A character wielding a Channel Rod gains +1 circumstance bonus on checks to avoid disruption while casting or performing rituals.</p>\n<p><em>Table:</em> 30 gp, size S, level 0, 2 lbs. +1 to checks to avoid ritual disruption.</p>\n<p><em>Offered while carried:</em> a tick on the roll; tick it when the situation fits. +1 circumstance on Spell Concentration while wielded, the check that avoids disruption.</p>",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "S",
+    "itemLevel": 0,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Goods",
+    "gearCategoryInferred": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "goodsConditionals": [
+        {
+          "kind": "modifier",
+          "value": 1,
+          "type": "circumstance",
+          "label": "disruption",
+          "scope": "Avoiding disruption while casting or performing a ritual (wielded)",
+          "when": {
+            "actions": [
+              "spellConcentration"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!cNhx57Buyj6yNXje"
+}

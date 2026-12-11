@@ -1,0 +1,51 @@
+{
+  "_id": "sDqhB8GjwPQSf7nB",
+  "name": "Thunderclap Aura",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Survival 6 ranks",
+    "active": true,
+    "description": "<p><strong>METAMAGIC STORMCALLER</strong></p>\n<p><strong>Prerequisites</strong> Survival 6 ranks</p>\n<p><strong>PP Cost</strong> +2</p>\n<p><em>The air around you crackles and booms, making it dangerous for foes to stand too close.</em></p>\n<p>You may apply this feat to a spell with the air or electricity trait. You release a shockwave, all creatures within 10-ft take 1d6 electricity damage per 2 PP of the cast spell (basic Fort).</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> an option in the spell's own <strong>Warp?</strong> dialog on a spell with the Air or Electricity trait: <strong>+2 PP</strong>. When the cast succeeds (Success or better), every creature within 10 feet of you — allies included, you excepted — takes 1d6 electricity damage for every 2 PP the cast cost in all (base, warps and metamagic, this feat's +2 included; Q129), a basic Fortitude save against your spell's save DC (the one the cast's own saves used).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Metamagic, Stormcaller",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "thunderclapAura",
+      "eaBlock": 6,
+      "eaBookLine": 4196
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!sDqhB8GjwPQSf7nB"
+}

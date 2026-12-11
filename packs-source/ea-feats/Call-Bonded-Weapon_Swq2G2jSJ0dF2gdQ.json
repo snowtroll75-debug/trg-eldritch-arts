@@ -1,0 +1,51 @@
+{
+  "_id": "Swq2G2jSJ0dF2gdQ",
+  "name": "Call Bonded Weapon",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Blade Ally or Infuse Weapon, Weapon Focus, BAB +8",
+    "active": true,
+    "description": "<p><strong>CRUSADER SPELLBLADE</strong></p>\n<p><strong>Prerequisites</strong> Blade Ally or Infuse Weapon, Weapon Focus, BAB +8</p>\n<p><strong>Action</strong> 1 AP (manipulate)</p>\n<p>You can summon your Blade Ally or Infused Weapon which teleports into your hand regardless of range.</p>\n<p><em>Partly automated (0.9.0):</em> <strong>Use</strong> (1 AP, Manipulate): your Blade Ally's weapon or today's infused weapon (you choose if you have both) is equipped, regardless of range. It must be on your sheet; if another creature holds it, the card says so and the GM moves it. The two-hand limit is not checked by the Use (the core checks it only when you equip from the sheet): if your hands are full, unequip something.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Crusader, Spellblade",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "callBondedWeapon",
+      "eaBlock": 6,
+      "eaBookLine": 3266
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Swq2G2jSJ0dF2gdQ"
+}

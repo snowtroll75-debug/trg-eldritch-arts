@@ -1,0 +1,155 @@
+{
+  "_id": "SRGMSFBEIjvHWw9f",
+  "name": "Flesh to Blossom",
+  "img": "systems/trg-prime/assets/spells/alteration.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "verdant",
+    "category": "save",
+    "level": 0,
+    "ppCost": 10,
+    "castAP": 2,
+    "range": "60 feet",
+    "area": "",
+    "targets": "1 creature",
+    "duration": "Sustained (1 minute)",
+    "defence": "Fortitude",
+    "baseDamage": "1d12",
+    "damage": {
+      "formula": "",
+      "type": "acid",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "saveLadder",
+        "target": "targets",
+        "damageType": "",
+        "ladder": {
+          "critical": "",
+          "success": "1d12",
+          "failure": "2d12",
+          "fumble": "4d12"
+        }
+      },
+      {
+        "kind": "condition",
+        "target": "targets",
+        "condition": "immobilised",
+        "onSave": [
+          "failure"
+        ]
+      },
+      {
+        "kind": "condition",
+        "target": "targets",
+        "condition": "petrified",
+        "onSave": [
+          "fumble"
+        ]
+      },
+      {
+        "kind": "turnLadder",
+        "target": "targets",
+        "save": "fortitude",
+        "on": "targetTurnStart",
+        "onSave": [
+          "success",
+          "failure",
+          "fumble"
+        ],
+        "degrees": {
+          "heroic": {
+            "endsSpell": true
+          },
+          "critical": {
+            "endsSpell": true
+          },
+          "success": {
+            "dice": "1d12",
+            "rows": []
+          },
+          "failure": {
+            "dice": "2d12",
+            "rows": [
+              {
+                "kind": "condition",
+                "target": "targets",
+                "condition": "immobilised"
+              }
+            ]
+          },
+          "fumble": {
+            "dice": "4d12",
+            "rows": [
+              {
+                "kind": "condition",
+                "target": "targets",
+                "condition": "petrified"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "kind": "note",
+        "onSave": [
+          "fumble"
+        ],
+        "text": "Petrified (Plant Form) until the spell ends or Remove Curse ends it."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "affect one additional target within 30 ft of the original.",
+        "mods": {
+          "extraTargets": 1
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Acid, Alteration, Curse, Poison, Save",
+    "description": "<p><strong>ACID ALTERATION CURSE POISON SAVE</strong></p>\n<p><strong>Tradition</strong> verdant</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 60 feet</p>\n<p><strong>Target</strong> 1 creature</p>\n<p><strong>Saving Throw</strong> Fortitude</p>\n<p><strong>Base Damage</strong> 1d12</p>\n<p><strong>Duration</strong> Sustained (1 minute)</p>\n<p>You call upon the roots of primal renewal to transmute a living creature into a mass of flowering plant life. The damage inflicted by this spell is either acid or poison (chosen when cast). The effect depends upon the result of the targets saving throw:</p>\n<p><strong>Critical</strong> No effect and the spell ends.</p>\n<p><strong>Success</strong> The target takes 1d12 damage and must make a new saving throw at the beginning of each of their turns if the spell is still active.</p>\n<p><strong>Failure</strong> The target takes 2d12 damage and is Immobilised as bark and blossoms overtake them. At the beginning of each of their turns, the target must make a new saving throw.</p>\n<p><strong>Fumble</strong> The target takes 4d12 damage and is immediately Petrified (Plant Form) for the spell’s duration or until removed with Remove Curse.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> affect one additional target within 30 ft of the original.</p>\n<p><em>Automated, with a choice (0.10.0, TRG Prime 3.685.0):</em> as you cast you choose acid or poison. The target rolls a Fortitude save: Critical, no effect and it saves no more; Success 1d12; Failure 2d12 and immobilised; Fumble 4d12 and petrified (Plant Form). While you sustain it, it saves again at the start of each of its turns, and each result replaces the last (Q156, H3c): a Critical ends the spell, a Success is 1d12 and ends the immobilised, a Failure 2d12 and immobilised, a Fumble 4d12 and petrified. A Partial reads as a Failure (m42). Each +2 PP option adds a target within 30 feet of the first. Remove Curse ends it, as the core's Remove Curse counteracts a curse.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "fleshToBlossom"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!SRGMSFBEIjvHWw9f"
+}

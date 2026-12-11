@@ -1,0 +1,97 @@
+{
+  "_id": "BA3e89hsA6lU3lMj",
+  "name": "Argent Mark",
+  "img": "systems/trg-prime/assets/spells/insight.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, divinity, ethereal, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 2,
+    "castAP": 1,
+    "range": "touch",
+    "area": "",
+    "targets": "one object or creature",
+    "duration": "1 week",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Choose what you brand: a creature within reach (willing, m96) or an object you name."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 1,
+        "text": "increase the duration to 1 month.",
+        "mods": {
+          "durationText": "1 month"
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "increase the duration to 1 year.",
+        "mods": {
+          "durationText": "1 year"
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "increase the duration to permanent.",
+        "mods": {
+          "durationText": "permanent"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": false,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Insight, Utility",
+    "description": "<p><strong>INSIGHT UTILITY</strong></p>\n<p><strong>Tradition</strong> all</p>\n<p><strong>Cast</strong> 1 AP (verbal)</p>\n<p><strong>Range</strong> touch</p>\n<p><strong>Targets</strong> one object or creature</p>\n<p><strong>Duration</strong> 1 week</p>\n<p>You brand a subtle, silvery glyph upon the target, visible only under moonlight or to you. You always know the marked target’s direction and distance while on the same plane.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+1 PP:</strong> increase the duration to 1 month.</p>\n<p><strong>+2 PP:</strong> increase the duration to 1 year.</p>\n<p><strong>+4 PP:</strong> increase the duration to permanent.</p>\n<p><em>Partly automated (0.11.0, TRG Prime 3.686.0):</em> after the cast you choose what you brand: a creature within reach (willing only: \"a Utility spell so no unwilling targets\", m96), which carries an \"Argent Mark\" effect for the duration, or an object, which you name. The mark lasts 1 week (1 month, 1 year or permanent by the warps; take one — the longest bought applies; a permanent mark locks the PP until it is dismissed, Q170). Your card has <strong>Where is the mark?</strong>: on the same scene it gives the mark's direction and distance from you. <em>By hand:</em> a creature's willingness, the mark's direction and distance on another scene or map (\"while on the same plane\"), and the silvery glyph seen only under moonlight or by you.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "argentMark",
+      "targetsObject": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!BA3e89hsA6lU3lMj"
+}

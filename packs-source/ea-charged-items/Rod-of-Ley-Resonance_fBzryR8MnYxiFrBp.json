@@ -1,0 +1,60 @@
+{
+  "_id": "fBzryR8MnYxiFrBp",
+  "name": "Rod of Ley Resonance",
+  "img": "icons/svg/lightning.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 2,
+    "price": 750,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Magical, Rod",
+    "description": "<p><strong>ROD OF LEY RESONANCE</strong> (INVESTED, MAGICAL, ROD)</p>\n<p><strong>Level</strong> 5; <strong>Price</strong> 750 gp; <strong>Usage</strong> held in 1 hand; <strong>Weight</strong> 2 lbs; <strong>Activate</strong> Cast a Spell; <strong>Action</strong> Free; <strong>Effect</strong> You may expend PP from this rod instead of your own reserve. Within 60 ft of a ley line, each rod PP counts as 2 (round the cost up).. This doubling only applies to PP spent from the rod, not from your personal pool.</p>\n<p><em>Carved from densewood inlaid with starstone veins, this rod hums faintly whenever a ley line is near.</em></p>\n<p><strong>Power Points</strong> 10; <strong>Recharge</strong> 1 per day</p>\n<p><em>Automated (0.15.0, TRG Prime 3.690.0):</em> Offered as a source of PP on any cast: draw from the rod instead of your own pool. Within 60 feet of a ley line each rod PP counts as 2 (the rod pays half, rounded up).</p>",
+    "slot": "",
+    "uses": 10,
+    "itemSize": "medium",
+    "itemLevel": 5,
+    "heldHands": 1,
+    "formulae": "",
+    "spellbookContainer": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "chargedItem": {
+        "kind": "rod",
+        "maximumPP": 10,
+        "flexible": false,
+        "recharge": 1,
+        "printedRecharge": 1,
+        "printedPowerPoints": 10,
+        "correctedFromPrinted": false,
+        "spells": []
+      }
+    },
+    "trg-eldritch-arts": {
+      "charged9c": "ROD OF LEY RESONANCE"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.690.0",
+    "createdTime": 1785700000000,
+    "modifiedTime": 1785700000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!fBzryR8MnYxiFrBp"
+}

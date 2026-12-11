@@ -1,0 +1,61 @@
+{
+  "_id": "YlsKXgD5J30Ox05V",
+  "name": "Eternity",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Sorcerer 1st level",
+    "active": true,
+    "description": "<p>Legend has it that your birth was intricately entwined with an age-old prophecy, while others believe you to be a divine vessel blessed by the gods themselves. Regardless of the exact nature of your origins, there exists a profound and undeniable connection to the divine that fuels your mystical abilities. This divine link courses through your very being, granting you extraordinary power and setting you apart as a chosen conduit of the divine.</p>\n<p><strong>KEY ABILITY SCORE</strong></p>\n<p>Wisdom (min +2), Constitution, Charisma</p>\n<p><strong>BONUS SKILLS</strong></p>\n<p>Your birthright skills are Diplomacy and Medicine. Whenever you make a check on either of these two skills, your eyes glow with a faint white light.</p>\n<p><strong>ETERNITY RESILIENCE</strong></p>\n<p>You are harder to kill than others of your kind and receive a +2 bonus to Death State. Furthermore, when you take a critical hit, you may expend Conviction to grant Disadvantage on the critical roll.</p>\n<p>Be aware that you may still only use 1 conviction per turn.</p>\n<p><strong>SPECIALIST SPELL</strong></p>\n<p>You gain the Touch of Healing Specialist Spell. You may select additional specialist spells from those available to the Cleric class.</p>\n<p><strong>TRADITION SPELLS</strong></p>\n<p>These spells may be selected from the Divinity tradition.</p>\n<p><strong>ADDITIONAL SPELLS</strong></p>\n<p>You add the following spells at the indicated Sorcerer level to your spell repertoire. These spells are in addition to any spells that you select with your class picks and don’t count towards your total of spells known.</p><p>Sorcerer Level — Spells (PP)</p>\n<p>1st — Stabilise (0), Deific Knowing (2)</p>\n<p>3rd — Calm (4)</p>\n<p>5th — Grace (6)</p>\n<p>7th — Planar Ally (8)</p>\n<p>9th — Conjure Eternal (10)</p>\n<p>11th — Shape of the Eternal (12)</p>\n<p>13th — Divine Decree (14)</p>\n<p>15th — Moment of Renewal (16)</p>\n<p><em>Automated (0.5.0, TRG Prime 3.680.0):</em> Wisdom is your magical ability; Divinity is your tradition and the tradition of your birthright spells and cantrip. Diplomacy and Medicine are class skills. <strong>Touch of Healing</strong> is granted at 1st; the additional spells are added at the printed Sorcerer level (1: Stabilise, 1: Deific Knowing, 3: Calm, 5: Grace, 7: Planar Ally, 9: Conjure Eternal, 11: Shape of the Eternal, 13: Divine Decree, 15: Moment of Renewal), outside your picks. The Specialist Spell feat also offers you the Cleric list.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Sorcerer",
+    "traits": "",
+    "grantedSpells": "1: Touch of Healing, 1: Stabilise, 1: Deific Knowing, 3: Calm, 5: Grace, 7: Planar Ally, 9: Conjure Eternal, 11: Shape of the Eternal, 13: Divine Decree, 15: Moment of Renewal",
+    "grantedAbilities": "Eternity Resilience",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Sorcerer",
+        "level": 1
+      },
+      "classMagic": {
+        "ability": "wisdom",
+        "tradition": "divinity",
+        "tracks": {
+          "birthright": "divinity"
+        }
+      },
+      "classSkills": [
+        "Diplomacy",
+        "Medicine"
+      ],
+      "eaBirthright": "Eternity"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!YlsKXgD5J30Ox05V"
+}

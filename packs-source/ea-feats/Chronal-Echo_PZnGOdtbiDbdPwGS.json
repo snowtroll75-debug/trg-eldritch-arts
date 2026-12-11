@@ -1,0 +1,51 @@
+{
+  "_id": "PZnGOdtbiDbdPwGS",
+  "name": "Chronal Echo",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5, Chronal Awareness",
+    "active": true,
+    "description": "<p><strong>AETHERIAL FOCUS INSIGHT</strong></p>\n<p><strong>Prerequisites</strong> Level 5, Chronal Awareness</p>\n<p><strong>Action</strong> R:</p>\n<p><strong>Trigger</strong> you are struck by an attack.</p>\n<p><em>Fragments of yourself blur across the flow of time, confounding attackers.</em></p>\n<p>You may force the attacker to reroll the attack as your form ripples with a time-echo.</p>\n<p><em>Automated (0.8.0):</em> when an attack hits you (a weapon or a spell attack) and this feat's Focus use and your reaction are ready, you are asked. Yes spends both and the attacker rerolls; the second result stands and cannot be modified or rerolled (the core's rule for every reaction reroll; the book says only \"reroll\"). One reroll a check, so it does not combine with another reaction's.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Aetherial",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus, Insight",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "chronalEcho",
+      "eaBlock": 5,
+      "eaBookLine": 2232
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!PZnGOdtbiDbdPwGS"
+}

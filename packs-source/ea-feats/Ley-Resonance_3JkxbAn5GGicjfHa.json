@@ -1,0 +1,50 @@
+{
+  "_id": "3JkxbAn5GGicjfHa",
+  "name": "Ley Resonance",
+  "img": "modules/trg-eldritch-arts/assets/feats/racial.png",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Arcana 2 ranks",
+    "active": true,
+    "description": "<p><strong>ASCENDAN FOCUS</strong></p>\n<p><em>The currents of magic speak to you through subtle changes in temperature, colour and sensation, allowing you to draw upon focused ley energy.</em></p>\n<p><strong>Prerequisites</strong> Arcana 2 ranks</p>\n<p>Whenever you are within 60 foot of or linked to a ley line, you may reduce the casting cost of a spell by 1 PP (the casting DC is also affected).</p>\n<p>This does not affect any associated Save DC.</p>\n<p><em>Automated (0.18.0):</em> while you are within 60 ft of a ley line or are gaining a ley line's benefit (linked), the Warp? dialog of your spell offers <strong>Ley Resonance</strong>: pay 1 PP less (2 with Perfected Arcane Memory; never below 1 PP), and the Casting DC falls to match; the Save DC is read from the PP as cast and does not change. A Focus use, spent when the cast pays.</p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "Ascendan",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 11,
+      "eaSource": "Feat Additions"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!3JkxbAn5GGicjfHa"
+}

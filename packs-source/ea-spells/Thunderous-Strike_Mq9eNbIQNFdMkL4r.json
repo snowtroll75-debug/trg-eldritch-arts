@@ -1,0 +1,76 @@
+{
+  "_id": "Mq9eNbIQNFdMkL4r",
+  "name": "Thunderous Strike",
+  "img": "systems/trg-prime/assets/spells/invocation.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "save",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": 2,
+    "range": "see text",
+    "area": "",
+    "targets": "each creature in a 15-foot cone behind the target",
+    "duration": "",
+    "defence": "basic Fortitude",
+    "baseDamage": "",
+    "damage": {
+      "formula": "1d6",
+      "type": "sonic",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "increase the sonic damage by 1d6 (max 5d6).",
+        "mods": {
+          "damageDice": "1d6"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Spellblade",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": false,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Attack, Invocation, Save, Spellblade",
+    "description": "<p><strong>ATTACK INVOCATION SAVE SPELLBLADE</strong></p>\n<p><strong>Cast</strong> 2 AP (verbal)</p>\n<p><strong>Requirements</strong> You're wielding a melee or missile weapon</p>\n<p>You create a wave of sonic vibrations that topples creatures. You make a Strike against one target within range as part of the spell casting and use the result of this check as your spellcasting check. Each creature in a 15-foot cone extending away from you behind the target (excluding the target) must make a basic Fortitude save or take 1d6 secondary sonic damage.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> increase the sonic damage by 1d6 (max 5d6).</p>\n<p><em>Automated (0.7.0, TRG Prime 3.682.0):</em> press Cast and you are asked for the weapon and the target, and the Strike is made first. Its roll is also your casting check (Q48): the same die and modifiers, read against the casting DC. On a Success or better, each creature in a 15-foot cone (TRG Prime's 90°) behind the target, away from you, rolls a basic Fortitude save against 1d6 sonic damage, at your spell save DC; the target is not in it. Each +2 PP option adds 1d6 (the book's maximum is 5d6, four options: the cast does not stop you buying more).</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaSpellbladeSpell": "thunderousStrike"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Mq9eNbIQNFdMkL4r"
+}

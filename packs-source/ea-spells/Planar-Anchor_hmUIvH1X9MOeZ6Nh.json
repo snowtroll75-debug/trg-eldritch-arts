@@ -1,0 +1,131 @@
+{
+  "_id": "hmUIvH1X9MOeZ6Nh",
+  "name": "Planar Anchor",
+  "img": "systems/trg-prime/assets/spells/warding.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, divinity",
+    "category": "save",
+    "level": 0,
+    "ppCost": 8,
+    "castAP": 2,
+    "range": "60 feet",
+    "area": "",
+    "targets": "one creature",
+    "duration": "varies",
+    "defence": "Will",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "moduleMark",
+        "target": "targets",
+        "module": "trg-eldritch-arts",
+        "key": "planarAnchor",
+        "label": "Planar Anchor",
+        "onSave": [
+          "success"
+        ],
+        "duration": "1 minute"
+      },
+      {
+        "kind": "moduleMark",
+        "target": "targets",
+        "module": "trg-eldritch-arts",
+        "key": "planarAnchor",
+        "label": "Planar Anchor",
+        "onSave": [
+          "partial"
+        ],
+        "duration": "10 minutes"
+      },
+      {
+        "kind": "moduleMark",
+        "target": "targets",
+        "module": "trg-eldritch-arts",
+        "key": "planarAnchor",
+        "label": "Planar Anchor",
+        "onSave": [
+          "failure",
+          "fumble"
+        ],
+        "duration": "1 hour"
+      },
+      {
+        "kind": "condition",
+        "target": "targets",
+        "condition": "slowed",
+        "onSave": [
+          "fumble"
+        ],
+        "value": 1,
+        "duration": "1 minute"
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "affect all creatures within a 20-foot burst.",
+        "mods": {
+          "areaOverride": "20-foot radius"
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "the spell also counteracts becoming invisible or incorporeal for the duration.",
+        "mods": {
+          "unlocks": [
+            "eaAnchorVeil"
+          ]
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Save, Warding",
+    "description": "<p><strong>SAVE WARDING</strong></p>\n<p><strong>Tradition</strong> arcane, divinity</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 60 feet</p>\n<p><strong>Target</strong> one creature</p>\n<p><strong>Duration</strong> varies</p>\n<p><strong>Saving Throw</strong> Will</p>\n<p>You attempt to fix the target’s essence to its current location, preventing any planar or teleportation effects. While under the effects of Planar Anchor, any attempt to teleport the target or transport counteracted by the spell. The results of the spell are determined by the targets saving throw:</p>\n<p><strong>Critical</strong> The spell has no effect.</p>\n<p><strong>Success</strong> The duration is 1 minute.</p>\n<p><strong>Partial</strong> The duration is 10 minutes.</p>\n<p><strong>Failure</strong> The duration is 1 hour.</p>\n<p><strong>Fumble</strong> As failure, plus they are briefly bound, becoming Slowed 1 for 1 minute.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> affect all creatures within a 20-foot burst.</p>\n<p><strong>+4 PP:</strong> the spell also counteracts becoming invisible or incorporeal for the duration.</p>\n<p><em>Automated, with a choice (0.10.0, TRG Prime 3.685.0):</em> the target rolls a Will save: Critical no effect; Success anchored for 1 minute; Partial 10 minutes; Failure 1 hour; Fumble 1 hour and slowed 1 for 1 minute. While anchored, any spell with the Teleportation trait cast by it, or at it, is counteracted (m121 as proposed: the casting is refused). +2 PP: every creature in a 20-foot burst. +4 PP: a spell that would make it invisible or incorporeal is counteracted too. <em>By hand:</em> abilities that teleport or move it between planes and are not spells.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "planarAnchor"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!hmUIvH1X9MOeZ6Nh"
+}

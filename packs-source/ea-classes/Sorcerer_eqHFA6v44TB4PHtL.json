@@ -1,0 +1,332 @@
+{
+  "_id": "eqHFA6v44TB4PHtL",
+  "name": "Sorcerer",
+  "img": "icons/svg/book.svg",
+  "type": "class",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "",
+    "tier": "Adept",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Not all practitioners of magic have spent hours in training with dusty tomes, praying to the gods, communing with nature or exploring the faculties of their inner selves. Some magic users have been blessed (or cursed depending upon your point of view) with a magical birthright. This birthright may have been passed down to them through their bloodline, granted to them by an otherworldly creature or simply be a genetic kickback.</p>\n<p>Whatever the origin of your magical power is, you have learnt to develop it and use it to your advantage. You may be reluctant to use the power that you have been granted, and may even be terrified of its origins, but if you wish to survive, use it you must.</p>\n<p>Play a Sorcerer if you want to play a different type of caster, one that ignores the usual conventions of spellcasting traditions.</p>\n<p><strong>BONUS FEATS</strong></p>\n<p>At 1<sup>st</sup> level you gain the Component Mastery and Empower Spell feats. At 5<sup>th</sup> level and then every 5 levels thereafter you may select an additional class feat. This class feat must be one for which you meet the prerequisites or match the appropriate class trait (Sorcerer or Adept).</p>\n<p><strong>MAGICAL TRADITION</strong></p>\n<p>You are a pure instinctive spell caster and have developed your spells through your magical birthright. Unlike traditional spell casters, you do not develop spells from a specific tradition and instead treat all traditions as high magic. Furthermore, you gain access to powerful birthright spells.</p>\n<p><strong>HIGH MAGIC SPELLS</strong></p>\n<p>You are a pure instinctive spell caster and have been touched by magical forces which have manifested in your blood for generations. With this boon, comes the ability to manipulate ancient magic, forgotten by many spell casters.</p>\n<p>Be aware that all of your spells are cast as High Magic spells.</p>\n<p>At 1st level you are granted access to one spell which may be selected from any tradition. You use your Spellcraft modifier to cast your spells just like any other spellcaster. At 3<sup>rd</sup> level and then every two levels thereafter, you may select an additional spell from any tradition and add it to your repertoire.</p>\n<p>Furthermore, at 2<sup>nd</sup> level and every two levels, thereafter, you may select a new spell from the tradition of magic granted by your Birthright.</p>\n<p>Finally, you may also gain additional spells by purchasing the High Sorcery feat.</p>\n<p>You also gain additional spells based upon your selected birthright which are automatically added to your repertoire.</p>\n<p><strong>SPECIALIST SPELL</strong></p>\n<p>As a Sorcerer you are granted a unique specialist magic spell which is only available to your birthright. You may learn additional specialist spells by selecting the Specialist Spell feat.</p>\n<p><strong>CANTRIPS</strong></p>\n<p>You learn any two cantrips at 1st level. One of these cantrips must be selected from the tradition granted by your birthright, the other can be selected from any tradition. These cantrips may be cast at any time and do not need to be memorised.</p>\n<p><strong>MAGICAL ABILITY SCORE</strong></p>\n<p>Your magical ability score is determined by your birthright. You add your magical ability score to your Spellcraft bonus and as a static bonus to your PP.</p>\n<p><em>Automated (TRG Prime 3.680.0):</em> <strong>an instinctive High Magic caster of every tradition.</strong> Press Use on <strong>Birthright</strong> to choose yours: it sets your magical ability (its first key ability), your tradition, two class skills, your specialist spell and its source list, and the additional spells, added at the printed levels. The Repertoire card holds two schedules: one spell of any tradition at 1st and every two levels from 3rd, and one of your birthright's tradition at 2nd and every two levels after. The Cantrips card takes the birthright's cantrip first, then one of any tradition. Every spell you cast is High Magic. <strong>Raw Power</strong> lets a warped High Magic spell cost 1 PP over your cap. Component Mastery and Empower Spell are granted at 1st; a class feat at 5th, 10th, 15th and 20th. Chapter 6's class wealth is 0. <em>Not printed, so not given:</em> repertoire swaps (the book gives these classes none).</p>",
+    "classType": "Adept",
+    "keyAbilityScores": "Determined by your birthright.",
+    "classSkills": "Artistry, Culture, Deception, Meditation, Mental Focus, Power Manipulation, Sense Motive",
+    "grantedFeats": "1: Component Mastery, 1: Empower Spell",
+    "classAbilities": "1: Birthright, 1: Raw Power",
+    "proficiencies": "You are not proficient in any armour. You may use any simple weapon.",
+    "hitPoints": 6,
+    "skillPoints": 4,
+    "magicalTradition": "",
+    "magicalAbility": "",
+    "casterStyle": "instinctive",
+    "repertoireCategory": "",
+    "memorisationStyle": "",
+    "cantripsPerDay": 0,
+    "spellBookFirstPicks": 0,
+    "grantedGear": "",
+    "grantedSpells": "",
+    "progression": [
+      {
+        "level": 1,
+        "bab": 0,
+        "bdb": 0,
+        "fortitude": 0,
+        "reflex": 0,
+        "will": 6,
+        "bonusFeats": 0,
+        "casterLevel": 1,
+        "pp": 6,
+        "bsb": 1
+      },
+      {
+        "level": 2,
+        "bab": 1,
+        "bdb": 1,
+        "fortitude": 1,
+        "reflex": 1,
+        "will": 7,
+        "bonusFeats": 0,
+        "casterLevel": 2,
+        "pp": 12,
+        "bsb": 2
+      },
+      {
+        "level": 3,
+        "bab": 1,
+        "bdb": 1,
+        "fortitude": 2,
+        "reflex": 2,
+        "will": 8,
+        "bonusFeats": 0,
+        "casterLevel": 3,
+        "pp": 18,
+        "bsb": 3
+      },
+      {
+        "level": 4,
+        "bab": 2,
+        "bdb": 2,
+        "fortitude": 3,
+        "reflex": 3,
+        "will": 9,
+        "bonusFeats": 0,
+        "casterLevel": 4,
+        "pp": 24,
+        "bsb": 4
+      },
+      {
+        "level": 5,
+        "bab": 2,
+        "bdb": 2,
+        "fortitude": 4,
+        "reflex": 4,
+        "will": 10,
+        "bonusFeats": 1,
+        "casterLevel": 5,
+        "pp": 30,
+        "bsb": 5
+      },
+      {
+        "level": 6,
+        "bab": 3,
+        "bdb": 3,
+        "fortitude": 5,
+        "reflex": 5,
+        "will": 11,
+        "bonusFeats": 1,
+        "casterLevel": 6,
+        "pp": 36,
+        "bsb": 6
+      },
+      {
+        "level": 7,
+        "bab": 3,
+        "bdb": 3,
+        "fortitude": 6,
+        "reflex": 6,
+        "will": 12,
+        "bonusFeats": 1,
+        "casterLevel": 7,
+        "pp": 42,
+        "bsb": 7
+      },
+      {
+        "level": 8,
+        "bab": 4,
+        "bdb": 4,
+        "fortitude": 7,
+        "reflex": 7,
+        "will": 13,
+        "bonusFeats": 1,
+        "casterLevel": 8,
+        "pp": 48,
+        "bsb": 8
+      },
+      {
+        "level": 9,
+        "bab": 4,
+        "bdb": 4,
+        "fortitude": 8,
+        "reflex": 8,
+        "will": 14,
+        "bonusFeats": 1,
+        "casterLevel": 9,
+        "pp": 54,
+        "bsb": 9
+      },
+      {
+        "level": 10,
+        "bab": 5,
+        "bdb": 5,
+        "fortitude": 9,
+        "reflex": 9,
+        "will": 15,
+        "bonusFeats": 2,
+        "casterLevel": 10,
+        "pp": 60,
+        "bsb": 10
+      },
+      {
+        "level": 11,
+        "bab": 5,
+        "bdb": 5,
+        "fortitude": 10,
+        "reflex": 10,
+        "will": 16,
+        "bonusFeats": 2,
+        "casterLevel": 11,
+        "pp": 66,
+        "bsb": 11
+      },
+      {
+        "level": 12,
+        "bab": 6,
+        "bdb": 6,
+        "fortitude": 11,
+        "reflex": 11,
+        "will": 17,
+        "bonusFeats": 2,
+        "casterLevel": 12,
+        "pp": 72,
+        "bsb": 12
+      },
+      {
+        "level": 13,
+        "bab": 6,
+        "bdb": 6,
+        "fortitude": 12,
+        "reflex": 12,
+        "will": 18,
+        "bonusFeats": 2,
+        "casterLevel": 13,
+        "pp": 78,
+        "bsb": 13
+      },
+      {
+        "level": 14,
+        "bab": 7,
+        "bdb": 7,
+        "fortitude": 13,
+        "reflex": 13,
+        "will": 19,
+        "bonusFeats": 2,
+        "casterLevel": 14,
+        "pp": 84,
+        "bsb": 14
+      },
+      {
+        "level": 15,
+        "bab": 7,
+        "bdb": 7,
+        "fortitude": 14,
+        "reflex": 14,
+        "will": 20,
+        "bonusFeats": 3,
+        "casterLevel": 15,
+        "pp": 90,
+        "bsb": 15
+      },
+      {
+        "level": 16,
+        "bab": 8,
+        "bdb": 8,
+        "fortitude": 15,
+        "reflex": 15,
+        "will": 21,
+        "bonusFeats": 3,
+        "casterLevel": 16,
+        "pp": 96,
+        "bsb": 16
+      },
+      {
+        "level": 17,
+        "bab": 8,
+        "bdb": 8,
+        "fortitude": 16,
+        "reflex": 16,
+        "will": 22,
+        "bonusFeats": 3,
+        "casterLevel": 17,
+        "pp": 102,
+        "bsb": 17
+      },
+      {
+        "level": 18,
+        "bab": 9,
+        "bdb": 9,
+        "fortitude": 17,
+        "reflex": 17,
+        "will": 23,
+        "bonusFeats": 3,
+        "casterLevel": 18,
+        "pp": 108,
+        "bsb": 18
+      },
+      {
+        "level": 19,
+        "bab": 9,
+        "bdb": 9,
+        "fortitude": 18,
+        "reflex": 18,
+        "will": 24,
+        "bonusFeats": 3,
+        "casterLevel": 19,
+        "pp": 114,
+        "bsb": 19
+      },
+      {
+        "level": 20,
+        "bab": 10,
+        "bdb": 10,
+        "fortitude": 19,
+        "reflex": 19,
+        "will": 25,
+        "bonusFeats": 4,
+        "casterLevel": 20,
+        "pp": 120,
+        "bsb": 20
+      }
+    ],
+    "cantripsKnown": 2,
+    "wealth": "0"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "abilityLevels": {
+        "Birthright": 1,
+        "Raw Power": 1
+      },
+      "highMagicCaster": true,
+      "repertoire": {
+        "firstPicks": 1,
+        "firstPickExact": false,
+        "pickFrom": 3,
+        "pickStep": 2,
+        "swapFrom": 99
+      },
+      "classMagic": {
+        "traditions": "any",
+        "tracks": [
+          {
+            "key": "birthright",
+            "label": "Birthright",
+            "firstPicks": 0,
+            "pickFrom": 2,
+            "pickStep": 2,
+            "traditions": "track"
+          }
+        ],
+        "cantrips": [
+          {
+            "label": "birthright cantrip",
+            "track": "birthright"
+          },
+          {
+            "label": "cantrip of any tradition",
+            "traditions": "any"
+          }
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!eqHFA6v44TB4PHtL"
+}

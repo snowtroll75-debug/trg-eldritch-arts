@@ -1,0 +1,50 @@
+{
+  "_id": "yLW4EkXecmIMsHDN",
+  "name": "Reflective Warding",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 14, Instinctive Counter Channel",
+    "active": true,
+    "description": "<p><strong>SPELLWARDEN</strong></p>\n<p><strong>Prerequisites</strong> Level 14, Instinctive Counter Channel</p>\n<p><em>Your wards not only deny hostile magic — they rebound it back to its source.</em></p>\n<p>On a critical result with Counter-Channel, you may redirect the spell back at its caster (as though they had cast it on themselves, using their own save DC).</p>\n<p><em>Partly automated (0.9.0, TRG Prime 3.684.0, G17):</em> on a Critical (or better) Counter Channel you are asked: negate the spell, or turn it back on its caster — its sole target, at its own DC. An area spell cannot be turned by the core: the card leaves its placement to the GM.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Spellwarden",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 6,
+      "eaBookLine": 3928
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!yLW4EkXecmIMsHDN"
+}

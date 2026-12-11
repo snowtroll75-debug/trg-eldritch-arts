@@ -1,0 +1,73 @@
+{
+  "_id": "bfZTVFHrjK47oofX",
+  "name": "Disrupting Magic",
+  "img": "systems/trg-prime/assets/spells/warding.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": "Reaction",
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Your casting check is a Dispel (Power Manipulation) check against the incoming spell, and the PP spent are the Dispel's (Q23: they replace the spell's own 1 PP)."
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Arcanum",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": false,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Utility, Warding",
+    "description": "<p><strong>UTILITY WARDING</strong></p>\n<p><strong>Birthright</strong> Arcanum</p>\n<p><strong>Cast</strong> R (verbal)</p>\n<p><strong>Trigger</strong> A creature within 120 feet casts a spell</p>\n<p>You sense the casting of a spell within range and attempt to disrupt it. You Spellcraft check for casting this spell is treated as a Dispel (Power Manipulation) check against the incoming spell.</p>\n<p>Be aware that you expend an amount of PP when using this spell as determined by the Dispel check.</p>\n<p><em>Automated (0.6.0, TRG Prime 3.681.0):</em> when a creature within 120 feet that is not your ally casts a spell that would land, you are asked (your player, else the GM; 30 seconds). Not while you could not cast it (a Rage, an antimagic zone or a Magic Suppression area, a critical injury), nor when you could not roll the Dispel (it is a Trained action, in Power Manipulation, and a Concentrate one, which a Fixated creature cannot take). Yes makes the core's Dispel (Power Manipulation) check against it, at the PP you declare, opened on the spell's PP and its caster's spell DC, and spends your reaction once it is rolled (a dialog closed unrolled costs nothing); the PP spent are the Dispel's, in place of this spell's 1 PP (Q23). On a Success or better the spell is stopped before it resolves, and resolves as a failure for its caster (Q33); if not, the next creature in reach who has it may try.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBirthright": "Arcanum"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!bfZTVFHrjK47oofX"
+}

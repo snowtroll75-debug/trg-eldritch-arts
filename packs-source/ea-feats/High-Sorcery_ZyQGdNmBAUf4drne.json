@@ -1,0 +1,51 @@
+{
+  "_id": "ZyQGdNmBAUf4drne",
+  "name": "High Sorcery",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BSB +4",
+    "active": true,
+    "description": "<p><strong>SORCERER WITCH</strong></p>\n<p><strong>Prerequisites</strong> BSB +4</p>\n<p>You have unlocked the secrets of a new high magic spell. You may learn an additional high magic spell and add it to your repertoire.</p>\n<p>This feat may be selected multiple times, but no more than once every four levels.</p>\n<p><em>Automated (0.9.0):</em> press <strong>Use</strong> on each copy to choose its spell: one your class could pick (a Witch: Ethereal or Verdant; a Sorcerer: any tradition), not a specialist spell, a hex or a cantrip, base PP no higher than your caster level + 1. It is added to your repertoire outside your picks, cast as High Magic, and leaves with that copy. <em>Printed, not enforced:</em> \"no more than once every four levels\".</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Sorcerer, Witch",
+    "repeatable": true,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "highSorcery",
+      "eaBlock": 6,
+      "eaBookLine": 3626
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ZyQGdNmBAUf4drne"
+}

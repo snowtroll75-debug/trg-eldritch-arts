@@ -1,0 +1,51 @@
+{
+  "_id": "YCDj1HDfvnOdEKv5",
+  "name": "Considered Attack",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Int +2, BAB +6",
+    "active": true,
+    "description": "<p><strong>CLASS MARTIAL</strong></p>\n<p><strong>Prerequisites</strong> Int +2, BAB +6</p>\n<p>You may increase the amount of AP you use when making a Strike action to increase your attack bonus by +2.</p>\n<p><em>Automated (0.9.0; Graham's Q145):</em> <strong>Use</strong> (Considered Strike): choose the weapon and strike your target as the core's Strike, paying 1 AP more (2 AP for an ordinary Strike) for +2 untyped to that attack. Once a Strike. Your ordinary Strike buttons are unchanged. Built with the Martial trait only: \"Class\" is the feat's category, not a trait.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Martial",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "consideredAttack",
+      "eaBlock": 6,
+      "eaBookLine": 3336
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!YCDj1HDfvnOdEKv5"
+}

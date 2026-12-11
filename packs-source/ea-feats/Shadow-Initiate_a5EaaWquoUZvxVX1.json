@@ -1,0 +1,90 @@
+{
+  "_id": "a5EaaWquoUZvxVX1",
+  "name": "Shadow Initiate",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>FLOURISH KORNARGON NYRINN</strong></p>\n<p><em>The first lesson is learning where the light falters and how to be there before others notice.</em></p>\n<p>Gain +2 racial bonus to Stealth checks. In light level 5 (Dim Light) or less, your movement speed increases by 5 ft.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> +2 racial to Stealth. While the ambient light where your token stands is 5 (Dim Light) or less — light sources, Darkness, regions and weather, not raised by your own Darkvision (Q61) — your land speed is 5 ft higher; it is rechecked as you move, as the light changes and as turns end. Offered to the Kornargon and the Nyrinn alike. The printed Flourish trait limits actions, and this feat is not one.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Kornargon, Nyrinn",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Flourish",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "bcyM3AvJ4SUHQXLZ",
+      "name": "Shadow Initiate: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.stealth.racial",
+          "mode": 2,
+          "value": "2",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+2 racial bonus to Stealth checks.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!a5EaaWquoUZvxVX1.bcyM3AvJ4SUHQXLZ"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "shadowInitiate",
+      "eaBlock": 5,
+      "eaBookLine": 2624
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!a5EaaWquoUZvxVX1"
+}

@@ -1,0 +1,51 @@
+{
+  "_id": "WGW3k0SQmmXlwBhW",
+  "name": "Perfected Arcane Memory",
+  "img": "modules/trg-eldritch-arts/assets/feats/racial.png",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 15, Ley Resonance, Arcana 10 ranks",
+    "active": true,
+    "description": "<p><strong>ASCENDAN</strong></p>\n<p><em>Centuries of magical observation have taught you to recognise the signature of a spell long after its visible effects have disappeared.</em></p>\n<p><strong>Prerequisites</strong> Level 15, Ley Resonance, Arcana 10 ranks</p>\n<p>Your bonus from Ley Resonance increases to 2.</p>\n<p>Furthermore, when examining the residual magical traces of an arcane or ethereal spell that ended within the previous 24 hours, you may attempt to identify the spell using Arcana or Occultism, even if the spell itself is no longer active.</p>\n<p>Use the normal identification difficulty, increased by 5 because of the weakened traces.</p>\n<p>On a success, you identify the spell and its magical tradition. On a critical success, you also determine approximately how long ago it was cast and the general direction of its point of origin, if those details can be established from the remaining traces.</p>\n<p>This ability does not reveal the caster’s identity or reconstruct information that the magical residue does not contain.</p>\n<p><em>Automated with GM steps (0.18.0):</em> Ley Resonance's reduction becomes 2 PP. Arcane and ethereal spells that end are recorded (name, tradition, when cast, when ended, where cast). <strong>Use</strong> examines the traces still readable (ended within 24 hours): the GM confirms which trace is present and sets the normal identification DC; +5 is added, and you roll Arcana or Occultism. A Success names the spell and its tradition; a Critical also gives roughly how long ago it was cast and the direction of its origin when that was recorded. The caster is never named.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Ascendan",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 11,
+      "eaSource": "Feat Additions",
+      "eaAutomation": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!WGW3k0SQmmXlwBhW"
+}

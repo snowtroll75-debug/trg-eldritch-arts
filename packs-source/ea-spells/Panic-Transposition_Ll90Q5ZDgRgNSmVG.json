@@ -1,0 +1,102 @@
+{
+  "_id": "Ll90Q5ZDgRgNSmVG",
+  "name": "Panic Transposition",
+  "img": "systems/trg-prime/assets/spells/translocation.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 8,
+    "castAP": "Reaction",
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "After the triggering attack is resolved, you teleport up to 30 feet (60 with the warp) to a safe square you can see. This movement does not provoke reactions."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "teleport to a known but unseen space within 30 feet (through a thin wall/around a corner). If the space is occupied, you appear in the nearest safe square and take 2d6 essence damage (basic Fort).",
+        "mods": {
+          "unlocks": [
+            "eaPanicUnseen"
+          ]
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "you gain resistance against the triggering attack.",
+        "mods": {
+          "unlocks": [
+            "eaPanicResist"
+          ]
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "increase teleport distance to 60 feet.",
+        "mods": {
+          "unlocks": [
+            "eaPanicFar"
+          ]
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": false,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Teleportation, Translocation, Utility",
+    "description": "<p><strong>TELEPORTATION TRANSLOCATION UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane, ethereal</p>\n<p><strong>Cast</strong> R (verbal)</p>\n<p><strong>Trigger</strong> you are hit by a melee or ranged attack</p>\n<p>You wrench space in a heartbeat, vanishing after the blow lands. After resolving the triggering attack, you teleport up to 30 feet to a visible, safe square. This movement does not provoke reactions.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> teleport to a known but unseen space within 30 feet (through a thin wall/around a corner). If the space is occupied, you appear in the nearest safe square and take 2d6 essence damage (basic Fort).</p>\n<p><strong>+4 PP:</strong> you gain resistance against the triggering attack.</p>\n<p><strong>+4 PP:</strong> increase teleport distance to 60 feet.</p>\n<p><em>Automated, with a choice (0.10.0, TRG Prime 3.685.0):</em> when a melee or ranged attack hits you, you are asked (your player, else the GM; M50). Yes casts this spell as your reaction; once the attack has been resolved (its damage dealt), your player's client asks you to click a square up to 30 feet away and you teleport there, provoking nothing. +2 PP: the square may be one you know but cannot see; if it is occupied you take 2d6 essence damage (a basic Fortitude save at your Save DC) and must move to the nearest safe square (by hand). +4 PP: resistance to the triggering attack's damage. +4 PP: 60 feet. <em>By hand:</em> that the square is visible and safe.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "panicTransposition"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Ll90Q5ZDgRgNSmVG"
+}

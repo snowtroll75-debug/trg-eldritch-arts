@@ -1,0 +1,48 @@
+{
+  "_id": "fqUGkUcgs0efX9U0",
+  "name": "Runestone Chalkboard",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 6,
+    "price": 50,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p><strong>RUNESTONE CHALKBOARD</strong></p>\n<p>A portable slate carved with runic grids. Casters use it to practice sigils or sketch summoning circles. When used in preparing a ritual, it provides +1 to the primary caster’s Spellcraft check (only one Runestone Chalkboard may apply per ritual).</p>\n<p><em>Table:</em> 50 gp, size T, level 1, 6 lbs. +1 to Primary Caster’s Spellcraft check in rituals (limit 1 board).</p>\n<p><em>Automated (0.4.0, TRG Prime 3.679.0):</em> offered as a tick in the Magic Ritual dialog while carried: +1 to the primary caster's ritual check (one only).</p>",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "T",
+    "itemLevel": 1,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Goods",
+    "gearCategoryInferred": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!fqUGkUcgs0efX9U0"
+}

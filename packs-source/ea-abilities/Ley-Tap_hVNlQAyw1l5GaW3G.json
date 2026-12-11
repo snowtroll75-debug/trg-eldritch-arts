@@ -1,0 +1,49 @@
+{
+  "_id": "hVNlQAyw1l5GaW3G",
+  "name": "Ley Tap",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Archmage 1st level",
+    "active": true,
+    "description": "<p>You have learnt how to tap into the power of nearby ley lines. When you are within range of a ley line (see below), you gain advantage on all Power Recovery (Meditation) checks.</p>\n<p><strong>LEY LINE RANGE</strong></p>\n<p>Ley lines are explained in more detail later in this book. For the purposes of abilities that need to be in range of a ley line, this is determined by the range of your Ley Bond ability (100 ft per level).</p>\n<p><em>Automated (0.5.0):</em> while a Ley Line area lies within 100 ft per level of your token (sidebar 5), your Power Recovery (Meditation) checks have advantage — an effect named \"Ley Tap: in range\" says so, switched on and off as you move. Off the map, the effect stays as it was last found.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Archmage",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Archmage",
+        "level": 1
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!hVNlQAyw1l5GaW3G"
+}

@@ -1,0 +1,82 @@
+{
+  "_id": "ljem7IuCoy4XzjSt",
+  "name": "Storm Bolt (Burst)",
+  "img": "systems/trg-prime/assets/spells/invocation.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "save",
+    "level": 0,
+    "ppCost": 3,
+    "castAP": 2,
+    "range": "30 feet",
+    "area": "10-foot radius",
+    "targets": "",
+    "duration": "",
+    "defence": "basic Reflex",
+    "baseDamage": "1d12",
+    "damage": {
+      "formula": "1d12",
+      "type": "electricity",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "damageTypeChoice",
+        "damageTypes": [
+          "acid",
+          "cold",
+          "electricity",
+          "fire"
+        ],
+        "label": "Storm Bolt",
+        "printSource": true
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Storm",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Elemental, Invocation, Save, Utility",
+    "description": "<p>*<em><strong>+2 PP:</strong> the spell gains the Save trait and now affects all creatures in a 10’ radius. Targets may make a basic Reflex saving throw to resist.</em>*</p>\n<p><em>The Stormcaller's warp, as a spell of its own</em> (the audit's N9: no warp turns an attack into a save): Storm Bolt with its +2 PP option taken, so it is cast at <strong>3 PP</strong> (1 + 2) — the Casting DC and the per-cast cap read 3 (Q93) — and the Stormcaller pays 1 less (2 PP, G4). <em>Automated (0.9.0, TRG Prime 3.684.0):</em> every creature in a 10-foot radius at a point within 30 feet rolls a basic Reflex save against 1d12 damage of the type you choose at the cast (cold, acid, fire or electricity; the GM's call by location, as Storm Bolt's). It is granted by the Stormcaller archetype, and it is not a spell known of its own.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBirthright": "Storm",
+      "eaVariantOf": "Storm Bolt",
+      "eaBlock": 6
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ljem7IuCoy4XzjSt"
+}

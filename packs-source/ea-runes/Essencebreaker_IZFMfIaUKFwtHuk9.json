@@ -1,0 +1,58 @@
+{
+  "_id": "IZFMfIaUKFwtHuk9",
+  "name": "Essencebreaker",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 11000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Save, Warding",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 12,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "description": "<p><strong>ESSENCEBREAKER</strong> (INVESTED, SAVE, WARDING)</p>\n<p><strong>Level</strong> 12; <strong>Price</strong> 11,000 gp; <strong>Usage</strong> any weapon</p>\n<p><em>Its edge disrupts wards and resistances, unravelling the protections woven into a foe’s soul.</em></p>\n<p>On a hit, the target must succeed at a Will save (your level DC) or lose one resistance it has until the end of your next turn.</p>\n<p><em>Automated (0.14.0, TRG Prime 3.689.0):</em> On a hit: a Will save against your Level DC; on a failure the target loses one of its resistances (you choose, Q201) until the end of your next turn.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eaEssencebreaker",
+        "tier": 1,
+        "on": [
+          "weapon"
+        ],
+        "automation": "declared"
+      }
+    },
+    "trg-eldritch-arts": {
+      "rune9b": "eaEssencebreaker"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.689.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!IZFMfIaUKFwtHuk9"
+}

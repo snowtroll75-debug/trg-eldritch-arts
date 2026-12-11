@@ -1,0 +1,51 @@
+{
+  "_id": "CqPtld0cgvYY5ufP",
+  "name": "Xithra Cone",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 10",
+    "active": true,
+    "description": "<p><strong>WARLOCK</strong></p>\n<p><strong>Prerequisites</strong> Level 10</p>\n<p>You may release your Xithra Blast as a 30-foot cone affecting all targets in the area of effect. All creatures must make basic Reflex save to avoid harm.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0, G25):</em> when you cast Xithra you are asked: a bolt, or a 30-foot cone. The cone spends Xithra's AP and Focus use, and each creature you have targeted in it rolls a basic Reflex save against your innate save DC for Xithra (Q136), for one roll of Xithra's damage (its dice by level, + Charisma), of the type you choose. No attack is rolled, so nothing that needs a hit applies (Malevolent Blast, your soul's on-hit power); Warlock's Hex does. <em>Not offered on the cone:</em> your soul's once-a-day power (Block 4 asks it after a cast of Xithra). <em>The GM's:</em> that the creatures you target are in the cone.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Warlock",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "xithraCone",
+      "eaBlock": 6,
+      "eaBookLine": 4294
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!CqPtld0cgvYY5ufP"
+}

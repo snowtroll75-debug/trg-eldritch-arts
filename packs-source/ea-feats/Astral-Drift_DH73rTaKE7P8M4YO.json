@@ -1,0 +1,52 @@
+{
+  "_id": "DH73rTaKE7P8M4YO",
+  "name": "Astral Drift",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>AETHERIAL</strong></p>\n<p><em>You move with a shimmer, as though walking between worlds.</em></p>\n<p>You ignore difficult terrain caused by magical effects. Furthermore, when you use all 3 AP during your turn to make actions with the movement trait, you may step as a free action at the end of your turn.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> difficult terrain made by a spell or a magical effect costs you nothing extra (C16); ground the GM drew, or a path that mixes the two kinds, is not eased. When 3 AP of your turn have gone on actions with the Movement trait (Stride, Step, Sneak …; a teleport is not one; C17), your free Step is armed: drag your token up to 5 feet on land, at no AP and provoking no reactions, as a Step. The card says so.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Aetherial",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "ignoresDifficultTerrain": "magical",
+      "eaAutomation": "astralDrift",
+      "eaBlock": 5,
+      "eaBookLine": 2204
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!DH73rTaKE7P8M4YO"
+}

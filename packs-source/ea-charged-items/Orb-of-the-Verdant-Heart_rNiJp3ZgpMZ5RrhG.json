@@ -1,0 +1,98 @@
+{
+  "_id": "rNiJp3ZgpMZ5RrhG",
+  "name": "Orb of the Verdant Heart",
+  "img": "icons/svg/lightning.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 3,
+    "price": 25000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Magical, Orb",
+    "description": "<p><strong>ORB OF THE VERDANT HEART</strong> (INVESTED, MAGICAL, ORB)</p>\n<p><strong>Level</strong> 13; <strong>Price</strong> 25,000 gp; <strong>Usage</strong> held in 1 hand; <strong>Weight</strong> 3 lbs; <strong>Activate</strong> Cast a Spell; <strong>Effect</strong> You expend the required PP to cast a spell from its list.</p>\n<p><em>Fashioned from living amber with veins of green light pulsing inside, this orb thrums with primal life. Moss and tiny blossoms cling to its surface, remaining fresh and fragrant no matter the climate.</em></p>\n<p>The orb grants you a +2-item bonus to all checks related to ley lines.</p>\n<p>Furthermore, when you get a critical result using the Tap Ley Line (Power Manipulation) action, you and all allies within 10 feet gain Fast Healing 2 for 1 minute.</p>\n<p><strong>Spells</strong> <em>Tanglefoot (0), Conjure Plant (4), Entangle (4), Wall of Thorns (6), Regenerate (10)</em>; <strong>Power Points</strong> 39</p>\n<p><strong>Craft Requirements</strong> Supply one casting of all listed spells at the indicated PP cost.</p>\n<p><em>Automated (0.15.0, TRG Prime 3.690.0):</em> Level 13 as printed (Q207). A Critical Tap Ley Line while it holds 3 PP or more: you and each ally within 10 feet gain Fast Healing 2 for 1 minute.</p>",
+    "slot": "",
+    "uses": 39,
+    "itemSize": "medium",
+    "itemLevel": 13,
+    "heldHands": 1,
+    "formulae": "",
+    "spellbookContainer": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "chargedItem": {
+        "kind": "orb",
+        "maximumPP": 39,
+        "flexible": false,
+        "recharge": 0,
+        "printedRecharge": 0,
+        "printedPowerPoints": 39,
+        "correctedFromPrinted": false,
+        "spells": [
+          {
+            "name": "Tanglefoot",
+            "pp": 0
+          },
+          {
+            "name": "Conjure Plant",
+            "pp": 4
+          },
+          {
+            "name": "Entangle",
+            "pp": 4
+          },
+          {
+            "name": "Wall of Thorns",
+            "pp": 6
+          },
+          {
+            "name": "Regenerate",
+            "pp": 10
+          }
+        ]
+      },
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "value": 2,
+          "type": "item",
+          "label": "Orb of the Verdant Heart (ley lines)",
+          "scope": "Ley Sense, Tap Ley Line and Channel Ley Line, while held",
+          "when": {
+            "actions": [
+              "leySense",
+              "tapLeyLine",
+              "channelLeyLine"
+            ]
+          },
+          "auto": true
+        }
+      ]
+    },
+    "trg-eldritch-arts": {
+      "charged9c": "ORB OF THE VERDANT HEART"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.690.0",
+    "createdTime": 1785700000000,
+    "modifiedTime": 1785700000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!rNiJp3ZgpMZ5RrhG"
+}

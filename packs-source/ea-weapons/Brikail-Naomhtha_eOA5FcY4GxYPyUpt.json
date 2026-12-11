@@ -1,0 +1,52 @@
+{
+  "_id": "eOA5FcY4GxYPyUpt",
+  "name": "Brikail Naomhtha",
+  "img": "systems/trg-prime/assets/weapons/staff.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 6,
+    "price": 120,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Adept, Two-Handed, Reach, Trip, Parry, Ritualist, Emberkin, Exotic",
+    "description": "<p><strong>BRIKAIL NAOMHTHA (SACRED STAFF)</strong></p>\n<p>Tall and rune-etched, the Brikail Naomhtha serves both as a weapon and as a ritual implement among the Emberkin. Its presence in their academies is as much ceremonial as martial. When wielded in battle, it channels the wielder’s elemental symbiosis, striking with force beyond wood or iron.</p>\n<p><strong>Adept:</strong> A weapon with the Adept trait is treated as a Simple weapon for any character with this class trait.</p>\n<p><em>Automated (TRG Prime 3.675.0):</em> an Adept-class character uses it as a Simple weapon.</p>\n<p><strong>Ritualist:</strong> A weapon with the Ritualist trait is also recognized as a valid focus for ritual magic. When wielding or placing the weapon at the centre of a magical ritual, you reduce the ritual’s DC by 1 (to a minimum of DC 0). Some rituals may also specifically require a weapon with the Ritualist trait, especially in cultures where martial and mystical traditions intertwine.</p>\n<p><em>Automated (0.4.0, TRG Prime 3.679.0):</em> offered as a tick in the Magic Ritual dialog while you carry the weapon: −1 to the ritual's DC.</p>\n<p><em>Traits as printed:</em> Adept, Two-Handed, Reach, Trip, Parry, Ritualist, Emberkin.</p>\n<p><em>Racial:</em> one category easier for a Emberkin, so martial.</p>",
+    "attackBonus": 0,
+    "damage": "1d10",
+    "damageType": "bludgeoning",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "",
+    "armourRending": 0,
+    "proficiency": "",
+    "fumbleDC": 10,
+    "attackMode": "melee",
+    "rangeIncrement": 0,
+    "group": "Staff",
+    "category": "Exotic",
+    "size": "medium",
+    "itemLevel": 1
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!eOA5FcY4GxYPyUpt"
+}

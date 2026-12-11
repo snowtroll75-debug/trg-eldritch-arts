@@ -1,0 +1,51 @@
+{
+  "_id": "5aV6saCR0B7ZpHRc",
+  "name": "Astral Step",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5, Astral Drift",
+    "active": true,
+    "description": "<p><strong>AETHERIAL FOCUS TELEPORTATION</strong></p>\n<p><strong>Prerequisites</strong> Level 5, Astral Drift</p>\n<p><em>With a thought, you slip across the Weave to reappear elsewhere.</em></p>\n<p>You gain the ability to teleport a distance equal to your land speed.</p>\n<p><em>Automated (0.8.0):</em> <strong>Use</strong> (1 AP; Graham's Q62) and click where you teleport: up to your land speed, to an unoccupied space (the core refuses an occupied one). No Spatial Awareness check (it is not a spell; Q51's reading). A Focus feat: one use, restored by Refocus or daily preparation.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Aetherial",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus, Teleportation",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "astralStep",
+      "eaBlock": 5,
+      "eaBookLine": 2212
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!5aV6saCR0B7ZpHRc"
+}

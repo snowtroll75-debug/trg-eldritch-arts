@@ -1,0 +1,81 @@
+{
+  "_id": "jLRhr7CBbTEwwQCJ",
+  "name": "Purity Hex",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": 2,
+    "range": "",
+    "area": "10-foot-radius",
+    "targets": "",
+    "duration": "10 minutes",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Creatures within 10 feet of you are immune to poison effects of PP (or level) no higher than the hex's, and gain +2 circumstance to resist stronger ones. Applied by hand."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "increase the duration to 1 hour.",
+        "mods": {
+          "durationText": "1 hour"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Air, Hex, Utility",
+    "description": "<p><strong>AIR HEX UTILITY</strong></p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Area</strong> 10-foot-radius</p>\n<p><strong>Duration</strong> 10 minutes</p>\n<p>You create a bubble of still air around you (moves with you) which weakens or negates all poison effects. All creatures within the radius are immune to any poison effects with a PP cost (level for non-magical effects) lower than or equal to this hex. If the effect has a PP cost (or level) greater than this hex, all creatures gain a +2-circumstance bonus to resist their effects.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> increase the duration to 1 hour.</p>\n<p><em>Not automated:</em> immunity to poison by the effect's PP or level is judged at the table; the +2 PP hour sets the duration.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaHex": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!jLRhr7CBbTEwwQCJ"
+}

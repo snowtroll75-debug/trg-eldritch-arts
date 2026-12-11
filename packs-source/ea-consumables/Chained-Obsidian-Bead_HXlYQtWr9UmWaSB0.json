@@ -1,0 +1,52 @@
+{
+  "_id": "HXlYQtWr9UmWaSB0",
+  "name": "Chained Obsidian Bead",
+  "img": "icons/svg/item-bag.svg",
+  "type": "consumable",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 40,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Consumable Uncommon",
+    "description": "<p><strong>CHAINED OBSIDIAN BEAD</strong> (UNCOMMON)</p>\n<p>A small obsidian bead bound in silver chains, used by occultists in binding rituals. When shattered during spellcasting, the bead releases a sudden pull that chains the magic to its target.</p>\n<p><strong>Effect:</strong> The spell gains +2 to attack rolls if it requires one.</p>\n<p><strong>Backlash:</strong> On failure, the caster is Immobilised until the end of their next turn.</p>\n<p><em>Table:</em> 40 gp, level 0. Grants +2 to spell attack rolls. <em>Backlash:</em> Caster is Immobilised until end of next turn.</p>\n<p><em>Automated (0.13.1, TRG Prime 3.688.1):</em> Offered on a spell attack: +2 item to the attack. Backlash on a Failure, Fumble or Blunder of the Spellcraft check: Immobilised until the end of your next turn. When you cast a spell, TRG Prime asks which catalyst to use (one per spell), offering only those that fit the spell; it is consumed whether the spell succeeds or fails (a cast called off and refunded spends nothing). Also offered to a ritual's primary, before the ritual check. Not offered on a cast from an item, a stored or threaded spell, an innate spell, a cast whose check is a Strike's roll, or a cantrip with no attack. A catalyst's added damage on a spell with neither an attack nor a save lands in full (no basic Reflex). Catalyst Affinity (the backlash's HP damage, recurring damage and Bleeding included, −2 per level in all; Soul Drain unchanged; condition rounds −1 to at least 1; Stunned 3 → 2), Catalyst Mastery (no backlash on a Failure) and Catalyst Conservation (a DC 15 flat check to keep it; never on a Fumble or Blunder) are read by themselves. Backlash damage is applied to you, conditions with their clocks.</p>",
+    "uses": {
+      "value": 1,
+      "max": 1
+    },
+    "activation": "",
+    "itemLevel": 0
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "consumable": {
+        "kind": "other"
+      }
+    },
+    "trg-eldritch-arts": {
+      "catalyst": "chainedObsidianBead"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.688.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!HXlYQtWr9UmWaSB0"
+}

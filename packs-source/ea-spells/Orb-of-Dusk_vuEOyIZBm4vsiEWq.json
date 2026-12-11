@@ -1,0 +1,84 @@
+{
+  "_id": "vuEOyIZBm4vsiEWq",
+  "name": "Orb of Dusk",
+  "img": "systems/trg-prime/assets/spells/soul.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, ethereal",
+    "category": "attack",
+    "level": 0,
+    "ppCost": 0,
+    "castAP": 2,
+    "range": "60 feet",
+    "area": "",
+    "targets": "1 creature",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "1d4",
+    "damage": {
+      "formula": "1d4",
+      "type": "essence",
+      "persistent": ""
+    },
+    "casterLevelMods": [
+      {
+        "threshold": 4,
+        "recurring": true,
+        "damageDice": "1d4",
+        "saveDC": 0,
+        "attack": 0,
+        "text": "the damage increases by 1d4 and 1 respectively.",
+        "secondary": 1,
+        "persistent": 0
+      }
+    ],
+    "effects": [],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Attack, Cantrip, Soul",
+    "description": "<p><strong>ATTACK CANTRIP SOUL</strong></p>\n<p><strong>Tradition</strong> arcane, ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 60 feet</p>\n<p><strong>Targets</strong> 1 creature</p>\n<p><strong>Base Damage</strong> 1d4</p>\n<p>You manifest a swirling sphere of dim, soul-tethered dusk and hurl it at a foe. The orb strikes not only flesh, but the echoes of vitality within. If your spell attack is successful you inflict 1d4 essence and 1 secondary cold damage to your target.</p>\n<p>CASTER LEVEL MODIFICATIONS</p>\n<p><strong>CL 4+:</strong> the damage increases by 1d4 and 1 respectively.</p>\n<p><em>Automated (0.10.0, TRG Prime 3.685.0):</em> a spell attack; on a hit, 1d4 essence and then 1 secondary cold damage, each against its own defences (Orb of Water's shape). At CL 4 and every 4 levels after, +1d4 and +1 secondary.</p>",
+    "secondaryDamage": {
+      "formula": "1",
+      "type": "cold"
+    },
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "orbOfDusk"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!vuEOyIZBm4vsiEWq"
+}

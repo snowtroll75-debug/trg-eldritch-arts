@@ -1,0 +1,81 @@
+{
+  "_id": "QPHoNiMePZMNcDw7",
+  "name": "Staff of Heaven & Earth",
+  "img": "icons/svg/lightning.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 5,
+    "price": 9000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Magical, Staff",
+    "description": "<p><strong>STAFF OF HEAVEN & EARTH</strong> (INVESTED, MAGICAL, STAFF)</p>\n<p><strong>Level</strong> 11; <strong>Price</strong> 9,000 gp; <strong>Usage</strong> held in 1 hand; <strong>Weight</strong> 5 lbs; <strong>Activate</strong> Cast a Spell; <strong>Effect</strong> You expend the required PP to cast a spell from its list.</p>\n<p>Topped by a swirling cloudy stone and wrapped with black iron filigree, this staff allows the use of a number of spells.</p>\n<p><strong>Spells</strong> <em>Gust (2), Obscuring Mist (2), Spike Stones (6), Air Walk (6), Shape Stone (8)</em></p>\n<p><strong>Power Points</strong> 22; <strong>Recharge</strong> 3 per day</p>\n<p><strong>Craft Requirements</strong> Supply one casting of all listed spells at the indicated PP cost.</p>\n<p><em>Automated (0.15.0, TRG Prime 3.690.0):</em> A TRG Prime staff: Cast from Item releases its spells and warps them from its own PP, and it recharges at daily preparation while invested.</p>",
+    "slot": "",
+    "uses": 22,
+    "itemSize": "medium",
+    "itemLevel": 11,
+    "heldHands": 1,
+    "formulae": "",
+    "spellbookContainer": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "chargedItem": {
+        "kind": "staff",
+        "maximumPP": 22,
+        "flexible": false,
+        "recharge": 3,
+        "printedRecharge": 3,
+        "printedPowerPoints": 22,
+        "correctedFromPrinted": false,
+        "spells": [
+          {
+            "name": "Gust",
+            "pp": 2
+          },
+          {
+            "name": "Obscuring Mist",
+            "pp": 2
+          },
+          {
+            "name": "Spike Stones",
+            "pp": 6
+          },
+          {
+            "name": "Air Walk",
+            "pp": 6
+          },
+          {
+            "name": "Shape Stone",
+            "pp": 8
+          }
+        ]
+      }
+    },
+    "trg-eldritch-arts": {
+      "charged9c": "STAFF OF HEAVEN & EARTH"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.690.0",
+    "createdTime": 1785700000000,
+    "modifiedTime": 1785700000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!QPHoNiMePZMNcDw7"
+}

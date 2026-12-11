@@ -1,0 +1,1480 @@
+[
+ {
+  "line": 7044,
+  "name": "LEYLINE BURST",
+  "kind": "spell",
+  "pp": 4,
+  "traits": [
+   "FORCE",
+   "HIGHMAGIC",
+   "SAVE"
+  ],
+  "cast": "1 AP",
+  "components": [
+   "somatic"
+  ],
+  "range": "30 feet",
+  "targets": "1 creature or object",
+  "save": "Basic Reflex",
+  "baseDamage": "1d6",
+  "damage": "4d6 force",
+  "warps": [
+   {
+    "pp": 1,
+    "effect": "+1d6 damage"
+   },
+   {
+    "pp": 3,
+    "effect": "all creatures in 10-ft burst"
+   }
+  ],
+  "mechanics": "Basic Reflex for 4d6 force; on Failure or worse push target 10 ft. High Magic casting (Hard +2 DC, HM fumble table).",
+  "references": [
+   "High Magic rules"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 7064,
+  "name": "MANA SURGE",
+  "kind": "spell",
+  "pp": 12,
+  "traits": [
+   "ALTERATION",
+   "FORCE",
+   "UTILITY"
+  ],
+  "tradition": "arcane",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "touch",
+  "targets": "1 willing creature (text)",
+  "duration": "1 minute",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "duration 10 minutes"
+   },
+   {
+    "pp": 4,
+    "effect": "free warp 2 PP"
+   }
+  ],
+  "mechanics": "Buff: target's spells gain 1 PP of warping free, no casting-DC increase, for duration.",
+  "automation": "B"
+ },
+ {
+  "line": 7084,
+  "name": "MEMORY ECLIPSE",
+  "kind": "spell",
+  "pp": 8,
+  "traits": [
+   "ENCHANTMENT",
+   "HIGHMAGIC",
+   "MENTAL",
+   "SAVE"
+  ],
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "60 feet",
+  "targets": "1 creature",
+  "duration": "10 minutes",
+  "save": "Will",
+  "outcomes": [
+   "Critical",
+   "Success",
+   "Failure",
+   "Fumble"
+  ],
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "+1 target within 10 ft of original"
+   }
+  ],
+  "mechanics": "Will save: Success confused 1 rd; Failure dazed 2 for 10 min; Fumble also frightened 2.",
+  "references": [
+   "confused",
+   "dazed",
+   "frightened"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 7108,
+  "name": "MESSAGE RUNE",
+  "kind": "spell",
+  "pp": 2,
+  "traits": [
+   "INSIGHT",
+   "LINGUISTIC",
+   "UTILITY"
+  ],
+  "tradition": "arcane",
+  "cast": "5 minutes",
+  "components": [
+   "material",
+   "somatic",
+   "verbal"
+  ],
+  "range": "touch",
+  "targets": "1 flat unattended surface",
+  "duration": "1 day (D)",
+  "mechanics": "Narrative recorded message triggered by caster-defined condition.",
+  "automation": "D: trigger condition and message are narrative"
+ },
+ {
+  "line": 7122,
+  "name": "METAMAGIC RESONANCE",
+  "kind": "spell",
+  "pp": 8,
+  "traits": [
+   "ALTERATION",
+   "AURA",
+   "UTILITY"
+  ],
+  "tradition": "arcane",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "area": "30-foot emanation",
+  "targets": "willing allies",
+  "duration": "1 minute (S)",
+  "sustained": true,
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "duration 1 minute (same as base)"
+   },
+   {
+    "pp": 2,
+    "effect": "change feat on sustain"
+   },
+   {
+    "pp": 2,
+    "effect": "aura 60 ft"
+   },
+   {
+    "pp": 3,
+    "effect": "half extra PP"
+   },
+   {
+    "pp": 6,
+    "effect": "no extra PP"
+   }
+  ],
+  "mechanics": "Allies in aura may apply one chosen metamagic feat of caster to one spell per round, paying its PP (or half/none with warps).",
+  "references": [
+   "Empower Spell",
+   "Extend Spell",
+   "Quicken Spell"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 7152,
+  "name": "MIMIC SPELL",
+  "kind": "spell",
+  "pp": 8,
+  "traits": [
+   "HIGHMAGIC",
+   "UTILITY"
+  ],
+  "cast": "Reaction",
+  "components": [
+   "verbal"
+  ],
+  "range": "60 feet",
+  "targets": "1 spell being cast",
+  "outcomes": [
+   "Critical",
+   "Success",
+   "Failure",
+   "Fumble"
+  ],
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "hold 10 min (crit) / 1 min (success)"
+   }
+  ],
+  "mechanics": "Spellcraft vs spell's DC; store copied spell (1 min crit / next turn success); cast using own PP; Fumble 1d6 essence per PP (basic Will).",
+  "references": [
+   "Spellcraft",
+   "overextension"
+  ],
+  "automation": "C: stores arbitrary foreign spell; DC basis undefined"
+ },
+ {
+  "line": 7178,
+  "name": "MIRROR REPRISE",
+  "kind": "spell",
+  "pp": 10,
+  "traits": [
+   "SHADOW",
+   "UTILITY",
+   "VISUAL"
+  ],
+  "tradition": "arcane",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "duration": "1 hour (D)",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "also triggers on hostile spell damage"
+   },
+   {
+    "pp": 2,
+    "effect": "teleport 10 ft as Reaction when duplicate destroyed"
+   }
+  ],
+  "mechanics": "Delayed Mirror Image: on first attack damage, 3 duplicates; d100 26/34/51+ redirects attacks; hit destroys duplicate.",
+  "references": [
+   "Mirror Image (core, analogous)"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 7202,
+  "name": "NECROTIC WHISPER",
+  "kind": "spell",
+  "pp": 0,
+  "traits": [
+   "ATTACK",
+   "CANTRIP",
+   "SOUL"
+  ],
+  "tradition": "divinity, ethereal",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "30 feet",
+  "targets": "1 living creature",
+  "attack": true,
+  "baseDamage": "1d4",
+  "damage": "1d4 essence + 1 secondary sonic",
+  "casterLevelMods": "CL 4+: +1d4 and +1",
+  "mechanics": "Spell attack; 1d4 essence + 1 secondary sonic; CL scaling.",
+  "automation": "A"
+ },
+ {
+  "line": 7220,
+  "name": "OBSERVE THE WEAVE",
+  "kind": "spell",
+  "pp": 16,
+  "traits": [
+   "INGIHT",
+   "SCRYING",
+   "UTILITY"
+  ],
+  "tradition": "arcane",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "100 feet",
+  "area": "20-foot radius",
+  "targets": "1 tracked creature/object + up to 5 willing creatures",
+  "duration": "varies (1 hour willing; save-based)",
+  "save": "Will (unwilling)",
+  "outcomes": [
+   "Critical",
+   "Success",
+   "Failure"
+  ],
+  "mechanics": "Trackers ignore concealed/invisible vs tracked target; Will save sets duration 1 min/1 hour.",
+  "references": [
+   "concealed",
+   "invisible"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 7246,
+  "name": "ORB OF DUSK",
+  "kind": "spell",
+  "pp": 0,
+  "traits": [
+   "ATTACK",
+   "CANTRIP",
+   "SOUL"
+  ],
+  "tradition": "arcane, ethereal",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "60 feet",
+  "attack": true,
+  "baseDamage": "1d4",
+  "damage": "1d4 essence + 1 secondary cold",
+  "casterLevelMods": "CL 4+: +1d4 and +1",
+  "mechanics": "Spell attack; 1d4 essence + 1 secondary cold; CL scaling.",
+  "automation": "A"
+ },
+ {
+  "line": 7264,
+  "name": "ORB OF WATER",
+  "kind": "spell",
+  "pp": 0,
+  "traits": [
+   "ATTACK",
+   "CANTRIP",
+   "COLD",
+   "INVOCATION",
+   "WATER"
+  ],
+  "tradition": "arcane, verdant",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "30 feet",
+  "attack": true,
+  "baseDamage": "1d6",
+  "damage": "1d6 bludgeoning + 1 secondary cold",
+  "casterLevelMods": "CL 4+: +1d6 and +1",
+  "mechanics": "Spell attack; 1d6 bludgeoning + 1 secondary cold; CL scaling.",
+  "automation": "A"
+ },
+ {
+  "line": 7282,
+  "name": "PANIC TRANSPOSITION",
+  "kind": "spell",
+  "pp": 8,
+  "traits": [
+   "TELEPORTATION",
+   "TRANSLOCATION",
+   "UTILITY"
+  ],
+  "tradition": "arcane, ethereal",
+  "cast": "Reaction (trigger: you take damage from melee/ranged attack)",
+  "components": [
+   "verbal"
+  ],
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "teleport to known unseen space; 2d6 essence basic Fort if occupied"
+   },
+   {
+    "pp": 4,
+    "effect": "resistance vs triggering attack"
+   },
+   {
+    "pp": 4,
+    "effect": "60 ft"
+   }
+  ],
+  "mechanics": "Reaction teleport up to 30 ft after triggering attack; no reactions provoked.",
+  "automation": "B"
+ },
+ {
+  "line": 7302,
+  "name": "PHASE DOOR",
+  "kind": "spell",
+  "pp": 14,
+  "traits": [
+   "TRANSLOCATION",
+   "UTILITY"
+  ],
+  "tradition": "arcane",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "touch",
+  "area": "8x5x30 ft passage",
+  "duration": "1 minute",
+  "warps": [
+   {
+    "pp": 1,
+    "effect": "+1 creature"
+   },
+   {
+    "pp": 1,
+    "effect": "+10 ft length"
+   },
+   {
+    "pp": 1,
+    "effect": "any material"
+   }
+  ],
+  "mechanics": "Private invisible passage through wood/plaster/stone; can be dispelled.",
+  "references": [
+   "dispel"
+  ],
+  "automation": "D: scene/terrain effect"
+ },
+ {
+  "line": 7326,
+  "name": "PLANAR ANCHOR",
+  "kind": "spell",
+  "pp": 8,
+  "traits": [
+   "UTILITY",
+   "WARDING"
+  ],
+  "tradition": "arcane, divinity",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "60 feet",
+  "targets": "one creature",
+  "duration": "varies (save-based)",
+  "save": "Will",
+  "outcomes": [
+   "Critical",
+   "Success",
+   "Partial",
+   "Failure",
+   "Fumble"
+  ],
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "20-ft burst"
+   },
+   {
+    "pp": 4,
+    "effect": "also counteracts invisibility/incorporeality"
+   }
+  ],
+  "mechanics": "Will save sets duration 1 min/10 min/1 hr; teleport/planar effects on target counteracted; Fumble slowed 1 for 1 min.",
+  "references": [
+   "slowed",
+   "counteract"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 7356,
+  "name": "PLANT BINDING",
+  "kind": "spell",
+  "pp": 6,
+  "traits": [
+   "SAVE",
+   "SUMMONS",
+   "TRANSLOCATION"
+  ],
+  "tradition": "verdant",
+  "cast": "10 minutes",
+  "components": [
+   "material",
+   "somatic",
+   "verbal"
+  ],
+  "range": "30 feet",
+  "duration": "until dismissed or broken",
+  "save": "Will",
+  "outcomes": [
+   "Critical",
+   "Success",
+   "Failure",
+   "Fumble"
+  ],
+  "warps": [
+   {
+    "pp": 1,
+    "effect": "+1 creature level"
+   }
+  ],
+  "level": "creature level 2 or lower",
+  "mechanics": "Summon plant creature; its Will save: hostile/free/minion/loyal +2 circumstance.",
+  "references": [
+   "minion",
+   "control levels"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 7382,
+  "name": "PLEDGESHROUD",
+  "kind": "spell",
+  "pp": 2,
+  "traits": [
+   "ENCHANTMENT",
+   "MENTAL",
+   "UTILITY"
+  ],
+  "tradition": "arcane",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "touch",
+  "duration": "1 hour",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "+1 piece of information"
+   }
+  ],
+  "mechanics": "Target cannot speak/write chosen info; -2 Deception when implying it; hidden from Sense Magic/spells under PP 8.",
+  "references": [
+   "Sense Magic",
+   "Deception"
+  ],
+  "automation": "D: narrative restriction"
+ },
+ {
+  "line": 7400,
+  "name": "PRIMAL SNAP",
+  "kind": "spell",
+  "pp": 12,
+  "traits": [
+   "SAVE",
+   "SUMMONS",
+   "TRANSLOCATION"
+  ],
+  "tradition": "verdant",
+  "cast": "2 AP",
+  "components": [
+   "material",
+   "somatic"
+  ],
+  "range": "120 feet",
+  "area": "20-ft radius",
+  "duration": "1 minute",
+  "save": "Basic Fortitude",
+  "baseDamage": "1d8",
+  "damage": "6d8 cold",
+  "warps": [
+   {
+    "pp": 1,
+    "effect": "+1d8 damage"
+   }
+  ],
+  "mechanics": "Fog: concealed both ways; 6d8 cold basic Fort at start of turn; failed save -10 speed until healed; sustain to move 10 ft.",
+  "references": [
+   "concealed",
+   "Sustain",
+   "until healed"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 7424,
+  "name": "PRISMATIC GUARD",
+  "kind": "spell",
+  "pp": 18,
+  "traits": [
+   "LIGHT",
+   "SAVE",
+   "VISUAL",
+   "WARDING"
+  ],
+  "tradition": "arcane",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "area": "10-foot emanation",
+  "targets": "you and creatures in area at casting",
+  "duration": "10 minutes (D)",
+  "save": "Fortitude (attacker)",
+  "outcomes": [
+   "Critical",
+   "Success",
+   "Partial",
+   "Failure",
+   "Fumble"
+  ],
+  "warps": [
+   {
+    "pp": 1,
+    "effect": "1 hour"
+   },
+   {
+    "pp": 2,
+    "effect": "until next daily preparation"
+   }
+  ],
+  "mechanics": "Protected gain energy resistance, immunity blinded/dazzled; melee attacker who damages one saves Fort vs dazzled/blinded (permanent on fumble).",
+  "references": [
+   "blinded",
+   "dazzled",
+   "energy resistance"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 7458,
+  "name": "RECKONING GLANCE",
+  "kind": "spell",
+  "pp": 0,
+  "traits": [
+   "CANTRIP",
+   "INSIGHT",
+   "UTILITY"
+  ],
+  "tradition": "all",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "area": "20-foot emanation",
+  "casterLevelMods": "CL 4+: +20 ft emanation",
+  "mechanics": "GM reports rough count of named visible item type.",
+  "automation": "D: GM narration"
+ },
+ {
+  "line": 7478,
+  "name": "RIPPLING GAZE",
+  "kind": "spell",
+  "pp": 10,
+  "traits": [
+   "INSIGHT",
+   "SCRYING",
+   "UTILITY",
+   "WATER"
+  ],
+  "tradition": "arcane, verdant",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "500 feet",
+  "duration": "1 hour",
+  "mechanics": "Sense flowing water sources; see/hear through one; sustain to shift; observers spot with Search vs spell DC.",
+  "references": [
+   "Search (Perception)",
+   "Sustain"
+  ],
+  "automation": "D: scrying narrative"
+ },
+ {
+  "line": 7496,
+  "name": "RISERUNE",
+  "kind": "spell",
+  "pp": 2,
+  "traits": [
+   "INSIGHT",
+   "RUNE",
+   "SCRYING",
+   "UTILITY"
+  ],
+  "tradition": "arcane, divinity, ethereal",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "touch",
+  "targets": "one surface",
+  "duration": "1 hour",
+  "mechanics": "Alarm rune records up to 3 intruders; disarm Spellcraft/Thievery vs Spell Save DC.",
+  "references": [
+   "Spellcraft",
+   "Thievery"
+  ],
+  "automation": "D: narrative alarm"
+ },
+ {
+  "line": 7512,
+  "name": "RITE OF BINDING OATH",
+  "kind": "spell",
+  "pp": 6,
+  "traits": [
+   "ENCHANTMENT",
+   "ORDER",
+   "RITUAL",
+   "UTILITY"
+  ],
+  "tradition": "divinity, ethereal",
+  "cast": "2 hours",
+  "components": [
+   "material",
+   "verbal",
+   "secondary casters"
+  ],
+  "targets": "up to 10 willing creatures",
+  "duration": "varies",
+  "ritual": true,
+  "price": "250 gp (consumed)",
+  "outcomes": [
+   "Critical",
+   "Success",
+   "Partial",
+   "Failure",
+   "Fumble",
+   "Blunder"
+  ],
+  "warps": [
+   {
+    "pp": 1,
+    "effect": "+1 creature"
+   },
+   {
+    "pp": 1,
+    "effect": "+1d6 oath damage"
+   }
+  ],
+  "mechanics": "Oathbreak: 2d6 essence (basic Fort) + disadvantage all rolls 24h; ritual result sets duration; failures damage casters 2d6/4d6/8d6.",
+  "references": [
+   "Strom",
+   "Ritual trait"
+  ],
+  "automation": "C: oath-breaking is GM-judged"
+ },
+ {
+  "line": 7546,
+  "name": "RITE OF ECHOED SHADOWS",
+  "kind": "spell",
+  "pp": 8,
+  "traits": [
+   "RITUAL",
+   "SHADOW",
+   "UTILITY"
+  ],
+  "tradition": "ethereal",
+  "cast": "2 hours",
+  "components": [
+   "material",
+   "verbal",
+   "secondary casters"
+  ],
+  "area": "60-ft radius",
+  "duration": "1 day",
+  "ritual": true,
+  "price": "50 gp",
+  "outcomes": [
+   "Critical",
+   "Partial",
+   "Failure",
+   "Blunder"
+  ],
+  "warps": [
+   {
+    "pp": 4,
+    "effect": "1 week"
+   },
+   {
+    "pp": 6,
+    "effect": "participants invisible in zone; 4d6 essence if leave"
+   }
+  ],
+  "mechanics": "Participants advantage Stealth in area; enemies entering first time -2 circumstance to attacks for 1 min.",
+  "references": [
+   "Shadow (creature)",
+   "Shadescape"
+  ],
+  "automation": "C: zone entry tracking; failure summons undefined"
+ },
+ {
+  "line": 7578,
+  "name": "SPECTRAL AEGIS",
+  "kind": "spell",
+  "pp": 16,
+  "traits": [
+   "UTILITY",
+   "WARDING"
+  ],
+  "tradition": "divinity, ethereal",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "30 feet",
+  "targets": "one creature",
+  "duration": "1 hour (D)",
+  "warps": [
+   {
+    "pp": 1,
+    "effect": "+1 absorbed spell"
+   },
+   {
+    "pp": 1,
+    "effect": "+1 absorbable PP"
+   },
+   {
+    "pp": 1,
+    "effect": "+1 target"
+   },
+   {
+    "pp": 2,
+    "effect": "until next daily preparation"
+   }
+  ],
+  "mechanics": "Resistance all damage; negates first spell of <=10 PP cast at target, then spell ends.",
+  "references": [
+   "resistance"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 7602,
+  "name": "SPIRIT ARROW",
+  "kind": "spell",
+  "pp": 12,
+  "traits": [
+   "ATTACK",
+   "FEAR",
+   "SHADOW"
+  ],
+  "tradition": "ethereal, verdant",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "touch",
+  "targets": "one arrow or bolt",
+  "duration": "1 minute (until dispersed)",
+  "attack": true,
+  "baseDamage": "1d6",
+  "damage": "6d6 piercing",
+  "save": "Will",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "10 minutes"
+   },
+   {
+    "pp": 2,
+    "effect": "+1 arrow (max 5)"
+   }
+  ],
+  "mechanics": "Weapon attack with imbued ammo: 6d6 piercing + Feint/Grapple/Shove/Trip using attack result; Will save or frightened = half fail margin.",
+  "references": [
+   "Feint",
+   "Grapple",
+   "Shove",
+   "Trip",
+   "frightened"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 7630,
+  "name": "SOUL CONFLUENCE",
+  "kind": "spell",
+  "pp": 10,
+  "traits": [
+   "HIGHMAGIC",
+   "SOUL",
+   "UTILITY"
+  ],
+  "cast": "1 minute",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "area": "30-foot emanation",
+  "targets": "willing allies",
+  "duration": "10 minutes",
+  "mechanics": "Shared HP pool = sum Con mods x5 absorbs damage first; +2 status Will saves; backlash 1d6 Soul Drain per 2 rounds elapsed.",
+  "references": [
+   "Soul Drain"
+  ],
+  "automation": "C: shared pool across actors; backlash lethal as written"
+ },
+ {
+  "line": 7646,
+  "name": "STORM OF UNMAKING",
+  "kind": "spell",
+  "pp": 20,
+  "traits": [
+   "HIGHMAGIC",
+   "INVOCATION",
+   "SAVE"
+  ],
+  "cast": "3 AP",
+  "components": [
+   "material",
+   "somatic",
+   "verbal"
+  ],
+  "range": "200 feet",
+  "area": "60-foot radius",
+  "duration": "1 minute",
+  "save": "Basic (Reflex or Fortitude per d6)",
+  "baseDamage": "varies",
+  "damage": "d6 table: 20d6 fire/10d12 elec/30d4 cold/15d8 acid/20d8 bludg/12d10 force",
+  "mechanics": "On cast and start of each caster turn roll d6 for damage type/dice/save; basic save for all in area. Fumble: storm follows caster.",
+  "references": [
+   "High Magic spell fumbles"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 7671,
+  "name": "SUN’S BENEDICTION",
+  "kind": "spell",
+  "pp": 4,
+  "traits": [
+   "HEALING",
+   "LIGHT",
+   "RITUAL",
+   "SOUL",
+   "UTILITY"
+  ],
+  "tradition": "divinity",
+  "cast": "1 hour",
+  "components": [
+   "material",
+   "somatic",
+   "verbal",
+   "secondary casters"
+  ],
+  "area": "30-ft radius on focus",
+  "duration": "varies",
+  "ritual": true,
+  "price": "250 gp (consumed)",
+  "outcomes": [
+   "Critical",
+   "Success",
+   "Partial",
+   "Failure",
+   "Fumble",
+   "Blunder"
+  ],
+  "warps": [
+   {
+    "pp": 4,
+    "effect": "+1d8+1 healing, condition reduction +1"
+   },
+   {
+    "pp": 4,
+    "effect": "add injured"
+   },
+   {
+    "pp": 6,
+    "effect": "up to 20 creatures"
+   },
+   {
+    "pp": 6,
+    "effect": "blessing 1 week/1 month"
+   }
+  ],
+  "mechanics": "Up to 6 heal 2d8+3, reduce one condition by 1, +2 status saves vs fear 1 hr; ritual degrees scale; failures damage casters.",
+  "references": [
+   "Strom",
+   "dazed",
+   "fatigued",
+   "sickened",
+   "weakened",
+   "injured"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 7709,
+  "name": "SYMBOL OF DEATH",
+  "kind": "spell",
+  "pp": 16,
+  "traits": [
+   "ESSENCE",
+   "RUNE",
+   "SAVE",
+   "SOUL"
+  ],
+  "tradition": "arcane, divinity",
+  "cast": "10 minutes",
+  "components": [
+   "material",
+   "somatic",
+   "verbal"
+  ],
+  "range": "touch",
+  "duration": "Permanent",
+  "save": "Fortitude",
+  "outcomes": [
+   "Success",
+   "Failure",
+   "Fumble"
+  ],
+  "mechanics": "Trap glyph: viewers in LoS save Fort; Failure deadly essence critical; Fumble death; fades after killing.",
+  "references": [
+   "Essence Critical Hit Table (Deadly)"
+  ],
+  "automation": "C: GM decides who looks"
+ },
+ {
+  "line": 7735,
+  "name": "SYMBOL OF FEAR",
+  "kind": "spell",
+  "pp": 12,
+  "traits": [
+   "EMOTION",
+   "ENCHANTMENT",
+   "FEAR",
+   "RUNE",
+   "SAVE"
+  ],
+  "tradition": "arcane, divinity",
+  "cast": "10 minutes",
+  "components": [
+   "material",
+   "somatic",
+   "verbal"
+  ],
+  "range": "touch",
+  "duration": "varies",
+  "save": "Will",
+  "outcomes": [
+   "Success",
+   "Partial",
+   "Failure",
+   "Fumble"
+  ],
+  "mechanics": "Trap glyph: Will save; frightened 2 / 4 + fleeing 1 rd / 6 + fleeing 1 rd.",
+  "references": [
+   "frightened",
+   "fleeing"
+  ],
+  "automation": "C: GM decides who looks"
+ },
+ {
+  "line": 7759,
+  "name": "SYMBOL OF INSANITY",
+  "kind": "spell",
+  "pp": 16,
+  "traits": [
+   "EMOTION",
+   "ENCHANTMENT",
+   "RUNE",
+   "SAVE"
+  ],
+  "tradition": "arcane, divinity",
+  "cast": "10 minutes",
+  "components": [
+   "material",
+   "somatic",
+   "verbal"
+  ],
+  "range": "touch",
+  "duration": "varies",
+  "save": "Will",
+  "mechanics": "Trap glyph: each viewer targeted by Insanity (core PP 4).",
+  "references": [
+   "Insanity"
+  ],
+  "automation": "C: GM decides who looks"
+ },
+ {
+  "line": 7775,
+  "name": "SYMBOL OF PAIN",
+  "kind": "spell",
+  "pp": 12,
+  "traits": [
+   "CURSE",
+   "ESSENCE",
+   "RUNE",
+   "SAVE",
+   "SOUL"
+  ],
+  "tradition": "arcane, divinity",
+  "cast": "10 minutes",
+  "components": [
+   "material",
+   "somatic",
+   "verbal"
+  ],
+  "range": "touch",
+  "duration": "varies",
+  "save": "Fortitude",
+  "outcomes": [
+   "Success",
+   "Failure",
+   "Fumble"
+  ],
+  "mechanics": "Trap glyph: injured 2/4; lasts until 1 hour after moving >60 ft away; only Remove Curse removes.",
+  "references": [
+   "injured",
+   "Remove Curse"
+  ],
+  "automation": "C: GM decides who looks"
+ },
+ {
+  "line": 7799,
+  "name": "SYMBOL OF WEAKNESS",
+  "kind": "spell",
+  "pp": 14,
+  "traits": [
+   "CURSE",
+   "ESSENCE",
+   "RUNE",
+   "SAVE",
+   "SOUL"
+  ],
+  "tradition": "arcane, divinity",
+  "cast": "10 minutes",
+  "components": [
+   "material",
+   "somatic",
+   "verbal"
+  ],
+  "range": "touch",
+  "duration": "varies",
+  "save": "Fortitude",
+  "outcomes": [
+   "Critical",
+   "Success",
+   "Partial",
+   "Failure",
+   "Fumble"
+  ],
+  "mechanics": "Trap glyph: weakened 1/2/4/6; lasts until 1 hour after moving >60 ft away; Remove Curse only.",
+  "references": [
+   "weakened",
+   "Remove Curse"
+  ],
+  "automation": "C: GM decides who looks"
+ },
+ {
+  "line": 7827,
+  "name": "TRAVELLER’S CHARM",
+  "kind": "spell",
+  "pp": 8,
+  "traits": [
+   "ENCHANTMENT",
+   "UTILITY"
+  ],
+  "tradition": "arcane, verdant",
+  "cast": "2 AP",
+  "components": [
+   "focus",
+   "somatic",
+   "verbal"
+  ],
+  "range": "touch",
+  "targets": "one mundane wearable item",
+  "duration": "until next daily preparation",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "+1 charm"
+   }
+  ],
+  "mechanics": "Wearer travels at double overland speed without fatigue; no food/water needed.",
+  "automation": "D: overland travel narrative"
+ },
+ {
+  "line": 7845,
+  "name": "UNDEAD BINDING",
+  "kind": "spell",
+  "pp": 8,
+  "traits": [
+   "SAVE",
+   "SOUL",
+   "SUMMONS"
+  ],
+  "tradition": "arcane, divinity, ethereal",
+  "cast": "10 minutes",
+  "components": [
+   "material",
+   "somatic",
+   "verbal"
+  ],
+  "range": "30 feet",
+  "duration": "until dismissed or broken",
+  "save": "Will",
+  "outcomes": [
+   "Critical",
+   "Success",
+   "Failure",
+   "Fumble"
+  ],
+  "level": "creature level 4 or lower",
+  "warps": [
+   {
+    "pp": 1,
+    "effect": "+1 creature level"
+   }
+  ],
+  "mechanics": "Summon undead; its Will save: hostile/free/minion/loyal +2 circumstance.",
+  "references": [
+   "minion",
+   "control levels"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 7871,
+  "name": "VEILFRACTURE",
+  "kind": "spell",
+  "pp": 10,
+  "traits": [
+   "HIGHMAGIC",
+   "TRANSLOCATION",
+   "UTILITY"
+  ],
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "30 feet",
+  "duration": "Sustained (1 minute)",
+  "sustained": true,
+  "mechanics": "Portal 10 ft wide per 2 CL to coterminous plane (GM choice); fumble drags caster + 1d4 nearby partially in.",
+  "references": [
+   "Shadescape",
+   "Elemental Plane",
+   "Abyss"
+  ],
+  "automation": "D: planar portal narrative"
+ },
+ {
+  "line": 7885,
+  "name": "VEIL OF MIST",
+  "kind": "spell",
+  "pp": 8,
+  "traits": [
+   "AIR",
+   "TRANSLOCATION",
+   "UTILITY",
+   "WATER"
+  ],
+  "tradition": "arcane, verdant",
+  "cast": "3 AP",
+  "components": [
+   "material",
+   "somatic",
+   "verbal"
+  ],
+  "area": "20-foot emanation",
+  "duration": "1 minute (D)",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "10 minutes"
+   },
+   {
+    "pp": 4,
+    "effect": "1 hour"
+   }
+  ],
+  "mechanics": "Creatures inside emanation (moves with caster) are concealed; they see out normally.",
+  "references": [
+   "concealed"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 7905,
+  "name": "VEIL SEVERING",
+  "kind": "spell",
+  "pp": 18,
+  "traits": [
+   "RITUAL",
+   "TELEPORTATION",
+   "TRANSLOCATION",
+   "UTILITY"
+  ],
+  "tradition": "arcane, ethereal",
+  "cast": "10 hours",
+  "components": [
+   "material",
+   "somatic",
+   "verbal",
+   "secondary casters"
+  ],
+  "area": "30-ft radius around focus",
+  "duration": "varies",
+  "ritual": true,
+  "price": "2,000 gp gems (shattered)",
+  "outcomes": [
+   "Critical",
+   "Success",
+   "Partial",
+   "Failure",
+   "Fumble",
+   "Blunder"
+  ],
+  "warps": [
+   {
+    "pp": 1,
+    "effect": "+1 creature (copied from Binding Oath)"
+   },
+   {
+    "pp": 1,
+    "effect": "+1d6 oath damage (copied)"
+   }
+  ],
+  "mechanics": "Two-way portal to another plane or known Luminex within 500 miles; outcome/warp text is a copy of Rite of Binding Oath.",
+  "references": [
+   "Luminex"
+  ],
+  "automation": "D: portal narrative; outcomes wrong"
+ },
+ {
+  "line": 7939,
+  "name": "WALL OF SAND",
+  "kind": "spell",
+  "pp": 8,
+  "traits": [
+   "EARTH",
+   "TRANSLOCATION",
+   "UTILITY"
+  ],
+  "tradition": "verdant",
+  "cast": "3 AP",
+  "components": [
+   "material",
+   "somatic",
+   "verbal"
+  ],
+  "range": "50 feet",
+  "area": "wall 20 ft x 10 ft x 1 in",
+  "duration": "10 minutes",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "+5 HP per section"
+   },
+   {
+    "pp": 2,
+    "effect": "+10 ft length or +5 ft height"
+   }
+  ],
+  "mechanics": "Wall sections DB 0, Hardness 5, 20 HP, reform each turn; blocks LoS and mundane projectiles; passable at double movement.",
+  "references": [
+   "Wall of Stone (core analogue)"
+  ],
+  "automation": "C: wall template + section HP"
+ },
+ {
+  "line": 7959,
+  "name": "WORD OF PAIN",
+  "kind": "spell",
+  "pp": 10,
+  "traits": [
+   "AUDITORY",
+   "MENTAL",
+   "SAVE",
+   "SOUL",
+   "WORD"
+  ],
+  "tradition": "arcane, ethereal",
+  "cast": "1 AP",
+  "components": [
+   "verbal"
+  ],
+  "range": "30 feet",
+  "targets": "1 creature",
+  "duration": "varies",
+  "save": "Fortitude",
+  "outcomes": [
+   "Critical",
+   "Success",
+   "Failure",
+   "Fumble"
+  ],
+  "warps": [
+   {
+    "pp": 4,
+    "effect": "all creatures in 20-ft radius"
+   }
+  ],
+  "mechanics": "Fort save: weakened 1 (1 rd) / 1 / 2 / 4.",
+  "references": [
+   "weakened",
+   "Word of Fatigue (core template)"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 7985,
+  "name": "WYRM BINDING",
+  "kind": "spell",
+  "pp": 12,
+  "traits": [
+   "SAVE",
+   "SUMMONS",
+   "TRANSLOCATION"
+  ],
+  "tradition": "arcane",
+  "cast": "10 minutes",
+  "components": [
+   "material",
+   "somatic",
+   "verbal"
+  ],
+  "range": "30 feet",
+  "duration": "until dismissed or broken",
+  "save": "Will",
+  "outcomes": [
+   "Critical",
+   "Success",
+   "Failure",
+   "Fumble"
+  ],
+  "level": "creature level 6 or lower",
+  "warps": [
+   {
+    "pp": 1,
+    "effect": "+1 creature level"
+   }
+  ],
+  "mechanics": "Summon wyrm; its Will save: hostile/free/minion/loyal +2 circumstance.",
+  "references": [
+   "minion",
+   "control levels"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 8011,
+  "name": "ZONE DISRUPTION",
+  "kind": "spell",
+  "pp": 14,
+  "traits": [
+   "UTILITY",
+   "WARDING"
+  ],
+  "tradition": "arcane, ethereal",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "60 feet",
+  "area": "20-foot radius",
+  "duration": "10 minutes",
+  "save": "Will (unused)",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "40-ft radius"
+   },
+   {
+    "pp": 2,
+    "effect": "spell fumble rolls at disadvantage"
+   }
+  ],
+  "mechanics": "In zone: Spellcraft at disadvantage; Spell Concentration/sustain DC +2; innate casters must roll to cast.",
+  "references": [
+   "Spell Concentration",
+   "Sustain a Spell",
+   "innate spells"
+  ],
+  "automation": "B"
+ }
+]

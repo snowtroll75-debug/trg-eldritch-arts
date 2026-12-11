@@ -1,0 +1,92 @@
+{
+  "_id": "qHWEYjbHkDqlQNkX",
+  "name": "Argent Reversal",
+  "img": "systems/trg-prime/assets/spells/warding.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 10,
+    "castAP": 2,
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "1 hour or until discharged",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "The sigil hovers for the hour: when a creature you can see casts a spell of PP no greater than your maximum PP per cast, you may use your reaction to redirect it."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "you may attempt to redirect an additional effect before the spell is discharged (max 5).",
+        "mods": {
+          "bonusValue": 1,
+          "bonusMax": 4
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "on a successful reversal, you absorb the effect instead of redirecting it, restoring PP equal to half the original cost of the incoming effect.",
+        "mods": {
+          "unlocks": [
+            "eaArgentAbsorb"
+          ]
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Utility, Warding",
+    "description": "<p><strong>UTILITY WARDING</strong></p>\n<p><strong>Tradition</strong> arcane, ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Duration</strong> 1 hour or until discharged</p>\n<p>You inscribe a mirrored sigil of starlight and shadow in the air, which hovers in front of you. The reflection flashes with argent light before inverting fate itself.</p>\n<p>When a creature casts a spell or uses a magical ability that you are aware of (GM Discretion), you may use a reaction to attempt to redirect the effect. Once you have attempted to redirect an effect, the spell ends.</p>\n<p>Make a Spellcraft check against the original caster's Spell Save DC:</p>\n<p><strong>Critical</strong> the effect is reflected back to its source, or to one other target within the original range of the spell who suffers its full effects (including damage or saving throws).</p>\n<p><strong>Success</strong> the effect is reflected back to its source, who suffers its full effects (including damage or saving throws).</p>\n<p><strong>Failure</strong> the original spell resolves as normal.</p>\n<p><strong>Fumble</strong> as Failure, you also take 4d10 essence damage (basic Fort).</p>\n<p><strong>Blunder</strong> As Failure, but the damage is 8d10.</p>\n<p>When a spell is redirected using this spell, you use the result of your Spellcraft check and Save DC to determine its results.</p>\n<p>Be aware, you may only use Argent Reversal on spells or effects of equal or lower PP cost than the highest-level spell you can cast.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> you may attempt to redirect an additional effect before the spell is discharged (max 5).</p>\n<p><strong>+2 PP:</strong> on a successful reversal, you absorb the effect instead of redirecting it, restoring PP equal to half the original cost of the incoming effect.</p>\n<p><em>Automated, with a choice (0.10.0, TRG Prime 3.685.0):</em> the sigil hovers for an hour. When a creature you can see casts a spell of PP no greater than your maximum PP per cast (Q153), you are asked (your player, else the GM): yes spends your reaction and rolls Spellcraft against that cast's own Save DC (H5). Critical — the spell is turned back on its caster, or on one other creature within its range that you choose; Success — turned back on its caster; either way it resolves at your Spellcraft total (its attack) and your Save DC (its saves). Failure (and Partial, m42) — it resolves as cast. Fumble — as Failure, and you roll a basic Fortitude save against 4d10 essence; Blunder 8d10. The attempt ends the spell; each +2 PP option allows one more (max 5). +2 PP: on a Critical or Success you absorb it instead — it lands on everyone but you — and regain half its PP, rounded down. <em>By hand:</em> magical abilities that are not spells.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "argentReversal"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!qHWEYjbHkDqlQNkX"
+}

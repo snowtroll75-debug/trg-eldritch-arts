@@ -1,0 +1,39 @@
+{
+  "_id": "ZizkpoX3qxN2ZoHP",
+  "name": "Elemental Symbiosis",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>Elemental Symbiosis:</strong> You may use a reaction to gain immunity to your elemental type (see below). This ability lasts until the end of your next turn. When the immunity ends, you gain weakness to your elemental type for the next minute and cannot use this ability again until the weakness ends.</p>\n<p><em>Automated:</em> <strong>Use</strong> spends your reaction in combat. You are immune to your heritage's element (Stonevein acid, Galeborne electricity, Cinderblood fire, Tidemarked cold) until the end of your next turn. When that ends you have weakness to it for 1 minute, and the Use is refused until the weakness ends. The book prints no trigger, so it is yours to use when you choose: normally as you are about to take damage of your element (B1-10).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Emberkin",
+    "sourceClass": "",
+    "traits": "Reaction"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ZizkpoX3qxN2ZoHP"
+}

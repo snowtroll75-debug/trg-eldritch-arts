@@ -1,0 +1,51 @@
+{
+  "_id": "Vju61vpPnOB4XFS5",
+  "name": "Arcane Study",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Arcanum Birthright, BSB +4",
+    "active": true,
+    "description": "<p><strong>SORCERER</strong></p>\n<p><strong>Prerequisites</strong> Arcanum Birthright, BSB +4</p>\n<p>You gain a spellbook similar to that of a wizard that you may scribe arcane spells into. During your daily preparation, you may select any one of these spells and add it to your spell repertoire. If the spell is one that you already have in your repertoire, you may instead lower all warping costs (min 1 PP) for that spell by 1 instead.</p>\n<p><em>Automated (0.9.0; Graham's Q142, Q100):</em> offered only to a Sorcerer with the Arcanum birthright, or a High Mage or Birthrager who chose it. Your book starts empty. <strong>Use</strong> → <em>Scribe a spell</em>: an arcane spell of PP 1 to your caster level + 1, not a specialist spell, at Learn a Spell's time, materials and Arcana check, the degree's outcome as the core's. The book is a list on this feat, so nothing in it is castable by itself. At daily preparation you choose one book spell: one you do not know is added to your repertoire for the day (removed at the next preparation; it does not count against your repertoire); one you know has its warping cost lowered by 1 (taken off the spell's total warp, minimum 1, the core's per-spell warp discount) until the next preparation. If you missed the question, <strong>Use</strong> → <em>Today's pick</em> makes it once.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Sorcerer",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "arcaneStudy",
+      "eaBlock": 6,
+      "eaBookLine": 3230
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Vju61vpPnOB4XFS5"
+}

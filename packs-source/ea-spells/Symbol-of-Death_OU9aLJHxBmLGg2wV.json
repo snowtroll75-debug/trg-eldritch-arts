@@ -1,0 +1,74 @@
+{
+  "_id": "OU9aLJHxBmLGg2wV",
+  "name": "Symbol of Death",
+  "img": "systems/trg-prime/assets/spells/soul.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, divinity",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 16,
+    "castAP": "10 minutes",
+    "range": "touch",
+    "area": "",
+    "targets": "",
+    "duration": "Permanent",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Symbol of Death: click where you carve it; the GM's card flashes it."
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Essence, Rune, Save, Soul",
+    "description": "<p><strong>ESSENCE RUNE SAVE SOUL</strong></p>\n<p><strong>Tradition</strong> arcane, divinity</p>\n<p><strong>Cast</strong> 10 minutes (material, somatic, verbal)</p>\n<p><strong>Range</strong> touch</p>\n<p><strong>Duration</strong> Permanent</p>\n<p><strong>Saving Throw</strong> Fortitude</p>\n<p>You carve a magical symbol into a surface, which is activated if any character moves within line of sight and the GM determines that it looks in its direction. When activated, the symbol flashes and each character with line of sight to it must make a Fortitude save.</p>\n<p><strong>Success</strong> The target is unaffected.</p>\n<p><strong>Failure</strong> The creature takes a deadly essence critical.</p>\n<p><strong>Fumble</strong> The target dies.</p>\n<p>After any creature dies from the symbol, it fades and the spell ends.</p>\n<p>An active symbol continues to glow until the spell ends or no living characters remain with line of sight to it for 10 minutes.</p>\n<p><em>Automated, with a choice (0.11.0, TRG Prime 3.686.0):</em> The cast places a small hidden Region where you carve the symbol, its Save DC stamped. The GM's card has <strong>The symbol flashes</strong>: it finds every token with line of sight to the symbol (walls that block sight block it), lets the GM untick any the symbol does not reach (\"the GM determines that it looks in its direction\"), and rolls each one's save at the stamped DC. Every flash is a new save, with no immunity and no range but line of sight (M57). A later, worse result replaces a better one. After a flash the symbol shows as glowing until no character has had line of sight to it for 10 minutes of world time. Fortitude: Success (and better) unaffected; Failure (and Partial) a deadly essence critical injury; Fumble (and Blunder) the creature dies (m42). After any creature dies from the symbol, it fades and the spell ends (m132). \"Permanent\": its PP stay locked until it ends (Q170). The glow counts only living characters, as printed. <em>Rebuilt in 0.11.0 on the Symbol model (Q184); a copy already on a sheet keeps its old card until re-added from the pack.</em></p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "symbolOfDeath"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!OU9aLJHxBmLGg2wV"
+}

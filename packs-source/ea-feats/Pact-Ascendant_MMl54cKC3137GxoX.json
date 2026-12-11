@@ -1,0 +1,51 @@
+{
+  "_id": "MMl54cKC3137GxoX",
+  "name": "Pact Ascendant",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 16, Pact Boon",
+    "active": true,
+    "description": "<p><strong>WARLOCK WITCH</strong></p>\n<p><strong>Prerequisites</strong> Level 16, Pact Boon</p>\n<p><em>You are no longer a mere servant of your patron — you are its vessel, empowered with a fraction of its eternal essence.</em></p>\n<p>You gain the following powers, depending on your pact:</p>\n<p><strong>Angelic</strong> Allies within 10-ft of you gain advantage on all saving throws against effects with the fear trait. Furthermore, you may add Resurrection to your spell repertoire.</p>\n<p><strong>Demonic</strong> You are immune to fire. Once per day, when you would gain the dying condition, you instead explode in hellfire: 10d6 Fire & Evil damage in a 20-ft burst (basic Reflex). You then rise with HP equal to half your maximum.</p>\n<p><strong>Draconic</strong> You gain permanent wings (fly speed 40 ft). Furthermore, you may add Shape of the Dragon to your spell repertoire.</p>\n<p><strong>Elemental</strong> You gain immunity to your chosen element. Furthermore, you may add Conjure Elemental to your spell repertoire (your element only).</p>\n<p><strong>Fey</strong> You gain immunity to all effects with the mental trait. Furthermore, you may add Dominate to your spell repertoire.</p>\n<p><strong>Grave</strong> You gain immunity to all damaging effects with the essence trait. Furthermore, you may add Hand of the Reaper to your spell repertoire.</p>\n<p><strong>Void</strong> You gain immunity to all effects with the mental trait. Furthermore, you may add Maze to your spell repertoire.</p>\n<p><em>Partly automated (0.9.0, TRG Prime 3.684.0):</em> read from your Pact archetype feat when this arrives (press <strong>Use</strong> if your pact changes). <strong>Angelic:</strong> an ally aura of 10 feet: advantage on saves against effects with the fear trait (automatic when the roll names the trait, a tick otherwise); Resurrection added. <strong>Demonic:</strong> immune to fire; once a day, when damage would take you to 0 HP (not a blow that kills outright), you stay up at half your maximum HP with no Dying (the core's death guard) and explode: 10d6 fire, a basic Reflex save against your Level DC for every creature within 20 feet, allies included (Q141). <strong>Draconic:</strong> a fly speed of 40 feet; Shape of the Wyrm added (the printed \"Shape of the Dragon\", minor 1). <strong>Elemental:</strong> immune to your element's damage type (air electricity, earth acid, fire fire, water cold); Conjure Elemental added. <strong>Fey, Void:</strong> immune to the mental trait and mental damage, as the core reads the word (m47: both as printed); Dominate or Maze added. <strong>Grave:</strong> immune to essence, as the core reads that word; Hand of the Reaper added (the core's Hand Of The Reaper). A Warlock's added spell is innate and Focus, cast with Charisma (Q37); a Witch's joins her repertoire outside her picks, as High Magic (Q99). <em>The GM's:</em> the Demonic burst's Evil trait (the core's basic save carries one damage type and no trait); Conjure Elemental's \"your element only\"; an Essence-trait healing effect the Grave immunity would refuse.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Warlock, Witch",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "pactAscendant",
+      "eaBlock": 6,
+      "eaBookLine": 3830
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!MMl54cKC3137GxoX"
+}

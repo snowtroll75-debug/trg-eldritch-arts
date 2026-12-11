@@ -1,0 +1,51 @@
+{
+  "_id": "a4gXedwAnOEqdy8s",
+  "name": "Pact Boon",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 10, Pact Channeler",
+    "active": true,
+    "description": "<p><strong>WARLOCK WITCH</strong></p>\n<p><strong>Prerequisites</strong> Level 10, Pact Channeler</p>\n<p><em>Your patron invests further in you, gifting you a unique blessing that sets you apart from lesser servants.</em></p>\n<p>You gain an additional boon based upon your pact:</p>\n<p><strong>Angelic</strong> You may add Restoration to your spell repertoire.</p>\n<p><strong>Demonic</strong> You may add Fireball to your spell repertoire.</p>\n<p><strong>Draconic</strong> You may add Dragon Wings to your spell repertoire.</p>\n<p><strong>Elemental</strong> You may add Conjure Elemental to your spell repertoire (your element only).</p>\n<p><strong>Fey</strong> You may add Confusion to your spell repertoire.</p>\n<p><strong>Grave</strong> You may add Create Undead to your spell repertoire.</p>\n<p><strong>Void</strong> You may add Long Sense to your spell repertoire.</p>\n<p><em>Automated (0.9.0):</em> read from your Pact archetype feat when this arrives (press <strong>Use</strong> to try again): Angelic Restoration, Demonic Fireball, Elemental Conjure Elemental, Fey Confusion, Grave Create Undead, Void Long Sense. A Warlock's is innate and Focus, cast with Charisma (Q37); a Witch's joins her repertoire outside her picks, as High Magic (Q99). The Draconic pact's is Dragon Wings, a Grimoire spell (0.10.0). <em>The GM's:</em> Conjure Elemental's \"your element only\".</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Warlock, Witch",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "pactBoon",
+      "eaBlock": 6,
+      "eaBookLine": 3854
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!a4gXedwAnOEqdy8s"
+}

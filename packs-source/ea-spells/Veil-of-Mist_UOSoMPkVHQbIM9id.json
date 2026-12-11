@@ -1,0 +1,92 @@
+{
+  "_id": "UOSoMPkVHQbIM9id",
+  "name": "Veil of Mist",
+  "img": "systems/trg-prime/assets/spells/translocation.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 8,
+    "castAP": 3,
+    "range": "",
+    "area": "20-foot emanation",
+    "targets": "",
+    "duration": "1 minute (D)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "zone",
+        "target": "area",
+        "label": "Veil of Mist",
+        "condition": "concealed",
+        "obscuresOutward": false
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "the duration increases to 10 minutes.",
+        "mods": {
+          "durationText": "10 minutes"
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "the duration increases to 1 hour.",
+        "mods": {
+          "durationText": "1 hour"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Air, Translocation, Utility, Water",
+    "description": "<p><strong>AIR TRANSLOCATION UTILITY WATER</strong></p>\n<p><strong>Tradition</strong> arcane, verdant</p>\n<p><strong>Cast</strong> 3 AP (material, somatic, verbal)</p>\n<p><strong>Area</strong> 20-foot emanation</p>\n<p><strong>Duration</strong> 1 minute (D)</p>\n<p>You summon a dense, swirling fog that cloaks you and nearby allies, obscuring vision. All creatures within the area, including you, gain Concealment, but can still see things clearly outside of the mist. The veil moves with you, remaining centred on you as long as the spell lasts.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> the duration increases to 10 minutes.</p>\n<p><strong>+4 PP:</strong> the duration increases to 1 hour.</p>\n<p><em>Automated (0.10.0, TRG Prime 3.685.0):</em> a 20-foot fog that moves with you: every creature in it, you included, is concealed, and sees what is outside clearly (the core's zone, not obscured outward). +2 PP: 10 minutes. +4 PP: 1 hour.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "veilOfMist"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!UOSoMPkVHQbIM9id"
+}

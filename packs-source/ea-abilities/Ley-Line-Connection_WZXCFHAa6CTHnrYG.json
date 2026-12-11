@@ -1,0 +1,39 @@
+{
+  "_id": "WZXCFHAa6CTHnrYG",
+  "name": "Ley Line Connection",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>Ley Line Connection:</strong> You have a permanent Ley Bond. When casting High Magic spells, reduce the Casting DC by 1.</p>\n<p><em>Partly automated (0.3.0, TRG Prime 3.678.0):</em> the −1 to the Casting DC of a High Magic cast is applied (as +1 on the check against it, not on a spell attack's attack). <em>Not yet automated:</em> the permanent Ley Bond arrives with the Archmage's Ley Bond (Block 3).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Scaelyn",
+    "sourceClass": "",
+    "traits": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!WZXCFHAa6CTHnrYG"
+}

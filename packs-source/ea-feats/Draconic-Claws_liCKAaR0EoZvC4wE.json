@@ -1,0 +1,51 @@
+{
+  "_id": "liCKAaR0EoZvC4wE",
+  "name": "Draconic Claws",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Intimidate 6 ranks",
+    "active": true,
+    "description": "<p><strong>BLOOD-OF-THE-WYRM</strong></p>\n<p><strong>Prerequisites</strong> Intimidate 6 ranks</p>\n<p><em>Your hands warp into talons of elemental fury, carrying the wrath of your dragon bloodline.</em></p>\n<p>Your Dragon Claws become more powerful and now inflict secondary elemental damage of your selected dragon type: cave (acid), cold (cold), fire (fire), forest (poison), light (electricity) or sea (sonic). This damage stacks with any additional damage you gain when using the Draconic Infusion specialist spell.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> Strikes with your Dragon Claws deal 1d6 secondary damage of your dragon type's energy (Q107: the die the book no longer prints), resolved against the target's own resistance, whenever the claws are grown; it stacks with Draconic Infusion's. Laid when the feat arrives (its <strong>Use</strong> asks the dragon type if you have not chosen it). Only the Dragon birthright's claws (a weapon named Dragon Claws).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Blood of the Wyrm",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "draconicClaws",
+      "eaBlock": 6,
+      "eaBookLine": 3392
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!liCKAaR0EoZvC4wE"
+}

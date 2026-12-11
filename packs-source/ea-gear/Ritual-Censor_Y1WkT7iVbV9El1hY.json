@@ -1,0 +1,48 @@
+{
+  "_id": "Y1WkT7iVbV9El1hY",
+  "name": "Ritual Censor",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 4,
+    "price": 40,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p><strong>RITUAL CENSOR</strong></p>\n<p>A brass censor designed to burn herbs and incense used in ritual practice. When used during a Magic Ritual, it reduces the ritual’s DC by 1 (minimum DC 0) if the proper incense (costing 5 gp) is consumed during the rite.</p>\n<p><em>Table:</em> 40 gp, size T, level 0, 4 lbs. Reduce ritual Spellcraft DC by 1 if proper incense (5 gp) is consumed.</p>\n<p><em>Automated (0.4.0, TRG Prime 3.679.0; 0.13.2):</em> offered as a tick in the Magic Ritual dialog while carried: −1 to the ritual's DC. The purse must hold 5 gp to tick it, and the 5 gp of incense is taken from it automatically once the ritual's roll is made — a ritual refused before its roll costs nothing.</p>",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "T",
+    "itemLevel": 0,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Goods",
+    "gearCategoryInferred": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Y1WkT7iVbV9El1hY"
+}

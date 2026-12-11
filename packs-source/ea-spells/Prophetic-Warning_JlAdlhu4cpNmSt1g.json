@@ -1,0 +1,73 @@
+{
+  "_id": "JlAdlhu4cpNmSt1g",
+  "name": "Prophetic Warning",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 3,
+    "castAP": "Reaction",
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Before an attack check, saving throw or skill check, the check gains advantage. Immune for 1 hour after."
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": false,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Fortune, Hex, Utility",
+    "description": "<p><strong>FORTUNE HEX UTILITY</strong></p>\n<p><strong>Cast</strong> R (verbal)</p>\n<p><strong>Trigger</strong> you make a check</p>\n<p>You may invoke this hex as a reaction before making an attack check, saving throw or skill check. The check gains advantage.</p>\n<p>After using this hex, you are immune to its effects for 1 hour.</p>\n<p><em>Automated (0.6.0, TRG Prime 3.681.0):</em> before your own attack check, saving throw or skill check that has a DC, you are asked. Yes casts this hex as your reaction, and the check gains advantage (a disadvantage cancels it, as any advantage). You are then immune to it for an hour. With the module setting \"Prophetic Warning: offer before each check\" off (it is the table's, since a check is often rolled on another client), cast it from the sheet instead: your next attack check, save or skill check gains advantage (Q31).</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaHex": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!JlAdlhu4cpNmSt1g"
+}

@@ -1,0 +1,50 @@
+{
+  "_id": "8DXthCviJtDWJ7mf",
+  "name": "Resonant Harmony",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5, Resonant Pulse",
+    "active": true,
+    "description": "<p><strong>AETHERIAL FOCUS METAMAGIC</strong></p>\n<p><strong>Prerequisites</strong> Level 5, Resonant Pulse</p>\n<p><em>Your resonance expands, weaving allies into the arcane harmony.</em></p>\n<p>Whenever you cast a spell that targets yourself, you may also target one adjacent ally with the same effect (if valid).</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> an option in the spell's own <strong>Warp?</strong> dialog (Block 6's module metamagic, G1; Q66), offered when the spell's range is Self and it has no area: <strong>0 PP</strong>, and choose one adjacent ally, who receives the spell's effect on you as well (the core shares the spell's self rows with it). Rows the core cannot share (a form, a move or a teleport, a note) are the GM's. Learned and innate casts; never an item's spell, a scroll, a potion, a stored spell or a cantrip (Q94). A Focus feat: its use is spent when the cast pays its PP (Q96), restored by Refocus or daily preparation.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Aetherial",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus, Metamagic",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 5,
+      "eaBookLine": 2560
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!8DXthCviJtDWJ7mf"
+}

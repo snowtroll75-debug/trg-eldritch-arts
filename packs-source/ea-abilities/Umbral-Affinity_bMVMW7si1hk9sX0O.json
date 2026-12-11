@@ -1,0 +1,53 @@
+{
+  "_id": "bMVMW7si1hk9sX0O",
+  "name": "Umbral Affinity",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Sorcerer 1st level",
+    "active": true,
+    "description": "<p>You gain Darkvision. At 5<sup>th</sup> level, you gain the Darkness spell which you may cast as a Specialist Spell.</p>\n<p><em>Automated (0.5.0):</em> you are granted the core's <strong>Darkvision</strong>; at 5th level <strong>Darkness</strong> is added, cast as a specialist spell (its cap your level, its casting Very Easy).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Sorcerer",
+    "traits": "",
+    "grantedSpells": "5: Darkness",
+    "grantedAbilities": "Darkvision",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Sorcerer",
+        "level": 1
+      },
+      "eaBirthright": "Umbral",
+      "eaSpecialistGrants": [
+        "Darkness"
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!bMVMW7si1hk9sX0O"
+}

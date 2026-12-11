@@ -1,0 +1,105 @@
+{
+  "_id": "VSE5lS6YOdYywyBk",
+  "name": "Arcane Pouch",
+  "img": "systems/trg-prime/assets/spells/translocation.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 2,
+    "castAP": 2,
+    "range": "touch",
+    "area": "",
+    "targets": "one non-magical pouch",
+    "duration": "8 hours",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "conditional",
+        "label": "Arcane Pouch",
+        "target": "self",
+        "grants": [
+          {
+            "kind": "modifier",
+            "value": 1,
+            "type": "circumstance",
+            "label": "Arcane Pouch",
+            "scope": "Conceal an Object checks to conceal the pouch's contents",
+            "when": {
+              "checkTypes": [
+                "skill"
+              ],
+              "actions": [
+                "concealAnObject"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "kind": "note",
+        "text": "The pouch holds up to 50 pounds and always weighs 3 pounds — by hand. It spills its contents if it leaves your possession, the duration expires, or you create a new arcane pouch."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "duration increases to until next daily preparation.",
+        "mods": {
+          "durationText": "until next daily preparation"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": true
+    },
+    "traits": "Teleportation, Translocation, Utility",
+    "description": "<p><strong>TELEPORTATION TRANSLOCATION UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane</p>\n<p><strong>Cast</strong> 2 AP (focus, somatic, verbal)</p>\n<p><strong>Range</strong> touch</p>\n<p><strong>Targets</strong> one non-magical pouch</p>\n<p><strong>Duration</strong> 8 hours</p>\n<p>With a touch, you conjure an extradimensional space inside a pouch or pocket. The pouch acts as a Never-Ending Stash Sack I, except it can hold only 50 pounds. Regardless of what is placed into the pocket, it weighs 3 pounds.</p>\n<p>An arcane pouch grants you a +1-circumstance bonus on Conceal an Object checks to conceal its contents. The pouch becomes nonmagical, spilling all of its contents onto the ground unharmed, if it leaves your possession, the duration expires, or you create a new arcane pouch.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> duration increases to until next daily preparation.</p>\n<p><em>Partly automated (0.11.0, TRG Prime 3.686.0):</em> the spell targets the pouch, not a creature (TRG Prime 3.685.1's object target). For 8 hours (to your next daily preparation with the +2 PP option, which locks the PP until then as the core reads it), your Conceal an Object checks offer a +1 circumstance bonus as a tick — tick it when concealing the pouch's contents. Casting a new arcane pouch ends the last one's bonus. It carries the Teleportation trait but moves nobody, so no Spatial Awareness card is posted at the cast. <em>By hand:</em> what the pouch holds (50 pounds, always weighing 3 pounds — TRG Prime's inventory has no containers) and its spilling when it leaves your possession.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "arcanePouch",
+      "targetsObject": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!VSE5lS6YOdYywyBk"
+}

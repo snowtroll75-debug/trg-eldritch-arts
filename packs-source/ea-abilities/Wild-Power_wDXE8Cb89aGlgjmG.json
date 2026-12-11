@@ -1,0 +1,51 @@
+{
+  "_id": "wDXE8Cb89aGlgjmG",
+  "name": "Wild Power",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Sorcerer 1st level",
+    "active": true,
+    "description": "<p>You hold more magical power than other Sorcerer and gain an additional +1 PP per level.</p>\n<p>Unfortunately, you are often prone to surges of power which you simply cannot control. Whenever you cast a spell of PP 2 or greater and roll an unmodified 13, you must roll on the Wild Surge table (see chapter 7).</p>\n<p><em>Automated (0.5.0, TRG Prime 3.680.0):</em> +1 PP a level. <strong>Surges:</strong> a spell of PP 2 or more whose Spellcraft d20 shows an unmodified 13 rolls the Wild Surge table — at the spell's PP as the level (Q20), or in a Wild Magic area at the area's level with disadvantage (the GM is shown both rolls; L5752). <strong>Your specialist spell:</strong> at each daily preparation a random PP 1 specialist spell of any class replaces the last (Q24). <strong>Your additional spells:</strong> press Use to roll those owed — two at 1st (a cantrip and a PP 2), then one at 3rd, 5th … 15th at PP 4, 6 … 16 (Q19). Each rolls the d20 for its tradition, then a random spell of that tradition and PP you do not know; whoever presses Use (the GM, usually) may keep it or choose another from the list.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Sorcerer",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Sorcerer",
+        "level": 1
+      },
+      "eaBirthright": "Wild",
+      "eaWild": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!wDXE8Cb89aGlgjmG"
+}

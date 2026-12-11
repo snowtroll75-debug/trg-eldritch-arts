@@ -1,0 +1,91 @@
+{
+  "_id": "Dx2o74us2UaPFwoY",
+  "name": "Elemental Convergence",
+  "img": "systems/trg-prime/assets/spells/invocation.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 14,
+    "castAP": "1 hour",
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "24 hours",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Once settled, the zone: each creature within chooses an element — resistance, and a strike rider of it."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 4,
+        "text": "increase the area to a 1-mile emanation.",
+        "mods": {
+          "unlocks": [
+            "ea8b:convergenceMile"
+          ]
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "the duration increases to 1 week.",
+        "mods": {
+          "durationText": "1 week"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Elemental, Invocation, Ritual, Utility",
+    "description": "<p><strong>ELEMENTAL INVOCATION RITUAL UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane, verdant</p>\n<p><strong>Cast</strong> 1 hour (material, somatic, verbal)</p>\n<p><strong>Area</strong> 500-foot emanation</p>\n<p><strong>Duration</strong> 24 hours</p>\n<p><strong>Cost</strong> Offerings from each element (a flame, fresh water, rich soil, a breath of air), and an altar dedicated to elemental forces.</p>\n<p>You summon the elemental forces of fire, water, earth, and air to converge at a specific location. For the next 24 hours, the area becomes an Elemental Convergence Zone, where elemental energies run wild. Creatures within the zone gain resistance to an element of their choice (fire, cold, electricity, or acid) and can choose to inflict an additional 1d6 secondary elemental damage of the same type with weapon or unarmed attacks. However, natural weather in the area becomes highly volatile, with storms, earthquakes, or heat waves erupting spontaneously (GM discretion).</p>\n<p><strong>Critical</strong> secondary damage becomes 2d6.</p>\n<p><strong>Failure</strong> all casters suffer 2d6 elemental damage (basic Reflex).</p>\n<p><strong>Fumble</strong> as Failure, but the damage is 4d6.</p>\n<p><strong>Blunder</strong> as Failure, but the damage is 8d6.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+4 PP:</strong> increase the area to a 1-mile emanation.</p>\n<p><strong>+4 PP:</strong> the duration increases to 1 week.</p>\n<p><em>Automated, with a choice (0.12.0, TRG Prime 3.687.0):</em> Performed as a Magic Ritual (Magic Ritual on the spell; never as a standard casting, Q8), its cap at Success lifted (M30). It prints no secondary casters, so the primary may perform it alone (with no PP over the maximum; Q172, H14); secondaries may still join. Once settled, the Elemental Convergence Zone: a 500-foot emanation from you (1 mile with the first +4 PP option) for 24 hours (1 week with the second). Each creature within is asked, through its owner, for an element — fire, cold, electricity or acid — and gains resistance to it and +1d6 secondary damage of it on its weapon and unarmed Strikes (<strong>Critical</strong> and Heroic: 2d6), as an effect it may switch off (\"can choose\"); leaving the zone switches it off, coming back on. <strong>Failure</strong> (and Partial — no Partial is printed, so m42 makes it the Failure, with no PP lost, Q171), <strong>Fumble</strong>, <strong>Blunder</strong>: every caster takes 2d6 / 4d6 / 8d6 damage of the element that caster chose (basic Reflex, M42). <em>By hand:</em> the offerings and altar, and the volatile weather (GM discretion).</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "elementalConvergence"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Dx2o74us2UaPFwoY"
+}

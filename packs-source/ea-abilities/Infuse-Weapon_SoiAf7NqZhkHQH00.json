@@ -1,0 +1,49 @@
+{
+  "_id": "SoiAf7NqZhkHQH00",
+  "name": "Infuse Weapon",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Spellblade 1st level",
+    "active": true,
+    "description": "<p><strong>MAGIC</strong></p>\n<p><strong>Action</strong> 1 minute</p>\n<p>During daily preparation, you may infuse one melee weapon with supernatural energy. It becomes magical for the purpose of overcoming resistances.</p>\n<p>- At 2nd level, you may infuse magical weapon runes onto your weapon. The total level of runes may not exceed your Spellblade level.</p>\n<p>- To use a rune, you must first learn it and inscribe it into your Book of Infusions, using rules for learning spells.</p>\n<p>- Runes infused this way function only while wielded by you and cannot be transferred.</p>\n<p><em>Automated (0.7.0, TRG Prime 3.682.0):</em> at each daily preparation you are asked which melee weapon you infuse (or press Use: \"Infuse a weapon\"). That weapon's strikes are magical for overcoming resistances and DR while you wield it, for the day (Q44). From 2nd level you also choose runes from your Book of Infusions, their total level no more than your Spellblade level (M14); they work only on your own Strikes with it, outside the weapon's rune allowance and potency rule, and where a rune is both etched and infused the higher tier applies (Q45). <strong>Learn a rune</strong> (Use): pick a weapon rune and tier; it is learned as a spell is (Q46) — Learn a Spell's hours, materials price and DC for the rune's level as its PP, and a check with your tradition's skill. A Success or better writes it into your Book of Infusions, and the materials consumed are Learn a Spell's for that degree. <em>Not offered:</em> runes that take a parameter (Aligned, Bane, Energy Resistance) and Spell Effect — add those by hand.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Spellblade",
+    "traits": "Magic",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Spellblade",
+        "level": 1
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!SoiAf7NqZhkHQH00"
+}

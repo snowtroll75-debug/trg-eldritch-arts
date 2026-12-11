@@ -1,0 +1,50 @@
+{
+  "_id": "Cn7Sp2HpPI57FfMq",
+  "name": "Sacred Channel",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Spellblade 1st level",
+    "active": true,
+    "description": "<p><strong>FOCUS HEALING SOUL</strong></p>\n<p>When you hit with a weapon attack, you may spend 1 PP to heal yourself of 1d8 HP. At 5<sup>th</sup> level and then every 5 levels thereafter, the amount healed increases by 1d8.</p>\n<p><em>Automated (0.7.0):</em> when you hit with a weapon attack and Sacred Channel has its use, you are asked: spend 1 PP and the use to heal 1d8 HP (2d8 at 5th, 3d8 at 10th, 4d8 at 15th, 5d8 at 20th). A Focus ability: one use, restored by Refocus or daily preparation (Q36).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Spellblade",
+    "traits": "Focus, Healing, Soul",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Spellblade",
+        "level": 1
+      },
+      "eaSpellbladePath": "Path of the Divine Arm"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Cn7Sp2HpPI57FfMq"
+}

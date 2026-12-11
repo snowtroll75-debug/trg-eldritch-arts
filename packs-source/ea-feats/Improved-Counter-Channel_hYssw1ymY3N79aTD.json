@@ -1,0 +1,50 @@
+{
+  "_id": "hYssw1ymY3N79aTD",
+  "name": "Improved Counter Channel",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5",
+    "active": true,
+    "description": "<p><strong>SPELLWARDEN</strong></p>\n<p><strong>Prerequisites</strong> Level 5</p>\n<p><em>Your vigilance extends farther than ordinary casters can react.</em></p>\n<p>Your counter channel range increases to 60 feet.</p>\n<p><em>Automated (0.9.0):</em> Counter Channel is offered against casters within 60 feet.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Spellwarden",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 6,
+      "eaBookLine": 3636
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!hYssw1ymY3N79aTD"
+}

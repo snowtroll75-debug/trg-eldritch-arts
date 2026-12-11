@@ -1,0 +1,99 @@
+{
+  "_id": "3KJXjQn84Mu1MoTX",
+  "name": "Cloak of the Deceiver",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 3,
+    "castAP": 2,
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "sustained",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "bonus",
+        "target": "self",
+        "slot": "deception",
+        "bonusType": "status",
+        "value": 6,
+        "note": "to keep your disguise"
+      },
+      {
+        "kind": "note",
+        "text": "Your appearance, voice and scent are disguised as another creature of the same body shape."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "the duration becomes 10 minutes with no sustain.",
+        "mods": {
+          "durationText": "10 minutes"
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "you can appear as any creature of the same size, even with a completely different body shape.",
+        "mods": {}
+      },
+      {
+        "ppCost": 4,
+        "text": "you can appear as a creature of one size difference.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Hex, Utility",
+    "description": "<p><strong>HEX UTILITY</strong></p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Duration</strong> sustained</p>\n<p>You wrap yourself in a cloak of illusion, appearing as another creature of the same body shape with roughly similar height and weight as yourself. The hex disguises your appearance, voice and scent.</p>\n<p>If you have a specific individual stored (using study target), you may use the hex to impersonate them.</p>\n<p>Whilst the hex is in place, you are granted a +6-status bonus to Deception checks made to prevent others from seeing through your disguise.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> the duration becomes 10 minutes with no sustain.</p>\n<p><strong>+4 PP:</strong> you can appear as any creature of the same size, even with a completely different body shape.</p>\n<p><strong>+4 PP:</strong> you can appear as a creature of one size difference.</p>\n<p><em>Partly automated:</em> +6 status to Deception while the hex lasts (for checks to keep the disguise — leave it off any other), and the +2 PP 10 minutes. <em>Not automated:</em> the disguise itself and the two +4 PP shapes are the table's.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaHex": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!3KJXjQn84Mu1MoTX"
+}

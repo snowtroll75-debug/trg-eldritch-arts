@@ -1,0 +1,108 @@
+{
+  "_id": "waLRC4Sphxnsbh5U",
+  "name": "Decoherence",
+  "img": "systems/trg-prime/assets/spells/insight.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 0,
+    "castAP": 2,
+    "range": "30 feet",
+    "area": "",
+    "targets": "1 unattended object or magical aura",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [
+      {
+        "threshold": 4,
+        "recurring": true,
+        "damageDice": "",
+        "saveDC": 0,
+        "attack": 0,
+        "text": "the bonus increases by +1.",
+        "rows": [
+          {
+            "match": {
+              "kind": "heldBonus"
+            },
+            "add": {
+              "value": 1
+            }
+          }
+        ]
+      }
+    ],
+    "effects": [
+      {
+        "kind": "heldBonus",
+        "target": "self",
+        "label": "Decoherence",
+        "value": 1,
+        "bonusType": "circumstance",
+        "checkTypes": [
+          "skill"
+        ],
+        "actions": [
+          "identifyPower",
+          "recallKnowledge",
+          "dispel",
+          "disableADevice"
+        ],
+        "duration": "until the end of your next turn",
+        "spentNote": "Spent on a check to interact with, identify or suppress that object or aura."
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Cantrip, Insight, Utility",
+    "description": "<p><strong>CANTRIP INSIGHT UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane, ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 30 feet</p>\n<p><strong>Targets</strong> 1 unattended object or magical aura</p>\n<p>You briefly unravel the thread that binds an object to its magical or planar coherence, causing a visible ripple in its weave. This cantrip is often used by scholars of the Fade or planar adepts to study rifts, glyphs, and anomalies. You gain a +1-circumstance bonus to the next check made to interact with, identify, or suppress that aura or item before the end of your next turn.</p>\n<p>CASTER LEVEL MODIFICATIONS</p>\n<p><strong>CL 4+:</strong> the bonus increases by +1.</p>\n<p><em>Automated, with a choice (0.10.0, TRG Prime 3.685.0):</em> you hold a +1 circumstance bonus (Guidance's shape), offered as a tick on your next Identify Power, Recall Knowledge, Dispel or Disable a Device check and spent on it, until the end of your next turn. Tick it only on a check made to interact with, identify or suppress the object or aura you targeted — which object is the table's. At CL 4 and every 4 levels after, +1 (H2).</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "decoherence",
+      "targetsObject": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!waLRC4Sphxnsbh5U"
+}

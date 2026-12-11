@@ -1,0 +1,91 @@
+{
+  "_id": "PjXKx6spEMRZRzCE",
+  "name": "Shadow Shift",
+  "img": "systems/trg-prime/assets/spells/shadow.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": "Reaction",
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "condition",
+        "target": "self",
+        "condition": "concealed"
+      },
+      {
+        "kind": "note",
+        "text": "Against the incoming attack only; remove it once that attack is resolved (or at the end of your next turn with the +2 PP option)."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "the condition remains until the end of your next turn.",
+        "mods": {
+          "durationText": "until the end of your next turn"
+        }
+      },
+      {
+        "ppCost": 5,
+        "text": "you instead gain the hidden condition.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Umbral",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": false,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Shadow, Utility",
+    "description": "<p><strong>SHADOW UTILITY</strong></p>\n<p><strong>Birthright</strong> Umbral</p>\n<p><strong>Cast</strong> R (somatic)</p>\n<p><strong>Trigger</strong> An enemy attacks you with a melee attack</p>\n<p>Your form becomes shadowy and insubstantial for the merest of moments. You gain the concealed condition against the incoming attack.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> the condition remains until the end of your next turn.</p>\n<p><strong>+5 PP:</strong> you instead gain the hidden condition.</p>\n<p><em>Partly automated:</em> cast it as your reaction when a melee attack comes: you become concealed. <em>Not automated:</em> it is not yet offered by the attack itself (Block 3b), and the condition is removed by hand once the attack is resolved, or at the end of your next turn with the +2 PP option; the +5 PP option's hidden is applied by hand.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBirthright": "Umbral"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!PjXKx6spEMRZRzCE"
+}

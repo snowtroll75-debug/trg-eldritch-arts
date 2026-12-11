@@ -1,0 +1,153 @@
+{
+  "_id": "DGJSRdBvcBRTQuOi",
+  "name": "Sentient Item: Mental Arrays",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Int, Wis and Cha modifiers, as printed in Eldritch Arts, Chapter 9 (Sentient Item Tables). Based upon the power level of the sentient entity contained within you may modify each of those by either +1 or +2</p>",
+  "formula": "1d8",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "HzV41BSWuMBcF86r",
+      "type": "text",
+      "name": "Int +6, Wis +2, Cha +0. Brilliant but socially flat, guided more by logic than empathy.",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!DGJSRdBvcBRTQuOi.HzV41BSWuMBcF86r"
+    },
+    {
+      "_id": "XKBt1iKQ96bTA4z5",
+      "type": "text",
+      "name": "Int +2, Wis +6, Cha +0. Perceptive and wise, but uninterested in charm or persuasion.",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!DGJSRdBvcBRTQuOi.XKBt1iKQ96bTA4z5"
+    },
+    {
+      "_id": "Zu6sgTidV8lq1WEu",
+      "type": "text",
+      "name": "Int +0, Wis +2, Cha +6. Inspires and manipulates others but lacks depth of reason.",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!DGJSRdBvcBRTQuOi.Zu6sgTidV8lq1WEu"
+    },
+    {
+      "_id": "W26UylP0oY6SnJqb",
+      "type": "text",
+      "name": "Int +4, Wis +4, Cha +4. A rare even spread of intellect, willpower, and charisma.",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!DGJSRdBvcBRTQuOi.W26UylP0oY6SnJqb"
+    },
+    {
+      "_id": "buiXo8jqAtcv54NN",
+      "type": "text",
+      "name": "Int +5, Wis +3, Cha +1. Highly knowledgeable, with moderate judgment and presence.",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!DGJSRdBvcBRTQuOi.buiXo8jqAtcv54NN"
+    },
+    {
+      "_id": "xdbeq0WR6w5NI57X",
+      "type": "text",
+      "name": "Int +1, Wis +5, Cha +3. Driven by instinct and insight, persuasive but less logical.",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!DGJSRdBvcBRTQuOi.xdbeq0WR6w5NI57X"
+    },
+    {
+      "_id": "YvQblnXB4qqelqbg",
+      "type": "text",
+      "name": "Int +3, Wis +1, Cha +5. Dominating personality with little patience for reasoning.",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!DGJSRdBvcBRTQuOi.YvQblnXB4qqelqbg"
+    },
+    {
+      "_id": "t2VLFpCFf2mL1wXc",
+      "type": "text",
+      "name": "Int +2, Wis +2, Cha +6. Sharp enough and wise enough, but lives by charm and deception.",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!DGJSRdBvcBRTQuOi.t2VLFpCFf2mL1wXc"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-eldritch-arts": {
+      "printedDie": "d8",
+      "line": 10581
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.694.0",
+    "createdTime": 1789516800000,
+    "modifiedTime": 1789516800000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!tables!DGJSRdBvcBRTQuOi"
+}

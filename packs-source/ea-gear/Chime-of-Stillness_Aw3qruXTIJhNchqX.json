@@ -1,0 +1,66 @@
+{
+  "_id": "Aw3qruXTIJhNchqX",
+  "name": "Chime of Stillness",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 1,
+    "price": 70,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p><strong>CHIME OF STILLNESS</strong></p>\n<p>A small bronze chime that produces no sound when rung by mundane means but vibrates faintly in the presence of active spell effects. Used by ritualists to test for lingering wards or invisible spells. Provides advantage on checks to detect ongoing enchantments within 20 feet.</p>\n<p><em>Table:</em> 70 gp, size T, level 1, 1 lb. Advantage on Perception to detect enchantments (20 ft.).</p>\n<p><em>Offered while carried:</em> a tick on the roll; tick it when the situation fits. Advantage on Perception.</p>",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "T",
+    "itemLevel": 1,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Goods",
+    "gearCategoryInferred": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "goodsConditionals": [
+        {
+          "kind": "advantage",
+          "label": "enchantments",
+          "scope": "Perception to detect enchantments within 20 ft",
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "perception"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Aw3qruXTIJhNchqX"
+}

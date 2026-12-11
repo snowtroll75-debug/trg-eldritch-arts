@@ -1,0 +1,45 @@
+{
+  "_id": "tlIpN1vrWWnx1jaS",
+  "name": "Counter Channel",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>FOCUS WARDING</strong></p>\n<p>Action R: Trigger A creature within 30 feet casts a spell</p>\n<p>You spend 1 PP and attempt a Power Manipulation check against the spells Save DC with the following effects:</p>\n<p>Critical The spell is completely negated.</p>\n<p>Success The spells variables are halved (area, duration, targets, damage die). If the spell has no such variables, then all targets gain advantage on their saving throw against it.</p>\n<p>Failure The spell resolves normally.</p>\n<p>Fumble The spell double all of its variables. If the spell has no variables, then all targets gain disadvantage on their saving throws.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0, G17):</em> when a creature within 30 feet of you (60 with Improved Counter Channel) casts a spell that would land, you are asked (your player, else the GM; 30 seconds), while your reaction (none with Instinctive Counter Channel, once a round), this Focus use and 1 PP are ready. Not for an ally's spell unless you have pressed <strong>Use</strong> to turn allies on (Q118); Use again turns them off, spending nothing. Yes spends them and rolls Power Manipulation against the spell's Save DC (10 + its PP as cast + its caster's casting ability; an innate spell's own innate save DC), or its caster's Spell DC when it has no save (m79). Critical or better: the spell is stopped (with Reflective Warding you may turn it on its caster instead). Success: its area (to 5 ft), duration, number of targets and damage dice are halved, or, with none of those, its targets save with advantage (Q118). Fumble or worse: doubled, or disadvantage. Failure: it resolves normally.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "traits": "Focus, Warding"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 6,
+      "eaBookSidebar": 13,
+      "eaAutomation": "counterChannel"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!tlIpN1vrWWnx1jaS"
+}

@@ -1,0 +1,123 @@
+{
+  "_id": "lh5v1su5oRwlBQBD",
+  "name": "Sentient Item: Aligned Trait",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Trait, as printed in Eldritch Arts, Chapter 9 (Sentient Item Tables).</p>",
+  "formula": "1d8",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "F7KMKOqS19355QcI",
+      "type": "text",
+      "name": "Balance",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!lh5v1su5oRwlBQBD.F7KMKOqS19355QcI"
+    },
+    {
+      "_id": "qA5Go3g6DUuKn6V6",
+      "type": "text",
+      "name": "Chaos",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!lh5v1su5oRwlBQBD.qA5Go3g6DUuKn6V6"
+    },
+    {
+      "_id": "zWHf0kK9Ntg1BBmj",
+      "type": "text",
+      "name": "Evil",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!lh5v1su5oRwlBQBD.zWHf0kK9Ntg1BBmj"
+    },
+    {
+      "_id": "9UJzQcNhptEWCi4T",
+      "type": "text",
+      "name": "Good",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!lh5v1su5oRwlBQBD.9UJzQcNhptEWCi4T"
+    },
+    {
+      "_id": "Aus2AW9CWGXdPTDK",
+      "type": "text",
+      "name": "Order",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!lh5v1su5oRwlBQBD.Aus2AW9CWGXdPTDK"
+    },
+    {
+      "_id": "NvQoFj38PQlPIvCk",
+      "type": "text",
+      "name": "None",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 3,
+      "range": [
+        6,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!lh5v1su5oRwlBQBD.NvQoFj38PQlPIvCk"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-eldritch-arts": {
+      "printedDie": "d8",
+      "line": 10607
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.694.0",
+    "createdTime": 1789516800000,
+    "modifiedTime": 1789516800000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!tables!lh5v1su5oRwlBQBD"
+}

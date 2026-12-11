@@ -1,0 +1,62 @@
+{
+  "_id": "MKZ311cVtqx0ggac",
+  "name": "Arcanum",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Sorcerer 1st level",
+    "active": true,
+    "description": "<p>You possess an inborn talent for manipulating magic, a gift bestowed upon you by your lineage. Perhaps an ancient wizard courses through your family tree, or one of your forebears was a formidable magic-wielding entity. Regardless of its origin, your magical abilities began to manifest as you reached adolescence, and you learned to harness and shape this innate power to your advantage.</p>\n<p><strong>KEY ABILITY SCORE</strong></p>\n<p>Intelligence (min +2), Dexterity, Wisdom</p>\n<p><strong>BONUS SKILLS</strong></p>\n<p>Your birthright skills are Arcana and Linguistics.</p>\n<p><strong>SORCEROUS BOND</strong></p>\n<p>You have developed an affinity towards a specific item of importance. This ability acts as the Wizards’ Arcane Bond ability, but the item is also classed as a Casting Focus item.</p>\n<p><strong>SPECIALIST SPELL</strong></p>\n<p>You gain the Disrupting Magic Specialist Spell. You may select additional specialist spells from those available to the Wizard class.</p>\n<p><strong>TRADITION SPELLS</strong></p>\n<p>These spells may be selected from the Arcane tradition.</p>\n<p><strong>ADDITIONAL SPELLS</strong></p>\n<p>You add the following spells at the indicated Sorcerer level to your spell repertoire. These spells are in addition to any spells that you select with your class picks and don’t count towards your total spells known.</p><p>Sorcerer Level — Spells (PP)</p>\n<p>1st — Read Aura (0), Magic Missile (2)</p>\n<p>3rd — Eldritch Shield (4)</p>\n<p>5th — Eldritch Bolt (6)</p>\n<p>7th — Dimension Door (8)</p>\n<p>9th — Eldritch Ball (10)</p>\n<p>11th — Eldritch Disruption (12)</p>\n<p>13th — Magesword (14)</p>\n<p>15th — Observe the Weave (16)\\*</p>\n<p><em>Automated (0.5.0, TRG Prime 3.680.0):</em> Intelligence is your magical ability; Arcane is your tradition and the tradition of your birthright spells and cantrip. Arcana and Linguistics are class skills. <strong>Disrupting Magic</strong> is granted at 1st; the additional spells are added at the printed Sorcerer level (1: Read Aura, 1: Magic Missile, 3: Eldritch Shield, 5: Eldritch Bolt, 7: Dimension Door, 9: Eldritch Ball, 11: Eldritch Disruption, 13: Magesword, 15: Observe the Weave), outside your picks. The Specialist Spell feat also offers you the Wizard list.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Sorcerer",
+    "traits": "",
+    "grantedSpells": "1: Disrupting Magic, 1: Read Aura, 1: Magic Missile, 3: Eldritch Shield, 5: Eldritch Bolt, 7: Dimension Door, 9: Eldritch Ball, 11: Eldritch Disruption, 13: Magesword, 15: Observe the Weave",
+    "grantedAbilities": "Sorcerous Bond",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Sorcerer",
+        "level": 1
+      },
+      "classMagic": {
+        "ability": "intelligence",
+        "tradition": "arcane",
+        "tracks": {
+          "birthright": "arcane"
+        }
+      },
+      "classSkills": [
+        "Arcana",
+        "Linguistics"
+      ],
+      "eaBirthright": "Arcanum",
+      "highMagicFocus": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!MKZ311cVtqx0ggac"
+}

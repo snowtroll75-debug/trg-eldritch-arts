@@ -1,0 +1,121 @@
+{
+  "_id": "urXSWynLjltmd1mA",
+  "name": "Stonebound Bastion",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Stonevein Heritage",
+    "active": true,
+    "description": "<p><strong>ALTERATION EARTH EMBERKIN</strong></p>\n<p><strong>Prerequisites</strong> Stonevein Heritage</p>\n<p><em>The weight of mountains anchors your spirit, making you an immovable force in the face of harm.</em></p>\n<p>You gain a +2 racial bonus to Fortitude saves against being shoved, tripped, or otherwise moved against your will. Furthermore, you gain Critical Resistance 1.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> Critical Resistance 1. Shove and Trip are rolled against your Fortitude DC, not by you, so the +2 is on that DC against them (as the core's Storgar). A Trip is against the higher of your Acrobatics DC and your Fortitude DC, so the +2 counts only when the Fortitude DC is the one it meets. <em>Offered:</em> a tick on your Fortitude saves, +2 racial: tick it when the save resists being moved against your will.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Emberkin",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Alteration, Earth",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "ZHxiFwcDwUXqFCTo",
+      "name": "Stonebound Bastion: Critical Resistance 1",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.combat.criticalResistance",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Critical Resistance 1.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!urXSWynLjltmd1mA.ZHxiFwcDwUXqFCTo"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "defenceDC": [
+        {
+          "dc": "fortitudeDC",
+          "value": 2,
+          "label": "Stonebound Bastion",
+          "scope": "Shove and Trip against your Fortitude DC",
+          "when": {
+            "actions": [
+              "shoveAttack",
+              "tripAttack"
+            ]
+          }
+        }
+      ],
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Stonebound Bastion",
+          "scope": "A Fortitude save against being shoved, tripped or otherwise moved against your will — tick if this save is one",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "subjects": [
+              "fortitude"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        }
+      ],
+      "eaBlock": 5,
+      "eaBookLine": 2710
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!urXSWynLjltmd1mA"
+}

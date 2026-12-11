@@ -1,0 +1,97 @@
+{
+  "_id": "K9iHumj3u49Lv9gz",
+  "name": "Leyline Tracker",
+  "img": "icons/svg/book.svg",
+  "type": "background",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Background",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>You travel the world following the hidden veins of magical energy that pulse beneath the earth’s surface. Your intuition for the weave’s currents guides you to forgotten ley lines and arcane nexuses. Survivors of magical catastrophes and those who seek lost power often rely on your uncanny ability to navigate these dangerous sites.</p>\n<p><strong>BONUS FEAT</strong></p>\n<p>Focused Ley Sense</p>\n<p><strong>SKILL BONUSES</strong></p>\n<p>Nature, Perception, Survival</p>\n<p><strong>SPECIALIST SKILL</strong></p>\n<p>Ley Lore</p>\n<p><strong>WEALTH</strong></p>\n<p>0</p>\n<p><em>Applied automatically:</em> the bonus feat, the skill bonuses and the specialist skill are granted when the background is added, as the core's backgrounds' are; the wealth is Chapter 6's Background Wealth.</p>",
+    "grantedFeats": "Focused Ley Sense",
+    "grantedSpells": "",
+    "skillBonuses": "Nature, Perception, Survival",
+    "specialistSkill": "Ley Lore",
+    "special": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": "",
+    "wealth": "0"
+  },
+  "effects": [
+    {
+      "_id": "fJ1Nwjl95XB82RrI",
+      "name": "Leyline Tracker: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.nature.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.perception.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.survival.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 class bonus to Nature, Perception, Survival.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!K9iHumj3u49Lv9gz.fJ1Nwjl95XB82RrI"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantedSpecialistSkills": "Ley Lore"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!K9iHumj3u49Lv9gz"
+}

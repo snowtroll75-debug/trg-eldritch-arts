@@ -1,0 +1,48 @@
+{
+  "_id": "mr3QAQ00xTwAJEBH",
+  "name": "Camel Pouch",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 5,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p><strong>CAMEL POUCH</strong></p>\n<p>A small strap-on pouch designed for speed. It holds one small non-weapon item (such as a potion or scroll), which can be drawn as a Free action (0 AP). Refilling the pouch requires an Interact action.</p>\n<p><em>Table:</em> 5 gp, size S, level 0, -. 0 AP action to draw small item from pouch.</p>\n<p><em>Not automated:</em> drawing a small item from it costs 0 AP; the system does not charge for the draw.</p>",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "S",
+    "itemLevel": 0,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Goods",
+    "gearCategoryInferred": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!mr3QAQ00xTwAJEBH"
+}

@@ -1,0 +1,67 @@
+{
+  "_id": "tA11o8RBpuwwaxkP",
+  "name": "Mindshroud",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>FORTUNE NYRINN</strong></p>\n<p><em>The Void is a patient teacher, whispering that all attacks on the mind can be stilled.</em></p>\n<p>You gain advantage on saving throws against effects with the emotion trait. Once per day, when you fail a Will save, you may reroll it immediately.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> advantage on a save against an effect with the Emotion trait (the core Fear spell carries Fear, not Emotion). Once a day, when you fail a Will save, you are asked whether to reroll it; the second result stands and nothing changes it further (the core's reaction reroll). Daily preparation restores it.</p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "Nyrinn",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Fortune",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "advantage",
+          "label": "Mindshroud",
+          "scope": "Saving throws against effects with the emotion trait",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "traits": [
+              "emotion"
+            ]
+          }
+        }
+      ],
+      "eaAutomation": "mindshroud",
+      "eaBlock": 5,
+      "eaBookLine": 2468
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!tA11o8RBpuwwaxkP"
+}

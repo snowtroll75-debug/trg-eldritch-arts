@@ -1,0 +1,116 @@
+{
+  "_id": "rpCWuPS9iY1xXYf4",
+  "name": "Metamagic Resonance",
+  "img": "systems/trg-prime/assets/spells/alteration.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 8,
+    "castAP": 2,
+    "range": "",
+    "area": "30-foot emanation",
+    "targets": "willing allies in the emanation",
+    "duration": "1 minute (S)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Willing allies within the aura may apply the chosen metamagic feat to one spell a round, from their own PP."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "the duration increases to 1 minute.",
+        "mods": {
+          "endsSustain": true
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "the caster may change the chosen metamagic feat each time they sustain the spell.",
+        "mods": {
+          "unlocks": [
+            "eaResonanceSwap"
+          ]
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "the aura increases to 60 feet",
+        "mods": {
+          "areaOverride": "60-foot emanation"
+        }
+      },
+      {
+        "ppCost": 3,
+        "text": "targets only have to expend half the extra PP.",
+        "mods": {
+          "unlocks": [
+            "eaResonanceHalf"
+          ]
+        }
+      },
+      {
+        "ppCost": 6,
+        "text": "targets do not have to expend additional PP.",
+        "mods": {
+          "unlocks": [
+            "eaResonanceFree"
+          ]
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "allies",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Alteration, Aura, Utility",
+    "description": "<p><strong>ALTERATION AURA UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Area</strong> 30-foot emanation</p>\n<p><strong>Target</strong> willing allies</p>\n<p><strong>Duration</strong> 1 minute (S)</p>\n<p>You strike a harmonic chord in the weave, amplifying your magical technique and resonating it through the minds of your allies. Choose one metamagic feat you possess when you cast this spell (e.g. Empower Spell, Extend Spell, Quicken Spell). All willing allies within 30 feet may apply the chosen feat to one spell they cast per round during the duration.</p>\n<p>Applying the metamagic feat increases the PP cost of the targets spells as normal.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> the duration increases to 1 minute.</p>\n<p><strong>+2 PP:</strong> the caster may change the chosen metamagic feat each time they sustain the spell.</p>\n<p><strong>+2 PP:</strong> the aura increases to 60 feet</p>\n<p><strong>+3 PP:</strong> targets only have to expend half the extra PP.</p>\n<p><strong>+6 PP:</strong> targets do not have to expend additional PP.</p>\n<p><em>Automated, with a choice (0.10.0, TRG Prime 3.685.0):</em> as it is cast you choose one metamagic feat you have (the core's or Eldritch Arts'). For the duration, each ally within 30 feet of you may apply it to one spell a round (H9), with no requirement but yours (Q163), paying its extra PP from their own pool. +2 PP: the duration is 1 minute and the spell is not sustained (M47). +2 PP: 60 feet. +3 PP: half the extra PP, rounded down; +6 PP: none (it replaces the +3, m114). Allies are given it as they come within the aura, and lose it as they leave. With the +2 PP change option, each time you sustain the spell you are asked whether to choose another metamagic feat (TRG Prime 3.692.0's Sustain hook; since 0.16.0). <em>By hand:</em> that an ally is willing (M43).</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "metamagicResonance"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!rpCWuPS9iY1xXYf4"
+}

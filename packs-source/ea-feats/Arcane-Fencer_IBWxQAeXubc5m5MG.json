@@ -1,0 +1,51 @@
+{
+  "_id": "IBWxQAeXubc5m5MG",
+  "name": "Arcane Fencer",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Weapon Focus, BAB +2",
+    "active": true,
+    "description": "<p><strong>METAMAGIC SPELLBLADE</strong></p>\n<p><strong>Prerequisites</strong> Weapon Focus, BAB +2</p>\n<p><strong>Action</strong> Free</p>\n<p><strong>Trigger</strong> You make a melee strike with a one-handed weapon.</p>\n<p>You burn an amount of PP up to a maximum of your caster level. Each PP expended in this way grants a +1-status bonus to your attack bonus for the strike.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> when you make a melee Strike with a one-handed weapon (not one with the Two-Handed trait, and not one held in two hands), you are asked before the dice how many PP to burn: 0 up to your caster level, and no more than your pool holds. Each PP is +1 status to that Strike's attack, so it does not stack with another status bonus to attack. The PP are spent hit or miss. A free action: no AP and no reaction. It modifies a Strike, so it is never offered in a spell's Warp? dialog. Weapon Focus and BAB +2 are checked by the feat picker.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Metamagic, Spellblade",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "arcaneFencer",
+      "eaBlock": 6,
+      "eaBookLine": 3220
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!IBWxQAeXubc5m5MG"
+}

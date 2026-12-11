@@ -1,0 +1,50 @@
+{
+  "_id": "MPg7HdbCALASpJnB",
+  "name": "Spell Feedback",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Arcana, Nature, Occultism or Religion 1 rank",
+    "active": true,
+    "description": "<p><strong>Prerequisites</strong> Arcana, Nature, Occultism or Religion 1 rank</p>\n<p><em>The moment your spell leaves your hands, you feel its echo return—success sings like crystal, failure thuds like stone.</em></p>\n<p>Whenever you cast a spell that requires a Spell Save DC or includes a counteract check, you immediately sense whether the spell succeeded or failed against each target. This includes whether the target resisted, partially resisted, or was fully affected by the spell.</p>\n<p>Be aware that this does not reveal specific values (e.g., saving throw rolls or DCs), only the outcome. You do not learn the result of passive effects such as ongoing auras unless their interaction is immediate.</p>\n<p><em>Not automated:</em> TRG Prime's cast card already shows every caster each target's save result (resisted, partly, or fully affected), so there is nothing to add. The feat matters only at a table that hides those rolls, where the GM tells you the outcome.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 5,
+      "eaBookLine": 4602
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!MPg7HdbCALASpJnB"
+}

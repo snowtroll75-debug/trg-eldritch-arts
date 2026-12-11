@@ -1,0 +1,51 @@
+{
+  "_id": "rrEypMuxHxE0LwMC",
+  "name": "Endless Adaptation",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>HUMAN</strong></p>\n<p><em>Humans thrive where others falter, learning new tricks with uncanny speed.</em></p>\n<p>Once per day, you may treat any skill check as if it were a class skill with an additional +2 class bonus.</p>\n<p><em>Automated (0.8.0):</em> <strong>Use</strong> (once a day) and choose the skill: your next check with it takes a class bonus, applied by itself and then spent. A skill that is not a class skill takes your class bonus + 2; one that already is takes +2 (Graham's Q65). Class bonuses from different sources stack. Daily preparation restores the use and sweeps an unspent bonus.</p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "Human",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "endlessAdaptation",
+      "eaBlock": 5,
+      "eaBookLine": 2412
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!rrEypMuxHxE0LwMC"
+}

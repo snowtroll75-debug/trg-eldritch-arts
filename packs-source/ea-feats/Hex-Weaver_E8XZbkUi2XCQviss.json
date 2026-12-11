@@ -1,0 +1,53 @@
+{
+  "_id": "E8XZbkUi2XCQviss",
+  "name": "Hex Weaver",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>ADEPT</strong></p>\n<p><strong>Progression Requirements</strong> +10 levels.</p>\n<p><em>You shun contact with others and have spent your time learning ancient ways, hexes and magics that involve your familiar.</em></p>\n<p>You have a familiar and also gain access to Witch Specialist Spells (sometimes referred to as hexes). Furthermore, you may select any one spell from either the Ethereal or Verdant traditions and cast it as High Magic.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> You are granted the core's <strong>Familiar</strong> feat (its Use makes the familiar). The Witch's hexes are opened to you: the core's Specialist Spell feat offers them, cast as specialist spells (Q103: opened, not granted). <strong>Use</strong> chooses one spell of the Ethereal or Verdant tradition, base PP no higher than your level + 1 (not a specialist spell, not one you know): it is added as a spell you know permanently, outside your picks and memorisation, carrying the Highmagic trait — cast with Spellcraft as High Magic (the Hard step, High Magic fumble and Resonance). Using it again replaces the pick. Your other spells are not made High Magic. The progression line \"+10 levels\" is read as ten levels gained since you took this archetype (Q90): until then no other archetype is offered. A character who took it before 0.9.0 carries no stamp and passes open.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Adept",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": "Familiar",
+    "progressionRequirements": "+10 levels."
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "progressionSinceTaken": true,
+      "eaAutomation": "hexWeaver",
+      "eaBlock": 6,
+      "eaBookLine": 3042
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!E8XZbkUi2XCQviss"
+}

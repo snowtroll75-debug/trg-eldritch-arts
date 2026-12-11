@@ -1,0 +1,51 @@
+{
+  "_id": "sCz5EKG0gRwaCnVa",
+  "name": "Eye of the Storm",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Survival 14 ranks, Lightning Rod",
+    "active": true,
+    "description": "<p><strong>AIR ELECTRICITY STORMCALLER</strong></p>\n<p><strong>Prerequisites</strong> Survival 14 ranks, Lightning Rod</p>\n<p><em>The storm obeys your command, shielding you even as it ravages the battlefield.</em></p>\n<p>While you have at least 1 PP remaining, you are surrounded by a storm aura (10 ft radius). Enemies treat the area as difficult terrain due to buffeting winds. Once per day, you may expand the aura to 30 ft for 3 rounds: At the start of each of your turns, all enemies in the aura take 1d6 electricity damage per level (basic Reflex). While the aura is expanded, you gain immunity to electricity damage.</p>\n<p><em>Partly automated (0.9.0, TRG Prime 3.684.0):</em> <strong>Use</strong> (once a day) expands the aura to 30 feet for 3 rounds: at the start of each of your turns, every enemy within 30 feet rolls a basic Reflex save against your Spell DC for 1d6 electricity per level, and you are immune to electricity while it lasts. Daily preparation restores the use. <em>The GM's:</em> the 10-foot aura's difficult terrain for enemies while you have 1 PP or more (no region follows a token; the card says when it is up).</p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Air, Electricity, Stormcaller",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "eyeOfTheStorm",
+      "eaBlock": 6,
+      "eaBookLine": 3518
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!sCz5EKG0gRwaCnVa"
+}

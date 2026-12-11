@@ -1,0 +1,582 @@
+{
+  "R-01": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "R-02": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "R-03": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "R-04": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "R-05": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": "Elemental Language as the heritage's tongue (B1-1)"
+  },
+  "RA-01": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "RA-02": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "RA-03": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "RA-04": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": "TRG Prime 3.675.0 C1"
+  },
+  "RA-05": {
+    "status": "Implemented",
+    "achieved": "B",
+    "note": "no trigger printed (B1-10)"
+  },
+  "RA-06": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "RA-07": {
+    "status": "Implemented",
+    "achieved": "B",
+    "note": "energy pool as proposed (B1-8)"
+  },
+  "RA-08": {
+    "status": "Implemented",
+    "achieved": "C",
+    "note": "the beneficial-spell save is a GM reminder (EA-C1)"
+  },
+  "RA-09": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "RA-10": {
+    "status": "In progress",
+    "achieved": "D",
+    "note": "text only until the Ley Bond (Block 3) and High Magic (Block 2)"
+  },
+  "RA-11": {
+    "status": "Implemented",
+    "achieved": "B",
+    "note": ""
+  },
+  "RA-12": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": "the core's abilities"
+  },
+  "H-01": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "H-02": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "H-03": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "H-04": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "H-05": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "H-06": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "H-07": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "H-08": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "H-09": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "H-10": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "H-11": {
+    "status": "Implemented",
+    "achieved": "B",
+    "note": ""
+  },
+  "H-12": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": "TRG Prime 3.675.0 C3 (B1-6)"
+  },
+  "H-13": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "H-14": {
+    "status": "Implemented",
+    "achieved": "B",
+    "note": ""
+  },
+  "H-15": {
+    "status": "Implemented",
+    "achieved": "B",
+    "note": ""
+  },
+  "H-16": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "H-17": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "H-18": {
+    "status": "Implemented",
+    "achieved": "B",
+    "note": ""
+  },
+  "BG-01": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "BG-02": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "BG-03": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "BG-04": {
+    "status": "Implemented",
+    "achieved": "B",
+    "note": ""
+  },
+  "BG-05": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "BG-06": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "BG-07": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "BG-08": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "BG-09": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "BG-10": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": "wealth 0 until ruled (B1-14)"
+  },
+  "BG-11": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "BG-12": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "FX-01": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "FX-02": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "FX-03": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "FX-04": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "FG-09": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "FG-10": {
+    "status": "Implemented",
+    "achieved": "B",
+    "note": ""
+  },
+  "FG-11": {
+    "status": "Implemented",
+    "achieved": "B",
+    "note": "TRG Prime 3.675.0 C4"
+  },
+  "FG-15": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": "TRG Prime 3.675.0 C5"
+  },
+  "FG-28": {
+    "status": "In progress",
+    "achieved": "D",
+    "note": "the ritual seats arrive with Block 2"
+  },
+  "FG-34": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": "TRG Prime 3.675.0 C2"
+  },
+  "FG-35": {
+    "status": "In progress",
+    "achieved": "D",
+    "note": "the surge arrives with High Magic (Block 2)"
+  },
+  "FG-39": {
+    "status": "Implemented",
+    "achieved": "D",
+    "note": ""
+  },
+  "FG-41": {
+    "status": "Implemented",
+    "achieved": "B",
+    "note": ""
+  },
+  "S-055": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": "TRG Prime 3.675.0 C9"
+  },
+  "SA-01": {
+    "status": "Implemented",
+    "achieved": "C",
+    "note": "what is sensed is the GM's until ley lines (Block 2); the Focus trait spends no use (B1-17)"
+  },
+  "SA-04": {
+    "status": "Implemented",
+    "achieved": "C",
+    "note": "the result is the GM's to tell"
+  },
+  "SA-06": {
+    "status": "Implemented",
+    "achieved": "B",
+    "note": "two actions, Implant Suggestion and Memory Recall"
+  },
+  "SA-07": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": "TRG Prime 3.675.0 C6; High Magic's all-four rule with Block 2"
+  },
+  "SA-08": {
+    "status": "Implemented",
+    "achieved": "D",
+    "note": "the weekly limit is kept"
+  },
+  "SA-09": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "WPN-01": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": "Ritualist's ritual DC with Block 2"
+  },
+  "WPN-02": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": "Ritualist's ritual DC with Block 2"
+  },
+  "WPN-03": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": "Ritualist's ritual DC with Block 2"
+  },
+  "WPN-04": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "WPN-05": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "WPN-06": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "WPN-07": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "WPN-08": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "WPN-09": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": "Brace held back (B1-12)"
+  },
+  "WPN-10": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "WPN-11": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "WPN-12": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "WPN-13": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "WPN-14": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": "Brace held back (B1-12)"
+  },
+  "WPN-15": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "WPN-16": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "WPN-17": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": ""
+  },
+  "WPN-18": {
+    "status": "Implemented",
+    "achieved": "A",
+    "note": "Brace held back (B1-12)"
+  },
+  "GD-01": {
+    "status": "Implemented",
+    "achieved": "B",
+    "note": "offered as a tick while carried"
+  },
+  "GD-02": {
+    "status": "Implemented",
+    "achieved": "B",
+    "note": "offered as a tick while carried"
+  },
+  "GD-03": {
+    "status": "Implemented",
+    "achieved": "B",
+    "note": "offered as a tick while carried"
+  },
+  "GD-04": {
+    "status": "In progress",
+    "achieved": "D",
+    "note": "Block 2's rituals, circles or zones"
+  },
+  "GD-05": {
+    "status": "Implemented",
+    "achieved": "B",
+    "note": "offered as a tick while carried"
+  },
+  "GD-06": {
+    "status": "Implemented",
+    "achieved": "B",
+    "note": "offered as a tick while carried"
+  },
+  "GD-07": {
+    "status": "Implemented",
+    "achieved": "D",
+    "note": ""
+  },
+  "GD-08": {
+    "status": "In progress",
+    "achieved": "D",
+    "note": "Block 2's rituals, circles or zones"
+  },
+  "GD-09": {
+    "status": "Implemented",
+    "achieved": "B",
+    "note": "offered as a tick while carried"
+  },
+  "GD-10": {
+    "status": "Implemented",
+    "achieved": "D",
+    "note": ""
+  },
+  "GD-11": {
+    "status": "Implemented",
+    "achieved": "B",
+    "note": "offered as a tick while carried"
+  },
+  "GD-12": {
+    "status": "Implemented",
+    "achieved": "B",
+    "note": "offered as a tick while carried"
+  },
+  "GD-13": {
+    "status": "Implemented",
+    "achieved": "D",
+    "note": ""
+  },
+  "GD-14": {
+    "status": "Implemented",
+    "achieved": "B",
+    "note": "offered as a tick while carried"
+  },
+  "GD-15": {
+    "status": "In progress",
+    "achieved": "D",
+    "note": "Block 2's rituals, circles or zones"
+  },
+  "GD-16": {
+    "status": "Implemented",
+    "achieved": "B",
+    "note": "offered as a tick while carried"
+  },
+  "GD-17": {
+    "status": "Implemented",
+    "achieved": "B",
+    "note": "offered as a tick while carried"
+  },
+  "GD-18": {
+    "status": "Implemented",
+    "achieved": "D",
+    "note": ""
+  },
+  "GD-19": {
+    "status": "Implemented",
+    "achieved": "B",
+    "note": "offered as a tick while carried"
+  },
+  "GD-20": {
+    "status": "In progress",
+    "achieved": "D",
+    "note": "Block 2's rituals, circles or zones"
+  },
+  "GD-21": {
+    "status": "In progress",
+    "achieved": "D",
+    "note": "Block 2's rituals, circles or zones"
+  },
+  "GD-22": {
+    "status": "Implemented",
+    "achieved": "B",
+    "note": "offered as a tick while carried"
+  },
+  "GD-23": {
+    "status": "Implemented",
+    "achieved": "B",
+    "note": "offered as a tick while carried"
+  },
+  "GD-24": {
+    "status": "Implemented",
+    "achieved": "B",
+    "note": "offered as a tick while carried"
+  },
+  "GD-25": {
+    "status": "Implemented",
+    "achieved": "B",
+    "note": "offered as a tick while carried"
+  },
+  "GD-26": {
+    "status": "In progress",
+    "achieved": "D",
+    "note": "Block 2's rituals, circles or zones"
+  },
+  "GD-27": {
+    "status": "Implemented",
+    "achieved": "B",
+    "note": "offered as a tick while carried"
+  },
+  "GD-28": {
+    "status": "Implemented",
+    "achieved": "D",
+    "note": ""
+  },
+  "GD-29": {
+    "status": "Implemented",
+    "achieved": "D",
+    "note": ""
+  },
+  "GD-30": {
+    "status": "In progress",
+    "achieved": "D",
+    "note": "Block 2's rituals, circles or zones"
+  },
+  "GD-31": {
+    "status": "Implemented",
+    "achieved": "B",
+    "note": "offered as a tick while carried"
+  }
+}

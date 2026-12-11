@@ -1,0 +1,50 @@
+{
+  "_id": "00j145zNz1tPuAXK",
+  "name": "Instinctive Counter Channel",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 10, Improved Counter Channel",
+    "active": true,
+    "description": "<p><strong>SPELLWARDEN</strong></p>\n<p><strong>Prerequisites</strong> Level 10, Improved Counter Channel</p>\n<p><em>Your vigilance is faster than an ordinary caster can react.</em></p>\n<p>You may use counter channel as a free action, but only once per round.</p>\n<p><em>Automated (0.9.0):</em> Counter Channel is offered without your reaction, once a round (marked when used); its Focus use and 1 PP are still spent (Q114).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Spellwarden",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 6,
+      "eaBookLine": 3646
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!00j145zNz1tPuAXK"
+}

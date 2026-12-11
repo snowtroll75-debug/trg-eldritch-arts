@@ -1,0 +1,65 @@
+{
+  "_id": "8TGNEw8HFqJmoUV5",
+  "name": "Radiant Bulwark",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5, Radiant Presence",
+    "active": true,
+    "description": "<p><strong>AETHERIAL</strong></p>\n<p><strong>Prerequisites</strong> Level 5, Radiant Presence</p>\n<p><em>Your light becomes a shield against despair, empowering your allies.</em></p>\n<p>Allies within your aura also gain a +1-circumstance bonus to DB.</p>\n<p><em>Automated:</em> each ally within 10 feet of you (Radiant Presence's aura) carries +1 circumstance to DB while inside, laid as it enters and lifted as it leaves (the core's ally auras). You are not your own ally.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Aetherial",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "auras": [
+        {
+          "kind": "ally",
+          "radius": 10,
+          "name": "Radiant Bulwark",
+          "allyEffect": {
+            "changes": [
+              {
+                "key": "system.combat.defence.circumstance",
+                "value": "1"
+              }
+            ]
+          }
+        }
+      ],
+      "eaBlock": 5,
+      "eaBookLine": 2520
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!8TGNEw8HFqJmoUV5"
+}

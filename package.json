@@ -1,0 +1,15 @@
+{
+  "name": "trg-eldritch-arts",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "docs": "node tools/inventory/build-feat-rows.mjs && node tools/inventory/build-gear-rows.mjs && node tools/inventory/build-magic-rows.mjs && node tools/inventory/assemble.mjs && node tools/inventory/build-docs.mjs",
+    "extract": "node tools/content/extract-book.mjs",
+    "build:packs": "node tools/build-packs.mjs",
+    "build": "node tools/build-zip.mjs"
+  },
+  "dependencies": {
+    "@foundryvtt/foundryvtt-cli": "^3.0.4",
+    "classic-level": "^3.0.0"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "_id": "GeR9dOlVZF2IEgSV",
+  "name": "Master Binder",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Ability to cast a spell with the Summons trait.",
+    "active": true,
+    "description": "<p><strong>Prerequisites</strong> Ability to cast a spell with the Summons trait.</p>\n<p><em>You are skilled at imposing your will on creatures you summon or bind.</em></p>\n<p>You increase your control levels by 2. Furthermore, when attempting to command a creature with the Summons trait, you gain a +2 bonus on skill checks or saving throws made to assert control.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0; C12):</em> +2 control levels, added on your sheet after the cap. The +2 on skill checks and saving throws made to assert control over a creature with the Summons trait is offered as a tick on your skill checks and saves: tick it on one.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "controlLevelBonus": 2,
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Master Binder",
+          "scope": "Asserting control over a creature with the Summons trait — tick if this check or save is one",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill",
+              "save"
+            ]
+          },
+          "value": 2,
+          "type": "untyped"
+        }
+      ],
+      "eaBlock": 5,
+      "eaBookLine": 4510
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!GeR9dOlVZF2IEgSV"
+}

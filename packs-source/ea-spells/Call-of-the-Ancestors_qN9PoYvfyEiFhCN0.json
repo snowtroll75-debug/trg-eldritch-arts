@@ -1,0 +1,82 @@
+{
+  "_id": "qN9PoYvfyEiFhCN0",
+  "name": "Call of the Ancestors",
+  "img": "systems/trg-prime/assets/spells/soul.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "divinity, ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 6,
+    "castAP": "1 hour",
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "The shades' answers are the GM's; the card says how many questions and how clear."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "ask an additional question (max 10)",
+        "mods": {
+          "bonusValue": 1
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": false,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Ritual, Soul, Utility",
+    "description": "<p><strong>RITUAL SOUL UTILITY</strong></p>\n<p><strong>Tradition</strong> divinity, ethereal</p>\n<p><strong>Cast</strong> 1 hour (material, verbal, secondary casters)</p>\n<p><strong>Area</strong> 30‑ft radius</p>\n<p><strong>Cost</strong> an ancestral token or offering of personal significance (worth 200 gp), consumed.</p>\n<p>Summon ancestral shades to answer up to 3 questions. Answers are truthful but may be cryptic.</p>\n<p><strong>Critical</strong>, clear answers are given, furthermore one participant gains advantage on a single check within 24 hours.</p>\n<p><strong>Success</strong> answers are truthful but symbolic.</p>\n<p><strong>Partial</strong> one answer is misleading.</p>\n<p><strong>Failure</strong> all casters suffer 1d6 Mental Damage (basic Fort).</p>\n<p><strong>Fumble</strong> as Failure, but the damage is 2d6.</p>\n<p><strong>Blunder</strong> as Failure, but the damage is 4d6. Furthermore, a hostile spirit possesses one participant.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> ask an additional question (max 10)</p>\n<p><em>Partly automated (0.12.0, TRG Prime 3.687.0):</em> Performed as a Magic Ritual (Magic Ritual on the spell; never as a standard casting, Q8), its cap at Success lifted (M30). The ritual dialog ticks who takes part: the secondary casters entered (they share a failure's damage, each at its own level DC — C3, Q173), and the other creatures taking part. Its Cost is checked before the roll and taken whatever the degree (Q174) (200 gp). The card gives the number of questions — 3, +1 for each +2 PP option, at most 10 — and how the answers come: <strong>Critical</strong> (and Heroic) clear, and one participant you choose gains advantage on a single check within 24 hours (an effect, ticked on the check); <strong>Success</strong> truthful but symbolic; <strong>Partial</strong> one answer is misleading (its printed partial takes effect with no pp lost (q171, h13)). <strong>Failure</strong>, <strong>Fumble</strong>, <strong>Blunder</strong>: every caster takes 1d6 / 2d6 / 4d6 mental damage (basic Fortitude, as printed — m101). <em>By hand:</em> the questions and the answers, and the Blunder's hostile spirit possessing a participant.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "callOfTheAncestors"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!qN9PoYvfyEiFhCN0"
+}

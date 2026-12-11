@@ -1,0 +1,50 @@
+{
+  "_id": "rVVPuHhZ2qbz2f4T",
+  "name": "Ley Bond",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Archmage 1st level",
+    "active": true,
+    "description": "<p>At 1st level, you form a mystical bond with the ley lines that course through the world. This bond allows you to draw raw essence from these lines to empower your spells.</p>\n<p>When casting High Magic spells, reduce their Casting DC by 1.</p>\n<p>Furthermore, you can always sense nearby ley lines within 100 ft per level.</p>\n<p><em>Automated (0.5.0):</em> a High Magic casting's DC is 1 lower (as Ley Line Connection's, the two do not stack — one bond); press Use to sense the Ley Line areas within 100 ft per level of your token, with their level and direction.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Archmage",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Archmage",
+        "level": 1
+      },
+      "eaLeyBond": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!rVVPuHhZ2qbz2f4T"
+}

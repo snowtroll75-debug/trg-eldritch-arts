@@ -1,0 +1,51 @@
+{
+  "_id": "GOGfD9l2yJHcfgZr",
+  "name": "Subconscious Casting",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BSB +8",
+    "active": true,
+    "description": "<p><strong>ADEPT FOCUS METAMAGIC</strong></p>\n<p><strong>Prerequisites</strong> BSB +8</p>\n<p><strong>PP Cost</strong> +6</p>\n<p><em>Your magic lingers just below awareness, capable of surfacing even when your mind falters.</em></p>\n<p>When you would fall unconscious, you may immediately attempt to cast a prepared spell or known spell with a casting time of 1 AP as a 0 AP action. This spell must have the Self or Touch range.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> when damage, lethal or subdual, would take you to 0 HP (not a blow that kills outright, nor sleep or another condition; Q128) and this feat's Focus use is ready, you are asked — your player, else the GM. Yes: choose a prepared or known spell you can cast now, of 1 AP, with the Self or Touch range; it is cast at once as a 0 AP action with <strong>+6 PP</strong>, its normal check, Casting DC and costs. The Focus use is spent when the cast pays its PP (Q96). If the spell leaves you above 0 HP you do not fall unconscious and do not gain Dying (G7); otherwise you fall as normal.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Adept, Focus, Metamagic",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "subconsciousCasting",
+      "eaBlock": 6,
+      "eaBookLine": 4162
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!GOGfD9l2yJHcfgZr"
+}

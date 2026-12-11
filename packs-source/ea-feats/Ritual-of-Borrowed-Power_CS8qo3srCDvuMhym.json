@@ -1,0 +1,51 @@
+{
+  "_id": "CS8qo3srCDvuMhym",
+  "name": "Ritual of Borrowed Power",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BSB +8",
+    "active": true,
+    "description": "<p><strong>WITCH</strong></p>\n<p><strong>Prerequisites</strong> BSB +8</p>\n<p><em>The spirits you commune with share glimpses of foreign magics, granting you the fleeting power to cast spells beyond your usual grasp.</em></p>\n<p>Once per day, during your daily preparation, you may choose one spell from any magical tradition. You can cast this spell as if it were a High Magic spell from your repertoire. The chosen spell lasts in your repertoire until your next daily preparation.</p>\n<p><em>Automated (0.9.0):</em> at each daily preparation you are asked for one spell of any tradition (not a specialist spell, a hex or a cantrip; base PP no higher than your caster level + 1, minor 7), or press <strong>Use</strong> to choose it. It is added to your repertoire with the Highmagic trait, so it is cast as High Magic, and is removed at your next daily preparation.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Witch",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "borrowedPower",
+      "eaBlock": 6,
+      "eaBookLine": 3968
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!CS8qo3srCDvuMhym"
+}

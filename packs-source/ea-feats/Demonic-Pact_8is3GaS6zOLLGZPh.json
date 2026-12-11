@@ -1,0 +1,128 @@
+{
+  "_id": "8is3GaS6zOLLGZPh",
+  "name": "Demonic Pact",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>WARLOCK WITCH</strong></p>\n<p><strong>Progression Requirements</strong> +10 levels</p>\n<p><em>Your patron is a fiend from the deepest abyss, hungering for destruction and dominance. In return for your devotion, they fill you with wrath and dark flame.</em></p>\n<p>You may add Burning Hands to your spell repertoire. Furthermore, you gain a +2-class bonus to Intimidate skill checks. Finally, when you inflict damage to a target with a spell, you inflict an additional point of secondary fire damage per PP expended.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> <strong>Burning Hands</strong> is granted on taking the Pact: a Warlock's copy becomes an innate spell with the Focus trait, cast with Charisma (the Warlock's own picks' rule, Q37), counted as High Magic; a Witch's is a repertoire spell outside her picks, cast as High Magic as every spell of hers is (Graham's ruling, 4 November 2026) (delete it if you do not want it: \"may\"). +2 class to Intimidate. Each creature a spell of yours damages takes secondary fire damage of 1 per PP the spell is cast at (G12; Q101's PP, as Angelic Pact's), resolved against its own fire resistance; a cantrip adds nothing. You may hold only one Pact (Q92). The progression line \"+10 levels\" is read as ten levels gained since you took this archetype (Q90): until then no other archetype is offered. A character who took it before 0.9.0 carries no stamp and passes open.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Warlock, Witch",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Burning Hands",
+    "grantedAbilities": "",
+    "grantedFeats": "",
+    "progressionRequirements": "+10 levels"
+  },
+  "effects": [
+    {
+      "_id": "hI1d2Hr2YDKb0QeZ",
+      "name": "Demonic Pact: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.intimidate.class",
+          "mode": 0,
+          "value": "2",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+2 class bonus to Intimidate.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!8is3GaS6zOLLGZPh.hI1d2Hr2YDKb0QeZ"
+    },
+    {
+      "_id": "ymyXnHFc4VFPCMXp",
+      "name": "Demonic Pact: +1 secondary fire per PP",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "spellDamageRider": {
+            "label": "Demonic Pact",
+            "perPP": 1,
+            "damageType": "fire"
+          }
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "A creature your spell damages takes 1 more point of secondary fire damage per PP the spell is cast at.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!8is3GaS6zOLLGZPh.ymyXnHFc4VFPCMXp"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "progressionSinceTaken": true,
+      "eaAutomation": "pact",
+      "eaBlock": 6,
+      "eaBookLine": 2950
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!8is3GaS6zOLLGZPh"
+}

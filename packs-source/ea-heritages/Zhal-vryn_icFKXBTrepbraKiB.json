@@ -1,0 +1,50 @@
+{
+  "_id": "icFKXBTrepbraKiB",
+  "name": "Zhal-vryn",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>The Zhal-Vryn are the elusive weavers of broken threads, specialists in unravelling and twisting magical energies around them. They possess a rare talent for causing spells to falter or distort unpredictably, bending the fragile weave of arcane power to their advantage. These Nyrinn are often mysterious figures, moving through both shadow and light with a grace that suggests a deeper understanding of the magical fabric binding all things.</p>\n<p>All creatures within your Null Aura must expend an additional PP to cast spells (including cantrips), furthermore, you can cast Cancel Magic as an innate spell with the focus trait.</p>\n<p><em>Automated (TRG Prime 3.675.0):</em> a creature casting within 5 feet of you pays 1 PP more, cantrips included. You and your allies pay it too, as printed (EA-M22). It is a surcharge on top of the spell's own PP: it does not raise the casting DC or count toward the per-cast cap (B1-6). A spell cast from an item is not surcharged. <em>Granted:</em> Cancel Magic as an innate spell with the Focus trait (PP 2, from 2nd level).</p>",
+    "sourceRace": "Nyrinn",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "Cancel Magic",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantInnate": true,
+      "eaCastSurcharge": 1
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!icFKXBTrepbraKiB"
+}

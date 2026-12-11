@@ -1,0 +1,132 @@
+{
+  "_id": "G2OBXW7EALEXxxAa",
+  "name": "Stonevein",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Stonevein are quiet and enduring, their bodies marked with veins of mineral or rough earthen textures. They possess a deep, instinctual wisdom—an intuitive understanding of their environment and others. While not intellectually agile, they are profoundly perceptive and spiritually grounded, often serving as unshakable pillars within their communities. Their decisions are slow but certain, rooted in ancient truths. You gain resistance to acid damage and learn the Orb of Acid cantrip. Your Wisdom increases by 1, and your Intelligence decreases by 1.</p>\n<p><em>Applied automatically:</em> resistance to acid; the adjustment Wis +1, Int -1. <em>Granted:</em> Orb of Acid, cast with Spellcraft (the book's \"learn\"). Your element, for Elemental Symbiosis, is acid. <em>Language:</em> Gaian, your heritage's elemental tongue (B1-1).</p>",
+    "sourceRace": "Emberkin",
+    "abilityModifiers": "Wis +1, Int -1",
+    "grantedFeats": "",
+    "grantedSpells": "Orb of Acid",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "Gaian",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [
+    {
+      "_id": "sml0wTqiGdWAJY9e",
+      "name": "Stonevein: racial adjustments",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.attributes.wisdom.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.intelligence.racial",
+          "mode": 2,
+          "value": "-1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Wis +1, Int -1",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!G2OBXW7EALEXxxAa.sml0wTqiGdWAJY9e"
+    },
+    {
+      "_id": "1GQJATRMGlOSzPEO",
+      "name": "Stonevein: resistances",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.combat.resistances",
+          "mode": 2,
+          "value": ", acid",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Resistance to acid.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!G2OBXW7EALEXxxAa.1GQJATRMGlOSzPEO"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaElement": "acid"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!G2OBXW7EALEXxxAa"
+}

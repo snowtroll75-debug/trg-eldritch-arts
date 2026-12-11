@@ -1,0 +1,51 @@
+{
+  "_id": "5SHEjy3i4ZF0u1XV",
+  "name": "Deep Weave",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5",
+    "active": true,
+    "description": "<p><strong>SPELL-WEAVER</strong></p>\n<p><strong>Prerequisites</strong> Level 5</p>\n<p><em>The threads of magic flow more freely through you, replenishing as you shape them.</em></p>\n<p>You gain an additional use of your Magical Reservoir each day. Furthermore, whenever you critically succeed on a spell attack or saving throw against a spell, regain 1 charge (once per round).</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> the Magical Reservoir has 1 more charge a day (G21). When your spell attack critically hits, or you critically succeed (or better) on a saving throw a spell forces, you regain 1 charge, up to your maximum, once a round (once a minute of world time out of combat).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Spell Weaver",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "deepWeave",
+      "eaBlock": 6,
+      "eaBookLine": 3372
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!5SHEjy3i4ZF0u1XV"
+}

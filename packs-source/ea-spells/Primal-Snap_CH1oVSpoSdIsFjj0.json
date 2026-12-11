@@ -1,0 +1,89 @@
+{
+  "_id": "CH1oVSpoSdIsFjj0",
+  "name": "Primal Snap",
+  "img": "systems/trg-prime/assets/spells/translocation.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 12,
+    "castAP": 2,
+    "range": "120 feet",
+    "area": "20-ft radius",
+    "targets": "",
+    "duration": "1 minute",
+    "defence": "",
+    "baseDamage": "1d8",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "zone",
+        "target": "area",
+        "label": "Primal Snap",
+        "condition": "concealed",
+        "obscuresOutward": true
+      },
+      {
+        "kind": "note",
+        "text": "A creature that begins its turn in the fog rolls a basic Fortitude save against 6d8 cold damage; on a Failure or worse, −10 status to its Speeds until it regains HP. Moving the fog 10 ft on a Sustain: drag its Region."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 1,
+        "text": "increase damage by 1d8.",
+        "mods": {
+          "damageDice": "1d8"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": false,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Air, Cold, Save, Translocation, Water",
+    "description": "<p><strong>AIR COLD SAVE TRANSLOCATION WATER</strong></p>\n<p><strong>Tradition</strong> verdant</p>\n<p><strong>Cast</strong> 2 AP (material, somatic)</p>\n<p><strong>Range</strong> 120 feet</p>\n<p><strong>Area</strong> 20-ft radius</p>\n<p><strong>Duration</strong> 1 minute</p>\n<p><strong>Saving Throw</strong> Basic Fortitude</p>\n<p><strong>Base Damage</strong> 1d8</p>\n<p>You summon a rolling, pale mist imbued with primal frost and choking spores. The fog hangs low and snarls movement as it seeps into joints and lungs. All creatures within the mist become concealed, and all creatures outside the mist become concealed to creatures within it. A creature that begins its turn in the area takes 6d8 cold damage. As well as the damage, a failed saving throw imposes a -10 status penalty to speed (until healed).</p>\n<p>You may Sustain this spell to move the fog up to 10 feet per round in any direction.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+1 PP:</strong> increase damage by 1d8.</p>\n<p><em>Automated, with a choice (0.10.0, TRG Prime 3.685.0):</em> the 20-foot fog conceals every creature in it, and everything outside from those within (Solid Fog's zone). A creature that begins its turn in it rolls a basic Fortitude save at your Save DC against 6d8 cold damage (+1d8 per +1 PP option); on a Failure or worse it also takes a −10 status penalty to its Speeds until it regains any HP (Q160, H11), not stacking with itself. It lasts 1 minute either way (Q160). <em>By hand:</em> moving the fog — a Sustain (1 AP) moves it 10 feet: drag its Region.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "primalSnap"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!CH1oVSpoSdIsFjj0"
+}

@@ -1,0 +1,50 @@
+{
+  "_id": "Tvh9OEprPZDoKJBT",
+  "name": "Mirrored Rebuke",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Counter Spell, BSB +12",
+    "active": true,
+    "description": "<p><strong>Prerequisites</strong> Counter Spell, BSB +12</p>\n<p><strong>Action</strong> Free</p>\n<p><em>With a twist of will, you seize your foe’s own magic and hurl it back upon them, turning their power into their downfall.</em></p>\n<p>When you make a counter a spell attempt using the Counter Spell feat, you may choose to attempt to reflect the spell back upon its original caster instead of simply dispelling it.</p>\n<p>When using the Dispel (Power Manipulation) action to counter, you add the following text to each applicable result:</p>\n<p><strong>Success</strong> Instead of dispelling, the spell is negated for its intended targets and instead resolves as though cast by you, directed back at the original caster (range and targeting are recalculated from you as the new source).</p>\n<p><strong>Fumble</strong> The spell partially rebounds, striking both you and one ally within range.</p>\n<p><em>Partly automated (0.8.0, TRG Prime 3.683.0; Graham's Q85):</em> when a creature on the scene that is not your ally casts a spell and you hold Counter Spell, you are asked whether to counter it with Counter Spell's free Dispel (Power Manipulation), at the PP you declare (as Disrupting Magic is asked). On the Dispel prompt Mirrored Rebuke is offered as a tick. Countered at Success or better with it ticked, the spell is negated for its targets and resolves as though cast by you at its caster: released from you at the PP it was cast at, with no casting check and none of your PP, at your save DC and spell attack, its range and targeting measured from you. Its warps are not carried over (the GM adds them). Without the tick the counter only stops it. Only Counter Spell's own counters offer it: not Disrupting Magic's Dispel nor another feat's. If you also hold Disrupting Magic and could use it, you are asked once, for Disrupting Magic (which does not reflect); Counter Spell's Use on your sheet remains. <em>The GM's:</em> on a Fumble the spell partly rebounds on you and one ally within its range; the card says so and the GM resolves it. A counter made from Counter Spell's Use on the sheet (after Spell Recognition) has no spell in hand: its card says the reflection is the GM's.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 5,
+      "eaBookLine": 4520
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Tvh9OEprPZDoKJBT"
+}

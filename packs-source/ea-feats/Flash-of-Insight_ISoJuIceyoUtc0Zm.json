@@ -1,0 +1,51 @@
+{
+  "_id": "ISoJuIceyoUtc0Zm",
+  "name": "Flash of Insight",
+  "img": "modules/trg-eldritch-arts/assets/feats/class.png",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Crafting 14 ranks, Emergency Contraption",
+    "active": true,
+    "description": "<p><strong>ARTIFICER CHANCE CLASS</strong></p>\n<p><em>You have a near-supernatural gift for spotting elegant solutions at the last possible moment.</em></p>\n<p><strong>Prerequisites</strong> Crafting 14 ranks, Emergency Contraption</p>\n<p><strong>Action</strong> Free (0 AP); <strong>Trigger</strong> You or an ally that you are aware of within fails or fumbles a skill check or saving throw.</p>\n<p>Once per day, you may declare a flash of insight. To do this you must describe an inventive way your tools, knowledge or the environment can help. The target treats their roll as a natural 20.</p>\n<p><em>Automated with GM steps (0.18.2; Graham's rulings A11-3, A11-4):</em> when you or an ally within 30 ft Fails or Fumbles a skill check or saving throw, you are asked (a free action). You describe your inventive help — it is posted for the GM — and the roll's die becomes a natural 20, open-ended as the core rolls it (so the chain continues), with the same modifiers. Once a day; it is not a Prepared ability and has no recharge.</p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Artificer, Chance",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 11,
+      "eaSource": "Feat Additions",
+      "eaAutomation": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ISoJuIceyoUtc0Zm"
+}

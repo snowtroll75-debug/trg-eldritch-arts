@@ -1,0 +1,58 @@
+{
+  "_id": "OTlSZjQkWXTAArjF",
+  "name": "Resonant Defiance III",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 24000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Insight, Invested",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 13,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "description": "<p><strong>RESONANT DEFIANCE</strong> (INSIGHT, INVESTED)</p>\n<p><strong>Usage</strong> inscribed onto a shield; <strong>Requirement</strong> your shield is raised.; <strong>Activate</strong> Reaction; <strong>Trigger</strong> an enemy within 30 feet casts a spell.</p>\n<p><em>The shield hums with an almost inaudible vibration.</em></p>\n<p>The casters Spellcraft DC to cast the spell is increased based upon the level of the rune.</p>\n<p><strong>RESONANT DEFIANCE III</strong> — Level 13; Price 24,000 gp. The Spellcraft DC is increased by 6.</p>\n<p><em>Automated (0.14.0, TRG Prime 3.689.0):</em> When an enemy within 30 feet casts a spell, the shield's bearer is asked to react (once per trigger, using their reaction — Q198): the spell's Casting DC is raised by 2 / 4 / 6. \"Your shield is raised\" is read as the shield being equipped (TRG Prime keeps no raised state) — asked of Graham.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eaResonantDefiance",
+        "tier": 3,
+        "on": [
+          "shield"
+        ],
+        "automation": "declared"
+      }
+    },
+    "trg-eldritch-arts": {
+      "rune9b": "eaResonantDefiance"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.689.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!OTlSZjQkWXTAArjF"
+}

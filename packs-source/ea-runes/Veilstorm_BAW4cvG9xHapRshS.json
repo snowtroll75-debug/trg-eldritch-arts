@@ -1,0 +1,58 @@
+{
+  "_id": "BAW4cvG9xHapRshS",
+  "name": "Veilstorm",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 3000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Force, Invested, Invocation",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 8,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "description": "<p><strong>VEILSTORM</strong> (FORCE, INVESTED, INVOCATION)</p>\n<p><strong>Level</strong> 8; <strong>Price</strong> 3,000 gp; <strong>Usage</strong> any melee weapon; <strong>Activate</strong> Free (0 AP); <strong>Trigger</strong> once per round after a successful strike</p>\n<p><em>The weapon tears at the boundary of worlds, unleashing bursts of raw planar turbulence.</em></p>\n<p>You may cause a brief veil-tear that deals 1d6 force damage to all creatures adjacent to the target (basic Reflex, your level DC). The wielder is immune to this force damage.</p>\n<p><strong>Drawback</strong> On a fumble, the veil destabilizes and you are blinded until the end of your next turn.</p>\n<p><em>Automated (0.14.0, TRG Prime 3.689.0):</em> Once per round after a hit you are offered a veil-tear: 1d6 force damage to every creature adjacent to the target but you, basic Reflex against your Level DC. On a fumble you are Blinded until the end of your next turn.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eaVeilstorm",
+        "tier": 1,
+        "on": [
+          "weapon"
+        ],
+        "automation": "declared"
+      }
+    },
+    "trg-eldritch-arts": {
+      "rune9b": "eaVeilstorm"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.689.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!BAW4cvG9xHapRshS"
+}

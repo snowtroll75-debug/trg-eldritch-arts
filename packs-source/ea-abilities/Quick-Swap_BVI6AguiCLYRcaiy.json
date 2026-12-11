@@ -1,0 +1,45 @@
+{
+  "_id": "BVI6AguiCLYRcaiy",
+  "name": "Quick Swap",
+  "img": "modules/trg-eldritch-arts/assets/feats/class.png",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>MANIPULATE PREPARED</strong></p>\n<p><strong>Action</strong> 2 AP</p>\n<p>You may transfer a Modular Design bonus from one item you are wielding or wearing to another eligible item you are currently wielding or wearing (e.g., swap +1 attack bonus from a crossbow to a sword, or from armour to a shield). The effect persists until your next daily prep or another swap.</p>\n<p><strong>PREPARED (trait)</strong> An ability with this trait can be replenished and used again if you take a 3 AP (manipulate) Crafting action (level based DC). Such an ability will recharge within ten minutes if the action is not taken.</p>\n<p><em>Automated (0.18.0):</em> <strong>Use</strong> (2 AP in combat) moves one modular upgrade from an item you wield or wear to another eligible item you wield or wear — the old bonus is removed before the new one is placed. A Prepared ability: expended on use; <strong>Use</strong> offers the 3 AP Crafting recharge (level DC), and it recharges by itself 10 minutes after it was spent.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "traits": "Manipulate, Prepared"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 11,
+      "eaSource": "Feat Additions",
+      "grantedBy": "Integrated Modularity"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!BVI6AguiCLYRcaiy"
+}

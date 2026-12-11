@@ -1,0 +1,70 @@
+{
+  "_id": "kOmE8UKNl6LRoFr7",
+  "name": "The Infernal Tempter",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Warlock 1st level",
+    "active": true,
+    "description": "<p>The Infernal Tempter is a cunning demon known for weaving devious bargains and deals. It represents the allure of power and the cost of ambition. Warlocks bonded with the Infernal Tempter wield infernal flames and spells designed to manipulate and corrupt their foes.</p>\n<p><strong>BONUS SKILLS</strong></p>\n<p>Deception & Occultism.</p>\n<p><strong>HELLISH BARGAIN</strong></p>\n<p>When using Xithra, you may choose to inflict fire damage instead of mental. Furthermore, once per day, when you use your Xithra, you may infuse it with an idiocy spell, which the target must make a saving throw to avoid (as detailed in the spells description). This effect only applies if the initial blast hits.</p>\n<p><strong>AVAILABLE SPELLS</strong></p>\n<p>Any spells from the Arcane or Ethereal traditions. You are treated as one level higher when using spells with either the Emotion or Fire traits.</p>\n<p><em>Automated (0.7.0, TRG Prime 3.682.0):</em> Deception and Occultism are class skills. Xithra may deal fire damage instead of mental, chosen at each use. Once a day, when Xithra hits, you are asked: cast Idiocy on the target at 0 AP, as an innate spell at your innate level and DC (its save as the spell's). The rider is spent until your next daily preparation, and its spell is cast at its base PP (Q41); the innate level limit does not refuse it. <strong>Your spells</strong> (press Use): from the Arcane and Ethereal traditions, base PP no higher than your level + 1. <strong>+1 level</strong> (TRG Prime 3.682.0's innate level bonus) with a spell carrying the Emotion or Fire trait or school: its innate attack, DC, free warp budget and PP limit.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warlock",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Warlock",
+        "level": 1
+      },
+      "classSkills": [
+        "Deception",
+        "Occultism"
+      ],
+      "eaBondedSoul": {
+        "name": "The Infernal Tempter",
+        "damageType": "fire",
+        "traditions": [
+          "arcane",
+          "ethereal"
+        ],
+        "levelTraits": [
+          "emotion",
+          "fire"
+        ],
+        "rider": {
+          "kind": "cast",
+          "spell": "Idiocy",
+          "onHit": true
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!kOmE8UKNl6LRoFr7"
+}

@@ -1,0 +1,84 @@
+{
+  "_id": "5Di6ltbexgkAtttM",
+  "name": "Mimic Spell",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 8,
+    "castAP": "Reaction",
+    "range": "60 feet",
+    "area": "",
+    "targets": "1 spell being cast",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "A reaction: offered when a spellcaster you can see within 60 ft begins casting. Spellcraft against its casting DC; an imprint to cast with your own PP."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "you may hold the mimic for 10 minutes on a critical or 1 minute on a success.",
+        "mods": {
+          "unlocks": [
+            "ea8b:mimicHold"
+          ]
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": false,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Highmagic, Utility",
+    "description": "<p><strong>HIGHMAGIC UTILITY</strong></p>\n<p><strong>Cast</strong> R (verbal); Trigger A spellcaster you can see within 60 feet begins casting a spell.</p>\n<p><strong>Range</strong> 60 feet</p>\n<p><strong>Target</strong> 1 spell being cast</p>\n<p>You catch the glimmer of their weave and weave it into yourself, a mirrored echo waiting to be unleashed. You attempt to capture the pattern of the spell that is being cast. Your Spellcraft check is compared to the Spells Casting DC with the following results:</p>\n<p><strong>Critical</strong> You imprint the spell perfectly. You may cast it at any time within the next 1 minute (the imprint is lost once cast or when the minute expires). When you do, you may also choose new targets and adjust the metamagic if you know them.</p>\n<p><strong>Success</strong> You imprint the spell, but only weakly. You may cast it on your next turn only. If not cast by the end of that turn, the mimic dissipates.</p>\n<p><strong>Failure</strong> You fail to capture the spell. No effect.</p>\n<p><strong>Fumble</strong> The resonance backlashes violently. You take 1d6 essence damage (basic Will) per PP of the spell you tried to mimic.</p>\n<p>CASTING THE MIMICKED SPELL</p>\n<p>You use your own PP to cast the spell. If this pushes your PP below 0, the spell is still cast, but you take 5 Soul Drain for every PP you fall below 0 (see Negative PP, Core Rulebook).</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> you may hold the mimic for 10 minutes on a critical or 1 minute on a success.</p>\n<p><em>Automated, with a choice (0.12.0, TRG Prime 3.687.0):</em> it is not cast from your sheet: when a spellcaster you can see within 60 feet begins casting, you are offered it as your reaction (with 8 PP and a reaction to spend; the +2 PP option as a second button). It never stops, shrinks or turns the cast. Your Spellcraft check is rolled against that spell's casting DC (10 + 1.5 × its PP as cast, M48), and Mimic Spell's PP are spent by its degree. <strong>Critical</strong> (and Heroic): the spell is imprinted — a copy on your sheet for 1 minute (10 minutes with the option); cast it with any targets, adding or dropping metamagic you know. <strong>Success</strong>: imprinted for your next turn only (1 minute with the option), with the original targets or those still in range. <strong>Failure</strong>: nothing. <strong>Fumble</strong>: 1d6 essence per PP of that spell (basic Will at your own level DC, C3). The imprint is your own casting — your check, Save DC and cap; a specialist spell cast as a non-specialist one (Q180) — paid from your PP; short of PP, it offers PP below 0, at 5 Soul Drain for each (Negative PP). It is lost once cast or when its time is up. It is not offered for a spell whose PP exceed your maximum PP per cast (M48), nor for a Ritual spell (Q8), since no imprint could be made of either. <em>By hand:</em> taking the warps and metamagic it was cast with — TRG Prime cannot hand a cast a warp already chosen.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "mimicSpell"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!5Di6ltbexgkAtttM"
+}

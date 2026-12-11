@@ -1,0 +1,139 @@
+{
+  "_id": "QEtKHMlghiO5RBkh",
+  "name": "Scaelyn",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "race",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Race",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><em>Small, cunning, and fiercely resourceful, the Scaelyn are a race of draconic-scaled folk who dwell in subterranean warrens, ancient ruins, and magical fault lines. Though diminutive in stature, they possess a sharp intellect, uncanny agility, and a deep ancestral link to both dragons and high magic. Often underestimated, the Scaelyn have carved out a niche in a world of giants by mastering traps, glyph craft, and underground navigation. Their culture values cleverness over strength, and invention over brute force, making them natural engineers, spell-trappers, and arcane saboteurs.</em></p>\n<p>Scaelyn society is built upon the twin pillars of tradition and ingenuity. Elders serve as keepers of ancient draconic lore, while younglings are encouraged to tinker, test, and trap their way through magical experimentation. Their warren-cities are labyrinthine marvels, filled with hidden passageways, rune-inscribed traps, and arcane contraptions that baffle outsiders. They revere magic not for power alone, but for its utility and adaptability. Among Scaelyn, one’s worth is measured not by physical prowess, but by how cleverly one uses their environment, spells, or inventions to outwit stronger foes.</p>\n<p><strong>DESCRIPTION</strong></p>\n<p>Scaelyn are small reptilian humanoids, standing just under 4 feet tall. Their scales range from earthy browns to muted reds and dull metallics, often marked by arcane tattoos or alchemical burns. Their snouts are narrow, with sharp eyes and expressive frills that rise or flare with emotion. Their long, agile fingers and prehensile tails make them exceptional climbers and deft manipulators of tools and magic. Many Scaelyn decorate their lairs with magical symbols, mechanical devices, and trophies of trickery.</p>\n<p><strong>RACIAL MECHANICS</strong></p>\n<p><strong>Ability Modifiers</strong> Str -1, Con -1, Dex +2, Int +2; <strong>Size:</strong> Small; <strong>Speed:</strong> 25 feet <strong>Power Points:</strong> +1</p>\n<p><strong>LANGUAGES</strong></p>\n<p><strong>Core Languages:</strong> Low Tongue & Wyrmish; <strong>Additional Languages:</strong> Choose from any common or regional language.</p>\n<p><strong>SPECIALIST SKILLS</strong></p>\n<p>You gain Wyrm Lore as a specialist skill.</p>\n<p><strong>OTHER ABILITIES</strong></p>\n<p><strong>Natural Armour:</strong> Your draconic scales grant a base natural DR 1.</p>\n<p><strong>Darkvision:</strong> You can see in darkness without the need of a light source, though your vision in darkness is in black and white.</p>\n<p><strong>Ley Line Connection:</strong> You have a permanent Ley Bond. When casting High Magic spells, reduce the Casting DC by 1.</p>\n<p><strong>Innate Magic:</strong> You gain one free cantrip each day from any magical tradition. This spell is cast using your Spellcraft attribute.</p>\n<p><em>Granted when the race is added:</em> Natural Armour, Darkvision, Ley Line Connection and Innate Magic as ability items; Wyrm Lore as a specialist skill. Power Points +1 per level. <em>Size:</em> Small. The race item carries Str 0 and Dex +1, and the core's Small row adds −1 and +1, so your sheet shows the printed Str −1 and Dex +2.</p>",
+    "abilityModifiers": "Str -1, Con -1, Dex +2, Int +2",
+    "maximumSize": "",
+    "languages": "Core: Low Tongue, Wyrmish. Additional: common, regional.",
+    "coreLanguages": "Low Tongue, Wyrmish",
+    "additionalLanguages": "common, regional",
+    "languageChoices": "",
+    "grantedFeats": "",
+    "racialAbilities": "Natural Armour, Darkvision, Ley Line Connection, Innate Magic",
+    "grantedWeapons": "",
+    "grantedSpells": "",
+    "specialistSkills": "Wyrm Lore"
+  },
+  "effects": [
+    {
+      "_id": "rMK4Z71XbfBeXwif",
+      "name": "Scaelyn: ability modifiers",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.attributes.constitution.racial",
+          "mode": 2,
+          "value": "-1",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.dexterity.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.intelligence.racial",
+          "mode": 2,
+          "value": "2",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Con -1, Dex +1, Int +2",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!QEtKHMlghiO5RBkh.rMK4Z71XbfBeXwif"
+    },
+    {
+      "_id": "evjDTwec2JiqEpQA",
+      "name": "Scaelyn: size and speed",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.identity.size",
+          "mode": 5,
+          "value": "small",
+          "priority": 10
+        },
+        {
+          "key": "system.combat.movement.land",
+          "mode": 5,
+          "value": "25",
+          "priority": 10
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Small size and a base land speed of 25 feet.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!QEtKHMlghiO5RBkh.evjDTwec2JiqEpQA"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!QEtKHMlghiO5RBkh"
+}

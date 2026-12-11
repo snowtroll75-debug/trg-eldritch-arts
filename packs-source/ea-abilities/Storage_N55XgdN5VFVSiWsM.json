@@ -1,0 +1,46 @@
+{
+  "_id": "N55XgdN5VFVSiWsM",
+  "name": "Storage",
+  "img": "modules/trg-eldritch-arts/assets/feats/class.png",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><em>Mechanised Assistant improvement:</em> Storage (can carry up to 10 lbs of items and retrieve them as part of your command).</p>\n<p><em>Automated (0.18.0): items moved onto the assistant are refused past 10 lbs; the master's Use retrieves one as part of a command.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "traits": "Construct"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 11,
+      "eaSource": "Feat Additions",
+      "assistantImprovement": true,
+      "storageLbs": 10
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!N55XgdN5VFVSiWsM"
+}

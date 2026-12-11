@@ -1,0 +1,50 @@
+{
+  "_id": "9EKcCRbnP3AXA30N",
+  "name": "Ley Channeler",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Tradition skill 1 rank",
+    "active": true,
+    "description": "<p><strong>Prerequisites</strong> Tradition skill 1 rank</p>\n<p><em>You refine your connection to ley lines, drawing more power from them with less risk.</em></p>\n<p>When you succeed at Tap Ley Line (Power Manipulation), you may regain 1d4 PP. On a critical, you regain 2d4 PP instead. Once per day, if you fail a Tap Ley Line check, you may reroll the attempt.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> when Tap Ley Line comes out a Success you regain 1d4 PP, on a Critical (or Heroic) 2d4, up to your maximum, beside the ley line's effect (they stack, EA-M25). Once a day, when a Tap Ley Line check comes out a Failure or a Fumble (a Blunder reads as the Fumble; Graham's Q83), you are asked whether to reroll it: the use is spent and the new result stands. Daily preparation restores it.</p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 5,
+      "eaBookLine": 4458
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!9EKcCRbnP3AXA30N"
+}

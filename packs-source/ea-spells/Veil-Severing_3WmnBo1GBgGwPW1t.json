@@ -1,0 +1,93 @@
+{
+  "_id": "3WmnBo1GBgGwPW1t",
+  "name": "Veil Severing",
+  "img": "systems/trg-prime/assets/spells/translocation.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 18,
+    "castAP": "10 hours",
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "varies",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Once settled, the portal is marked on the map for the degree's duration; travel through it is the table's."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "increase the size of creature that is allowed to step through the portal.",
+        "mods": {
+          "unlocks": [
+            "ea8b:veilLarger"
+          ]
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "duration increases to permanent on a Heroic, 1 year on a Critical, 1 month on a Success and 1 week on a partial.",
+        "mods": {
+          "unlocks": [
+            "ea8b:veilLong"
+          ]
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Ritual, Teleportation, Translocation, Utility",
+    "description": "<p><strong>RITUAL TELEPORTATION TRANSLOCATION UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane, ethereal</p>\n<p><strong>Cast</strong> 10 hours (material, somatic, verbal, secondary casters)</p>\n<p><strong>Area</strong> 30-ft radius around ritual focus</p>\n<p><strong>Duration</strong> varies</p>\n<p><strong>Cost</strong> gems worth 2,000 gp, shattered.</p>\n<p>You rupture the Veil, opening a two-way portal to another plane or a known Luminex within 500 miles. The portal lasts for the duration and is big enough to allow any creature of up to a large size to pass through.</p>\n<p><strong>Heroic</strong> The portal lasts for 1 year.</p>\n<p><strong>Critical</strong> The portal lasts for 1 month.</p>\n<p><strong>Success</strong> The portal lasts for 1 week.</p>\n<p><strong>Partial</strong> The portal lasts for 1 day.</p>\n<p><strong>Failure</strong> The ritual collapses; all casters suffer 4d6 essence damage (basic Fort).</p>\n<p><strong>Fumble</strong> As Failure, but the damage is 8d6.</p>\n<p><strong>Blunder</strong> As Failure but the damage is12d6, and a hostile planar entity (at least EL 18) comes through before the portal closes.</p>\n<p>A Luminex is defined as a permanent portal.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> increase the size of creature that is allowed to step through the portal.</p>\n<p><strong>+2 PP:</strong> duration increases to permanent on a Heroic, 1 year on a Critical, 1 month on a Success and 1 week on a partial.</p>\n<p><em>Partly automated (0.12.0, TRG Prime 3.687.0):</em> Performed as a Magic Ritual (Magic Ritual on the spell; never as a standard casting, Q8), its cap at Success lifted (M30). The ritual dialog ticks who takes part: the secondary casters entered (they share a failure's damage, each at its own level DC — C3, Q173). Its Cost is checked before the roll and taken whatever the degree (Q174) (2,000 gp). Once settled, the two-way portal is marked on the map (a 30-foot radius around the ritual focus) for its degree's duration: <strong>Heroic</strong> 1 year, <strong>Critical</strong> 1 month, <strong>Success</strong> 1 week, <strong>Partial</strong> 1 day (its printed partial takes effect with no pp lost (q171, h13)); with the second +2 PP option permanent, 1 year, 1 month and 1 week. It carries the Teleportation trait but teleports nobody at the cast (no Spatial Awareness card). <strong>Failure</strong>, <strong>Fumble</strong>, <strong>Blunder</strong>: every caster takes 4d6 / 8d6 / 12d6 essence (basic Fortitude); a Blunder's hostile planar entity (at least EL 18) is the GM's. <em>By hand:</em> the plane or Luminex it opens on, who steps through, and the larger creatures of the first +2 PP option.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "veilSevering"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!3WmnBo1GBgGwPW1t"
+}

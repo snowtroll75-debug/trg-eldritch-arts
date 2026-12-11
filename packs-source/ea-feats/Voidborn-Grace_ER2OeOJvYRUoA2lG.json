@@ -1,0 +1,51 @@
+{
+  "_id": "ER2OeOJvYRUoA2lG",
+  "name": "Voidborn Grace",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 10, Voidborn Wings",
+    "active": true,
+    "description": "<p><strong>NYRINN</strong></p>\n<p><strong>Prerequisites</strong> Level 10, Voidborn Wings</p>\n<p><em>Some Nyrinn master their bond with the unseen currents, learning to let the Void cradle them in stillness. They no longer plummet when their strength fades — instead, they descend like a shadow sliding into the earth.</em></p>\n<p>You gain the Hover trait while using your Voidborn Wings fly speed. When your Voidborn Wings flight ends (whether from expending all available rounds or by choice), you descend slowly, drifting safely to the ground at a rate of 60 feet per round instead of falling. You take no damage from this descent unless interrupted mid-glide (such as being grappled or knocked prone in the air).</p>\n<p><em>Partly automated (0.8.0, TRG Prime 3.683.0):</em> your Voidborn Wings' fly speed carries the Hover trait while it lasts. When the wings' flight ends in the air, you drift down 60 ft at the end of each of your turns, taking no damage (out of combat you settle at once). If you are grappled or knocked prone mid-glide, you fall the height left, rolled as the core's Falling from Height. <em>Not automated:</em> any other interruption is the GM's call.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Nyrinn",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "voidbornGrace",
+      "eaBlock": 5,
+      "eaBookLine": 2814
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ER2OeOJvYRUoA2lG"
+}

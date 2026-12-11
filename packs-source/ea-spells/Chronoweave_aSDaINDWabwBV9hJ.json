@@ -1,0 +1,91 @@
+{
+  "_id": "aSDaINDWabwBV9hJ",
+  "name": "Chronoweave",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 12,
+    "castAP": 2,
+    "range": "",
+    "area": "20-foot emanation",
+    "targets": "you and willing allies in the emanation",
+    "duration": "1 minute",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "You and willing allies inside the 20-ft emanation are quickened while inside (kept by the module as creatures move)."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "increase the duration to 10 minutes.",
+        "mods": {
+          "durationText": "10 minutes"
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "all enemies in the radius of the spell must make a Fortitude save, with a failure causing them to become Slowed 1 or Slowed 2 on a fumble. After making the saving throw, the creature is then immune to this casting of the spell.",
+        "mods": {
+          "unlocks": [
+            "eaChronoSlow"
+          ]
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "allies",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Highmagic, Utility",
+    "description": "<p><strong>HIGHMAGIC UTILITY</strong></p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Area</strong> 20-foot emanation</p>\n<p><strong>Target</strong> willing allies</p>\n<p><strong>Duration</strong> 1 minute</p>\n<p>You briefly distort time for yourself and a small area. You and all allies with the spells effect gain the Quickened condition.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> increase the duration to 10 minutes.</p>\n<p><strong>+2 PP:</strong> all enemies in the radius of the spell must make a Fortitude save, with a failure causing them to become Slowed 1 or Slowed 2 on a fumble. After making the saving throw, the creature is then immune to this casting of the spell.</p>\n<p><em>Automated (0.10.0, TRG Prime 3.685.0):</em> a High Magic spell. You and every ally inside the 20-foot emanation are quickened while inside (Q159): the module gives it to whoever comes within 20 feet of you and takes it back from whoever leaves, until the spell's duration ends; the extra AP may be used for anything (M37). +2 PP: 10 minutes. +2 PP: every enemy in it when you cast it rolls a Fortitude save at your Save DC — Failure slowed 1, Fumble slowed 2 — slowed while it is inside, for the duration, and is then immune to this casting (Q159). <em>Not checked:</em> that an ally is willing (M43); an enemy who first comes in after the cast is the GM's to ask.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "chronoweave"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!aSDaINDWabwBV9hJ"
+}

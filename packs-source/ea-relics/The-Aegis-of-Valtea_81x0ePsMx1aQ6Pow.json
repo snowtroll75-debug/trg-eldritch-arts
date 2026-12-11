@@ -1,0 +1,74 @@
+{
+  "_id": "81x0ePsMx1aQ6Pow",
+  "name": "The Aegis of Valtea",
+  "img": "icons/svg/shield.svg",
+  "type": "shield",
+  "system": {
+    "quantity": 1,
+    "weight": 5,
+    "price": 0,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 44,
+      "max": 44
+    },
+    "traits": "Healing, Invested, Relic, Soul, Warding",
+    "description": "<p><strong>THE AEGIS OF VALTEA</strong> (HEALING, INVESTED, RELIC, SOUL, WARDING)</p>\n<p><strong>Usage</strong> held shield; <strong>Weight</strong> 5 lbs</p>\n<p><em>In the earliest days of the Fourth Age, as the Numari Empire rose and the Knights of the Radiance swore their oaths it is said that Valtea himself appeared upon the battlefield when demons and aberrant horrors poured forth from fractured rifts. Where his divine hand struck the ground, a fragment of his shield was left behind, not mere steel, but crystallized divine essence that radiated both protection and mercy.</em></p>\n<p><em>This relic became known as the Aegis of Valtea. Wielded by champions of Order and guardians of the innocent, the Aegis has passed from bearer to bearer across the centuries, always reappearing in moments of great peril. Some legends claim it was used to shield mortals during the First Ethereal Crisis; others whisper it was carried in secret during the destabilizing days of the Fractured Veil</em></p>\n<p><em>Wherever it appears, the Aegis of Valtea serves as both bulwark and beacon: a shining reminder that to protect is also to heal, and that mercy and defence are inseparable.</em></p>\n<p><strong>Dormant (Levels 1–4)</strong></p>\n<p>- Is an expert quality, lightweight light steel shield.<br>- Has a Potency I shield rune.<br>- Can cast Light as an innate spell with the focus trait.</p>\n<p><strong>Awakened (Levels 5–8)</strong></p>\n<p>- Can cast Cure as an innate spell with the focus trait.<br>- Gains the Benevolent rune.<br>- Allies within 10 ft gain +1 item bonus to saving throws vs. fear and curse.</p>\n<p><strong>Empowered (Levels 9–12)</strong></p>\n<p>- Gain resistance to essence damage.<br>- Can cast Restoration as an innate spell with the focus trait.<br>- Potency rune increases to II.</p>\n<p><strong>Transcendent (Levels 13–16)</strong></p>\n<p>- Potency rune increases to III.<br>- Can cast Forbiddance as an innate spell with the focus trait.</p>\n<p><strong>Legendary (Levels 17–20)</strong></p>\n<p>- Gain immunity to essence damage.<br>- Cast Heal as an innate spell with the focus trait.<br>- Once per day, you may invoke the Shield of Dawn (2 AP, concentrate): for 1 minute, you and allies within 30 ft gain Fast Healing 10 and advantage on all saving throws against aberrations, eternals and undead. The light of Valtea fills the battlefield, making it impossible for enemies with Evil aligned traits to benefit from concealment or invisibility within the aura.</p>\n<p><em>Automated (0.17.1, TRG Prime 3.694.0):</em> Bond it with the Relic Bonding Ritual (a general skill action: the performer's trained Arcana, Nature, Occultism or Religion against the Level DC of the wielder's level; the performer pays 1 PP and 250 gp). It then awakens one tier at each of the wielder's daily preparations, up to the tier of the wielder's level. Invest Item asks the tier to invest it at (up to its awakened tier, as the free slots pay: 1 to 5 slots), and only its bonded wielder may invest it; RELIC is one-invested. Invested, its quality, superior trait and runes are rewritten to that tier, its innate spells are granted (focus trait), and its powers are granted as abilities. Uninvested, it is the plain Dormant item without powers. Shield of Dawn's denial of concealment and invisibility to Evil-aligned enemies is by hand.</p>",
+    "category": "light",
+    "metal": true,
+    "defenceBonus": 1,
+    "penalty": -1,
+    "dr": 0,
+    "hardness": 0,
+    "brokenThreshold": 0,
+    "shieldBashDamage": "1d4",
+    "shieldBashFumbleDC": 6,
+    "shieldBashDamageType": "bludgeoning",
+    "proficiency": "",
+    "itemLevel": 0,
+    "quality": "expert",
+    "material": "",
+    "superiorTraits": "lightweight",
+    "runes": "Potency I"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-eldritch-arts": {
+      "relic": {
+        "key": "aegisOfValtea",
+        "wielderUuid": "",
+        "wielderName": "",
+        "awakened": 0,
+        "investedTier": null,
+        "refusedUntil": 0
+      }
+    },
+    "trg-prime": {
+      "baseCustomisation": {
+        "level": 0,
+        "price": 20,
+        "hp": 12,
+        "weight": 6,
+        "category": "light",
+        "metal": true
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.693.0",
+    "createdTime": 1789430400000,
+    "modifiedTime": 1789430400000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!81x0ePsMx1aQ6Pow"
+}

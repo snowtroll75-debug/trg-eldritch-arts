@@ -1,0 +1,49 @@
+{
+  "_id": "SVjv9sHBYLdVePPn",
+  "name": "Verdant Communion",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Witch 1st level",
+    "active": true,
+    "description": "<p><strong>CONCENTRATE MENTAL</strong></p>\n<p>You close your eyes, and the wind whispers ancient secrets to you, filling your veins with the power of the earth. You draw power from the natural world, connecting with its primal energies.</p>\n<p>Once per day, you may commune with the Verdant realm for 10 minutes and make a Power Recovery (Meditation) check. You immediately regain the bonus PP regained from this action. Additionally, this communion grants you a +2-class bonus to all Nature and Survival checks for the next hour.</p>\n<p><em>Automated (0.5.0):</em> press Use once a day: the core's Power Recovery (Meditation) check is rolled and its bonus PP regained, and you gain a +2 class bonus to Nature and Survival for an hour.</p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "Witch",
+    "traits": "Concentrate, Mental",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Witch",
+        "level": 1
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!SVjv9sHBYLdVePPn"
+}

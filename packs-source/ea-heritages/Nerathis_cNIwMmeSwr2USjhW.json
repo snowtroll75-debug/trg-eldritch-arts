@@ -1,0 +1,81 @@
+{
+  "_id": "cNIwMmeSwr2USjhW",
+  "name": "Nerathis",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Nerathis are bound to the elusive threads of time and the shifting astral planes. They move with deliberate grace, as though out of sync with the present moment, and their eyes reflect glimpses of the past and future. Often acting as watchers or chronomancers, Nerathis seek to understand the flow of time and influence its course subtly. You gain advantage on all saving throws against effects with the mental trait and may cast Anticipate Attack as an innate spell with the focus trait.</p>\n<p><em>Applied automatically:</em> advantage on a save against an effect with the Mental trait, and offered as a tick on a save whose source the roll cannot see. <em>Granted:</em> Anticipate Attack as an innate spell with the Focus trait (PP 2, from 2nd level).</p>",
+    "sourceRace": "Aetherial",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "Anticipate Attack",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantInnate": true,
+      "conditionals": [
+        {
+          "kind": "advantage",
+          "label": "Nerathis",
+          "scope": "Saving throws against effects with the mental trait",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "traits": [
+              "mental"
+            ]
+          }
+        },
+        {
+          "kind": "advantage",
+          "label": "Nerathis",
+          "scope": "Saving throws against an effect with the mental trait — tick if this save is one",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "not": {
+              "traits": [
+                "mental"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!cNIwMmeSwr2USjhW"
+}

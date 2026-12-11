@@ -1,0 +1,96 @@
+{
+  "_id": "b9dbBMexYfT2yJ06",
+  "name": "Nyrinn Scholar",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>NYRINN</strong></p>\n<p><em>Born from the cracks between realities, you have honed your innate gift for unravelling and siphoning magical power.</em></p>\n<p>You gain +1 racial bonus to Occultism and Planes skill checks. Additionally, you gain a +2 bonus to your racial specialist skill.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> +1 racial to Occultism and Planes. The Nyrinn has two racial specialist skills, so <strong>Use</strong> asks which one takes the +2 racial: Spell Lore or Nyrinn Lore (Q74); using it again moves it. The \"+2 bonus\" prints no type, and is racial as the core's Scholar feats' is.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Nyrinn",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "M63bhR63LxATvHmP",
+      "name": "Nyrinn Scholar: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.occultism.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.planes.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 racial bonus to Occultism and Planes checks.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!b9dbBMexYfT2yJ06.M63bhR63LxATvHmP"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "nyrinnScholar",
+      "eaBlock": 5,
+      "eaBookLine": 2494
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!b9dbBMexYfT2yJ06"
+}

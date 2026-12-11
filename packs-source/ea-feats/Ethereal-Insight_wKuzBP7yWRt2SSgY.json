@@ -1,0 +1,55 @@
+{
+  "_id": "wKuzBP7yWRt2SSgY",
+  "name": "Ethereal Insight",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BSB +10",
+    "active": true,
+    "description": "<p><strong>WITCH</strong></p>\n<p><strong>Prerequisites</strong> BSB +10</p>\n<p><em>Your eyes seem to look beyond this world, seeing the faint outlines of spirits and the shadow of the Ethereal plane.</em></p>\n<p>You gain Darkvision and can cast See Invisible as an innate spell once per day. If your familiar is within 30 feet of you, it also gains the benefit of this feat.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> you are granted the core's <strong>Darkvision</strong>, and <strong>See Invisible</strong> as an innate spell once a day (daily preparation restores it). <em>Your familiar</em> (the Soulbound one): while its token is within 30 feet of yours it carries Darkvision (the core ability, added and removed as either moves); when you cast your daily See Invisible and it is within 30 feet, the spell's sight is laid on it too, from the one casting, for the spell's duration (Q140). Off the map, the familiar's Darkvision stays as it was last found.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Witch",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "See Invisible",
+    "grantedAbilities": "Darkvision",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "etherealInsight",
+      "grantInnate": true,
+      "grantedSpellUses": {
+        "See Invisible": "1"
+      },
+      "eaBlock": 6,
+      "eaBookLine": 3472
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!wKuzBP7yWRt2SSgY"
+}

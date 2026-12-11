@@ -1,0 +1,50 @@
+{
+  "_id": "zsUyyvcdE6uN880K",
+  "name": "Mnemonic Grasp",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Spell Transcription",
+    "active": true,
+    "description": "<p><strong>Prerequisites</strong> Spell Transcription</p>\n<p><em>You seize fragments of foreign magic and etch them directly into your own spellcraft.</em></p>\n<p>After successfully identifying a spell with Spell Recognition, you may attempt to scribe it directly into your spellbook, grimoire, or repertoire instead of first creating a scroll.</p>\n<p>If you critically succeed at identifying the spell, the learning time is halved.</p>\n<p><em>Not automated:</em> TRG Prime's Learn a Spell already lets you name where the spell comes from, so learning straight from a spell you identified needs no gate opened. The halved learning time after a Critical identification is yours and the GM's to apply.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 5,
+      "eaBookLine": 4536
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!zsUyyvcdE6uN880K"
+}

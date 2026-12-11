@@ -1,0 +1,52 @@
+{
+  "_id": "3ktGPvT92feMMXhB",
+  "name": "Extra Cantrip",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 4",
+    "active": true,
+    "description": "<p><strong>ADEPT</strong></p>\n<p><strong>Prerequisites</strong> Level 4</p>\n<p>You have honed your magical skills, allowing you to master an additional minor spell. You learn one additional cantrip from your available spell list (based on your class and magical tradition) and add to your repertoire. You gain an additional memorised cantrip if you are a memorised caster.</p>\n<p>This feat may be selected multiple times, but no more than once every four levels.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> each copy raises your cantrip allowance by one (G25): a caster who memorises cantrips memorises one more each day, and a class that learns a set of cantrips picks one more in its cantrip panel. A class with neither pool uses <strong>Use</strong>: choose one PP 0 spell of your class's tradition, kept as yours and cast with your Spellcraft (Using it again replaces it). \"No more than once every four levels\": the Use refuses a copy beyond one for every four levels you have, and says why; the feat picker does not gate the spacing.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Adept",
+    "repeatable": true,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "extraCantrip",
+      "cantripBonus": 1,
+      "eaBlock": 6,
+      "eaBookLine": 3492
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!3ktGPvT92feMMXhB"
+}

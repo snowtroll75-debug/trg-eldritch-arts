@@ -1,0 +1,93 @@
+{
+  "_id": "BDN3lhp71YP2bCX1",
+  "name": "Ironmuk",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Ironmuk Scaelyn dwell in sewers and alchemical runoff zones. They gain resistance to poison damage and can hold their breath for twice the normal time. They also gain Purify as an innate spell with the focus trait.</p>\n<p><em>Applied automatically:</em> resistance to poison, and twice the breath when you hold it. <em>Granted:</em> Purify as an innate spell with the Focus trait (PP 2, from 2nd level).</p>",
+    "sourceRace": "Scaelyn",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "Purify",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [
+    {
+      "_id": "XKMaUgB0gVHAWqEB",
+      "name": "Ironmuk: resistances",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.combat.resistances",
+          "mode": 2,
+          "value": ", poison",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Resistance to poison.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!BDN3lhp71YP2bCX1.XKMaUgB0gVHAWqEB"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantInnate": true,
+      "creatureAbility": {
+        "derives": {
+          "breathMultiplier": 2
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!BDN3lhp71YP2bCX1"
+}

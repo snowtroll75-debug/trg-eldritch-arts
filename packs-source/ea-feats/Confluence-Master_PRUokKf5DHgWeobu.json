@@ -1,0 +1,51 @@
+{
+  "_id": "PRUokKf5DHgWeobu",
+  "name": "Confluence Master",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Tradition skill 10 ranks, Leyline Anchor",
+    "active": true,
+    "description": "<p><strong>LEYLINE-WEAVER</strong></p>\n<p><strong>Prerequisites</strong> Tradition skill 10 ranks, Leyline Anchor</p>\n<p><em>You thrive where currents converge, drawing strength from places others cannot endure.</em></p>\n<p>When two or more leylines overlap in the same area (GM discretion or special terrain), you may Tap both at once. Doing so gives you advantage on the Tap Ley Line (Power Manipulation) check, and on a success you may roll an additional 1d8 PP gained from Leyline Power (stacking with normal results).</p>\n<p><em>Partly automated (0.9.0):</em> when you Tap Ley Line with two or more ley lines on the map within 30 feet of you, you are asked whether you tap both (that they overlap is the GM's call, as printed): yes gives the Tap Ley Line check advantage, and on a Success or better your Leyline Power, if you use it on that Tap, regains 1d8 PP more.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Leyline Weaver",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "confluenceMaster",
+      "eaBlock": 6,
+      "eaBookLine": 3326
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!PRUokKf5DHgWeobu"
+}

@@ -1,0 +1,94 @@
+{
+  "_id": "EkFUwxCZmwwU9Fq4",
+  "name": "Draconic Infusion",
+  "img": "systems/trg-prime/assets/spells/alteration.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": 1,
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "1 minute",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Your Claw attacks deal an extra 1d6 secondary damage of your dragon type for the duration."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "increase the duration to 10 minutes.",
+        "mods": {
+          "durationText": "10 minutes"
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "your elemental damage increases by 1d6 (max 5d6).",
+        "mods": {
+          "bonusValue": 1,
+          "bonusMax": 4
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "you may select an appropriate weapon trait and add it to your claw attacks.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Dragon",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": false,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Alteration, Utility",
+    "description": "<p><strong>ALTERATION UTILITY</strong></p>\n<p><strong>Birthright</strong> Dragon</p>\n<p><strong>Cast</strong> 1 AP (somatic)</p>\n<p><strong>Duration</strong> 1 minute</p>\n<p>Your connection to your draconic birthright surges, causing your claws to bristle with additional elemental power. For the spell’s duration, your Claw attacks deal an extra 1d6 secondary elemental damage. The type of this additional damage depends upon your dragon type: cave (acid), cold (cold), fire (fire), forest (poison), light (electricity) or sea (sonic).</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> increase the duration to 10 minutes.</p>\n<p><strong>+2 PP:</strong> your elemental damage increases by 1d6 (max 5d6).</p>\n<p><strong>+4 PP:</strong> you may select an appropriate weapon trait and add it to your claw attacks.</p>\n<p><em>Partly automated (0.9.0, TRG Prime 3.684.0):</em> once the cast succeeds, your Claw attacks (the Dragon Claws, or any natural attack named Claw or Claws, Q100) deal 1d6 secondary damage of your dragon type's energy for 1 minute (10 minutes with the +2 PP option), +1d6 for each \"+2 PP: +1d6\" option (max 5d6), +1 die more with Blood of the Wyrm. Without a dragon type chosen (Dragon Claws' Use), the card says so and nothing is laid. <em>Not automated:</em> the +4 PP weapon-trait option — add the trait by hand.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBirthright": "Dragon"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!EkFUwxCZmwwU9Fq4"
+}

@@ -1,0 +1,73 @@
+{
+  "_id": "AMAaFzKO4ufyCD30",
+  "name": "Shooting Star",
+  "img": "systems/trg-prime/assets/spells/insight.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": 2,
+    "range": "see text",
+    "area": "",
+    "targets": "",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "On a Success or better, the Strike is made with your wielded weapon: at a creature within 30 feet with a melee weapon, ignoring concealment and stepping its cover down one degree. On a hit, your allies' attacks against that creature gain the same until the start of your next turn."
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Spellblade",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": false,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Insight, Spellblade, Utility",
+    "description": "<p><strong>INSIGHT SPELLBLADE UTILITY</strong></p>\n<p><strong>Cast</strong> 2 AP (verbal)</p>\n<p><strong>Requirements</strong> You’re wielding a melee or ranged weapon.</p>\n<p>You strike with a blazing flash of astral light, your weapon’s path streaking like a meteor across the battlefield. Make a Strike with your wielded weapon as part of this spell. If it’s a melee weapon, the attack can target a creature within 30 feet, as the blow manifests as a burning arc of energy. If it’s a ranged or thrown weapon, the projectile leaves a radiant comet-trail behind it. This Strike ignores concealment and reduces the target’s cover by one degree (greater → standard, standard → lesser, lesser → none).</p>\n<p>If the Strike hits, the meteor trail lingers in the air around the target until the start of your next turn. During this time, all attacks made against that creature by any ally gain the same benefits of concealment negation and cover reduction.</p>\n<p><em>Automated (0.7.0, TRG Prime 3.682.0):</em> cast it (2 AP); on a Success or better you are asked for the weapon and the target (your current target, if you have one), and the Strike is made as part of the spell, at no further AP (Q47). A melee weapon reaches any creature within 30 feet. The Strike ignores the target's concealment and steps its cover down a degree (greater → standard → lesser → none: its Take Cover, or the cover of firing into melee). If it hits, every ally of yours gains the same against that creature until the start of your next turn (Q49).</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaSpellbladeSpell": "shootingStar"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!AMAaFzKO4ufyCD30"
+}

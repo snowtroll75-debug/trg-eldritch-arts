@@ -1,0 +1,51 @@
+{
+  "_id": "2qxIWtApx80qasOH",
+  "name": "Last Horizon",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Medicine 12 ranks, Temporal Reprieve",
+    "active": true,
+    "description": "<p><strong>ETERNAL-VIGIL FOCUS HEALING</strong></p>\n<p><strong>Prerequisites</strong> Medicine 12 ranks, Temporal Reprieve</p>\n<p><strong>Action</strong> 0 AP</p>\n<p><strong>Trigger</strong> you gain the dying condition</p>\n<p><strong>Frequency</strong> once per minute</p>\n<p><em>Your spirit lingers even after your body should have failed, clinging to the world for one final act.</em></p>\n<p>You may act normally and do not need to make a dying check. If you are not healed before the beginning of your next turn, the dying conditions acts as normal.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0, G7):</em> when you gain the Dying condition and this feat's Focus use is ready (and you have not used it in the last minute), you are asked. Yes spends the use: you stay conscious while Dying, and the Dying check at the start of your next turn is not rolled — that turn you act normally. At the end of that turn, if you are still Dying, Dying acts as normal (you fall unconscious and the next checks are rolled). Healed above 0 HP before then, Dying ends as usual. A Focus feat: one use, restored by Refocus or daily preparation.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Eternal Vigil, Focus, Healing",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "lastHorizon",
+      "eaBlock": 6,
+      "eaBookLine": 3668
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!2qxIWtApx80qasOH"
+}

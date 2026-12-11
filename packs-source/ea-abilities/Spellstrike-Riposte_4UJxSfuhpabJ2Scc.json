@@ -1,0 +1,45 @@
+{
+  "_id": "4UJxSfuhpabJ2Scc",
+  "name": "Spellstrike Riposte",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>FOCUS INVOCATION</strong></p>\n<p>Action R; Trigger A creature within your melee reach makes a melee attack against you and misses.</p>\n<p>Expend 1 PP to immediately make a melee Strike. If this Strike hits, you may also channel a cantrip through the attack as a free action, adding any damage as secondary.</p>\n<p>Be aware that this strike ignores Multiple Attack Penalty.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> when a creature misses you with a melee Strike, or with a Touch-range spell attack, from within your melee reach, you are asked while your reaction, this Focus use and 1 PP are ready (no PP once a round with Duellist's Supremacy, Q114: the Focus use is still spent). Yes: you choose one of your known damaging cantrips to channel (or none) and a melee weapon, and make a Strike at it that ignores the Multiple Attack Penalty; the reaction, Focus use and PP are spent once the Strike is made (a Strike the core refuses costs nothing). The cantrip is not cast: if the Strike hits, the cantrip's printed damage is added as secondary damage of its type (M26). Duellist's Focus adds its +1 (+2 against a spell attack); Duellist's Supremacy gives advantage against your Spellblade's Mark; Rippling Counter follows a critical hit. A reach weapon's reach is the core Strike's own check.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "traits": "Focus, Invocation"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 6,
+      "eaBookSidebar": 14,
+      "eaAutomation": "spellstrikeRiposte"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!4UJxSfuhpabJ2Scc"
+}

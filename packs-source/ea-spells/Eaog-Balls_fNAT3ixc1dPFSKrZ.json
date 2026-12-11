@@ -1,0 +1,220 @@
+{
+  "_id": "fNAT3ixc1dPFSKrZ",
+  "name": "Eaog Balls",
+  "img": "systems/trg-prime/assets/spells/alteration.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, verdant",
+    "category": "save",
+    "level": 0,
+    "ppCost": 18,
+    "castAP": 2,
+    "range": "60 feet",
+    "area": "",
+    "targets": "1 creature",
+    "duration": "1 minute (S)",
+    "defence": "Fortitude",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "condition",
+        "target": "targets",
+        "condition": "immobilised",
+        "onSave": [
+          "failure"
+        ],
+        "note": "(speed 0)"
+      },
+      {
+        "kind": "conditional",
+        "label": "Eaog Balls",
+        "target": "targets",
+        "onSave": [
+          "success"
+        ],
+        "grants": [
+          {
+            "kind": "disadvantage",
+            "label": "Eaog Balls",
+            "scope": "attack rolls until the spell ends",
+            "when": {
+              "checkTypes": [
+                "attack"
+              ]
+            },
+            "auto": true
+          }
+        ]
+      },
+      {
+        "kind": "conditional",
+        "label": "Eaog Balls",
+        "target": "targets",
+        "onSave": [
+          "failure"
+        ],
+        "grants": [
+          {
+            "kind": "disadvantage",
+            "label": "Eaog Balls",
+            "scope": "skill checks and attack rolls until the spell ends",
+            "when": {
+              "checkTypes": [
+                "attack",
+                "skill"
+              ]
+            },
+            "auto": true
+          }
+        ]
+      },
+      {
+        "kind": "condition",
+        "target": "targets",
+        "condition": "stunned",
+        "onSave": [
+          "fumble"
+        ],
+        "value": 3
+      },
+      {
+        "kind": "condition",
+        "target": "targets",
+        "condition": "immobilised",
+        "onSave": [
+          "fumble"
+        ]
+      },
+      {
+        "kind": "condition",
+        "target": "targets",
+        "condition": "recurring",
+        "onSave": [
+          "success"
+        ],
+        "formula": "1d6",
+        "damageType": "force"
+      },
+      {
+        "kind": "condition",
+        "target": "targets",
+        "condition": "recurring",
+        "onSave": [
+          "failure"
+        ],
+        "formula": "2d6",
+        "damageType": "force"
+      },
+      {
+        "kind": "condition",
+        "target": "targets",
+        "condition": "recurring",
+        "onSave": [
+          "fumble"
+        ],
+        "formula": "3d6",
+        "damageType": "force"
+      },
+      {
+        "kind": "condition",
+        "target": "targets",
+        "condition": "recurring",
+        "onSave": [
+          "success",
+          "failure",
+          "fumble"
+        ],
+        "formula": "2d8",
+        "damageType": "coldfire",
+        "unlockedBy": "eaEaogColdfire"
+      },
+      {
+        "kind": "speedHalve",
+        "target": "targets",
+        "onSave": [
+          "critical"
+        ],
+        "note": "speed halved",
+        "duration": "until the end of its next turn"
+      },
+      {
+        "kind": "speedHalve",
+        "target": "targets",
+        "onSave": [
+          "success"
+        ],
+        "note": "speed halved"
+      },
+      {
+        "kind": "note",
+        "onSave": [
+          "fumble"
+        ],
+        "text": "It automatically fails Strength- and Dexterity-based checks while affected — by hand."
+      },
+      {
+        "kind": "note",
+        "text": "The cracking and collapsing ground is the GM's."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "you ignite the Eaog with mystical fire, causing the target suffers an additional 2d8 recurring coldfire damage at the start of each of its turns.",
+        "mods": {
+          "unlocks": [
+            "eaEaogColdfire"
+          ]
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Alteration, Force, Save",
+    "description": "<p><strong>ALTERATION FORCE SAVE</strong></p>\n<p><strong>Tradition</strong> arcane, verdant</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 60 feet</p>\n<p><strong>Targets</strong> 1 creature</p>\n<p><strong>Duration</strong> 1 minute (S)</p>\n<p><strong>Saving Throw</strong> Fortitude</p>\n<p>You invoke the power of Eaog, a rare crystal with unique magical resistance, forming a spectral weight that crushes the target’s most vulnerable areas. The force is so intense that it feels like a massive, cold stone bearing down on the target’s core, rendering movement and concentration nearly impossible. The result of the spell is based upon the targets saving throw:</p>\n<p><strong>Critical</strong> The target’s speed is halved until the end of their next turn.</p>\n<p><strong>Success</strong> The target’s speed is halved, and they have disadvantage on attack rolls until the spell ends. The target also takes 1d6 recurring force damage.</p>\n<p><strong>Failure</strong> The target’s speed becomes 0, and they have disadvantage on all skill checks and attack rolls. The ground beneath them may begin to crack, depending on its durability. The target takes 2d6 recurring force damage.</p>\n<p><strong>Fumble</strong> The target is stunned 3 and immobilised, overwhelmed by the crushing force of Eaog. They automatically fail any Strength or Dexterity based checks while affected. The target takes 3d6 recurring force damage and any fragile terrain beneath them begins to collapse under the immense pressure.</p>\n<p>Any attempts to dispel this spell are made at disadvantage.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> you ignite the Eaog with mystical fire, causing the target suffers an additional 2d8 recurring coldfire damage at the start of each of its turns.</p>\n<p><em>Partly automated (0.16.0, TRG Prime 3.692.0):</em> the target rolls a Fortitude save. Critical — its speed is halved until the end of its next turn. While you sustain the spell: Success — its speed is halved, disadvantage on attack rolls and 1d6 recurring force damage; Failure — speed 0 (immobilised), disadvantage on skill checks and attack rolls, 2d6 recurring force; Fumble — stunned 3 and immobilised, 3d6 recurring force. With the +2 PP option, a Success or worse also gives 2d8 recurring coldfire damage. As Graham ruled (Q150, now TRG Prime 3.685.0's rule), the force and the coldfire are two totals of two types, each with its own flat check; the recurring damage is dealt in the end phase, as all recurring damage is. A Dispel aimed at this spell offers a tick for disadvantage (the core's dispel bias). A halved speed is each of its speeds, after armour and load, rounded down to 5 feet (TRG Prime 3.692.0), as the Failure's speed 0 is the immobilised condition that stops every kind of movement; two halvings do not quarter it. <em>By hand:</em> the Fumble's automatic failure of Strength- and Dexterity-based checks; the cracking ground.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "eaogBalls"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!fNAT3ixc1dPFSKrZ"
+}

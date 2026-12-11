@@ -1,0 +1,75 @@
+{
+  "_id": "i7ajqapSfOlNcwBr",
+  "name": "Ley Sever",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": 2,
+    "range": "60 feet",
+    "area": "",
+    "targets": "1 creature, object, or magical effect",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Your casting check's total is the Counteract DC against one ongoing spell or effect: Critical, it collapses and cannot be recast for 1 minute; Success, one variable (duration, area …) is halved; Failure, it persists. Applied by hand."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "affects up to 3 targets within 30 feet of each other.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Archmage",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Archmage, Utility",
+    "description": "<p><strong>ARCHMAGE UTILITY</strong></p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 60 feet</p>\n<p><strong>Targets</strong> 1 creature, object, or magical effect</p>\n<p>You disrupt the ley currents that empower magic, slicing through wards, enchantments, or bonds. Your Cast a Spell result is used as a Counteract DC against an ongoing spell or effect with the following results:</p>\n<p><strong>Critical</strong> The effect collapses entirely and cannot be recast for 1 minute.</p>\n<p><strong>Success</strong> One variable of the spell is halved (duration, area of effect etc).</p>\n<p><strong>Failure</strong> The effect flickers but persists.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> affects up to 3 targets within 30 feet of each other.</p>\n<p><em>Not automated:</em> the spell is cast and its check rolled, but TRG Prime has no counteract against an ongoing spell or effect that halves one of its variables; read the result off the casting check and apply it by hand (the +2 PP option likewise).</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!i7ajqapSfOlNcwBr"
+}

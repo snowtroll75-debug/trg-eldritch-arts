@@ -1,0 +1,76 @@
+{
+  "_id": "eBlZNPAfCcNkpDsO",
+  "name": "Elemental Surge",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>Elemental Surge:</strong> You add your Charisma ability score as a racial bonus to all spell damage rolls.</p>\n<p><em>Automated (TRG Prime 3.675.0):</em> your Charisma total is added as a racial bonus to each spell's damage roll, named on the card. A spell's second pool, splash and recurring damage are not its damage roll and take nothing; healing is not damage.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Emberkin",
+    "sourceClass": "",
+    "traits": ""
+  },
+  "effects": [
+    {
+      "_id": "2kBsNCaCLUzMpLnp",
+      "name": "Elemental Surge: spell damage + Charisma",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "spellDamageBonus": {
+            "label": "Elemental Surge",
+            "valueFrom": "charisma",
+            "type": "race"
+          }
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "You add your Charisma ability score as a racial bonus to all spell damage rolls.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!eBlZNPAfCcNkpDsO.2kBsNCaCLUzMpLnp"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!eBlZNPAfCcNkpDsO"
+}

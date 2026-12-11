@@ -1,0 +1,84 @@
+{
+  "_id": "xMtU43pe01pUckYC",
+  "name": "Weakened Element",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 5,
+    "castAP": 1,
+    "range": "30 feet",
+    "area": "",
+    "targets": "1 creature",
+    "duration": "Sustained (1 minute)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "The target gains weakness to acid, cold, electricity or fire (sonic or force with the warps) while you sustain the hex. Applied by hand."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "you may also select sonic damage.",
+        "mods": {}
+      },
+      {
+        "ppCost": 4,
+        "text": "you may also select force damage.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": false,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Hex, Utility",
+    "description": "<p><strong>HEX UTILITY</strong></p>\n<p><strong>Cast</strong> 1 AP (somatic)</p>\n<p><strong>Range</strong> 30 feet</p>\n<p><strong>Targets</strong> 1 creature</p>\n<p><strong>Duration</strong> Sustained (1 minute)</p>\n<p>You draw power from the natural forces around you and weaken the creatures’ innate resistances to the elements. The target gains weakness to either acid, cold, electricity, or fire, whilst you sustain the spell.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> you may also select sonic damage.</p>\n<p><strong>+4 PP:</strong> you may also select force damage.</p>\n<p><em>Not automated:</em> TRG Prime's defence rail grants a named type and has no chooser (as Resist Energy's note says); add the weakness to the target by hand.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaHex": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!xMtU43pe01pUckYC"
+}

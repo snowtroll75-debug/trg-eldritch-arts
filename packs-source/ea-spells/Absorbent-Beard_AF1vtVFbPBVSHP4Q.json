@@ -1,0 +1,79 @@
+{
+  "_id": "AF1vtVFbPBVSHP4Q",
+  "name": "Absorbent Beard",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 3,
+    "castAP": 2,
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "until next daily preparation",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Storing a potion is a 1 AP manipulate action; drinking it a 0 AP action. Kept by hand."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "you may store an additional potion or fluid (max 3). Drinking the last stored liquid ends the effect.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Curse, Hex, Utility",
+    "description": "<p><strong>CURSE HEX UTILITY</strong></p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Duration</strong> until next daily preparation</p>\n<p>This hex causes your beard (or your hair or eyebrows, if you don’t have a beard) to become incredibly absorbent. After invoking the hex, you may, as a 1 AP manipulate action, pour a potion into your beard (or your hair or eyebrows) to store it for up to 24 hrs. At any time during those 24 hrs, you may drink the potion as a 0 AP (free) action. Alternatively, you may store water, ale, or any other liquid for easy retrieval. Drinking any liquid from your beard (or eyebrows) immediately ends the effect.</p>\n<p>Be aware that if you don’t have any hair on your head or face, this</p>\n<p>hex fails.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> you may store an additional potion or fluid (max 3). Drinking the last stored liquid ends the effect.</p>\n<p><em>Not automated:</em> storing a potion or liquid and drinking it are kept by hand; the hex lasts until your next daily preparation.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaHex": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!AF1vtVFbPBVSHP4Q"
+}

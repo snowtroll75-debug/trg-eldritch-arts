@@ -1,0 +1,65 @@
+{
+  "_id": "B1HsAGc00slgin2Q",
+  "name": "Rod of Focused Spell I",
+  "img": "icons/svg/lightning.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 3,
+    "price": 1800,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Magical, Rod",
+    "description": "<p><strong>ROD OF FOCUSED SPELL I</strong> (INVESTED, MAGICAL, ROD)</p>\n<p><strong>Level</strong> 7; <strong>Price</strong> 1,800 gp; <strong>Usage</strong> held in 1 hand; <strong>Weight</strong> 3 lbs; <strong>Activate</strong> You cast a spell of PP 4 or less; <strong>Action</strong> Free; <strong>Effect</strong> You may expend 2 PP from the rod to apply the focused spell Metamagic feat. This does not increase the casting DC of the spell or cost you any PP.</p>\n<p><em>A slender rod of polished ash capped with a single flawless gem, it sharpens the wielder’s will, channelling their magic into a single, unerring point.</em></p>\n<p><strong>Power Points</strong> 10; <strong>Recharge</strong> 1 per day</p>\n<p><em>Automated (0.15.0, TRG Prime 3.690.0):</em> Offered in the Warp? dialog on a spell of PP 4 or less: Focused Spell (advantage on the casting check), paid 2 PP from the rod.</p>",
+    "slot": "",
+    "uses": 10,
+    "itemSize": "medium",
+    "itemLevel": 7,
+    "heldHands": 1,
+    "formulae": "",
+    "spellbookContainer": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "chargedItem": {
+        "kind": "rod",
+        "maximumPP": 10,
+        "flexible": false,
+        "recharge": 1,
+        "printedRecharge": 1,
+        "printedPowerPoints": 10,
+        "correctedFromPrinted": false,
+        "spells": [],
+        "metamagic": {
+          "kind": "focusedspell",
+          "maxPP": 4,
+          "cost": 2
+        }
+      }
+    },
+    "trg-eldritch-arts": {
+      "charged9c": "ROD OF FOCUSED SPELL I"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.690.0",
+    "createdTime": 1785700000000,
+    "modifiedTime": 1785700000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!B1HsAGc00slgin2Q"
+}

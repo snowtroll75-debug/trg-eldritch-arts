@@ -1,0 +1,52 @@
+{
+  "_id": "PV7uzscz27zr78fQ",
+  "name": "High Mage",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BSB +4, Non-Sorcerer",
+    "active": true,
+    "description": "<p><strong>ADEPT</strong></p>\n<p><strong>Prerequisites</strong> BSB +4, Non-Sorcerer</p>\n<p><strong>Progression Requirements</strong> Birthright skill +10 ranks</p>\n<p><em>You have unlocked hidden magical potential.</em></p>\n<p>You select any one of the Sorcerer birthrights that you meet the minimum ability score requirement for. You add the birthrights specialist spell to your repertoire. This spell is treated as a High Magic spell.</p>\n<p>Furthermore, you gain one of the birthrights class skills (this has no effect if the skill is already a class skill).</p>\n<p>Finally, you may also learn feats which are available only to the Sorcerer (Adept) class.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> Not offered to a Sorcerer (\"Non-Sorcerer\", a registered check). <strong>Use</strong> chooses one Sorcerer birthright whose first key ability you have at +2 or more (Wild is not offered: it has no fixed spell, Q100), then one of its two birthright skills, which becomes a class skill. The birthright's specialist spell is added to your spells with the Highmagic trait, cast as High Magic. The pick counts as having that Birthright for the Sorcerer feats that ask for it (Blood of the Wyrm, Q100); a Dragon pick also asks your dragon type. You may take feats open to the Sorcerer (Adept). The progression line \"Birthright skill +10 ranks\" is read as the class skill this archetype granted at 10 ranks (the core's \"Gained class skill\"): until you have chosen it, no other archetype is offered. Using the Use again changes the pick.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Adept",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": "",
+    "progressionRequirements": "Gained class skill +10 ranks"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "highMage",
+      "eaBlock": 6,
+      "eaBookLine": 3052
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!PV7uzscz27zr78fQ"
+}

@@ -1,0 +1,91 @@
+{
+  "_id": "NnX0vF2eduLjpA1A",
+  "name": "Rite of Echoed Shadows",
+  "img": "systems/trg-prime/assets/spells/shadow.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 8,
+    "castAP": "2 hours",
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "1 day",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Once settled, the echo: participants within have advantage on Stealth; an enemy's first entry, a penalty to attacks."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 4,
+        "text": "duration increases to 1 week.",
+        "mods": {
+          "durationText": "1 week"
+        }
+      },
+      {
+        "ppCost": 6,
+        "text": "participants become invisible while within the zone but take 4d6 essence damage (basic Fort) if they leave the zone.",
+        "mods": {
+          "unlocks": [
+            "ea8b:echoInvisible"
+          ]
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": false,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Ritual, Shadow, Utility",
+    "description": "<p><strong>RITUAL SHADOW UTILITY</strong></p>\n<p><strong>Tradition</strong> ethereal</p>\n<p><strong>Cast</strong> 2 hours (material, verbal, secondary casters)</p>\n<p><strong>Area</strong> 60-ft radius</p>\n<p><strong>Duration</strong> 1 day</p>\n<p><strong>Cost</strong> a cracked mirror placed under moonlight, 50 gp.</p>\n<p>Creates a distorted echo of reality. Participants gain advantage on Stealth checks within the area. An enemy that enters the radius of the spell for the first time takes a -2-circumstance penalty to attack checks for 1 minute.</p>\n<p><strong>Critical</strong> area extends to 300 ft, penalty increases to –4.</p>\n<p><strong>Partial</strong> area shrinks to 30 ft, duration 1 hour.</p>\n<p><strong>Failure</strong> one Shadow appears for every ritual caster and attack.</p>\n<p><strong>Blunder</strong> a tear opens in the shadescape, summoning a powerful entity (PP cost of ritual +4 in level) and attempts to kill the ritual casters.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+4 PP:</strong> duration increases to 1 week.</p>\n<p><strong>+6 PP:</strong> participants become invisible while within the zone but take 4d6 essence damage (basic Fort) if they leave the zone.</p>\n<p><em>Automated, with a choice (0.12.0, TRG Prime 3.687.0):</em> Performed as a Magic Ritual (Magic Ritual on the spell; never as a standard casting, Q8), its cap at Success lifted (M30). The ritual dialog ticks who takes part: the secondary casters entered (they share a failure's damage, each at its own level DC — C3, Q173), and the other creatures taking part (the participants, with the casters). Its Cost is checked before the roll and taken whatever the degree (Q174) (50 gp). Once settled, a Region of a 60-foot radius around the ritual site for 1 day (1 week with the +4 PP option): each participant within it has advantage on Stealth checks (an effect while inside); an enemy of yours entering it for the first time takes −2 circumstance to attack checks for 1 minute. <strong>Critical</strong> (and Heroic): 300 feet, −4; <strong>Partial</strong>: 30 feet, 1 hour (its printed partial takes effect with no pp lost (q171, h13)). The +6 PP option: participants are invisible while within it, and one leaving takes 4d6 essence (basic Fortitude, at its own level DC). <strong>Failure</strong> (and Fumble, m42): \"one Shadow appears for every ritual caster and attacks\" — a card with the count (a Shadow is Fiends & Fables', M54); <strong>Blunder</strong>: a card naming the entity's level (the ritual's PP + 4). <em>By hand:</em> placing the Shadows or the entity.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "riteOfEchoedShadows"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!NnX0vF2eduLjpA1A"
+}

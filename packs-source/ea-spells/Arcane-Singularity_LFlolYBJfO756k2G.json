@@ -1,0 +1,73 @@
+{
+  "_id": "LFlolYBJfO756k2G",
+  "name": "Arcane Singularity",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "save",
+    "level": 0,
+    "ppCost": 3,
+    "castAP": 2,
+    "range": "60 feet",
+    "area": "10-foot radius burst",
+    "targets": "",
+    "duration": "",
+    "defence": "Basic Reflex",
+    "baseDamage": "1d8",
+    "damage": {
+      "formula": "2d8",
+      "type": "force",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "condition",
+        "target": "targets",
+        "condition": "prone",
+        "onSave": [
+          "fumble"
+        ]
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Archmage",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Archmage, Force, Save",
+    "description": "<p><strong>ARCHMAGE FORCE SAVE</strong></p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 60 feet</p>\n<p><strong>Area</strong> 10-foot radius burst</p>\n<p><strong>Saving Throw</strong> Basic Reflex</p>\n<p><strong>Base Damage</strong> 1d8</p>\n<p>You collapse ley energies into a point, forming a crushing micro-singularity that drags everything inward before detonating. All targets in the singularity must make a basic Reflex to avoid 2d8 force damage and on a fumble they are knocked prone.</p>\n<p><em>Automated (TRG Prime 3.680.0):</em> every creature in the 10-foot burst rolls a basic Reflex save against 2d8 force damage, and a creature that fumbles is knocked prone.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!LFlolYBJfO756k2G"
+}

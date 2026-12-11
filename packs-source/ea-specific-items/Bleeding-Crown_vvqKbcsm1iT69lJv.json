@@ -1,0 +1,99 @@
+{
+  "_id": "vvqKbcsm1iT69lJv",
+  "name": "Bleeding Crown",
+  "img": "icons/svg/sword.svg",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 6,
+    "price": 5920,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "AR 2, Hand & a Half, Sweep",
+    "attackBonus": 0,
+    "damage": "1d8",
+    "damageType": "slashing",
+    "baseDamage": "1d8",
+    "damageTypeOverride": "",
+    "group": "Axe",
+    "category": "Martial",
+    "size": "medium",
+    "hands": 1,
+    "attackMode": "melee",
+    "twoHandedGrip": false,
+    "range": 0,
+    "armourRending": 0,
+    "proficiency": "",
+    "fumbleDC": 18,
+    "rangeIncrement": 0,
+    "itemLevel": 9,
+    "quality": "expert",
+    "material": "",
+    "superiorTraits": "",
+    "runes": "Potency II, Sanguine",
+    "loaded": false,
+    "magazine": 0,
+    "reloadProgress": 0,
+    "usedQuickLoadThisRound": false,
+    "spinBonus": 0,
+    "attackedThisTurn": false,
+    "natural": false,
+    "description": "<p><strong>BLEEDING CROWN</strong> (ALTERATION, INVESTED)</p>\n<p><strong>Level</strong> 9; <strong>Price</strong> 5,920 gp; <strong>Usage</strong> held weapon; <strong>Weight</strong> 6 lbs</p>\n<p><em>This cruelly serrated Battle Axe has a head shaped like a jagged crown, its edges perpetually dripping with blood that never falls. Whispered tales speak of it being forged for a warlord who sought to “reign through ruin.”</em></p>\n<p>The weapon has the following statistics:</p>\n<p><strong>AB</strong> +2; <strong>Damage</strong> 1d8+1 S; <strong>Size</strong> M; <strong>FDC</strong> 1<strong>8</strong></p>\n<p><strong>Traits</strong> AR 2, Hand & a Half, Sweep, Expert, Potency II, Sanguine</p>\n<p>When you damage a foe with this weapon, you inflict 1 bleed damage in addition to the strike. On a natural 20, this increases to 1d4 bleed damage.</p>\n<p><strong>Drawback</strong> If you go three rounds without striking a foe, you begin to bleed for 1d6.</p>\n<p><strong>Special</strong> The axe hungers constantly — when not fed with blood, it punishes its wielder with a cruel bleed of its own.</p>\n<p><em>Automated (0.14.0, TRG Prime 3.689.0):</em> Sanguine: Bleeding 1 when it damages a foe, 1d4 on a natural 20; its drawback is the rune's v1.6 one (three consecutive rounds in an encounter without striking a foe: Bleeding 1d6), not the old line it prints (Q206).</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "specificItem": {
+        "runes": [
+          {
+            "key": "potency",
+            "label": "Potency",
+            "tier": 2,
+            "printed": "Potency II"
+          },
+          {
+            "key": "eaSanguine",
+            "label": "Sanguine",
+            "tier": 1,
+            "printed": "Sanguine"
+          }
+        ],
+        "runeText": "Potency II, Sanguine",
+        "traits": [
+          "AR 2",
+          "Hand & a Half",
+          "Sweep",
+          "Expert",
+          "Potency II",
+          "Sanguine"
+        ],
+        "quality": "expert",
+        "material": "",
+        "printedItemBonus": 2
+      }
+    },
+    "trg-eldritch-arts": {
+      "specific9b": "BLEEDING CROWN"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.689.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!vvqKbcsm1iT69lJv"
+}

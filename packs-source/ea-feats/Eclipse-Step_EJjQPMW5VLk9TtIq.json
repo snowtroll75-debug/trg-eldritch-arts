@@ -1,0 +1,51 @@
+{
+  "_id": "EJjQPMW5VLk9TtIq",
+  "name": "Eclipse Step",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Survival 14 ranks, Grasping Shadows",
+    "active": true,
+    "description": "<p><strong>SHADE-MASTER SHADOW</strong></p>\n<p><strong>Prerequisites</strong> Survival 14 ranks, Grasping Shadows</p>\n<p><em>You dissolve entirely into shadow, moving as a living umbra.</em></p>\n<p>You may now use Fade Step as a Free action once per round, but only if you end your turn in dim light or darkness.</p>\n<p>Once per day, you may use Fade Step to teleport up to 120 ft as long as both the origin and destination are in shadow.</p>\n<p>After using the 120 ft Eclipse Step, you gain the Concealed condition until the start of your next turn.</p>\n<p><em>Automated (0.9.0):</em> Fade Step's Use offers <strong>free (0 AP)</strong> once a round, still spending its Focus use (Q114, m81), which must land in light 5 or less (Q120; ending your turn there is the GM's to police), and, once a day, a <strong>120-foot</strong> step from shadow to shadow, after which you are Concealed until the start of your next turn. The day's 120-foot step returns at daily preparation.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Shade Master, Shadow",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "eclipseStep",
+      "eaBlock": 6,
+      "eaBookLine": 3432
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!EJjQPMW5VLk9TtIq"
+}

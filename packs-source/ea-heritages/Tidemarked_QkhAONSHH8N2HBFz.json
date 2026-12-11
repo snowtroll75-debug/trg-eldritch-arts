@@ -1,0 +1,132 @@
+{
+  "_id": "QkhAONSHH8N2HBFz",
+  "name": "Tidemarked",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Tidemarked Emberkin reflect the rhythm and grace of the sea—fluid in thought and motion. Their movements are swift and sure, their speech calm and flowing. This agility makes them natural diplomats, scouts, and evasive combatants. However, they are typically lean and slight in frame, with little reliance on sheer physical strength. They succeed by navigating around problems rather than overpowering them. You gain resistance to cold damage and learn the Orb of Water cantrip. Your Dexterity increases by 1, and your Strength decreases by 1.</p>\n<p><em>Applied automatically:</em> resistance to cold; the adjustment Dex +1, Str -1. <em>Granted:</em> Orb of Water, cast with Spellcraft (the book's \"learn\"). Your element, for Elemental Symbiosis, is cold. <em>Language:</em> Aqualis, your heritage's elemental tongue (B1-1). Galeborne prints the same adjustment (EA-m3), built as printed.</p>",
+    "sourceRace": "Emberkin",
+    "abilityModifiers": "Dex +1, Str -1",
+    "grantedFeats": "",
+    "grantedSpells": "Orb of Water",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "Aqualis",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [
+    {
+      "_id": "6bWlVquWgUJksVin",
+      "name": "Tidemarked: racial adjustments",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.attributes.dexterity.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.strength.racial",
+          "mode": 2,
+          "value": "-1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Dex +1, Str -1",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!QkhAONSHH8N2HBFz.6bWlVquWgUJksVin"
+    },
+    {
+      "_id": "507C75az0PAoOKmD",
+      "name": "Tidemarked: resistances",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.combat.resistances",
+          "mode": 2,
+          "value": ", cold",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Resistance to cold.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!QkhAONSHH8N2HBFz.507C75az0PAoOKmD"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaElement": "cold"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!QkhAONSHH8N2HBFz"
+}

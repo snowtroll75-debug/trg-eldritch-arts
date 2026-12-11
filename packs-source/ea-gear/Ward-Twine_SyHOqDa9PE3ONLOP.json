@@ -1,0 +1,48 @@
+{
+  "_id": "SyHOqDa9PE3ONLOP",
+  "name": "Ward Twine",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 15,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p><strong>WARD TWINE</strong></p>\n<p>Coarse cord braided with small copper filings and dyed in ritual inks. Traditionally used to mark ward boundaries or reinforce summoning circles, it hums faintly when under strain from hostile magic. When used to outline a summoning circle, the circle’s effective DC increases by +1.</p>\n<p><em>Table:</em> 15 gp, size T, level 0, -. +1 DC for summoning circles reinforced with twine.</p>\n<p><em>Automated (0.4.0, TRG Prime 3.679.0):</em> a summoning circle outlined with it (ticked when you Inscribe Summoning Circle while carrying it) adds +1 to the Save DC of Summons spells cast from it — its \"effective DC\" (Graham's Q12).</p>",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "T",
+    "itemLevel": 0,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Goods",
+    "gearCategoryInferred": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!SyHOqDa9PE3ONLOP"
+}

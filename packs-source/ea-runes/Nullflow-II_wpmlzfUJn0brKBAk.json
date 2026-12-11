@@ -1,0 +1,58 @@
+{
+  "_id": "wpmlzfUJn0brKBAk",
+  "name": "Nullflow II",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 16000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Warding",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 12,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "description": "<p><strong>NULLFLOW</strong> (INVESTED, WARDING)</p>\n<p><strong>Usage</strong> inscribed onto armour; <strong>Activate</strong> Reaction; <strong>Trigger</strong> the wearer is targeted by a spell.</p>\n<p><em>The armour carries faint traces of void-forged sigils.</em></p>\n<p>Make a counteract check (rune level as counteract level); on a success the effect is suppressed against you for 1 minute, then resumes for any remaining duration\".</p>\n<p><strong>NULLFLOW II</strong> — Level 12; Price 16,000 gp. The rune may be activated twice per day.</p>\n<p><em>Automated (0.14.0, TRG Prime 3.689.0):</em> When a spell's check succeeds against the wearer — targeted, or with the wearer in its area (Q195) — they are asked to react: a Dispel (Power Manipulation) check against the spell's Casting DC, ±2 for each step between the rune's level and the spell's PP; on a success the spell does not land on them. Once / twice / three times a day. \"Then resumes for any remaining duration\" after 1 minute: the GM applies what remains, if anything does.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eaNullflow",
+        "tier": 2,
+        "on": [
+          "armour"
+        ],
+        "automation": "declared"
+      }
+    },
+    "trg-eldritch-arts": {
+      "rune9b": "eaNullflow"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.689.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!wpmlzfUJn0brKBAk"
+}

@@ -1,0 +1,83 @@
+{
+  "_id": "Sf2FZRF86DcwevYD",
+  "name": "Dimensional Assault",
+  "img": "systems/trg-prime/assets/spells/translocation.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": 2,
+    "range": "half your land speed",
+    "area": "",
+    "targets": "",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "On a Success or better you click a square within half your land speed, teleport there, and make a 0 AP melee Strike against a creature in your reach. The Spatial Awareness check is rolled from its card after the attack."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 1,
+        "text": "gain a +5-status bonus to the Spatial Awareness check.",
+        "mods": {
+          "unlocks": [
+            "eaSpatialAwareness5"
+          ]
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Spellblade",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": false,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Spellblade, Teleportation, Translocation, Utility",
+    "description": "<p><strong>SPELLBLADE TELEPORTATION TRANSLOCATION UTILITY</strong></p>\n<p><strong>Cast</strong> 2 AP (verbal)</p>\n<p><strong>Range</strong> half your land speed</p>\n<p>You make a short dimensional hop to better position yourself for an attack. Teleport to any square in range that's within reach of a creature and then make a 0 AP melee Strike against one creature within your reach.</p>\n<p>Be aware that you do not make a Spatial Awareness (Mental Focus) check until after you attack has been resolved.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+1 PP:</strong> gain a +5-status bonus to the Spatial Awareness check.</p>\n<p><em>Automated (0.7.0, TRG Prime 3.682.0):</em> cast it (2 AP); on a Success or better you click where you teleport (any square within half your land speed), then make a 0 AP melee Strike at a creature within your reach (your current target, if it is). Teleportation's Spatial Awareness (Mental Focus) check is on its own card, to roll once the attack has been resolved. With the +1 PP option, that check has a +5 status bonus. <em>Not checked:</em> that the square you choose is within reach of a creature — the GM's eye.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaSpellbladeSpell": "dimensionalAssault"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Sf2FZRF86DcwevYD"
+}

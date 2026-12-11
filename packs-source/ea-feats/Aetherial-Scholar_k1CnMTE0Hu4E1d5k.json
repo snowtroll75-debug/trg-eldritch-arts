@@ -1,0 +1,96 @@
+{
+  "_id": "k1CnMTE0Hu4E1d5k",
+  "name": "Aetherial Scholar",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>AETHERIAL</strong></p>\n<p><em>Your attunement to the Weave and the astral mysteries deepens your understanding of the forces that bind reality.</em></p>\n<p>You gain +1 racial bonus to Arcana, and Occultism skill checks. Additionally, you gain a +2 bonus to your racial specialist skill.</p>\n<p><em>Automated:</em> +1 racial to Arcana and Occultism. <strong>Use</strong> (once) puts the +2 on <strong>Astral Lore</strong>, the Aetherial's racial specialist skill, in its racial slot (read as racial, as the core's Scholar feats). If your sheet has no Astral Lore yet, the Use says so.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Aetherial",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "j7palc5lcxUVfljL",
+      "name": "Aetherial Scholar: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.arcana.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.occultism.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 racial bonus to Arcana and Occultism checks.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!k1CnMTE0Hu4E1d5k.j7palc5lcxUVfljL"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "aetherialScholar",
+      "eaBlock": 5,
+      "eaBookLine": 2140
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!k1CnMTE0Hu4E1d5k"
+}

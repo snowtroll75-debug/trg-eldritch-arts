@@ -1,0 +1,58 @@
+{
+  "_id": "5z21EPUmLPV1AKPD",
+  "name": "Binding Sigils III",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 16000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Enchantment, Invested",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 12,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "description": "<p><strong>BINDING SIGILS</strong> (ENCHANTMENT, INVESTED)</p>\n<p><strong>Usage</strong> inscribed onto armour</p>\n<p><em>Faint runes etched across the armour flare when hostile creatures attempt to break free of control.</em></p>\n<p>While wearing this armour, summoned or bound creatures under your control suffer a penalty on Will saves made to resist or escape your commands.</p>\n<p><strong>BINDING SIGILS III</strong> — Level 12; Price 16,000 gp. The penalty is -6.</p>\n<p><em>Automated (0.14.0, TRG Prime 3.689.0):</em> −2 / −4 / −6 on the DC 20 Will save a creature over your control levels makes to break free (Graham's Q197), while the armour is worn. A bound creature commanded against its nature saves as the GM rules: apply the same penalty.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eaBindingSigils",
+        "tier": 3,
+        "on": [
+          "armour"
+        ],
+        "automation": "declared"
+      }
+    },
+    "trg-eldritch-arts": {
+      "rune9b": "eaBindingSigils"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.689.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!5z21EPUmLPV1AKPD"
+}

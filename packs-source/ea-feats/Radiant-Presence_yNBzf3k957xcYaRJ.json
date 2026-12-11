@@ -1,0 +1,96 @@
+{
+  "_id": "yNBzf3k957xcYaRJ",
+  "name": "Radiant Presence",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Caelari Heritage",
+    "active": true,
+    "description": "<p><strong>AETHERIAL</strong></p>\n<p><strong>Prerequisites</strong> Caelari Heritage</p>\n<p><em>Your aura brings courage to those who fight by your side.</em></p>\n<p>You emanate light in a 10’ radius (increases the light level by 2 steps). Allies within the aura gain a +1-circumstance bonus to saving throws against effects with the fear trait.</p>\n<p><em>Automated (0.8.0):</em> you shed light in a 10-foot radius, raising the light level 2 steps (a light source of the module's, on your token), always on as printed (Graham's Q64). Each ally within 10 feet gains +1 circumstance to saves against an effect with the fear trait, applied by itself when the roll names the trait, and offered as a tick when it cannot tell. Offered only to a Caelari (C1).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Aetherial",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "radiantPresence",
+      "auras": [
+        {
+          "kind": "ally",
+          "radius": 10,
+          "name": "Radiant Presence",
+          "allyEffect": {
+            "conditionals": [
+              {
+                "kind": "modifier",
+                "label": "Radiant Presence",
+                "scope": "Saving throws against effects with the fear trait",
+                "auto": true,
+                "when": {
+                  "checkTypes": [
+                    "save"
+                  ],
+                  "traits": [
+                    "fear"
+                  ]
+                },
+                "value": 1,
+                "type": "circumstance"
+              },
+              {
+                "kind": "modifier",
+                "label": "Radiant Presence",
+                "scope": "Saving throws against an effect with the fear trait — tick if this save is one",
+                "auto": false,
+                "when": {
+                  "checkTypes": [
+                    "save"
+                  ],
+                  "not": {
+                    "traits": [
+                      "fear"
+                    ]
+                  }
+                },
+                "value": 1,
+                "type": "circumstance"
+              }
+            ]
+          }
+        }
+      ],
+      "eaBlock": 5,
+      "eaBookLine": 2530
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!yNBzf3k957xcYaRJ"
+}

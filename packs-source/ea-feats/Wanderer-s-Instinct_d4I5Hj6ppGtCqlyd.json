@@ -1,0 +1,98 @@
+{
+  "_id": "d4I5Hj6ppGtCqlyd",
+  "name": "Wanderer’s Instinct",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Survival 1 rank",
+    "active": true,
+    "description": "<p><strong>Prerequisites</strong> Survival 1 rank</p>\n<p>You gain a +2-circumstance bonus on Survival checks to avoid natural hazards, magical anomalies, and environmental effects. Furthermore, you gain a +1 bonus on checks made to detect hidden magical disturbances (such as ley lines, wild magic zones, or suppressed areas). Finally, once per day, when rolling Survival to navigate or track in an area infused with magical energy (ley lines, wild magic zones, ancient ruins, etc.), you gain advantage to the check.</p>\n<p><em>Automated:</em> the +2 circumstance is offered as a tick on Survival checks, and the +1 on checks to detect hidden magical disturbances. The +1 applies by itself to Ley Sense. <strong>Use</strong> (once a day) readies advantage, offered as a tick on your Survival checks: tick it on the check to navigate or track in an area infused with magical energy, and it is spent.</p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Wanderer’s Instinct",
+          "scope": "Survival checks to avoid natural hazards, magical anomalies and environmental effects — tick if so",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "survival"
+            ]
+          },
+          "value": 2,
+          "type": "circumstance"
+        },
+        {
+          "kind": "modifier",
+          "label": "Wanderer’s Instinct",
+          "scope": "Ley Sense: detecting hidden magical disturbances",
+          "auto": true,
+          "when": {
+            "actions": [
+              "leySense"
+            ]
+          },
+          "value": 1,
+          "type": "untyped"
+        },
+        {
+          "kind": "modifier",
+          "label": "Wanderer’s Instinct",
+          "scope": "Detecting hidden magical disturbances (ley lines, wild magic zones, suppressed areas) — tick if so",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "not": {
+              "actions": [
+                "leySense"
+              ]
+            }
+          },
+          "value": 1,
+          "type": "untyped"
+        }
+      ],
+      "eaAutomation": "wanderersInstinct"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!d4I5Hj6ppGtCqlyd"
+}

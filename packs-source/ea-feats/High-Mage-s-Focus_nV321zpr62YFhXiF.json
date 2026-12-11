@@ -1,0 +1,51 @@
+{
+  "_id": "nV321zpr62YFhXiF",
+  "name": "High Mage’s Focus",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>SORCERER</strong></p>\n<p><em>You've unlocked a deeper mastery of High Magic, giving you unparalleled control over your spells.</em></p>\n<p>You may select one High Magic spell you know and reduce its casting DC by 2 permanently. You may select an additional spell when your BSB reaches +10.</p>\n<p><em>Automated (0.9.0):</em> <strong>Use</strong> chooses one High Magic spell you know (a spell with the Highmagic trait on your sheet), kept on this feat; when your BSB reaches +10 a card reminds you, and the Use chooses a second. Casting a chosen spell, its casting check takes +2 against its Casting DC (the DC lowered by 2): the casting's degree only, not the spell attack's total. Not for an innate or item cast.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Sorcerer",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "highMagesFocus",
+      "eaBlock": 6,
+      "eaBookLine": 3608
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!nV321zpr62YFhXiF"
+}

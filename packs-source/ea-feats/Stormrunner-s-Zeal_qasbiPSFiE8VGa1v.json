@@ -1,0 +1,51 @@
+{
+  "_id": "qasbiPSFiE8VGa1v",
+  "name": "Stormrunner’s Zeal",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Galeborne Heritage",
+    "active": true,
+    "description": "<p><strong>ALTERATION ELECTRICITY EMBERKIN</strong></p>\n<p><strong>Prerequisites</strong> Galeborne Heritage</p>\n<p><em>Your blood races with lightning, and you move with the unbound swiftness of the skies.</em></p>\n<p>Whenever you take electricity damage, you gain a fly speed equal to your land speed until the end of your next turn.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> whenever you take electricity damage (any amount after your resistances; an immunity takes none), you gain a fly speed equal to your land speed until the end of your next turn. Taking electricity damage again lengthens it. If it ends while you are in the air and you have no other fly speed, your token is lowered and the core's Falling from Height is rolled for the height you fell.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Emberkin",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Alteration, Electricity",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "stormrunnersZeal",
+      "eaBlock": 5,
+      "eaBookLine": 2720
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!qasbiPSFiE8VGa1v"
+}

@@ -1,0 +1,113 @@
+{
+  "_id": "pvFXEgYnEtexCO3h",
+  "name": "Eldritch Mantle",
+  "img": "systems/trg-prime/assets/spells/warding.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 10,
+    "castAP": 2,
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "1 minute",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "defence",
+        "target": "self",
+        "field": "resistance",
+        "value": "physical"
+      },
+      {
+        "kind": "thorns",
+        "target": "self",
+        "label": "Eldritch Mantle",
+        "damage": "1d6",
+        "damageType": "force",
+        "save": {
+          "key": "fortitude",
+          "dc": "spell"
+        },
+        "reachFeet": 100,
+        "warpStep": {
+          "damage": "1d6"
+        }
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "increase the force damage by 1d6.",
+        "mods": {
+          "bonusValue": 1
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "the duration increases to 10 minutes.",
+        "mods": {
+          "durationText": "10 minutes"
+        }
+      },
+      {
+        "ppCost": 10,
+        "text": "you instead gain physical immunity.",
+        "mods": {
+          "defenceField": "immunity"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Force, Utility, Warding",
+    "description": "<p><strong>FORCE UTILITY WARDING</strong></p>\n<p><strong>Tradition</strong> arcane</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Duration</strong> 1 minute</p>\n<p>A barrier of arcane energy surrounds you, granting you physical resistance for the duration. If a creature strikes you with a melee attack, they must make a basic Fortitude save to avoid 1d6 force damage.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> increase the force damage by 1d6.</p>\n<p><strong>+2 PP:</strong> the duration increases to 10 minutes.</p>\n<p><strong>+10 PP:</strong> you instead gain physical immunity.</p>\n<p><em>Automated (0.10.0, TRG Prime 3.685.0):</em> you gain resistance to physical damage (Stoneskin's row), and a creature that strikes you with a melee attack rolls a basic Fortitude save at your Save DC against 1d6 force damage (H1). +2 PP: +1d6. +2 PP: 10 minutes. +10 PP: physical immunity instead.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "eldritchMantle"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!pvFXEgYnEtexCO3h"
+}

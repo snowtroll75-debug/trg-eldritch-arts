@@ -1,0 +1,51 @@
+{
+  "_id": "CKtGatucTkCcqxgo",
+  "name": "Threadcutter",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Arcana, Nature, Occultism or Religion 4 ranks",
+    "active": true,
+    "description": "<p><strong>Prerequisites</strong> Arcana, Nature, Occultism or Religion 4 ranks</p>\n<p><em>Rather than unravelling spells through raw force, you apply your deep understanding of a specific magical tradition to precisely sever its bonds.</em></p>\n<p>You may substitute your skill bonus in Arcana, Religion, Nature, or Occultism (based on your magical tradition) when making a Dispel check, instead of Power Manipulation. Choose one tradition when you take this feat; you may use the associated skill when attempting to counteract magical effects that fall within that tradition’s domain.</p>\n<p>You may select this feat multiple times, on each occasion selecting a different skill.</p>\n<p><em>Automated (0.8.0):</em> <strong>Use</strong> chooses this copy's tradition skill: Arcana, Nature, Occultism or Religion, a different one for each copy. It adds an ability, Threadcutter (that skill), and the Dispel action is then offered from that skill. Use it only against effects within that tradition's domain (yours and the GM's to judge). Using it again changes this copy's skill.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": true,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "threadcutter",
+      "eaBlock": 5,
+      "eaBookLine": 4674
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!CKtGatucTkCcqxgo"
+}

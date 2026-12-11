@@ -1,0 +1,51 @@
+{
+  "_id": "c2EhcCOMw1msVWHo",
+  "name": "Silent Spellstrike",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Stealth & Power Manipulation 4 ranks",
+    "active": true,
+    "description": "<p><strong>Prerequisites</strong> Stealth & Power Manipulation 4 ranks</p>\n<p><em>You have mastered the art of spell-ambush, shaping your magic so that it slips unseen through the shadows before erupting at the perfect moment. Where others give away their position with flashing light and thunder, you strike from silence.</em></p>\n<p>You may use the Sniping (Stealth) skill action with spells that have the Attack trait. When doing so, you must still meet all normal requirements for that action.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0; C15, Graham's Q86):</em> a critical on a spell attack (a spell with the Attack trait) against a creature within the spell's range opens Sniping (Stealth), as a ranged weapon's critical within its first range increment does. Sniping's other requirements are as for weapons: the target's state is the GM's to judge.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "spellSniping": true,
+      "eaBlock": 5,
+      "eaBookLine": 4594
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!c2EhcCOMw1msVWHo"
+}

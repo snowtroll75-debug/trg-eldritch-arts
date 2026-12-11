@@ -1,0 +1,50 @@
+{
+  "_id": "FX3CQg4WEKI8HOOx",
+  "name": "Catalyst Affinity",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><em>Your practice with catalysts makes you more resistant to their volatile backlashes.</em></p>\n<p>Whenever you suffer a backlash effect from a catalyst, reduce damage taken by 2 per character level, and reduce condition durations (such as stunned, dazed, slowed) by 1 round (minimum 1).</p>\n<p><em>Automated (0.13.0, TRG Prime 3.688.0):</em> read by every catalyst's backlash (Graham's Q191): the backlash's damage is reduced by 2 per character level in all (to no less than 0), each condition's duration in rounds is 1 round shorter (at least 1), and Stunned 3 becomes Stunned 2. Durations in minutes or hours are as printed. The backlash card shows each reduction.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 5,
+      "eaBookLine": 4330
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!FX3CQg4WEKI8HOOx"
+}

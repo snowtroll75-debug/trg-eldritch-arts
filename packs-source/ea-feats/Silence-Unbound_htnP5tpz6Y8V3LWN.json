@@ -1,0 +1,52 @@
+{
+  "_id": "htnP5tpz6Y8V3LWN",
+  "name": "Silence Unbound",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5, Ghostscale",
+    "active": true,
+    "description": "<p><strong>FOCUS SCAELYN</strong></p>\n<p><strong>Prerequisites</strong> Level 5, Ghostscale</p>\n<p><em>You wield silence as a weapon, not merely a veil.</em></p>\n<p>You may cast Silence as an innate spell with the focus trait.</p>\n<p><em>Automated (0.8.0):</em> Silence is added as an innate spell with the Focus trait (PP 4), with its own Focus use (Refocus or daily preparation restores it), at the core spell's own touch range (the Vel-tharis's \"self only\" is that heritage's, not this feat's). It leaves with the feat.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Scaelyn",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Silence",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "silenceUnbound",
+      "grantInnate": true,
+      "eaBlock": 5,
+      "eaBookLine": 2640
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!htnP5tpz6Y8V3LWN"
+}

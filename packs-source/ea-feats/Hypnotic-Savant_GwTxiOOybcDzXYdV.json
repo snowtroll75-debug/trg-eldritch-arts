@@ -1,0 +1,50 @@
+{
+  "_id": "GwTxiOOybcDzXYdV",
+  "name": "Hypnotic Savant",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Diplomacy 6 ranks",
+    "active": true,
+    "description": "<p><strong>Prerequisites</strong> Diplomacy 6 ranks</p>\n<p><em>Your practice in bending the will of others through suggestion approaches true enchantment magic.</em></p>\n<p>When you implant a suggestion, its base duration increases by 10 minutes. On a critical result, instead of 30 minutes, the effect lasts 1 hour. When helping with Memory Recall, your subject also regains 1 PP if they are a spellcaster.</p>\n<p><em>Automated (0.8.0):</em> after Hypnotism: Implant Suggestion, a card gives the suggestion's duration with this feat, in place of the one above it: Success 11 minutes (the Suggestion spell's 1 minute, +10), Partial 15 minutes, Critical 1 hour (instead of 30 minutes), Heroic 1 hour 10 minutes. After Memory Recall at Success or better, a subject with a caster level regains 1 PP, up to its maximum (said for the GM when the subject is not yours to change).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 5,
+      "eaBookLine": 4450
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!GwTxiOOybcDzXYdV"
+}

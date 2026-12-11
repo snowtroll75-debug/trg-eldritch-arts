@@ -1,0 +1,58 @@
+{
+  "_id": "2mYhAqKkY4mVp6z0",
+  "name": "Chrono",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 17000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alteration, Invested",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 13,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "description": "<p><strong>CHRONO</strong> (ALTERATION, INVESTED)</p>\n<p><strong>Level</strong> 13; <strong>Price</strong> 17,000 gp; <strong>Usage</strong> any weapon; <strong>Activate</strong> Command 0 AP</p>\n<p><em>Time itself falters at the weapon’s swing, granting the wielder stolen moments of action.</em></p>\n<p>You gain the quickened condition which may only be used to make an action with the attack trait.</p>\n<p><strong>Drawback</strong> At the end of each turn that you use this rune; you must make an Exhaustion check. Each consecutive round, the difficulty of this check increases by one step (easy to medium to hard etc).</p>\n<p>Be aware that if you gain the fatigued condition you cannot activate this rune and if it is already running, its effect immediately ends.</p>\n<p><em>Automated (0.14.0, TRG Prime 3.689.0):</em> Activate (Command, 0 AP): you are Quickened, its AP for a Strike only, from your next turn while it runs (Q200: until you end it, free, or become Fatigued). At the end of each of your turns it runs, an Exhaustion check: Easy, one step harder each consecutive turn. Fatigued ends it and it cannot be activated.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eaChrono",
+        "tier": 1,
+        "on": [
+          "weapon"
+        ],
+        "automation": "declared"
+      }
+    },
+    "trg-eldritch-arts": {
+      "rune9b": "eaChrono"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.689.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!2mYhAqKkY4mVp6z0"
+}

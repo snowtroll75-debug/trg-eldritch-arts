@@ -1,0 +1,53 @@
+{
+  "_id": "unxCnBeXupyF3tPg",
+  "name": "Fatespinner",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Sense Motive 4 ranks",
+    "active": true,
+    "description": "<p><strong>ADEPT DIVINER SORCERER WITCH</strong></p>\n<p><strong>Prerequisites</strong> Sense Motive 4 ranks</p>\n<p><strong>Progression Requirements</strong> Sense Motive +10 ranks</p>\n<p><em>You wield the delicate strands of destiny like a skilled weaver, subtly altering the flow of events. Your unique connection to fate allows you to predict outcomes, intervene in critical moments, and twist the threads of reality itself. With your unshakable conviction and mastery of high magic, you bend fate to your will, guiding your allies and hindering your enemies in equal measure.</em></p>\n<p>Your ability to glimpse the threads of fate increases your maximum conviction pool by 1. Furthermore, you may use a conviction point to reroll a failed skill check as long as it is not either a blunder result or an unmodified 1. Finally, you gain Foreseen Danger class ability.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> your conviction pool's maximum is 1 higher (the core's declared `convictionPool`; the point arrives with the feat). When one of your skill checks fails (Failure or Fumble; not a Blunder, and not when the d20 showed an unmodified 1) and you may spend a conviction point (one a round in combat), you are asked: yes spends it and the check is rerolled, and the second result stands (the core's rule for every reroll). <em>Granted:</em> Foreseen Danger. The DIVINER trait names no class and opens nothing. <em>Progression:</em> Sense Motive +10 ranks.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Adept, Diviner, Sorcerer, Witch",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "Foreseen Danger",
+    "grantedFeats": "",
+    "progressionRequirements": "Sense Motive +10 ranks"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "fatespinner",
+      "convictionPool": 1,
+      "eaBlock": 6,
+      "eaBookLine": 2998
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!unxCnBeXupyF3tPg"
+}

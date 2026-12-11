@@ -1,0 +1,96 @@
+{
+  "_id": "GUy534sDtdQUxXqf",
+  "name": "Whispering Hollow",
+  "img": "icons/svg/statue.svg",
+  "type": "armour",
+  "system": {
+    "quantity": 1,
+    "weight": 19,
+    "price": 26200,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 135,
+      "max": 135
+    },
+    "traits": "Ashbone, Full, Metal, Rigid, Lightweight, Master, Potency III, Comfort, Soul Warding",
+    "category": "Medium",
+    "coversTorso": true,
+    "coversArms": true,
+    "coversLegs": true,
+    "isHelmet": false,
+    "speedPenalty": 0,
+    "material": "ashbone",
+    "dr": 4,
+    "hardness": 0,
+    "penalty": -2,
+    "proficiency": "",
+    "maxDexBonus": 7,
+    "itemLevel": 13,
+    "quality": "master",
+    "superiorTraits": "",
+    "runes": "Potency III, Comfort, Soul Warding",
+    "description": "<p><strong>WHISPERING HOLLOW</strong> (INVESTED, MAGICAL)</p>\n<p><strong>Level</strong> 13; <strong>Price</strong> 26,200 gp; <strong>Usage</strong> worn armour; <strong>Weight</strong> 19 lbs</p>\n<p><em>This suit of pale Ashbone scale mail is carved from the fossilised remains of colossal beings. The porous plates are etched with faint sigils, and when struck, the armour seems to sigh with ancient whispers, as though remembering the titans from which it was hewn.</em></p>\n<p>This Scalemail has the following statistics:</p>\n<p><strong>ACP</strong> -2; <strong>MAX DEX</strong> 7; <strong>DR</strong> 4; <strong>DB</strong> +3; <strong>HP</strong> 135</p>\n<p><strong>Traits</strong> Ashbone, Full, Metal, Rigid, Lightweight, Master, Potency III, Comfort, Soul Warding</p>\n<p>The armour grants you advantage on all fatigue checks made for sleeping in armour. Furthermore, you gain resistance to essence damage.</p>\n<p><em>Automated (0.14.0, TRG Prime 3.689.0):</em> Comfort (Sleeping in Armour with advantage; Max Dex +1 on top of the printed 7, Q206), Soul Warding (essence resistance), Ashbone (Eldritch Arts' material).</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "specificItem": {
+        "runes": [
+          {
+            "key": "potency",
+            "label": "Potency",
+            "tier": 3,
+            "printed": "Potency III"
+          },
+          {
+            "key": "eaComfort",
+            "label": "Comfort",
+            "tier": 1,
+            "printed": "Comfort"
+          },
+          {
+            "key": "eaSoulWarding",
+            "label": "Soul Warding",
+            "tier": 1,
+            "printed": "Soul Warding"
+          }
+        ],
+        "runeText": "Potency III, Comfort, Soul Warding",
+        "traits": [
+          "Ashbone",
+          "Full",
+          "Metal",
+          "Rigid",
+          "Lightweight",
+          "Master",
+          "Potency III",
+          "Comfort",
+          "Soul Warding"
+        ],
+        "quality": "master",
+        "material": "ashbone",
+        "printedItemBonus": 3
+      }
+    },
+    "trg-eldritch-arts": {
+      "specific9b": "WHISPERING HOLLOW"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.689.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!GUy534sDtdQUxXqf"
+}

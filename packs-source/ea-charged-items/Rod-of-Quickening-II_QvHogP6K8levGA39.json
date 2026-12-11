@@ -1,0 +1,65 @@
+{
+  "_id": "QvHogP6K8levGA39",
+  "name": "Rod of Quickening II",
+  "img": "icons/svg/lightning.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 2,
+    "price": 50000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Magical, Rod",
+    "description": "<p><strong>ROD OF QUICKENING II</strong> (INVESTED, MAGICAL, ROD)</p>\n<p><strong>Level</strong> 16; <strong>Price</strong> 50,000 gp; <strong>Usage</strong> held in 1 hand; <strong>Weight</strong> 2 lbs; <strong>Activate</strong> You cast a spell of PP 8 or less that has an AP cost of 1 or 2; <strong>Action</strong> Free; <strong>Effect</strong> You may expend 2 PP from the rod to apply the quicken Metamagic feat to the spell. This does not increase the casting DC of the spell or cost you any PP.</p>\n<p><em>This rod is a slender, six‑inch length of polished steel, its smooth shaft engraved with spiralling glyphs that pulse faintly with cobalt light.</em></p>\n<p><strong>Power Points</strong> 10; <strong>Recharge</strong> 1 per day</p>\n<p><em>Automated (0.15.0, TRG Prime 3.690.0):</em> Quicken from the rod for 2 PP on a spell of PP 8 or less with an AP cost of 2 (a 1 AP spell cannot be quickened, R12).</p>",
+    "slot": "",
+    "uses": 10,
+    "itemSize": "medium",
+    "itemLevel": 16,
+    "heldHands": 1,
+    "formulae": "",
+    "spellbookContainer": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "chargedItem": {
+        "kind": "rod",
+        "maximumPP": 10,
+        "flexible": false,
+        "recharge": 1,
+        "printedRecharge": 1,
+        "printedPowerPoints": 10,
+        "correctedFromPrinted": false,
+        "spells": [],
+        "metamagic": {
+          "kind": "quicken",
+          "maxPP": 8,
+          "cost": 2
+        }
+      }
+    },
+    "trg-eldritch-arts": {
+      "charged9c": "ROD OF QUICKENING II"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.690.0",
+    "createdTime": 1785700000000,
+    "modifiedTime": 1785700000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!QvHogP6K8levGA39"
+}

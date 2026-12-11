@@ -1,0 +1,50 @@
+{
+  "_id": "t8wUKFwhE8y3JfwG",
+  "name": "Catalyst Crafting",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Crafting 1 rank, BSB +1",
+    "active": true,
+    "description": "<p><strong>Prerequisites</strong> Crafting 1 rank, BSB +1</p>\n<p><em>You understand the delicate alchemy, carving, and refinement needed to transform rare materials into catalysts.</em></p>\n<p>You gain the Catalyst Item Create specialty and may make catalysts using the crafting skill. To make a catalyst, you must have the relevant formula and any rare materials required.</p>\n<p><em>Not automated:</em> TRG Prime's Create action has a fixed list of item types, and a catalyst is not one of them: make one as a Mundane Item through Crafting, at the catalyst's level and price (the Catalysts table). Holding this feat, the formula and any rare materials is the table's to check.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 5,
+      "eaBookLine": 4342
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!t8wUKFwhE8y3JfwG"
+}

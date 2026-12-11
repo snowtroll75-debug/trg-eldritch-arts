@@ -1,0 +1,105 @@
+{
+  "_id": "nzHXHX2ENzdRVO2B",
+  "name": "Soulrend",
+  "img": "icons/svg/sword.svg",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 14,
+    "price": 26013,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Reach, Versatile P",
+    "attackBonus": 0,
+    "damage": "1d12",
+    "damageType": "slashing",
+    "baseDamage": "1d12",
+    "damageTypeOverride": "",
+    "group": "Polearm",
+    "category": "Martial",
+    "size": "large",
+    "hands": 1,
+    "attackMode": "melee",
+    "twoHandedGrip": false,
+    "range": 0,
+    "armourRending": 0,
+    "proficiency": "",
+    "fumbleDC": 20,
+    "rangeIncrement": 0,
+    "itemLevel": 14,
+    "quality": "master",
+    "material": "",
+    "superiorTraits": "",
+    "runes": "Potency III, Aetherfang, Essencebreaker",
+    "loaded": false,
+    "magazine": 0,
+    "reloadProgress": 0,
+    "usedQuickLoadThisRound": false,
+    "spinBonus": 0,
+    "attackedThisTurn": false,
+    "natural": false,
+    "description": "<p><strong>SOULREND</strong> (INVESTED, MAGICAL)</p>\n<p><strong>Level</strong> 14; <strong>Price</strong> 26,013 gp; <strong>Usage</strong> held weapon; <strong>Weight</strong> 14 lbs</p>\n<p><em>This blackened bardiche hums with an unsettling resonance, its head forged from graveiron and inlaid with white warding runes. It feels unnervingly cold to the touch, and its strikes seem to tear at the very essence of those it impales.</em></p>\n<p>The weapon has the following statistics:</p>\n<p><strong>AB</strong> +3; <strong>Damage</strong> 1d12+2 S; <strong>Size</strong> L; <strong>FDC</strong> 20</p>\n<p><strong>Traits</strong> Reach, Versatile P, Master, Potency III, Aetherfang, Essencebreaker</p>\n<p>The weapon’s edge slips partly into the unseen Aether. On a successful Strike, it bypasses Resistance to physical damage (but not Immunity). On a critical, the strike also deals 1d6 essence damage (basic Fort) per critical severity step as the blow tears into the target’s soul.</p>\n<p>On a hit, the target must succeed at a Will save or lose one resistance it has until the end of your next turn.</p>\n<p><strong>Drawback</strong> If the weapon is fumbled, the wielder takes 2d6 essence damage (basic Fort).</p>\n<p><strong>Special</strong> When this weapon strikes incorporeal foes, its resonance hum echoes like a distant funeral bell.</p>\n<p><em>Automated (0.14.0, TRG Prime 3.689.0):</em> Aetherfang and Essencebreaker (its Will save against your Level DC, as the rune now prints — Q206). No Clumsy (m200: removed on purpose).</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "specificItem": {
+        "runes": [
+          {
+            "key": "potency",
+            "label": "Potency",
+            "tier": 3,
+            "printed": "Potency III"
+          },
+          {
+            "key": "eaAetherfang",
+            "label": "Aetherfang",
+            "tier": 1,
+            "printed": "Aetherfang"
+          },
+          {
+            "key": "eaEssencebreaker",
+            "label": "Essencebreaker",
+            "tier": 1,
+            "printed": "Essencebreaker"
+          }
+        ],
+        "runeText": "Potency III, Aetherfang, Essencebreaker",
+        "traits": [
+          "Reach",
+          "Versatile P",
+          "Master",
+          "Potency III",
+          "Aetherfang",
+          "Essencebreaker"
+        ],
+        "quality": "master",
+        "material": "",
+        "printedItemBonus": 3
+      }
+    },
+    "trg-eldritch-arts": {
+      "specific9b": "SOULREND"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.689.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!nzHXHX2ENzdRVO2B"
+}

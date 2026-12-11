@@ -1,0 +1,75 @@
+{
+  "_id": "gFgZK91gEtXtsSnl",
+  "name": "Riserune",
+  "img": "systems/trg-prime/assets/spells/insight.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, divinity, ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 2,
+    "castAP": 2,
+    "range": "touch",
+    "area": "",
+    "targets": "one surface",
+    "duration": "1 hour",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Click the surface you inscribe (within reach)."
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Insight, Rune, Scrying, Utility",
+    "description": "<p><strong>INSIGHT RUNE SCRYING UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane, divinity, ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> touch</p>\n<p><strong>Target</strong> one surface</p>\n<p><strong>Duration</strong> 1 hour</p>\n<p>You inscribe a latent glyph that silently records presence. The rune activates when a Small or larger creature passes within 10 ft of it. When triggered, it stores a brief image and sound echo of the intruder (up to 6 seconds), which can later be replayed by touching the rune. You may store up to 3 triggers before the rune fades.</p>\n<p>The rune is invisible unless magical detection is used and can be disarmed with a successful Spellcraft or Thievery check against your Spell Save DC.</p>\n<p><em>Partly automated (0.11.0, TRG Prime 3.686.0):</em> after the cast you click the surface you inscribe, within reach. For the hour, a hidden 10-foot Region records each Small or larger creature whose token ends a move within it — its name, image and the world time — up to 3 triggers, after which the rune stores no more. Your card has <strong>Replay the rune</strong>: within reach of it, the stored echoes are shown to you alone. <em>By hand:</em> the \"brief image and sound echo\" itself, magical detection of the rune, and disarming it (Spellcraft or Thievery against your Save DC).</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "riserune",
+      "targetsObject": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!gFgZK91gEtXtsSnl"
+}

@@ -1,0 +1,60 @@
+{
+  "_id": "sBX1rsrHbmBJnnvA",
+  "name": "Obsidian Codex",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 10,
+    "price": 0,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Evil, Invested, Relic, Soul, Translocation",
+    "description": "<p><strong>OBSIDIAN CODEX</strong> (EVIL, INVESTED, RELIC, SOUL, TRANSLOCATION)</p>\n<p><strong>Usage</strong> held book; <strong>Weight</strong> 10 lbs</p>\n<p><em>The Obsidian Codex is a tome of soul-forged pages, its covers wrought from blackened bone and obsidian glass. The grimoire first appeared during the Plague of Cindralis (476 NC), carried by a necromancer whose name is lost to history. It resurfaced many times thereafter, always in the hands of those who sought to twist death into a weapon. Some whisper it was born from the ashes of the Ahz’kal’s exile, a remnant of forbidden Soul magic left behind when they severed themselves from the material plane.</em></p>\n<p><em>When the Fractured Veil destabilized Traris, the tome stirred once more, its pages filling with new script written in blood and shadow. The Codex does not simply contain knowledge, it whispers, tempts, and seeks to bind its wielder to undeath itself.</em></p>\n<p><strong>Requirement</strong> Bonding requires the Relic Bonding Ritual performed with a blood sacrifice or the extinguishing of a living soul. The Codex cannot be bonded by Good aligned characters, and those of Balance or Order suffer constant Dissonance (disadvantage to Will saves while bound). Characters without an aligned trait may bond it normally.</p>\n<p><strong>Dormant (Levels 1–4)</strong></p>\n<p>- Grants a +1-item bonus to Spellcraft checks when casting spells with the Soul trait.<br>- You gain Detect Undead as a constant innate spell.<br>- Can cast Chill Touch as an innate spell with the focus trait.</p>\n<p><strong>Awakened (Levels 5–8)</strong></p>\n<p>- You gain advantage on saves against fear but suffer \"–1 status penalty to saves vs spells of the divinity tradition.<br>- Can cast Animate Dead as an innate spell with the focus trait.<br>- Can cast Undead Binding as an innate spell with the focus trait.<br>- Whispering voices from the Codex provide fragments of forgotten necromantic lore.</p>\n<p><strong>Empowered (Levels 9–12)</strong></p>\n<p>- Gain resistance to essence damage.<br>- Can cast Vampiric Touch as an innate spell with the focus trait.<br>- Undead you create gain +2 HP per level.</p>\n<p><strong>Transcendent (Levels 13–16)</strong></p>\n<p>- Undead under your control gain advantage on attack rolls against living creatures.<br>- Can cast Create Undead as an innate spell with the focus trait.</p>\n<p><strong>Legendary (Levels 17–20)</strong></p>\n<p>- Can cast Hand of the Reaper as an innate spell with the focus trait.<br>- Gain immunity to essence damage.<br>- The Codex becomes fully awakened, and you are recognized as its chosen Necrolord.</p>\n<p><em>Automated (0.17.1, TRG Prime 3.694.0):</em> Bond it with the Relic Bonding Ritual (a general skill action: the performer's trained Arcana, Nature, Occultism or Religion against the Level DC of the wielder's level; the performer pays 1 PP and 250 gp). It then awakens one tier at each of the wielder's daily preparations, up to the tier of the wielder's level. Invest Item asks the tier to invest it at (up to its awakened tier, as the free slots pay: 1 to 5 slots), and only its bonded wielder may invest it; RELIC is one-invested. Invested, its quality, superior trait and runes are rewritten to that tier, its innate spells are granted (focus trait), and its powers are granted as abilities. Uninvested, it is the plain Dormant item without powers. The blood sacrifice is the table's (the ritual asks whether it is made). Detect Undead is granted at will (its constant effect, Graham's ruling of 15 November 2026). The +2 HP per level of undead you create or bind, and their advantage on attacks against the living, are card notes (Q217). The whispering lore and the Necrolord's recognition are the GM's.</p>",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "T",
+    "itemLevel": 0,
+    "heldHands": 1,
+    "formulae": "",
+    "gearCategory": "Goods",
+    "gearCategoryInferred": false,
+    "runes": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-eldritch-arts": {
+      "relic": {
+        "key": "obsidianCodex",
+        "wielderUuid": "",
+        "wielderName": "",
+        "awakened": 0,
+        "investedTier": null,
+        "refusedUntil": 0
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.693.0",
+    "createdTime": 1789430400000,
+    "modifiedTime": 1789430400000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!sBX1rsrHbmBJnnvA"
+}

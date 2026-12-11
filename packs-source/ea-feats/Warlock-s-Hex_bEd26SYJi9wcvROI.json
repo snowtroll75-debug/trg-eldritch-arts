@@ -1,0 +1,51 @@
+{
+  "_id": "bEd26SYJi9wcvROI",
+  "name": "Warlock’s Hex",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 2",
+    "active": true,
+    "description": "<p><strong>FOCUS WARLOCK</strong></p>\n<p><strong>Prerequisites</strong> Level 2</p>\n<p><em>Your patron teaches you the art of curse-marking your foes, twisting fate against them.</em></p>\n<p>When you damage a creature with a spell or your Xithra blast, you may spend 1 PP to mark them with your Warlock’s Hex. While hexed, the creature takes a –1 circumstance penalty to saving throws against your spells. The hex lasts for a number of rounds equal to your Charisma modifier.</p>\n<p>At level 10+, the penalty increases to –2.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0, G23):</em> when a spell of yours (Xithra and Xithra Cone included) damages a creature and this feat's Focus use is ready and you have 1 PP, you are asked (Q134: both are paid). Yes spends the use and 1 PP from your pool, and the creature takes −1 circumstance on saves against your spells and Xithra (−2 from 10th level) for rounds equal to your Charisma (at least 1). Once a cast. Refocus or daily preparation restores the use.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus, Warlock",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "warlocksHex",
+      "eaBlock": 6,
+      "eaBookLine": 4250
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!bEd26SYJi9wcvROI"
+}

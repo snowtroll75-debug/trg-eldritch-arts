@@ -1,0 +1,82 @@
+{
+  "_id": "pmX3udDDEaBUoMqS",
+  "name": "Archway of Ants",
+  "img": "systems/trg-prime/assets/spells/translocation.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 4,
+    "castAP": "1 minute",
+    "range": "30 feet",
+    "area": "",
+    "targets": "",
+    "duration": "10 minutes",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Click each 5-ft square of the archway in turn (within 30 ft); Escape ends early."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "add an additional square.",
+        "mods": {
+          "bonusValue": 1
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Translocation, Utility",
+    "description": "<p><strong>TRANSLOCATION UTILITY</strong></p>\n<p><strong>Tradition</strong> verdant</p>\n<p><strong>Cast</strong> 1 minute (material, somatic, verbal)</p>\n<p><strong>Range</strong> 30 feet</p>\n<p><strong>Area</strong> 6 x 5’ squares</p>\n<p><strong>Duration</strong> 10 minutes</p>\n<p>You summon a swarm of non-stinging insects (ants are traditional) that cannot be used to attack, but sacrifice themselves to build a structure such as a bridge, wall, or even a ladder or stairs from one point to another, including between two structures or over empty air, gorges, water, etc. Due to the light-weight nature of the ants, the archway may be moved, but it cannot change shape once built. The archway supports only 10× your weight allowance; if a single pound more is taken onto the bridge, it crumbles. The archway has DB 10 and the same amount of HP as you.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> add an additional square.</p>\n<p><em>Partly automated (0.11.0, TRG Prime 3.686.0):</em> after the cast you click the archway's squares one at a time, 6 of them (+1 for each +2 PP option bought), each within 30 feet. They make one Region for the 10 minutes, labelled with its DB 10, its HP (your maximum HP at the cast) and the load it bears (10 × your Weight Allowance, the core's 50 + Strength × 10). The GM's card has <strong>The archway crumbles</strong>, which removes it. <em>By hand:</em> its shape (bridge, wall, ladder, stairs), moving it, the weight on it and the damage it takes.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "archwayOfAnts"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!pmX3udDDEaBUoMqS"
+}

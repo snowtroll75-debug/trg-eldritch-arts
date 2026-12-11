@@ -1,0 +1,316 @@
+{
+  "_id": "JbglRtRlDtr8p73v",
+  "name": "Witch",
+  "img": "icons/svg/book.svg",
+  "type": "class",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "",
+    "tier": "Adept",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>You are an enigmatic spellcaster, forging a unique bond with the unseen forces of the Ethereal and Verdant traditions. By placing a fragment of your own soul into a powerful familiar, you gain access to ancient and mystical magics. You blend the wild, natural power of Verdant spells with the ghostly, otherworldly strength of Ethereal spells. As a Witch, you specialize in hexes—curses and magical effects that weave together high magic and dark folklore, allowing you to bend fate and reality to your will.</p>\n<p><strong>BONUS FEATS</strong></p>\n<p>At 1<sup>st</sup> level, you may select an additional class feat. You then gain another new class feat at 5<sup>th</sup> level and then every 5 levels thereafter. These class feats must be ones for which you meet the prerequisites or match the appropriate class trait (Witch or Adept).</p>\n<p><strong>MAGICAL TRADITION</strong></p>\n<p>Unlike traditional spell casters, you do not develop spells from a specific tradition and instead treat the Ethereal and Verdant traditions as high magic.</p>\n<p><strong>HIGH MAGIC SPELLS</strong></p>\n<p>You are a pure instinctive spell caster and draw your high magic from the realms of fey and nature.</p>\n<p>At 1st level you are granted access to any two spells which may be selected from the Ethereal and Verdant traditions, these spells are cast as high magic.</p>\n<p>At 2<sup>nd</sup> level and every level thereafter, you may select an additional spell from these traditions.</p>\n<p>Finally, you may also gain additional spells by purchasing the Forbidden Lore and High Sorcery feats.</p>\n<p><strong>HEXES</strong></p>\n<p>Witches also develop a specialised form of magic known as Hexes. Hexes are treated as Specialist Spells for casting purposes. At 1st level, you may select any one hex for which you meet the requirements. You gain additional hexes at 3rd level and every three levels thereafter.</p>\n<p><strong>CANTRIPS</strong></p>\n<p>You learn any two cantrips from the Ethereal or Verdant traditions at 1st level. These cantrips are treated as High Magic. These cantrips may be cast at any time and do not need to be memorised.</p>\n<p><strong>MAGICAL ABILITY SCORE</strong></p>\n<p>Your charisma is your magical ability score. You add your Cha to your Spellcraft bonus and as a static bonus to your PP.</p>\n<p><em>Automated (TRG Prime 3.680.0):</em> <strong>an instinctive High Magic caster of the Ethereal and Verdant traditions.</strong> Two spells of either at 1st, one more a level from 2nd; two cantrips of either. Every spell you cast is High Magic, whatever its tradition (Graham's ruling, 4 November 2026): your hexes, and the spells feats and Pacts add outside your picks, too. Charisma is your magical ability. <strong>Hexes</strong> (the class ability): one at 1st, one more at 3rd and every three levels, chosen with its Use; they cast as specialist spells. The Bloodmage hexes are open to you (Q21). A class feat at 1st (M15), 5th, 10th, 15th and 20th. Chapter 6's class wealth is 1. <em>For the system's bookkeeping</em> the class names Ethereal as its tradition (Charisma's), for the PP ability bonus and a hex's tradition. It learns Verdant spells alike. <em>Not printed, so not given:</em> repertoire swaps.</p>",
+    "classType": "Adept",
+    "keyAbilityScores": "Charisma (min +2), Wisdom, Dexterity",
+    "classSkills": "Arcana, Culture, Deception, Mental Focus, Meditation, Nature, Occultism, Perception, Power Manipulation, Sense Motive, Survival",
+    "grantedFeats": "",
+    "classAbilities": "1: Soulbound Familiar, 1: Verdant Communion, 1: Hexes",
+    "proficiencies": "You are not proficient with armour. You may use all simple weapons.",
+    "hitPoints": 6,
+    "skillPoints": 4,
+    "magicalTradition": "ethereal",
+    "magicalAbility": "charisma",
+    "casterStyle": "instinctive",
+    "repertoireCategory": "",
+    "memorisationStyle": "",
+    "cantripsPerDay": 0,
+    "spellBookFirstPicks": 0,
+    "grantedGear": "",
+    "grantedSpells": "",
+    "progression": [
+      {
+        "level": 1,
+        "bab": 0,
+        "bdb": 0,
+        "fortitude": 3,
+        "reflex": 0,
+        "will": 6,
+        "bonusFeats": 1,
+        "casterLevel": 1,
+        "pp": 5,
+        "bsb": 1
+      },
+      {
+        "level": 2,
+        "bab": 1,
+        "bdb": 1,
+        "fortitude": 4,
+        "reflex": 1,
+        "will": 7,
+        "bonusFeats": 1,
+        "casterLevel": 2,
+        "pp": 10,
+        "bsb": 2
+      },
+      {
+        "level": 3,
+        "bab": 1,
+        "bdb": 1,
+        "fortitude": 5,
+        "reflex": 2,
+        "will": 8,
+        "bonusFeats": 1,
+        "casterLevel": 3,
+        "pp": 15,
+        "bsb": 3
+      },
+      {
+        "level": 4,
+        "bab": 2,
+        "bdb": 2,
+        "fortitude": 6,
+        "reflex": 3,
+        "will": 9,
+        "bonusFeats": 1,
+        "casterLevel": 4,
+        "pp": 20,
+        "bsb": 4
+      },
+      {
+        "level": 5,
+        "bab": 2,
+        "bdb": 2,
+        "fortitude": 7,
+        "reflex": 4,
+        "will": 10,
+        "bonusFeats": 2,
+        "casterLevel": 5,
+        "pp": 25,
+        "bsb": 5
+      },
+      {
+        "level": 6,
+        "bab": 3,
+        "bdb": 3,
+        "fortitude": 8,
+        "reflex": 5,
+        "will": 11,
+        "bonusFeats": 2,
+        "casterLevel": 6,
+        "pp": 30,
+        "bsb": 6
+      },
+      {
+        "level": 7,
+        "bab": 3,
+        "bdb": 3,
+        "fortitude": 9,
+        "reflex": 6,
+        "will": 12,
+        "bonusFeats": 2,
+        "casterLevel": 7,
+        "pp": 35,
+        "bsb": 7
+      },
+      {
+        "level": 8,
+        "bab": 4,
+        "bdb": 4,
+        "fortitude": 10,
+        "reflex": 7,
+        "will": 13,
+        "bonusFeats": 2,
+        "casterLevel": 8,
+        "pp": 40,
+        "bsb": 8
+      },
+      {
+        "level": 9,
+        "bab": 4,
+        "bdb": 4,
+        "fortitude": 11,
+        "reflex": 8,
+        "will": 14,
+        "bonusFeats": 2,
+        "casterLevel": 9,
+        "pp": 45,
+        "bsb": 9
+      },
+      {
+        "level": 10,
+        "bab": 5,
+        "bdb": 5,
+        "fortitude": 12,
+        "reflex": 9,
+        "will": 15,
+        "bonusFeats": 3,
+        "casterLevel": 10,
+        "pp": 50,
+        "bsb": 10
+      },
+      {
+        "level": 11,
+        "bab": 5,
+        "bdb": 5,
+        "fortitude": 13,
+        "reflex": 10,
+        "will": 16,
+        "bonusFeats": 3,
+        "casterLevel": 11,
+        "pp": 55,
+        "bsb": 11
+      },
+      {
+        "level": 12,
+        "bab": 6,
+        "bdb": 6,
+        "fortitude": 14,
+        "reflex": 11,
+        "will": 17,
+        "bonusFeats": 3,
+        "casterLevel": 12,
+        "pp": 60,
+        "bsb": 12
+      },
+      {
+        "level": 13,
+        "bab": 6,
+        "bdb": 6,
+        "fortitude": 15,
+        "reflex": 12,
+        "will": 18,
+        "bonusFeats": 3,
+        "casterLevel": 13,
+        "pp": 65,
+        "bsb": 13
+      },
+      {
+        "level": 14,
+        "bab": 7,
+        "bdb": 7,
+        "fortitude": 16,
+        "reflex": 13,
+        "will": 19,
+        "bonusFeats": 3,
+        "casterLevel": 14,
+        "pp": 70,
+        "bsb": 14
+      },
+      {
+        "level": 15,
+        "bab": 7,
+        "bdb": 7,
+        "fortitude": 17,
+        "reflex": 14,
+        "will": 20,
+        "bonusFeats": 4,
+        "casterLevel": 15,
+        "pp": 75,
+        "bsb": 15
+      },
+      {
+        "level": 16,
+        "bab": 8,
+        "bdb": 8,
+        "fortitude": 18,
+        "reflex": 15,
+        "will": 21,
+        "bonusFeats": 4,
+        "casterLevel": 16,
+        "pp": 80,
+        "bsb": 16
+      },
+      {
+        "level": 17,
+        "bab": 8,
+        "bdb": 8,
+        "fortitude": 19,
+        "reflex": 16,
+        "will": 22,
+        "bonusFeats": 4,
+        "casterLevel": 17,
+        "pp": 85,
+        "bsb": 17
+      },
+      {
+        "level": 18,
+        "bab": 9,
+        "bdb": 9,
+        "fortitude": 20,
+        "reflex": 17,
+        "will": 23,
+        "bonusFeats": 4,
+        "casterLevel": 18,
+        "pp": 90,
+        "bsb": 18
+      },
+      {
+        "level": 19,
+        "bab": 9,
+        "bdb": 9,
+        "fortitude": 21,
+        "reflex": 18,
+        "will": 24,
+        "bonusFeats": 4,
+        "casterLevel": 19,
+        "pp": 95,
+        "bsb": 19
+      },
+      {
+        "level": 20,
+        "bab": 10,
+        "bdb": 10,
+        "fortitude": 22,
+        "reflex": 19,
+        "will": 25,
+        "bonusFeats": 5,
+        "casterLevel": 20,
+        "pp": 100,
+        "bsb": 20
+      }
+    ],
+    "cantripsKnown": 2,
+    "wealth": "1"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "abilityLevels": {
+        "Soulbound Familiar": 1,
+        "Verdant Communion": 1,
+        "Hexes": 1
+      },
+      "highMagicCaster": true,
+      "repertoire": {
+        "firstPicks": 2,
+        "firstPickExact": false,
+        "pickFrom": 2,
+        "pickStep": 1,
+        "swapFrom": 99
+      },
+      "classMagic": {
+        "traditions": [
+          "ethereal",
+          "verdant"
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!JbglRtRlDtr8p73v"
+}

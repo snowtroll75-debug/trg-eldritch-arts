@@ -1,0 +1,45 @@
+{
+  "_id": "IRWgdbvaSN0LLSDl",
+  "name": "Foreseen Danger",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>FOCUS INSIGHT</strong></p>\n<p>Action Reaction; Trigger an ally within 30 feet makes a d20 check that you are aware of.</p>\n<p>You may use your reaction to grant them an additional d6 on the check. This d6 must be rolled before the outcome of the check is determined.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> when an ally within 30 feet of you (not you) is about to roll an attack check, a saving throw or a skill check, and your reaction and this ability's Focus use are ready (not while you are blinded), you are asked (your player, else the GM; 30 seconds). Yes spends both, rolls 1d6 at once, and adds it to their check as an untyped bonus before their dice are rolled, as printed. <em>Not offered:</em> a casting check of a spell that is not an attack (the core asks reactions of attack checks, saves and skill checks only). <strong>Use</strong> turns the asking off or on for your character (it spends nothing). Destiny's Embrace spends this same Focus use. A Focus ability: one use, restored by Refocus or daily preparation.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "traits": "Focus, Insight"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 6,
+      "eaSidebar": 10,
+      "eaAutomation": "foreseenDanger"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!IRWgdbvaSN0LLSDl"
+}

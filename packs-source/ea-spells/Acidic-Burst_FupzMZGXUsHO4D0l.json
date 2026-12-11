@@ -1,0 +1,77 @@
+{
+  "_id": "FupzMZGXUsHO4D0l",
+  "name": "Acidic Burst",
+  "img": "systems/trg-prime/assets/spells/invocation.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, verdant",
+    "category": "save",
+    "level": 0,
+    "ppCost": 4,
+    "castAP": 2,
+    "range": "",
+    "area": "5-foot radius",
+    "targets": "",
+    "duration": "",
+    "defence": "Basic Reflex",
+    "baseDamage": "1d6",
+    "damage": {
+      "formula": "3d6",
+      "type": "acid",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "+5 ft radius.",
+        "mods": {
+          "areaGrowth": 5
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Acid, Invocation, Save",
+    "description": "<p><strong>ACID INVOCATION SAVE</strong></p>\n<p><strong>Tradition</strong> arcane, verdant</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Area</strong> 5-foot radius</p>\n<p><strong>Saving Throw</strong> Basic Reflex</p>\n<p><strong>Base Damage</strong> 1d6</p>\n<p>You create a shell of acid around yourself that immediately radiates outward. All creatures other than you in the area take 3d6 acid damage.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> +5 ft radius.</p>\n<p><em>Automated (0.10.0, TRG Prime 3.685.0):</em> drawn around you (no range is printed), every creature in the 5-foot radius but you rolls a basic Reflex save against 3d6 acid damage (Burning Hands' shape; the core leaves a hostile area centred on its caster out). Each +2 PP option adds 5 feet.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "acidicBurst"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!FupzMZGXUsHO4D0l"
+}

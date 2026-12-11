@@ -1,0 +1,50 @@
+{
+  "_id": "HNYBgp8k4MQIF0Fe",
+  "name": "Heritage of the First Weave",
+  "img": "modules/trg-eldritch-arts/assets/feats/racial.png",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 10",
+    "active": true,
+    "description": "<p><strong>ASCENDAN FOCUS WARDING</strong></p>\n<p><em>Your ancestry remembers the primal currents of magic, and your spirit can briefly shelter itself against powers that reject your bloodline.</em></p>\n<p><strong>Prerequisites</strong> Level 10</p>\n<p><strong>Action</strong> Reaction</p>\n<p><strong>Trigger</strong> You attempt a saving throw against a divine or verdant magical effect.</p>\n<p>You gain a +2 circumstance bonus to the triggering saving throw.</p>\n<p>This does not remove your racial penalty against divine or verdant magic, nor does it allow you to cast spells from those traditions.</p>\n<p><em>Automated (0.18.0):</em> before you roll a saving throw against a divine or verdant effect you are asked: your reaction and the Focus use give +2 circumstance to that save. Forbidden Magic's penalty, and its requirement to resist beneficial divine and verdant magic, are untouched. Refocus restores the use.</p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "Ascendan",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus, Warding",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 11,
+      "eaSource": "Feat Additions"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!HNYBgp8k4MQIF0Fe"
+}

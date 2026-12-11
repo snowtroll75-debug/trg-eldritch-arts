@@ -1,0 +1,58 @@
+{
+  "_id": "AE4us5fmJFB2dKDU",
+  "name": "Catalyst III",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 16000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alteration, Invested",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 12,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "description": "<p><strong>CATALYST</strong> (ALTERATION, INVESTED)</p>\n<p><strong>Usage</strong> inscribed onto a shield</p>\n<p><em>The shield has bright energy sparkling across its surface.</em></p>\n<p>You can imbed an amount of catalysts based upon the runes power level.</p>\n<p>Once imbedded into the item, each catalyst may be used once per day.</p>\n<p><strong>CATALYST III</strong> — Level 12; Price 16,000 gp. 3 Catalysts.</p>\n<p><em>Automated (0.14.0, TRG Prime 3.689.0):</em> Embed 1 / 2 / 3 / 4 catalysts (Embed a Catalyst, on the shield's owner: 10 minutes; replacing one destroys it — Q192). While the shield is wielded each is offered once a day among your catalysts when you cast, and is not consumed; its backlash applies as normal. Catalyst Conservation and the Rod of the Catalyst Flow do not apply to it.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eaCatalyst",
+        "tier": 3,
+        "on": [
+          "shield"
+        ],
+        "automation": "declared"
+      }
+    },
+    "trg-eldritch-arts": {
+      "rune9b": "eaCatalyst"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.689.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!AE4us5fmJFB2dKDU"
+}

@@ -1,0 +1,51 @@
+{
+  "_id": "NnONhu3mL7NWLsIH",
+  "name": "Xithra Spear",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5",
+    "active": true,
+    "description": "<p><strong>WARLOCK</strong></p>\n<p><strong>Prerequisites</strong> Level 5</p>\n<p>The range of your Xithra Blast increases to 60 feet.</p>\n<p><em>Automated (0.9.0):</em> Xithra's range is 60 feet, written onto your Xithra when the feat arrives and put back to 30 if it leaves.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Warlock",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "xithraSpear",
+      "eaBlock": 6,
+      "eaBookLine": 4310
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!NnONhu3mL7NWLsIH"
+}

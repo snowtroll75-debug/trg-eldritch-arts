@@ -1,0 +1,51 @@
+{
+  "_id": "YdFOCjmO6AUCUaGx",
+  "name": "Conduit Mastery",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 16, Dual Channel",
+    "active": true,
+    "description": "<p><strong>ADEPT</strong></p>\n<p><strong>Prerequisites</strong> Level 16, Dual Channel</p>\n<p><em>Your control of magical conduits borders on the divine; items bow to your will rather than resist it.</em></p>\n<p>You may wield up to three charged items simultaneously. Furthermore, whenever you activate a charged item, you may reduce its charge cost by 1 (minimum 1).</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> you may wield three charged items (the sheet's warning reads three). Every activation of a charged item — Cast from Item, a rod's own power, a metamagic rod's spend — costs the item 1 PP less, never below 1 and never more than was due; applied by itself, as it is always to your benefit. Drawing your own spell's PP from a PP-source rod (Rod of the Magi) is not an activation and is not reduced.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Adept",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "conduitMastery",
+      "eaBlock": 6,
+      "eaBookLine": 3316
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!YdFOCjmO6AUCUaGx"
+}

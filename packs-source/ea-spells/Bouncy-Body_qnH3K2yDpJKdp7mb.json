@@ -1,0 +1,103 @@
+{
+  "_id": "qnH3K2yDpJKdp7mb",
+  "name": "Bouncy Body",
+  "img": "systems/trg-prime/assets/spells/alteration.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 2,
+    "castAP": 2,
+    "range": "touch",
+    "area": "",
+    "targets": "1 willing creature",
+    "duration": "10 minutes",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "conditional",
+        "label": "Bouncy Body",
+        "target": "targets",
+        "grants": [
+          {
+            "kind": "modifier",
+            "value": 2,
+            "type": "circumstance",
+            "label": "Bouncy Body",
+            "scope": "Escape and grapple checks",
+            "when": {
+              "actions": [
+                "escape",
+                "grappleAttack"
+              ]
+            },
+            "auto": true
+          }
+        ]
+      },
+      {
+        "kind": "note",
+        "text": "On a fall against a hard surface it may roll Acrobatics (DC = feet fallen + 10) to bounce up half the distance — by hand."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "increase the duration of the spell to 1 hour.",
+        "mods": {
+          "durationText": "1 hour"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Alteration, Utility",
+    "description": "<p><strong>ALTERATION UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> touch</p>\n<p><strong>Target</strong> 1 creature</p>\n<p><strong>Duration</strong> 10 minutes</p>\n<p>The target’s flesh becomes flexible and rubbery. The target gains a +2-circumstance bonus on escape and grapple checks. Anytime the target would take falling damage, it treats falls as 20 feet shorter (minimum 0) for the purpose of determining damage. In addition, if the target falls against a hard surface, it can attempt an Acrobatics check (DC = the distance fallen +10) to attempt to bounce upward; success means the creature bounces upward half the distance fallen.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> increase the duration of the spell to 1 hour.</p>\n<p><em>Automated, with a choice (0.10.0, TRG Prime 3.685.0):</em> a willing creature (M43) gains a +2 circumstance bonus to Escape and grapple checks, added by itself, and treats any fall as 20 feet shorter for its damage (the core's fall reduction, laid by the module on the cast). +2 PP: 1 hour. <em>By hand:</em> the bounce off a hard surface — an Acrobatics check (DC = the distance fallen + 10), up half the fall on a success.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "bouncyBody"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!qnH3K2yDpJKdp7mb"
+}

@@ -1,0 +1,53 @@
+{
+  "_id": "kepRbSAxJwXAIGv6",
+  "name": "Draconic Pact",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>WARLOCK WITCH</strong></p>\n<p><strong>Progression Requirements</strong> +10 levels</p>\n<p><em>An ancient dragon has answered your call, weaving your essence into its elemental might. In exchange, you carry the pride and ferocity of its lineage.</em></p>\n<p>Choose an energy type (acid, cold, electricity, fire or poison) linked to your patron. You may add Dragon’s Breath (your element type) to your spell repertoire. Furthermore, you gain resistance to your chosen energy type. Finally, when you get a critical result or greater result when casting a spell with the attack trait, you may let out a roar which grants you advantage to your next Demoralise (Intimidate) skill check which must be made before the end of your next turn.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> <strong>Use</strong> chooses your energy (acid, cold, electricity, fire or poison), kept on the feat: you gain resistance to it. When a spell attack of yours scores a Critical or better on a creature (the spell attack is the casting check; a Warlock's innate attack too), you are asked whether to roar: yes gives advantage on your next Demoralise (Intimidate) check, applied by itself and spent, ending at the end of your next turn. <strong>Dragon’s Breath</strong> of your energy joins your repertoire with the Use (granted by the feat; a Warlock's is innate and Focus), and takes a new energy if you Use it again (0.10.0). You may hold only one Pact (Q92). The progression line \"+10 levels\" is read as ten levels gained since you took this archetype (Q90): until then no other archetype is offered. A character who took it before 0.9.0 carries no stamp and passes open.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Warlock, Witch",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": "",
+    "progressionRequirements": "+10 levels"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "progressionSinceTaken": true,
+      "eaAutomation": "draconicPact",
+      "eaBlock": 6,
+      "eaBookLine": 2960
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!kepRbSAxJwXAIGv6"
+}

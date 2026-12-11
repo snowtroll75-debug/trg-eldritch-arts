@@ -1,0 +1,83 @@
+{
+  "_id": "CkHHrfHsEdX75597",
+  "name": "Reckoning Glance",
+  "img": "systems/trg-prime/assets/spells/insight.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, divinity, ethereal, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 0,
+    "castAP": 2,
+    "range": "",
+    "area": "20-foot emanation",
+    "targets": "",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [
+      {
+        "threshold": 4,
+        "recurring": false,
+        "damageDice": "",
+        "saveDC": 0,
+        "attack": 0,
+        "text": "the emanation increases by 20 feet."
+      }
+    ],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Name a type of visible item: the GM gives the rough count within the emanation (20 ft; +20 ft at CL 4)."
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Cantrip, Insight, Utility",
+    "description": "<p><strong>CANTRIP INSIGHT UTILITY</strong></p>\n<p><strong>Tradition</strong> all</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Area</strong> 20-foot emanation</p>\n<p>With a subtle gesture and focused gaze, you cause translucent counting glyphs to briefly shimmer over visible objects within a small space. You name a specific type of item you wish to count—such as \"iron nails,\" \"cracked gemstones,\" or \"coins.\"</p>\n<p>You instantly receive a rough estimate of the quantity of visible objects of that type within the area. The result is imprecise, rounded to the most significant digit (e.g., 217 → \"about 200\"). The spell is unable to detect hidden, disguised, or magically obscured items, and will misidentify fakes if their outward appearance matches the target (e.g., iron painted gold registers as gold).</p>\n<p>The item type must be clearly distinguishable to the naked eye and cannot rely on internal features (e.g., you can count “glass bottles,” but not “glass bottles containing poison”).</p>\n<p>CASTER LEVEL MODIFICATIONS</p>\n<p><strong>CL 4+:</strong> the emanation increases by 20 feet.</p>\n<p><em>Not automated:</em> the count is the GM's.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "reckoningGlance"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!CkHHrfHsEdX75597"
+}

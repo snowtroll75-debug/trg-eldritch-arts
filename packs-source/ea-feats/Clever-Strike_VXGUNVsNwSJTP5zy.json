@@ -1,0 +1,56 @@
+{
+  "_id": "VXGUNVsNwSJTP5zy",
+  "name": "Clever Strike",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Int +3, BAB +2",
+    "active": true,
+    "description": "<p><strong>SPELLBLADE</strong></p>\n<p><strong>Prerequisites</strong> Int +3, BAB +2</p>\n<p>When taking the Strike action with a melee weapon, you may use your Intelligence ability score to determine your bonus to the attack check instead of Strength.</p>\n<p><em>Automated (TRG Prime 3.684.0, G25):</em> a melee Strike's attack roll uses the best of Strength, Weapon Finesse's Dexterity (where it applies) and Intelligence, never two at once. Not a ranged Strike, and not a maneuver (Trip, Shove).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Spellblade",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "meleeAbility": {
+        "label": "Clever Strike",
+        "attack": [
+          "intelligence"
+        ]
+      },
+      "eaBlock": 6,
+      "eaBookLine": 3294
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!VXGUNVsNwSJTP5zy"
+}

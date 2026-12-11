@@ -1,0 +1,52 @@
+{
+  "_id": "q6jaNMdu6JeFK3EQ",
+  "name": "Twinflare Rune",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 6",
+    "active": true,
+    "description": "<p><strong>RUNEBLADE</strong></p>\n<p><strong>Prerequisites</strong> Level 6</p>\n<p><em>Your runes resonate against each other, flaring together in battle.</em></p>\n<p>You may activate two Runeblade Runes during your daily preparation instead of one.</p>\n<p><em>Automated (0.9.0):</em> Runeblade asks for two Runeblade Runes each time you infuse a weapon, instead of one.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Runeblade",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "twinflareRune",
+      "eaRunebladeRunes": 2,
+      "eaBlock": 6,
+      "eaBookLine": 4208
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!q6jaNMdu6JeFK3EQ"
+}

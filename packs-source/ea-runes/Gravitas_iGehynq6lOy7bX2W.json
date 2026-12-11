@@ -1,0 +1,58 @@
+{
+  "_id": "iGehynq6lOy7bX2W",
+  "name": "Gravitas",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 8000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alteration, Invested",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 11,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "description": "<p><strong>GRAVITAS</strong> (ALTERATION, INVESTED)</p>\n<p><strong>Level</strong> 11; <strong>Price</strong> 8,000 gp; <strong>Usage</strong> any bludgeoning weapon</p>\n<p><em>The weapon grows impossibly heavy in the moment of impact, dragging foes to the earth with crushing inevitability.</em></p>\n<p>Once per round on a successful critical, you may Trip or Shove the target as a free action (no MAP increase). You do not need to meet the usual requirements for these actions and use your weapon attack bonus for the check.</p>\n<p><strong>Drawback</strong> The weapon is so heavy it is double its usual weight and increases FDC by 2.</p>\n<p><em>Automated (0.14.0, TRG Prime 3.689.0):</em> Once per round on a critical you are offered a Trip or Shove of the target, free, with no MAP and no requirements, rolled with your weapon attack bonus. Drawback: the weapon's Fumble DC is 2 higher; its weight is doubled — change the item's weight by hand.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eaGravitas",
+        "tier": 1,
+        "on": [
+          "weapon"
+        ],
+        "automation": "declared"
+      }
+    },
+    "trg-eldritch-arts": {
+      "rune9b": "eaGravitas"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.689.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!iGehynq6lOy7bX2W"
+}

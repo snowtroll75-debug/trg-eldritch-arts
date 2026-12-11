@@ -1,0 +1,50 @@
+{
+  "_id": "a6xhvy5yQZAc2VIS",
+  "name": "Masked Caster",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Deception 6 ranks",
+    "active": true,
+    "description": "<p><strong>Prerequisites</strong> Deception 6 ranks</p>\n<p><em>Your false flourishes and deceptive weaving of power are unmatched.</em></p>\n<p>The DC increase for Spell Trickery is reduced to +1 instead of +2.</p>\n<p>On a Blunder result for an enemy identifying your spell, you may now implant two false details (e.g., “it’s harmless” and “it’s divine”).</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> Spell Trickery's tick on your Casting Conditions prompt raises the casting DC by +1 instead of +2. When someone's See Through Spell Trickery against you comes out a Blunder, a card says that you may plant two false details (e.g. “it’s harmless” and “it’s divine”); what they then believe is yours and the GM's to say.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 5,
+      "eaBookLine": 4500
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!a6xhvy5yQZAc2VIS"
+}

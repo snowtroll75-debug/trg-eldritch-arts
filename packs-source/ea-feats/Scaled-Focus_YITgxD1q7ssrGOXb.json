@@ -1,0 +1,50 @@
+{
+  "_id": "YITgxD1q7ssrGOXb",
+  "name": "Scaled Focus",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5, Wyrm’s Cunning",
+    "active": true,
+    "description": "<p><strong>SCAELYN</strong></p>\n<p><strong>Prerequisites</strong> Level 5, Wyrm’s Cunning</p>\n<p><em>The sigils of your ancestors burn faintly across your scales, glowing when you draw upon the Weave.</em></p>\n<p>You gain an additional PP per level.</p>\n<p><em>Automated (0.8.0):</em> +1 Power Point per level, through TRG Prime's PP grant: trued up as you level, and returned if the feat is removed.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Scaelyn",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 5,
+      "eaBookLine": 2606
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!YITgxD1q7ssrGOXb"
+}

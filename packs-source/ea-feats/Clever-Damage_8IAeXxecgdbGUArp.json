@@ -1,0 +1,56 @@
+{
+  "_id": "8IAeXxecgdbGUArp",
+  "name": "Clever Damage",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Int +3, BAB +4",
+    "active": true,
+    "description": "<p><strong>SPELLBLADE</strong></p>\n<p><strong>Prerequisites</strong> Int +3, BAB +4</p>\n<p>When inflicting damage with a melee weapon, you may use your Intelligence ability score to determine your damage modifier instead of Strength.</p>\n<p><em>Automated (TRG Prime 3.684.0, G25):</em> a melee weapon Strike's damage uses the best of Strength, Weapon Finesse's Dexterity (where it applies) and Intelligence, never two at once. A Hand-and-a-Half grip's ×1.5 applies to whichever is used, as for Dexterity; Proper Hardman and Rage's Strength bonuses stay Strength's.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Spellblade",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "meleeAbility": {
+        "label": "Clever Damage",
+        "damage": [
+          "intelligence"
+        ]
+      },
+      "eaBlock": 6,
+      "eaBookLine": 3286
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!8IAeXxecgdbGUArp"
+}

@@ -1,0 +1,94 @@
+{
+  "_id": "mTrDtdigcvnEL0NY",
+  "name": "Tideweaver’s Resilience",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Tidemarked Heritage",
+    "active": true,
+    "description": "<p><strong>EMBERKIN HEALING</strong></p>\n<p><strong>Prerequisites</strong> Tidemarked Heritage</p>\n<p><strong>Action</strong> 0 AP</p>\n<p><em>The Tidemarked endure as the ocean endures—ever-shifting, ever-healing, and never truly broken. In battle, their spirits rise and fall like the tide, returning with renewed strength when all seems lost.</em></p>\n<p>You gain a +1 racial bonus to any checks made whilst submerged in water. Furthermore, once per day when reduced to less than 0 HP, you may immediately heal yourself of an amount of HP equal to your level + wisdom ability modifier.</p>\n<p>Be aware that this prevents you from gaining the dying condition.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> +1 racial to your attack checks, saving throws and skill checks while your token stands in a Region the core counts as water. Once a day, when damage would take you to 0 HP (Q71: TRG Prime clamps at 0), you are asked whether to use it: you stay conscious at HP equal to your level + your Wisdom (at least 1), and gain no Dying. It does not answer a blow that kills outright (massive damage). Daily preparation restores it.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Emberkin",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Healing",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "vEsXTBOiYRQ6mAVZ",
+      "name": "Tideweaver’s Resilience: once a day at 0 HP",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "deathGuard": {
+            "label": "Tideweaver’s Resilience",
+            "offer": true,
+            "askOwner": true,
+            "frequency": "daily",
+            "notOutright": true,
+            "healTo": {
+              "level": true,
+              "ability": "wisdom"
+            }
+          }
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Once per day when damage would reduce you to 0 HP: heal to your level + Wisdom, without the dying condition.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!mTrDtdigcvnEL0NY.vEsXTBOiYRQ6mAVZ"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "tideweaversResilience",
+      "eaBlock": 5,
+      "eaBookLine": 2740
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!mTrDtdigcvnEL0NY"
+}

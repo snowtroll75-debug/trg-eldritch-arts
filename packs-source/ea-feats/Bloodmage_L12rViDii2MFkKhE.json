@@ -1,0 +1,53 @@
+{
+  "_id": "L12rViDii2MFkKhE",
+  "name": "Bloodmage",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Con +2, Level 2",
+    "active": true,
+    "description": "<p><strong>ADEPT</strong></p>\n<p><strong>Prerequisites</strong> Con 2+, Level 2</p>\n<p><strong>Progression Requirements</strong> +10 levels</p>\n<p><em>Where most channel the Weave through discipline and will, you carve its path through your veins. Each spell leaves a crimson mark, as your blood writes power into the world. Bloodmages are feared, not for what they summon, but for what they sacrifice.</em></p>\n<p>When casting a spell, you may substitute Bleed damage for PP expenditure. For each PP you replace this way, you gain 1 Bleed.</p>\n<p>You may take on as much Bleed as you wish in place of PP but cannot reduce a spell’s cost below 1 PP this way and cannot expend more PP on a single casting (including bleed) than your usual maximum.</p>\n<p>If the spell fumbles, you immediately increase your Bleed by +1 per 2 PP of the spell. A blunder increases the Bleed by 1 per PP of the spell.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> When you cast a spell that costs PP (not a cantrip, innate, item or stored cast), you are asked how many of its PP to pay as Bleed (G2): up to all but 1, so the spell still costs you at least 1 PP; the cap and the Casting DC read the spell's full PP. The Bleed pays first as the degree spends (a Partial's smaller spend substitutes less), and you gain Bleeding equal to the PP it paid once the cast settles. If a cast that used the Bleed Fumbles, your Bleeding rises by 1 per 2 PP it was cast at (rounded down); a Blunder, by 1 per PP (Q105); a cast paid wholly from your pool gains nothing. The two Bloodmage hexes (Hemocovenant, Siphon Vitae) are opened to the core's Specialist Spell feat (Q21). The prerequisite \"Con 2+\" is read as Con +2. The progression line \"+10 levels\" is read as ten levels gained since you took this archetype (Q90): until then no other archetype is offered. A character who took it before 0.9.0 carries no stamp and passes open.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Adept",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": "",
+    "progressionRequirements": "+10 levels"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "progressionSinceTaken": true,
+      "eaAutomation": "bloodmage",
+      "eaBlock": 6,
+      "eaBookLine": 2934
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!L12rViDii2MFkKhE"
+}

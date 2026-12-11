@@ -1,0 +1,52 @@
+{
+  "_id": "EW91aAHsVBC2rspo",
+  "name": "Sands of the Hourglass",
+  "img": "icons/svg/item-bag.svg",
+  "type": "consumable",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 45,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Consumable Uncommon",
+    "description": "<p><strong>SANDS OF THE HOURGLASS</strong> (UNCOMMON)</p>\n<p>Collected from enchanted hourglasses in wizard towers or from deserts where time flows strangely, these grains glitter faintly in the palm. Sprinkled into a casting, they momentarily bend time to the caster’s favour.</p>\n<p><strong>Effect:</strong> The caster may immediately take an additional 1 AP this turn.</p>\n<p><strong>Backlash:</strong> On failure, the caster becomes Slowed 1 for 1d4 rounds.</p>\n<p><em>Table:</em> 45 gp, level 0. Caster gains +1 AP immediately this turn. <em>Backlash:</em> Caster is Slowed 1 for 1d4 rounds.</p>\n<p><em>Automated (0.13.1, TRG Prime 3.688.1):</em> Offered in combat: +1 AP this turn, given once the cast has settled. Backlash on a Failure, Fumble or Blunder of the Spellcraft check: Slowed 1 for 1d4 rounds (it costs its AP at the start of each of those turns). When you cast a spell, TRG Prime asks which catalyst to use (one per spell), offering only those that fit the spell; it is consumed whether the spell succeeds or fails (a cast called off and refunded spends nothing). Also offered to a ritual's primary, before the ritual check. Not offered on a cast from an item, a stored or threaded spell, an innate spell, a cast whose check is a Strike's roll, or a cantrip with no attack. A catalyst's added damage on a spell with neither an attack nor a save lands in full (no basic Reflex). Catalyst Affinity (the backlash's HP damage, recurring damage and Bleeding included, −2 per level in all; Soul Drain unchanged; condition rounds −1 to at least 1; Stunned 3 → 2), Catalyst Mastery (no backlash on a Failure) and Catalyst Conservation (a DC 15 flat check to keep it; never on a Fumble or Blunder) are read by themselves. Backlash damage is applied to you, conditions with their clocks.</p>",
+    "uses": {
+      "value": 1,
+      "max": 1
+    },
+    "activation": "",
+    "itemLevel": 0
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "consumable": {
+        "kind": "other"
+      }
+    },
+    "trg-eldritch-arts": {
+      "catalyst": "sandsOfTheHourglass"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.688.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!EW91aAHsVBC2rspo"
+}

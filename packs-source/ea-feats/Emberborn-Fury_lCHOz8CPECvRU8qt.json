@@ -1,0 +1,90 @@
+{
+  "_id": "lCHOz8CPECvRU8qt",
+  "name": "Emberborn Fury",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Cinderblood Heritage",
+    "active": true,
+    "description": "<p><strong>EMBERKIN FIRE</strong></p>\n<p><strong>Prerequisites</strong> Cinderblood Heritage</p>\n<p><em>You are a living flame, your spirit flaring bright in moments of passion and battle.</em></p>\n<p>Whenever you deal fire damage with a spell or effect, you add +1 damage per die rolled.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> every pool of fire damage your spells roll takes +1 a die rolled, named on the cast card — cantrips, innate and item casts included, every pool of fire after warps (TRG Prime's per-die spell damage bonus). Elemental Reprisal's fire burst takes it too (Q70). Weapons, rune riders and recurring damage take nothing. It stacks with Elemental Apotheosis.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Emberkin",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Fire",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "1vrAcHjvXezEC1y0",
+      "name": "Emberborn Fury: +1 per fire die",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "spellDamageBonus": {
+            "label": "Emberborn Fury",
+            "perDie": 1,
+            "damageTypes": [
+              "fire"
+            ],
+            "type": "untyped"
+          }
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Whenever you deal fire damage with a spell or effect, you add +1 damage per die rolled.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!lCHOz8CPECvRU8qt.1vrAcHjvXezEC1y0"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 5,
+      "eaBookLine": 2374
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!lCHOz8CPECvRU8qt"
+}

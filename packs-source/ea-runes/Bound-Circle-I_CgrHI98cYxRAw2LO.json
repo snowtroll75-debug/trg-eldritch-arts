@@ -1,0 +1,58 @@
+{
+  "_id": "CgrHI98cYxRAw2LO",
+  "name": "Bound Circle I",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 750,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Warding",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 4,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "description": "<p><strong>BOUND CIRCLE</strong> (INVESTED, WARDING)</p>\n<p><strong>Usage</strong> inscribed onto armour</p>\n<p><em>This runes provides great protection against conjured and summoned creatures.</em></p>\n<p>Your armours item bonus to DB is increased against attacks made by either conjured or summoned creatures.</p>\n<p><strong>BOUND CIRCLE I</strong> — Level 4; Price 750 gp. The bonus is +1.</p>\n<p><em>Automated (0.14.0, TRG Prime 3.689.0):</em> +1 / +2 / +3 DB (the armour's item bonus, raised) against a Strike or spell attack by a creature with the Conjured trait or one somebody holds in their control register as bound or conjured (Q197).</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eaBoundCircle",
+        "tier": 1,
+        "on": [
+          "armour"
+        ],
+        "automation": "declared"
+      }
+    },
+    "trg-eldritch-arts": {
+      "rune9b": "eaBoundCircle"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.689.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!CgrHI98cYxRAw2LO"
+}

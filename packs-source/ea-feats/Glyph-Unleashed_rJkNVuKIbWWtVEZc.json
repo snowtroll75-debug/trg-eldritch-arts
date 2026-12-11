@@ -1,0 +1,51 @@
+{
+  "_id": "rJkNVuKIbWWtVEZc",
+  "name": "Glyph Unleashed",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5, Runic Aptitude",
+    "active": true,
+    "description": "<p><strong>FOCUS RUNE SCAELYN WARDING</strong></p>\n<p><strong>Prerequisites</strong> Level 5, Runic Aptitude</p>\n<p><strong>Action</strong> 0 AP:</p>\n<p><strong>Trigger</strong> you are targeted by a spell.</p>\n<p><em>Your mastery of glyphs spills outward in protective sigils.</em></p>\n<p>You may inscribe a temporary ward as a reaction when targeted by a spell. Until the start of your next turn, you gain +2 racial bonus to your saving throws and DB against that spell.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0; Graham's Q80):</em> a reaction, with the Focus use (Refocus or daily preparation restores it). When a spell forces you to save, area spells included, you are asked (your player, else the GM) before the dice: the ward spends your reaction in combat and the Focus use, and gives +2 racial to that save. Until the start of your next turn every save you make against the same spell from the same caster takes the +2 with no question. When a spell attack is made against your DB you are offered the ward before the attack is rolled: +2 racial to your DB against that attack, and the same +2 to your saves against that spell from that caster until the start of your next turn. <em>Not automated:</em> a further attack roll of the same spell against you before your next turn is the GM's to adjust; the DB bonus lasts for the attack you reacted to.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Scaelyn",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus, Rune, Warding",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "glyphUnleashed",
+      "eaBlock": 5,
+      "eaBookLine": 2446
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!rJkNVuKIbWWtVEZc"
+}

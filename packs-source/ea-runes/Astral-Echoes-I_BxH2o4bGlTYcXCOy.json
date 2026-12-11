@@ -1,0 +1,58 @@
+{
+  "_id": "BxH2o4bGlTYcXCOy",
+  "name": "Astral Echoes I",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 2000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Warding",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 6,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "description": "<p><strong>ASTRAL ECHOES</strong> (INVESTED, WARDING)</p>\n<p><strong>Usage</strong> inscribed onto armour</p>\n<p><em>Flickering motes of energy flicker across your armour.</em></p>\n<p>When struck by a critical hit, reduce the result of the critical injury roll based upon the level of the rune.</p>\n<p>Be aware that this modifier has no effect if the critical is an UM 66 or 100.</p>\n<p><strong>ASTRAL ECHOES I</strong> — Level 6; Price 2,000 gp. The critical is reduced by 5.</p>\n<p><em>Automated (0.14.0, TRG Prime 3.689.0):</em> A critical injury rolled against the wearer is reduced by 5 / 10 / 15 (never below 1), shown on the injury card; nothing on an unmodified 66 or 100.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eaAstralEchoes",
+        "tier": 1,
+        "on": [
+          "armour"
+        ],
+        "automation": "declared"
+      }
+    },
+    "trg-eldritch-arts": {
+      "rune9b": "eaAstralEchoes"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.689.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!BxH2o4bGlTYcXCOy"
+}

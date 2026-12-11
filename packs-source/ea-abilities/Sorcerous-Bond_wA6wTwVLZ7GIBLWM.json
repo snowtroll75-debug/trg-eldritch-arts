@@ -1,0 +1,51 @@
+{
+  "_id": "wA6wTwVLZ7GIBLWM",
+  "name": "Sorcerous Bond",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Sorcerer 1st level",
+    "active": true,
+    "description": "<p>You have developed an affinity towards a specific item of importance. This ability acts as the Wizards’ Arcane Bond ability, but the item is also classed as a Casting Focus item.</p>\n<p><em>Automated (0.5.0):</em> you are granted the core's <strong>Arcane Bond</strong> (its daily choice of item and its spell adder), and you may use a casting focus with High Magic (Chapter 7: \"unless you possess the Arcanum birthright\"). <em>Not automated:</em> the system's casting focus is the sheet's Focus checkbox — tick it while you hold the bonded item.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Sorcerer",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "Arcane Bond",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Sorcerer",
+        "level": 1
+      },
+      "eaBirthright": "Arcanum",
+      "highMagicFocus": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!wA6wTwVLZ7GIBLWM"
+}

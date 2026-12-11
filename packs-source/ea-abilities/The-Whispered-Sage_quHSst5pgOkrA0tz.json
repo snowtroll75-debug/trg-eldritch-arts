@@ -1,0 +1,70 @@
+{
+  "_id": "quHSst5pgOkrA0tz",
+  "name": "The Whispered Sage",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Warlock 1st level",
+    "active": true,
+    "description": "<p>The Whispered Sage is an enigmatic being from the Shadescape, the Plane of Shadow that mirrors and distorts the Material Plane. It embodies the quiet echoes of reality, where light and darkness intermingle and secrets linger in the penumbra. Warlocks who forge a bond with the Whispered Sage gain the ability to command shadows and traverse the boundary between light and dark, wielding the power of the shadowy realm itself.</p>\n<p><strong>BONUS SKILLS</strong></p>\n<p>Occultism & Stealth.</p>\n<p><strong>SHADOWSTEP ECHO</strong></p>\n<p>When using Xithra, you may choose to inflict cold damage instead of mental. Furthermore, once per day, when you use your Xithra, you may as a 0 AP action cast an innate misty step spell.</p>\n<p><strong>AVAILABLE SPELLS</strong></p>\n<p>Any spells from the Arcane or Ethereal traditions. You are treated as one level higher when using spells of the Shadow school.</p>\n<p><em>Automated (0.7.0, TRG Prime 3.682.0):</em> Occultism and Stealth are class skills. Xithra may deal cold damage instead of mental, chosen at each use. Once a day, when you use Xithra, you are asked: cast Misty Step at 0 AP, as an innate spell. The rider is spent until your next daily preparation, and its spell is cast at its base PP (Q41); the innate level limit does not refuse it. <strong>Your spells</strong> (press Use): from the Arcane and Ethereal traditions, base PP no higher than your level + 1. <strong>+1 level</strong> (TRG Prime 3.682.0's innate level bonus) with a spell carrying the Shadow trait or school: its innate attack, DC, free warp budget and PP limit.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warlock",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Warlock",
+        "level": 1
+      },
+      "classSkills": [
+        "Occultism",
+        "Stealth"
+      ],
+      "eaBondedSoul": {
+        "name": "The Whispered Sage",
+        "damageType": "cold",
+        "traditions": [
+          "arcane",
+          "ethereal"
+        ],
+        "levelTraits": [
+          "shadow"
+        ],
+        "rider": {
+          "kind": "cast",
+          "spell": "Misty Step",
+          "onHit": false,
+          "self": true
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!quHSst5pgOkrA0tz"
+}

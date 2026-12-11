@@ -1,0 +1,87 @@
+{
+  "_id": "skwZyQe2raxEbNzH",
+  "name": "Ley Walker",
+  "img": "systems/trg-prime/assets/spells/translocation.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 11,
+    "castAP": 3,
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Travel along the same ley line to a point you have visited and detected with Ley Sense, emerging in a safe space within 30 feet of it; at most 10 miles per caster level. Applied by the GM."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 1,
+        "text": "take a willing creature (max 10).",
+        "mods": {
+          "extraTargets": 1
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "you may emerge at any point along the ley line that you can currently perceive with Ley Sense, even if you have never previously visited that location.",
+        "mods": {}
+      },
+      {
+        "ppCost": 3,
+        "text": "at a ley line confluence, you may transfer from your current ley line onto another ley line that intersects it, allowing you to emerge at a valid destination along the second line.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Teleportation, Translocation, Utility",
+    "description": "<p><strong>TELEPORTATION TRANSLOCATION UTILITY</strong></p>\n<p><strong>Cast</strong> 3 AP (somatic, verbal)</p>\n<p><strong>Requirements</strong> You must be within 30 feet of a ley line that you can perceive</p>\n<p>You step bodily into the flow of a ley line, your form dissolving into raw magical essence before being swept along its hidden current.</p>\n<p>Choose another point along the same ley line that you have previously visited and successfully detected using Ley Sense. You instantly travel through the ley line and emerge in a safe space within 30 feet of that point.</p>\n<p>You may travel a maximum distance of 10 miles per caster level.</p>\n<p>Leywalking does not require line of sight or line of effect and may carry you through physical barriers, underground, across water or through other obstacles, provided the ley line itself connects the origin and destination.</p>\n<p>If the ley line has shifted, been severed or no longer reaches your intended destination, you instead emerge at the nearest safe point along the ley line before the disruption.</p>\n<p>You cannot use Ley Walker to travel between two separate ley lines, even if they cross or converge, unless they form part of the same continuous magical current.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+1 PP:</strong> take a willing creature (max 10).</p>\n<p><strong>+2 PP:</strong> you may emerge at any point along the ley line that you can currently perceive with Ley Sense, even if you have never previously visited that location.</p>\n<p><strong>+3 PP:</strong> at a ley line confluence, you may transfer from your current ley line onto another ley line that intersects it, allowing you to emerge at a valid destination along the second line.</p>\n<p><em>Partly automated (0.9.0):</em> the cast is refused unless a ley line on the map is within 30 feet of your token, or Leyline Anchor holds one for you (the GM's if you have no token). The journey itself — which point, how far (10 miles per caster level), the shifted or severed line — is the GM's; the +1 PP option adds a willing creature as a target, the other two options are the GM's.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!skwZyQe2raxEbNzH"
+}

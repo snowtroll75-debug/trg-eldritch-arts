@@ -1,0 +1,52 @@
+{
+  "_id": "U0tA19uLJWAULQs9",
+  "name": "Piorra Ceangail",
+  "img": "systems/trg-prime/assets/weapons/dart.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 1,
+    "price": 2,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Agile, Finesse, Thrown 20 ft, Trip, Exotic",
+    "description": "<p><strong>PIORRA CEANGAIL (BINDING DART)</strong></p>\n<p>These weighted throwing darts are tied with cords or inscribed with sigils, designed to snare or stagger foes. Favoured by hunters and trappers, they serve as both weapons and tools for capturing quarry.</p>\n<p><em>Traits as printed:</em> Agile, Finesse, Thrown 20 ft, Trip.</p>",
+    "attackBonus": 0,
+    "damage": "1d4",
+    "damageType": "piercing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "",
+    "armourRending": 0,
+    "proficiency": "",
+    "fumbleDC": 18,
+    "attackMode": "thrown",
+    "rangeIncrement": 0,
+    "group": "Dart",
+    "category": "Exotic",
+    "size": "small",
+    "itemLevel": 0
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!U0tA19uLJWAULQs9"
+}

@@ -1,0 +1,84 @@
+{
+  "_id": "7SEaLbbPC05u0QXO",
+  "name": "Reinforced Frame",
+  "img": "modules/trg-eldritch-arts/assets/feats/class.png",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><em>Mechanised Assistant improvement:</em> Reinforced Frame (DR +1).</p>\n<p><em>Automated (0.18.0): Base DR +1, an effect on the assistant.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "traits": "Construct"
+  },
+  "effects": [
+    {
+      "_id": "FOkn9n5WkjShQ8jD",
+      "name": "Reinforced Frame: DR +1",
+      "img": "modules/trg-eldritch-arts/assets/feats/class.png",
+      "transfer": true,
+      "disabled": false,
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "tint": "#ffffff",
+      "description": "Reinforced Frame: DR +1.",
+      "changes": [
+        {
+          "key": "system.combat.dr.untyped",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!7SEaLbbPC05u0QXO.FOkn9n5WkjShQ8jD"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 11,
+      "eaSource": "Feat Additions",
+      "assistantImprovement": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!7SEaLbbPC05u0QXO"
+}

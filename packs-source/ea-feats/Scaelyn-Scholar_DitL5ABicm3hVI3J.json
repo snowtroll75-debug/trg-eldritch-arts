@@ -1,0 +1,96 @@
+{
+  "_id": "DitL5ABicm3hVI3J",
+  "name": "Scaelyn Scholar",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>SCAELYN</strong></p>\n<p><em>Your draconic heritage and warren-born traditions grant you a keen mind for magical patterns and hidden workings.</em></p>\n<p>You gain +1 racial bonus to Arcana & Crafting skill checks. Additionally, you gain a +2 bonus to your racial specialist skill.</p>\n<p><em>Automated (0.8.0):</em> +1 racial to Arcana and Crafting. The +2 bonus is read as racial, as the core reads the same words on its Elven and Dwarven Scholar, and goes to Wyrm Lore, the Scaelyn's racial specialist skill, found by its label when the feat lands. If you have no Wyrm Lore yet, the card says so: add it, then press <strong>Use</strong>. Racial bonuses from different feats stack (with Wyrm's Cunning, Arcana +3 and Wyrm Lore +4).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Scaelyn",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "3lLM2oYelO5hly2x",
+      "name": "Scaelyn Scholar: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.arcana.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.crafting.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 racial bonus to Arcana and Crafting checks.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!DitL5ABicm3hVI3J.3lLM2oYelO5hly2x"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "wyrmLore",
+      "eaBlock": 5,
+      "eaBookLine": 2598
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!DitL5ABicm3hVI3J"
+}

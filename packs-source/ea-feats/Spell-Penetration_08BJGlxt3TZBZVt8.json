@@ -1,0 +1,55 @@
+{
+  "_id": "08BJGlxt3TZBZVt8",
+  "name": "Spell Penetration",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Power Manipulation 2 ranks",
+    "active": true,
+    "description": "<p><strong>Prerequisites</strong> Power Manipulation 2 ranks</p>\n<p>When targeting a creature that has Spell Resilience with a spell or magical effect, you lower the ability by 2.</p>\n<p><em>Automated (TRG Prime 3.675.0):</em> against your spells, a target's <strong>Spell Resilience</strong> (the core creature ability) is 2 lower, never below 0. Other abilities of the same shape under other names (a Nyrinn's Null Aura) are not lowered, because the feat names Spell Resilience.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "spellResilienceReduction": {
+        "value": 2,
+        "labels": [
+          "Spell Resilience"
+        ],
+        "label": "Spell Penetration"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!08BJGlxt3TZBZVt8"
+}

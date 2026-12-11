@@ -1,0 +1,69 @@
+{
+  "_id": "xWQlGuNHuJtIKGrY",
+  "name": "Ember Handed",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Sparktail Heritage",
+    "active": true,
+    "description": "<p><strong>FIRE INVOCATION SCAELYN</strong></p>\n<p><strong>Prerequisites</strong> Sparktail Heritage</p>\n<p><em>You’ve learned to manipulate sparks and flame as deftly as tools.</em></p>\n<p>Your body generates tiny bursts of static fire. You may create harmless sparks at will (enough to light flammable objects like torches, paper, or oil). You also gain a +2 racial bonus to Crafting checks related to alchemy or engineering. Finally, whenever you take fire damage, you gain +1 to your next attack roll or skill check before the end of your next turn (representing you weaponizing that heat).</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> the +2 racial is offered as a tick on Crafting checks; tick it when the check is for alchemy or engineering. Whenever fire damage reduces your HP, +1 (untyped; no type is printed) is put on your next attack roll or skill check before the end of your next turn, and spent by it. A second fire hit refreshes the +1; it does not stack. The harmless sparks are yours to describe: no rule of the system reads them.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Scaelyn",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Fire, Invocation",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "emberHanded",
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Ember Handed",
+          "scope": "Crafting related to alchemy or engineering — tick if this check is",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "crafting"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        }
+      ],
+      "eaBlock": 5,
+      "eaBookLine": 2394
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!xWQlGuNHuJtIKGrY"
+}

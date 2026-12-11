@@ -1,0 +1,133 @@
+{
+  "_id": "pPtCBzYmypJfKcF9",
+  "name": "Emberkin",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "race",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Race",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><em>Born of ancient unions between mortals and elemental forces, the Emberkin are a race of magically touched humans whose very blood carries the imprint of fire, stone, wind, frost, or tide. Unlike ritualists or scholars, Emberkin channel raw, instinctive magic. Their power is a birthright, not a learned art—a reflection of their heritage rather than their training. In battle and daily life, their elemental essence shapes their bodies and their emotions, igniting their passions and strengthening their resolve.</em></p>\n<p>Emberkin are often born into other societies, emerging among human populations where elemental energies surge—volcanic islands, mountain peaks, storm-battered coasts, and glacial ruins. They have no unified homeland or nation but instead form tight-knit clans or familial lines that trace their ancestry to a specific elemental origin. These clans emphasize kinship, elemental harmony, and personal growth. Emberkin value action over theory, resilience over ritual, and instinct over calculation. Their lives are shaped by emotion and environment, with cultural practices evolving from survival, adaptation, and honouring their elemental forebears.</p>\n<p><strong>DESCRIPTION</strong></p>\n<p>Emberkin appear mostly human but exhibit subtle traits tied to their elemental lineage: flecks of glowing ember beneath the skin, veins of living crystal, ever-swirling hair like wind-tossed clouds, or eyes that shimmer like frost-covered glass. Their features tend to be striking and intense, often reflecting their dominant element in hue and aura. Unlike their scholarly predecessors, Emberkin wear practical clothing suited to their environment, often adorned with symbols or tokens representing their elemental bloodline. Though diverse in temperament, they all possess a powerful charisma and vitality born of elemental inheritance.</p>\n<p><strong>RACIAL MECHANICS</strong></p>\n<p><strong>Ability Modifiers</strong> Con +1, Cha +1; <strong>Size:</strong> Medium; <strong>Speed:</strong> 25 feet <strong>Power Points:</strong> +1</p>\n<p><strong>LANGUAGES</strong></p>\n<p><strong>Core Languages:</strong> Low Tongue & Elemental Language; <strong>Additional Languages:</strong> Choose from any common or regional language.</p>\n<p><strong>SPECIALIST SKILLS</strong></p>\n<p>You gain Elemental Lore as a specialist skill.</p>\n<p><strong>OTHER ABILITIES</strong></p>\n<p><strong>Elemental Surge:</strong> You add your Charisma ability score as a racial bonus to all spell damage rolls.</p>\n<p><strong>Elemental Symbiosis:</strong> You may use a reaction to gain immunity to your elemental type (see below). This ability lasts until the end of your next turn. When the immunity ends, you gain weakness to your elemental type for the next minute and cannot use this ability again until the weakness ends.</p>\n<p><strong>Magical Instinct:</strong> You gain the Charismatic Caster feat as a bonus feat.</p>\n<p><strong>Nightvision:</strong> You can see in dark areas and with a small amount of light can see pretty well.</p>\n<p><em>Granted when the race is added:</em> Elemental Surge, Elemental Symbiosis, Magical Instinct and Nightvision as ability items; Charismatic Caster as a bonus feat; Elemental Lore as a specialist skill. Power Points +1 per level. <em>Languages:</em> Low Tongue from the race. The \"Elemental Language\" is your heritage's elemental tongue (B1-1, as proposed): Gaian (Stonevein), Aeolian (Galeborne), Ignic (Cinderblood) or Aqualis (Tidemarked).</p>",
+    "abilityModifiers": "Con +1, Cha +1",
+    "maximumSize": "",
+    "languages": "Core: Low Tongue. Additional: common, regional.",
+    "coreLanguages": "Low Tongue",
+    "additionalLanguages": "common, regional",
+    "languageChoices": "",
+    "grantedFeats": "Charismatic Caster",
+    "racialAbilities": "Elemental Surge, Elemental Symbiosis, Magical Instinct, Nightvision",
+    "grantedWeapons": "",
+    "grantedSpells": "",
+    "specialistSkills": "Elemental Lore"
+  },
+  "effects": [
+    {
+      "_id": "XDNXGnnHbiqoHCYu",
+      "name": "Emberkin: ability modifiers",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.attributes.constitution.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.charisma.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Con +1, Cha +1",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!pPtCBzYmypJfKcF9.XDNXGnnHbiqoHCYu"
+    },
+    {
+      "_id": "XCPRJOway2UilYHc",
+      "name": "Emberkin: size and speed",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.identity.size",
+          "mode": 5,
+          "value": "medium",
+          "priority": 10
+        },
+        {
+          "key": "system.combat.movement.land",
+          "mode": 5,
+          "value": "25",
+          "priority": 10
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Medium size and a base land speed of 25 feet.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!pPtCBzYmypJfKcF9.XCPRJOway2UilYHc"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!pPtCBzYmypJfKcF9"
+}

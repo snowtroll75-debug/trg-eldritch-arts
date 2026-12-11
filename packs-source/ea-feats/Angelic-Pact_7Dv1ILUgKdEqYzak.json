@@ -1,0 +1,130 @@
+{
+  "_id": "7Dv1ILUgKdEqYzak",
+  "name": "Angelic Pact",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>WARLOCK WITCH</strong></p>\n<p><strong>Progression Requirements</strong> +10 levels</p>\n<p><em>You have sworn yourself to a celestial patron, a radiant being of light and mercy. Their blessings suffuse your magic, though they demand purity of purpose and the upholding of divine will.</em></p>\n<p>You may add Sanctuary to your spell repertoire. Furthermore, you gain a +2-circumstance bonus to saving throws against effects with the Fear or Soul traits. Finally, when you cast a spell with the Healing trait, the target is healed of 1 HP per PP expended.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> <strong>Sanctuary</strong> is granted on taking the Pact: a Warlock's copy becomes an innate spell with the Focus trait, cast with Charisma (the Warlock's own picks' rule, Q37), counted as High Magic; a Witch's is a repertoire spell outside her picks, cast as High Magic as every spell of hers is (Graham's ruling, 4 November 2026) (delete it if you do not want it: \"may\"). +2 circumstance to saves against an effect with the Fear or Soul trait, applied by itself when the roll names the trait and offered as a tick when it cannot tell. A spell you cast with the Healing trait heals every creature it heals +1 HP per PP (G12): the PP the spell is cast at — base + warps and metamagic, a Warlock's innate spell its own PP, not lowered by a Partial's refund, a cantrip 0 (Q101). You may hold only one Pact (Q92). The progression line \"+10 levels\" is read as ten levels gained since you took this archetype (Q90): until then no other archetype is offered. A character who took it before 0.9.0 carries no stamp and passes open.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Warlock, Witch",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Sanctuary",
+    "grantedAbilities": "",
+    "grantedFeats": "",
+    "progressionRequirements": "+10 levels"
+  },
+  "effects": [
+    {
+      "_id": "BEP7qhTJlALgIxNA",
+      "name": "Angelic Pact: +1 HP healed per PP",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "healingRider": {
+            "label": "Angelic Pact",
+            "perPP": 1,
+            "traits": [
+              "healing"
+            ]
+          }
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "A spell you cast with the Healing trait heals each creature it heals 1 more HP per PP the spell is cast at.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!7Dv1ILUgKdEqYzak.BEP7qhTJlALgIxNA"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "progressionSinceTaken": true,
+      "eaAutomation": "pact",
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Angelic Pact",
+          "scope": "Saving throws against effects with the fear or soul trait",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "traits": [
+              "fear",
+              "soul"
+            ]
+          },
+          "value": 2,
+          "type": "circumstance"
+        },
+        {
+          "kind": "modifier",
+          "label": "Angelic Pact",
+          "scope": "Saving throws against an effect with the fear or soul trait — tick if this save is one",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "not": {
+              "traits": [
+                "fear",
+                "soul"
+              ]
+            }
+          },
+          "value": 2,
+          "type": "circumstance"
+        }
+      ],
+      "eaBlock": 6,
+      "eaBookLine": 2892
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!7Dv1ILUgKdEqYzak"
+}

@@ -1,0 +1,58 @@
+{
+  "_id": "Hbn01DawT76ggqoQ",
+  "name": "Comfort",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 1250,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alteration, Invested",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 5,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "description": "<p><strong>COMFORT</strong> (ALTERATION, INVESTED)</p>\n<p><strong>Level</strong> 5; <strong>Price</strong> 1,250 gp; <strong>Usage</strong> inscribed onto armour</p>\n<p><em>The armour is such a great fit.</em></p>\n<p>The rune grants you advantage on the Fortitude save for Sleeping in Armour. Furthermore, the Max Dex modifier of the armour is increased by 1.</p>\n<p><em>Automated (0.14.0, TRG Prime 3.689.0):</em> Sleeping in Armour's Fortitude save is rolled with advantage, and the armour's Max Dex is 1 higher.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eaComfort",
+        "tier": 1,
+        "on": [
+          "armour"
+        ],
+        "automation": "declared"
+      }
+    },
+    "trg-eldritch-arts": {
+      "rune9b": "eaComfort"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.689.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Hbn01DawT76ggqoQ"
+}

@@ -1,0 +1,44 @@
+{
+  "_id": "TYLRhDC2qk6K8pZw",
+  "name": "Fade Step",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>FOCUS SHADOW TELEPORTATION</strong></p>\n<p>Action 1 AP</p>\n<p>You may instantly transport yourself from one area of shadow to another within 30 feet.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> press <strong>Use</strong> (1 AP) while the light where your token stands is 5 (Dim) or less (Q61's ambient light), and click where you land, up to 30 feet away. If the light where you land is above 5, your token is put back and nothing is spent (\"from one area of shadow to another\"). A Focus ability: one use, restored by Refocus or daily preparation. With <strong>Eclipse Step</strong> the Use also offers the free use once a round (Q114/m81: the Focus use is still spent; it must land in light 5 or less, Q120) and the once-a-day 120-foot step, which leaves you Concealed until the start of your next turn. With <strong>Shadowmantle</strong> you are asked once a day whether to take Hidden too; with <strong>Grasping Shadows</strong>, whether to spend 1 PP on the hands, within 10 feet of where you land (Q121). Unknown light (no token light data) is said on the card and left to the GM.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "traits": "Focus, Shadow, Teleportation"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 6,
+      "eaBookSidebar": 12
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!TYLRhDC2qk6K8pZw"
+}

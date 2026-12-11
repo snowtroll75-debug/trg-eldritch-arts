@@ -1,0 +1,58 @@
+{
+  "_id": "6gO0TYHg3oCoDbiB",
+  "name": "Ley Binding III",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 16000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Warding",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 12,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "description": "<p><strong>LEY BINDING</strong> (INVESTED, WARDING)</p>\n<p><strong>Usage</strong> inscribed onto armour</p>\n<p><em>This rune stores defensive ley energy.</em></p>\n<p>You gain a bonus to DB against attack spells and spells with the save trait that inflict damage.</p>\n<p><strong>LEY BINDING III</strong> — Level 12; Price 16,000 gp. The bonus is +3.</p>\n<p><em>Automated (0.14.0, TRG Prime 3.689.0):</em> +1 / +2 / +3 circumstance DB against a spell attack (Q194: circumstance). Against \"spells with the save trait that inflict damage\" DB is not rolled against, so that half is not applied — asked of Graham.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eaLeyBinding",
+        "tier": 3,
+        "on": [
+          "armour"
+        ],
+        "automation": "declared"
+      }
+    },
+    "trg-eldritch-arts": {
+      "rune9b": "eaLeyBinding"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.689.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!6gO0TYHg3oCoDbiB"
+}

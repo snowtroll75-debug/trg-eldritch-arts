@@ -1,0 +1,106 @@
+{
+  "_id": "QbR0G6p8hv85GWfG",
+  "name": "Bulging Eyes",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": 2,
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "10 minutes",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "bonus",
+        "target": "self",
+        "slot": "perception",
+        "bonusType": "status",
+        "value": 4,
+        "note": "visual"
+      },
+      {
+        "kind": "bonus",
+        "target": "self",
+        "slot": "diplomacy",
+        "bonusType": "status",
+        "value": -4
+      },
+      {
+        "kind": "bonus",
+        "target": "self",
+        "slot": "deception",
+        "bonusType": "status",
+        "value": -4
+      },
+      {
+        "kind": "bonus",
+        "target": "self",
+        "slot": "intimidate",
+        "bonusType": "status",
+        "value": -4
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "increase duration to 1 hour.",
+        "mods": {
+          "durationText": "1 hour"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Curse, Hex, Utility",
+    "description": "<p><strong>CURSE HEX UTILITY</strong></p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Duration</strong> 10 minutes</p>\n<p>Your eyes bulge and enlarge in an almost grotesque fashion. You gain a +4-status bonus to all visual based Perception skill checks. Unfortunately, your disturbing appearance also grants you a -4-status penalty on all social skills (Diplomacy, Deception and Intimidate).</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> increase duration to 1 hour<strong>.</strong></p>\n<p><em>Partly automated:</em> +4 status to Perception and −4 status to Diplomacy, Deception and Intimidate for the duration, and the +2 PP hour. <em>Not automated:</em> the +4 is for visual Perception checks only — leave it off a check made by hearing or smell.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaHex": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!QbR0G6p8hv85GWfG"
+}

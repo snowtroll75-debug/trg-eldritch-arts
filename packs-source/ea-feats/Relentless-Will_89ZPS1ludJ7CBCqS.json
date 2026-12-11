@@ -1,0 +1,51 @@
+{
+  "_id": "89ZPS1ludJ7CBCqS",
+  "name": "Relentless Will",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>HUMAN</strong></p>\n<p><em>Few races cling to life as fiercely as humans, pushing beyond mortal limits when all seems lost.</em></p>\n<p>The first time each day that you gain the dying condition, you do not gain a point of fatigued when leaving it. Furthermore, you gain advantage on the next saving throw that you make within 1 minute of triggering this ability (going above 0 HP).</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0, C8):</em> the first time each day you gain the Dying condition, the day's use is spent and that Dying is marked. Leaving it, by any route (healing, a recovery check, stabilising), costs no point of Fatigued, said on the card. When your HP is next above 0 after it, you gain advantage on your next saving throw within 1 minute: applied by itself, then spent. A fatal injury that holds you in Dying still holds you. Daily preparation restores the use.</p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "Human",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "relentlessWill",
+      "eaBlock": 5,
+      "eaBookLine": 2540
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!89ZPS1ludJ7CBCqS"
+}

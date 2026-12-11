@@ -1,0 +1,43 @@
+{
+  "_id": "POAqHRvJ2DnFAcW0",
+  "name": "Elemental Strike (Strike)",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Spell",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>ELEMENTAL STRIKE</strong> (granted by the spell for its minute)</p>\n<p>As a 1 AP Strike against a creature within your weapon's reach, the target instead makes a basic Reflex save against 1d6 + casting attribute damage of the chosen type (no weapon damage; does not count toward your multiple attack penalty)</p>\n<p><em>Automated (0.10.0, TRG Prime 3.685.0):</em> <strong>Use</strong> (1 AP; a melee weapon wielded) asks for a creature within your weapon's reach (your current target, if it is one). It rolls a basic Reflex save at the Save DC the spell was cast with, against the spell's dice (1d6, +1d6 per +4 PP option) + your casting ability, of the spell's type; Base Damage 1d6 adds to a critical. Any number of Uses in the minute (Q155), each taking and adding no multiple attack penalty. <em>By hand:</em> that each counts as a Strike for rules that count Strikes — the Use fires no Strike hook and no Strike count.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "traits": "Attack, Elemental"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoireAbility": "elementalStrike"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!POAqHRvJ2DnFAcW0"
+}

@@ -1,0 +1,74 @@
+{
+  "_id": "aA9Cxr2U9xp4Hu5k",
+  "name": "Veilfracture",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 10,
+    "castAP": 2,
+    "range": "30 feet",
+    "area": "",
+    "targets": "",
+    "duration": "Sustained (1 minute)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Click where the rift opens; the plane is the GM's. A Fumble or Blunder: the GM's card rolls who is pulled in."
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Highmagic, Utility",
+    "description": "<p><strong>HIGHMAGIC UTILITY</strong></p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 30 feet</p>\n<p><strong>Area</strong> portal 10 ft wide per 2 CL</p>\n<p><strong>Duration</strong> Sustained (1 minute)</p>\n<p>You tear a rift between planes, creating a temporary portal. The rift links the Material Plane to a nearby coterminous plane (GM’s choice: Shadescape, Elemental Plane, or Abyss).</p>\n<p>If you fumble or blunder the casting of this spell, as well as the normal rules for spell failure, the rift collapses violently; caster and 1d4 creatures nearby are pulled into the plane (Reflex save vs your Spell Save DC to resist; Fumble: lost there).</p>\n<p><em>Partly automated (0.12.0, TRG Prime 3.687.0):</em> you click where the rift opens (within 30 feet); a rift 10 feet wide per 2 caster levels is marked there while you sustain it. The coterminous plane — the Shadescape, an Elemental Plane or the Abyss — is the GM's choice. A <strong>Fumble</strong> or <strong>Blunder</strong>: after the failure's own rules, the GM's card rolls 1d4 for the creatures nearby (the GM selects them); you and they roll Reflex against your Save DC: a failure is pulled into the plane, a Fumble on it is lost there (m137). <em>By hand:</em> the travel, and what being pulled in means for the table.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "veilfracture"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!aA9Cxr2U9xp4Hu5k"
+}

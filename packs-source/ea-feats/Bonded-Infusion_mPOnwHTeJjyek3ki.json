@@ -1,0 +1,51 @@
+{
+  "_id": "mPOnwHTeJjyek3ki",
+  "name": "Bonded Infusion",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>SPELLBLADE</strong></p>\n<p>Your bond with your infused weapon becomes more powerful. Your infused weapon becomes a casting focus item which grants a +2 bonus instead of the usual +1. Your weapon also becomes a +1-spell adder.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0; Graham's Q144):</em> while you wield today's infused weapon (Infuse Weapon's), your casting checks take +2 item (the core's highest-only item stacking: it replaces the Casting Focus +1 rather than adding to it), whether or not you cast with a focus; not for innate or item casts, and set aside under High Magic as a focus is. While you wield it the weapon stands in for a Somatic component (the core's free-somatic declaration). While the infusion lasts this feat is a +1 spell adder (the core's spell adder: one spell a day at no PP). A focus caster still ticks Focus in hand on the sheet: the core's −2 for casting without a focus is not lifted by this feat. With no Infuse Weapon (an archetype's route in), nothing happens.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Spellblade",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "bondedInfusion",
+      "eaBlock": 6,
+      "eaBookLine": 3260
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!mPOnwHTeJjyek3ki"
+}

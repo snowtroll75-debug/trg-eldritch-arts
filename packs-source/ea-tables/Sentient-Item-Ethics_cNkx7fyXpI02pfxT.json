@@ -1,0 +1,258 @@
+{
+  "_id": "cNkx7fyXpI02pfxT",
+  "name": "Sentient Item: Ethics",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Ethic, as printed in Eldritch Arts, Chapter 9 (Sentient Item Tables).</p>",
+  "formula": "1d100",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "lPHFkysHSALvvw9M",
+      "type": "text",
+      "name": "Benevolence",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 7,
+      "range": [
+        1,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!cNkx7fyXpI02pfxT.lPHFkysHSALvvw9M"
+    },
+    {
+      "_id": "4hbmFhZu8ImqdkUR",
+      "type": "text",
+      "name": "Justice",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 7,
+      "range": [
+        8,
+        14
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!cNkx7fyXpI02pfxT.4hbmFhZu8ImqdkUR"
+    },
+    {
+      "_id": "YsE9eVYHHAA8pzQE",
+      "type": "text",
+      "name": "Harmony",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 7,
+      "range": [
+        15,
+        21
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!cNkx7fyXpI02pfxT.YsE9eVYHHAA8pzQE"
+    },
+    {
+      "_id": "v95GqwaxJoqXHndA",
+      "type": "text",
+      "name": "Prudence",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 7,
+      "range": [
+        22,
+        28
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!cNkx7fyXpI02pfxT.v95GqwaxJoqXHndA"
+    },
+    {
+      "_id": "2WFEzndVXq0Qs27b",
+      "type": "text",
+      "name": "Autonomy",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 7,
+      "range": [
+        29,
+        35
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!cNkx7fyXpI02pfxT.2WFEzndVXq0Qs27b"
+    },
+    {
+      "_id": "jknm71aJHEBZPs3Y",
+      "type": "text",
+      "name": "Altruism",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 7,
+      "range": [
+        36,
+        42
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!cNkx7fyXpI02pfxT.jknm71aJHEBZPs3Y"
+    },
+    {
+      "_id": "P2juzJePoNxKlYjN",
+      "type": "text",
+      "name": "Equilibrium",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 7,
+      "range": [
+        43,
+        49
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!cNkx7fyXpI02pfxT.P2juzJePoNxKlYjN"
+    },
+    {
+      "_id": "wY1nGqCAKtcdtJgF",
+      "type": "text",
+      "name": "Discipline",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 7,
+      "range": [
+        50,
+        56
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!cNkx7fyXpI02pfxT.wY1nGqCAKtcdtJgF"
+    },
+    {
+      "_id": "ZQblMVv7cS2mnhOn",
+      "type": "text",
+      "name": "Adaptability",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 7,
+      "range": [
+        57,
+        63
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!cNkx7fyXpI02pfxT.ZQblMVv7cS2mnhOn"
+    },
+    {
+      "_id": "xPRSXQEwePYrrGTS",
+      "type": "text",
+      "name": "Ambition",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 7,
+      "range": [
+        64,
+        70
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!cNkx7fyXpI02pfxT.xPRSXQEwePYrrGTS"
+    },
+    {
+      "_id": "zgPmjamBYCgm3NA0",
+      "type": "text",
+      "name": "Exploitation",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 7,
+      "range": [
+        71,
+        77
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!cNkx7fyXpI02pfxT.zgPmjamBYCgm3NA0"
+    },
+    {
+      "_id": "8eyYdYlxjMwM89WR",
+      "type": "text",
+      "name": "Anarchy",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 7,
+      "range": [
+        78,
+        84
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!cNkx7fyXpI02pfxT.8eyYdYlxjMwM89WR"
+    },
+    {
+      "_id": "AvKBE7vEhG5bnmCr",
+      "type": "text",
+      "name": "Malevolence",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 7,
+      "range": [
+        85,
+        91
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!cNkx7fyXpI02pfxT.AvKBE7vEhG5bnmCr"
+    },
+    {
+      "_id": "MJnyD6kJyFoSA3L3",
+      "type": "text",
+      "name": "Deception",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 7,
+      "range": [
+        92,
+        98
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!cNkx7fyXpI02pfxT.MJnyD6kJyFoSA3L3"
+    },
+    {
+      "_id": "FMjjYK4F7hWBgDr6",
+      "type": "text",
+      "name": "Nihilism",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 2,
+      "range": [
+        99,
+        100
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!cNkx7fyXpI02pfxT.FMjjYK4F7hWBgDr6"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-eldritch-arts": {
+      "printedDie": "d100",
+      "line": 10544
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.694.0",
+    "createdTime": 1789516800000,
+    "modifiedTime": 1789516800000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!tables!cNkx7fyXpI02pfxT"
+}

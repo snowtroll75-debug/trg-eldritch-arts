@@ -1,0 +1,94 @@
+{
+  "_id": "h1lg9MllLLlSf1Xa",
+  "name": "Siphon Vitae",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "save",
+    "level": 0,
+    "ppCost": 3,
+    "castAP": 2,
+    "range": "30 feet",
+    "area": "",
+    "targets": "1 creature",
+    "duration": "",
+    "defence": "Basic Fortitude",
+    "baseDamage": "1d8",
+    "damage": {
+      "formula": "1d8",
+      "type": "essence",
+      "persistent": "",
+      "addAbility": "charisma"
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "You heal the full damage dealt (half, rounded up, with the 1 AP ranged spell attack version). Applied by hand."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "damage increases by +1d8.",
+        "mods": {
+          "damageDice": "1d8"
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "affect an additional target.",
+        "mods": {
+          "extraTargets": 1
+        }
+      },
+      {
+        "ppCost": 3,
+        "text": "the damage inflicted become Soul Drain.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Bloodmage",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Bloodmage, Essence, Hex",
+    "description": "<p><strong>BLOODMAGE ESSENCE HEX</strong></p>\n<p><strong>Cast</strong> 1-2 AP</p>\n<p><strong>Range</strong> 30 feet</p>\n<p><strong>Targets</strong> 1 creature</p>\n<p><strong>Base Damage</strong> 1d8</p>\n<p>By invoking your pact-bound rite, you lash a tether of void-tainted blood into the target’s essence, extracting their lifeforce to mend your own. The target reels as their vitality is siphoned—slowly with a word, or violently with a gesture.</p>\n<p>This spell has an effect based upon the amount of AP you expend upon casting.</p>\n<p><strong>1 AP (somatic)</strong> Make a ranged spell attack against a creature within 30 feet. On a hit, they take 1d8 essence damage, and you heal half that amount (rounded up). The spell gains the Attack trait.</p>\n<p><strong>2 AP</strong> <strong>(somatic, verbal)</strong> The target must make a basic Fortitude save. The target takes 1d8 + Charisma essence damage, and you heal the full amount.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> damage increases by +1d8.</p>\n<p><strong>+2 PP:</strong> affect an additional target<strong>.</strong></p>\n<p><strong>+3 PP:</strong> the damage inflicted become Soul Drain.</p>\n<p><em>Partly automated:</em> the 2 AP version — a basic Fortitude save against 1d8 + Charisma essence damage, +1d8 and +1 target per +2 PP option. <em>Not automated:</em> the healing you gain (the full amount; half with the 1 AP version), the 1 AP ranged spell attack version, and the +3 PP Soul Drain — apply them by hand.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaHex": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!h1lg9MllLLlSf1Xa"
+}

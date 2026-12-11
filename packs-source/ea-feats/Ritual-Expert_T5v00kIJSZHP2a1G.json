@@ -1,0 +1,45 @@
+{
+  "_id": "T5v00kIJSZHP2a1G",
+  "name": "Ritual Expert",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Power Manipulation 5 ranks",
+    "active": true,
+    "description": "<p><strong>Prerequisites</strong> Power Manipulation 5 ranks</p>\n<p>When participating in a ritual, you count as two casters instead of one for the purpose of caster requirements and benefits.</p>\n<p><em>Automated (0.4.0, TRG Prime 3.679.0):</em> as the primary caster you count as two: the Magic Ritual dialog counts one more caster for the one-secondary requirement and the 2 PP headroom. As a secondary, enter the Ritual Experts among the secondaries in the dialog. Your secondary degree's modifier is not doubled, and it does not stack with Rune-Binder's Precision (Graham's Q13, M21).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!T5v00kIJSZHP2a1G"
+}

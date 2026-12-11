@@ -1,0 +1,51 @@
+{
+  "_id": "FHCPfTN2ugS5vA5r",
+  "name": "Elemental Reprisal",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5, Elemental Bulwark",
+    "active": true,
+    "description": "<p><strong>ELEMENTAL EMBERKIN FOCUS INVOCATION</strong></p>\n<p><strong>Prerequisites</strong> Level 5, Elemental Bulwark</p>\n<p><strong>Action</strong> 0 AP:</p>\n<p><strong>Trigger</strong> you take damage of your heritages elemental type.</p>\n<p><em>When struck, the primal bond lashes outward in defiance, punishing those who harm you.</em></p>\n<p>You release a burst of energy (your heritage element) which inflicts 1d4 damage per 2 levels (basic Reflex), to any one adjacent target.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> when you take damage of your heritage's element you are asked whether to use it (after Elemental Bulwark, each with its own Focus use). Yes asks which adjacent creature, and deals 1d4 a two levels of your element to it, a basic Reflex save against its own Level DC (no DC is printed). Emberborn Fury's and Elemental Apotheosis's +1 a die are added (Q70). No AP and no reaction; Refocus or daily preparation restores the use.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Emberkin",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Elemental, Focus, Invocation",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "elementalReprisal",
+      "eaBlock": 5,
+      "eaBookLine": 2350
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!FHCPfTN2ugS5vA5r"
+}

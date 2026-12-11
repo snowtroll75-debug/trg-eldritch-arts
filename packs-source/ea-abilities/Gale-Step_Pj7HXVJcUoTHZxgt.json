@@ -1,0 +1,50 @@
+{
+  "_id": "Pj7HXVJcUoTHZxgt",
+  "name": "Gale Step",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Sorcerer 1st level",
+    "active": true,
+    "description": "<p><strong>AIR FOCUS TELEPORTATION TRANSLOCATION</strong></p>\n<p><strong>Action</strong> 1 AP</p>\n<p>Harnessing the wind, you can momentarily become as swift and intangible as a gust. You teleport up to 15 feet in any direction.</p>\n<p><em>Automated (0.5.0):</em> press Use (1 AP; it is a Focus ability, so it spends a Focus use if your sheet keeps them) and click where you teleport: up to 15 feet from your token, in any direction.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Sorcerer",
+    "traits": "Air, Focus, Teleportation, Translocation",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Sorcerer",
+        "level": 1
+      },
+      "eaBirthright": "Storm"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Pj7HXVJcUoTHZxgt"
+}

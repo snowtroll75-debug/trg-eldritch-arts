@@ -1,0 +1,83 @@
+{
+  "_id": "PKdAkkGZQV5uxYjG",
+  "name": "Silent Veil",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Vel-tharis Heritage",
+    "active": true,
+    "description": "<p><strong>NYRINN</strong></p>\n<p><strong>Prerequisites</strong> Vel-tharis Heritage</p>\n<p><em>In the stillness between heartbeats, the Vel-tharis vanish entirely, leaving only the whisper of passing air.</em></p>\n<p>Your mastery of silence allows you to move with supernatural subtlety. Your Null Aura radius increases by 5 ft. In addition, you may make a Stealth check to hide even when being directly observed, as long as the light level is 5 (Dim Light) or less.</p>\n<p><em>Partly automated (0.8.0, TRG Prime 3.683.0):</em> your Null Aura reaches 5 ft further (15 ft for a Vel-tharis): its casting-DC rise, the Zhal-vryn surcharge and every rule that reads its reach. <em>Not automated:</em> hiding while directly observed in light 5 or less — the core's Hide does not refuse an observed hider, so there is nothing to lift; whether you are observed is the GM's.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Nyrinn",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "cXekjoXTtskJoJXV",
+      "name": "Silent Veil: hide while observed",
+      "img": "icons/svg/book.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featNote": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "You may make a Stealth check to hide even when being directly observed, as long as the light level is 5 (Dim Light) or less.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!PKdAkkGZQV5uxYjG.cXekjoXTtskJoJXV"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaNullAuraBonus": 5,
+      "eaBlock": 5,
+      "eaBookLine": 2650
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!PKdAkkGZQV5uxYjG"
+}

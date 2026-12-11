@@ -1,0 +1,84 @@
+{
+  "_id": "AYCSoSABCRTyOzAW",
+  "name": "Elemental Strike",
+  "img": "systems/trg-prime/assets/spells/invocation.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 2,
+    "castAP": 2,
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "1 minute",
+    "defence": "",
+    "baseDamage": "1d6",
+    "damage": {
+      "formula": "",
+      "type": "fire",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "grantAbility",
+        "target": "self",
+        "uuid": "Compendium.trg-eldritch-arts.ea-abilities.Item.POAqHRvJ2DnFAcW0",
+        "label": "Elemental Strike (Strike)"
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 4,
+        "text": "increase the damage by 1d6.",
+        "mods": {
+          "damageDice": "1d6"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Elemental, Invocation, Save, Uncommon",
+    "description": "<p><strong>ELEMENTAL INVOCATION SAVE UNCOMMON</strong></p>\n<p><strong>Tradition</strong> arcane, verdant</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Duration</strong> 1 minute</p>\n<p><strong>Saving Throw</strong> Basic Reflex</p>\n<p><strong>Base Damage</strong> 1d6</p>\n<p>When you first select this spell you must select one of the following element types: acid, cold, electricity or fire.</p>\n<p>As a 1 AP Strike against a creature within your weapon's reach, the target instead makes a basic Reflex save against 1d6 + casting attribute damage of the chosen type (no weapon damage; does not count toward your multiple attack penalty)</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+4 PP:</strong> increase the damage by 1d6.</p>\n<p><em>Automated, with a choice (0.10.0, TRG Prime 3.685.0):</em> when the spell is added to your sheet you choose acid, cold, electricity or fire (an Elemental Pact's takes its element's: air electricity, earth acid, fire fire, water cold). Casting it gives you the <strong>Elemental Strike (Strike)</strong> ability for the minute, its Save DC fixed at the cast's (warps included). Each <strong>Use</strong> (1 AP, a melee weapon wielded) picks a creature within your weapon's reach, which rolls a basic Reflex save against 1d6 + your casting ability of that type, +1d6 per +4 PP option, Base Damage 1d6 on a critical (Q155). Any number in the minute; each takes and adds no multiple attack penalty, and deals no weapon damage. <em>By hand:</em> that each counts as a Strike for rules that count Strikes (Q155) — the Use fires no Strike and no Strike count.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "elementalStrike"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!AYCSoSABCRTyOzAW"
+}

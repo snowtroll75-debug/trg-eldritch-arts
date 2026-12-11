@@ -1,0 +1,68 @@
+{
+  "_id": "FhShG0D56mlyZMLF",
+  "name": "Leyline Weaver",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BSB +2, any one tradition skill 2 ranks",
+    "active": true,
+    "description": "<p><strong>ADEPT</strong></p>\n<p><strong>Prerequisites</strong> BSB +2, any one tradition skill 2 ranks</p>\n<p><strong>Progression Requirements</strong> Tradition skill +10 ranks</p>\n<p><em>The Weave is a river, and leylines are its currents. You have learned not only to sense them but to bend them, coaxing the flow of power into your spells. Where others see empty air, you walk paths of hidden energy.</em></p>\n<p>You gain a +2-circumstance bonus to Ley Sense and Tap Ley Line (Power Manipulation) checks. Furthermore, when use the Tap Ley Line action, you replace the results with the following:</p>\n<p><strong>Critical</strong> You channel the ley line’s power with perfect control, gaining its benefits x2 until the end of your next turn. You also regain 1d8 PP.</p>\n<p><strong>Success</strong> You successfully draw upon the ley line’s energy, gaining is benefits until the end of your next turn.</p>\n<p><strong>Partial</strong> You successfully draw upon the ley line’s energy, gaining is benefits until the end of your current turn.</p>\n<p>You also gain the Leyline Power action (see below).</p>\n<p><em>Automated (0.9.0):</em> +2 circumstance to Ley Sense and Tap Ley Line, applied by itself (it stacks with Ley Scholar's; EA-M25). <strong>Your Tap's results replace the action's:</strong> a Critical rolls the Ley Line Effects table with every number in the result doubled (Q113: bonus, temporary HP, healing, PP, DB, DR; a result with no number, such as advantage, is gained once) until the end of your next turn, and you regain 1d8 PP; a Success rolls it until the end of your next turn; a Partial until the end of your current turn. Failure and Fumble are the action's own. A table result the system cannot apply says so on its card, as for anyone. <em>Granted:</em> Leyline Power. The prerequisite's \"any one tradition skill 2 ranks\" is not checked by the picker (the GM's). <em>Progression:</em> any one tradition skill (Arcana, Nature, Occultism or Religion) +10 ranks (G8, Q91).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Adept",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "Leyline Power",
+    "grantedFeats": "",
+    "progressionRequirements": "Tradition skill +10 ranks"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "leylineWeaver",
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Leyline Weaver",
+          "scope": "Ley Sense and Tap Ley Line (Power Manipulation)",
+          "auto": true,
+          "when": {
+            "actions": [
+              "leySense",
+              "tapLeyLine"
+            ]
+          },
+          "value": 2,
+          "type": "circumstance"
+        }
+      ],
+      "eaBlock": 6,
+      "eaBookLine": 3068
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!FhShG0D56mlyZMLF"
+}

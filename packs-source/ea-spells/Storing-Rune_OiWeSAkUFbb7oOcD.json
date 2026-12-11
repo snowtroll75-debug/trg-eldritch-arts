@@ -1,0 +1,109 @@
+{
+  "_id": "OiWeSAkUFbb7oOcD",
+  "name": "Storing Rune",
+  "img": "systems/trg-prime/assets/spells/warding.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": 3,
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "1 minute",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "spellStoring",
+        "label": "Storing Rune",
+        "target": "self",
+        "host": "spell"
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 1,
+        "text": "increase the duration to 1 hour.",
+        "mods": {
+          "durationText": "1 hour"
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "increase the duration to until next daily preparation.",
+        "mods": {
+          "durationText": "until next daily preparation"
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "store an additional spell.",
+        "mods": {}
+      },
+      {
+        "ppCost": 4,
+        "text": "the stored spell is released as a reaction, the specifics of which you must determine when casting.",
+        "mods": {
+          "storedReleaseReaction": true
+        }
+      },
+      {
+        "ppCost": 8,
+        "text": "the stored spell is released as a free action",
+        "mods": {
+          "storedReleaseFree": true
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Rune, Runemage",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Utility, Warding",
+    "description": "<p><strong>UTILITY WARDING</strong></p>\n<p><strong>Birthright</strong> Rune (may also be learnt by the Runemage archetype)</p>\n<p><strong>Cast</strong> 3 AP (somatic, verbal)</p>\n<p><strong>Duration</strong> 1 minute</p>\n<p>You activate one of your runes to receive a spell. The next spell that you cast within one round of casting this spell is stored in one of your runes and may be released at a later date (within the duration) for a 1 AP concentrate action.</p>\n<p>You may only have one spell stored in this way at any one time and if you cast the spell again the last spell you stored is dismissed.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+1 PP:</strong> increase the duration to 1 hour.</p>\n<p><strong>+2 PP:</strong> increase the duration to until next daily preparation.</p>\n<p><strong>+2 PP:</strong> store an additional spell.</p>\n<p><strong>+4 PP:</strong> the stored spell is released as a reaction, the specifics of which you must determine when casting.</p>\n<p><strong>+8 PP:</strong> the stored spell is released as a free action</p>\n<p><em>Partly automated (TRG Prime 3.680.0):</em> the core's spell storing, as Spell Storing: the next spell you cast is stored and released later, and the duration, reaction and free-action options apply. <em>Not automated:</em> the +2 PP option's additional stored spell.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBirthright": "Rune"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!OiWeSAkUFbb7oOcD"
+}

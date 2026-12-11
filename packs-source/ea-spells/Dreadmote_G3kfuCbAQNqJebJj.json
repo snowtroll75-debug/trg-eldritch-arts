@@ -1,0 +1,78 @@
+{
+  "_id": "G3kfuCbAQNqJebJj",
+  "name": "Dreadmote",
+  "img": "systems/trg-prime/assets/spells/soul.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "divinity, ethereal",
+    "category": "attack",
+    "level": 0,
+    "ppCost": 0,
+    "castAP": 1,
+    "range": "20 feet",
+    "area": "",
+    "targets": "1 creature",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "1d4",
+    "damage": {
+      "formula": "1d4",
+      "type": "essence",
+      "persistent": ""
+    },
+    "casterLevelMods": [
+      {
+        "threshold": 4,
+        "recurring": true,
+        "damageDice": "1d4",
+        "saveDC": 0,
+        "attack": 0,
+        "text": "the damage increases by 1d4."
+      }
+    ],
+    "effects": [],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": false,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Attack, Cantrip, Fear, Soul",
+    "description": "<p><strong>ATTACK CANTRIP FEAR SOUL</strong></p>\n<p><strong>Tradition</strong> divinity, ethereal</p>\n<p><strong>Cast</strong> 1 AP (somatic)</p>\n<p><strong>Range</strong> 20 feet</p>\n<p><strong>Targets</strong> 1 creature</p>\n<p><strong>Base Damage</strong> 1d4</p>\n<p>You conjure a flickering mote of soul-decay and dread and hurl it at a creature’s spirit-thread. The target takes 1d4 essence damage on a hit.</p>\n<p>CASTER LEVEL MODIFICATIONS</p>\n<p><strong>CL 4+:</strong> the damage increases by 1d4.</p>\n<p><em>Automated (0.10.0, TRG Prime 3.685.0):</em> a spell attack for 1d4 essence damage (Orb of Force's shape), cast for 1 AP; as Graham ruled (M39) it takes your multiple attack penalty. At CL 4 and every 4 levels after, +1d4. The Fear trait adds no effect of its own, as printed.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "dreadmote"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!G3kfuCbAQNqJebJj"
+}

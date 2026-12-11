@@ -1,0 +1,51 @@
+{
+  "_id": "AJA9bUTwfL0U1QAD",
+  "name": "Ley-Etched Symbol",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Linguistics 8 ranks, Power Manipulation 4 ranks",
+    "active": true,
+    "description": "<p><strong>RUNEMAGE</strong></p>\n<p><strong>Prerequisites</strong> Linguistics 8 ranks, Power Manipulation 4 ranks</p>\n<p><strong>Requirements</strong> You are currently gaining the benefits of a ley line.</p>\n<p><em>When standing within the current of a ley line, your symbols cease to be representations of magic and become channels through which the Weave itself flows.</em></p>\n<p>When you cast a spell using a Symbol component, you may allow the nearby ley line to complete part of the rune for you. Once per round, you may reduce the PP cost of one such spell by 1 PP (minimum 1 PP). The shimmering Symbol visibly connects to the ley line as the spell is cast, its edges extending into threads of raw magical essence.</p>\n<p>If you gain a Fumble or worse result when casting a spell enhanced by Ley-Etched Symbol, the unstable connection also subjects you to the ley line's normal backlash effect, in addition to any normal consequences of the casting result.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0, G1; Graham's Q125, Q93):</em> while you are gaining a benefit of Tap or Channel Ley Line (the module's ley-benefit marker, for that benefit's printed duration — standing in a ley-line area alone does not count), the Warp? dialog of a spell you cast with a Symbol (not an innate spell) offers <strong>Ley-Etched Symbol</strong>: 1 PP off what the cast pays, never below 1 PP. The Casting DC, the cap and the save DC still read the PP as cast (Q93). Once a round: in combat, one cast a round; out of combat, one in any 6 seconds. If that cast's check is a Fumble or Blunder, you also roll the Ley Line Effects table's Backlash column at that line's level, lasting to the end of your next turn.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Runemage",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "leyEtchedSymbol",
+      "eaBlock": 6,
+      "eaBookLine": 3682
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!AJA9bUTwfL0U1QAD"
+}

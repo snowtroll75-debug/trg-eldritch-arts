@@ -1,0 +1,93 @@
+{
+  "_id": "3RdOBbM4p2HCAFUy",
+  "name": "Mirror Reprise",
+  "img": "systems/trg-prime/assets/spells/shadow.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 10,
+    "castAP": 2,
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "1 hour (D)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "The first time you take damage from a melee or ranged attack, three duplicates appear."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "the spell also triggers the first time you take damage from a hostile spell.",
+        "mods": {
+          "unlocks": [
+            "eaMirrorSpell"
+          ]
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "when a duplicate is destroyed, you may immediately teleport up to 10 feet as a Reaction.",
+        "mods": {
+          "unlocks": [
+            "eaMirrorStep"
+          ]
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Shadow, Utility, Visual",
+    "description": "<p><strong>SHADOW UTILITY VISUAL</strong></p>\n<p><strong>Tradition</strong> arcane</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Duration</strong> 1 hour (D)</p>\n<p>You wrap yourself in delayed echo-wards, fragments of unstable magic that only activate once you’ve been struck. The first time you take damage from a melee or ranged attack while the spell is active, three illusory duplicates of yourself appear in your space. Until the spell ends, the duplicates move with you and mimic your actions, shifting position so it’s impossible to track which image is real.</p>\n<p>Each time a creature targets you with an attack during the spell’s duration, roll a d100 to determine whether the attack instead targets one of your duplicates.</p>\n<p>With three duplicates, roll 26 or higher. With two duplicates, roll 34 or higher. With one duplicate, roll 51 or higher.</p>\n<p>If an attack hits a duplicate, the duplicate is destroyed. A duplicate can be destroyed only by an attack that hits it, ignoring all other damage and effects. The spell ends when all three duplicates are destroyed.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> the spell also triggers the first time you take damage from a hostile spell.</p>\n<p><strong>+2 PP:</strong> when a duplicate is destroyed, you may immediately teleport up to 10 feet as a Reaction.</p>\n<p><em>Automated, with a choice (0.10.0, TRG Prime 3.685.0):</em> the spell waits. The first time you take damage from a melee or ranged attack (with the +2 PP option, from a hostile spell too), three duplicates appear. After that, each attack that hits you rolls a d100: with three duplicates 26 or higher, two 34 or higher, one 51 or higher, and the attack hit a duplicate instead — it is a miss against you (H6) and that duplicate is destroyed. The spell ends when all three are gone. +2 PP: when a duplicate is destroyed you may teleport up to 10 feet as a reaction (you click where). <em>Read so (for the release notes):</em> the d100 is rolled for an attack that would hit; a miss already misses.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "mirrorReprise"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!3RdOBbM4p2HCAFUy"
+}

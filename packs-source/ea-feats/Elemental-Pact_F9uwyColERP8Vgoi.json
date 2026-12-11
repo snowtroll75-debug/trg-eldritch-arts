@@ -1,0 +1,53 @@
+{
+  "_id": "F9uwyColERP8Vgoi",
+  "name": "Elemental Pact",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>WARLOCK WITCH</strong></p>\n<p><strong>Progression Requirements</strong> +10 levels</p>\n<p><em>The raw powers of air, earth, fire, or water have answered your call. The elements themselves heed your command, though their chaotic essence may strain mortal flesh.</em></p>\n<p>Choose an elemental type (air, earth, fire or water). You may add Elemental Strike (your element type) to your spell repertoire. Furthermore, you gain resistance to your chosen elemental type (air -electricity, earth – acid, fire – fire or water – cold). Finally, when you cast a spell of your element type which inflicts damage, you add an additional point of damage per die.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> <strong>Use</strong> chooses your element (air, earth, fire or water), kept on the feat: resistance to its energy (air electricity, earth acid, fire fire, water cold), and +1 damage per die on each damage pool of a spell of your element — a spell carrying the element's trait, or a pool of the mapped energy type, either counts, never twice (Q102, the per-die rows of C6). Not on recurring damage. <strong>Elemental Strike</strong> of your element's energy joins your repertoire with the Use (granted by the feat; a Warlock's is innate and Focus), and takes the new type if you Use it again (0.10.0). You may hold only one Pact (Q92). The progression line \"+10 levels\" is read as ten levels gained since you took this archetype (Q90): until then no other archetype is offered. A character who took it before 0.9.0 carries no stamp and passes open.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Warlock, Witch",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": "",
+    "progressionRequirements": "+10 levels"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "progressionSinceTaken": true,
+      "eaAutomation": "elementalPact",
+      "eaBlock": 6,
+      "eaBookLine": 2970
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!F9uwyColERP8Vgoi"
+}

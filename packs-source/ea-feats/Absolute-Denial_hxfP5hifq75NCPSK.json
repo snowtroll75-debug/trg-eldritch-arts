@@ -1,0 +1,51 @@
+{
+  "_id": "hxfP5hifq75NCPSK",
+  "name": "Absolute Denial",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 18, Reflective Warding",
+    "active": true,
+    "description": "<p><strong>SPELLWARDEN</strong></p>\n<p><strong>Prerequisites</strong> Level 18, Reflective Warding</p>\n<p><em>You impose the ultimate law: in your presence, lesser magic simply fails to exist.</em></p>\n<p>While conscious, you project a Denial Aura within 20 ft. Enemy spells of PP 8 or lower automatically fail when cast into or from within this aura. You may suppress or resume this aura as a Free (0 AP) action at the start of your turn.</p>\n<p><em>Partly automated (0.9.0, TRG Prime 3.684.0):</em> while you are conscious and the aura is not suppressed, an enemy's spell (a hostile token's, Q28) cast at 8 PP or less as cast, warps included (Q119; an innate spell at its printed PP), is stopped and resolves as a failure when its caster stands within 20 feet of you, or one of its targets does. <strong>Use</strong> (0 AP, on your own turn in combat) suppresses or resumes the aura. <em>The GM's:</em> an area spell placed into the aura from outside it with no target inside (the cast does not yet know its area when it is asked).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Spellwarden",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "absoluteDenial",
+      "eaBlock": 6,
+      "eaBookLine": 3210
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!hxfP5hifq75NCPSK"
+}

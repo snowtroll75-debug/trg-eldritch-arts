@@ -1,0 +1,51 @@
+{
+  "_id": "CEk5kpITieT15fI9",
+  "name": "Runeforge Mastery",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 18, Living Sigil",
+    "active": true,
+    "description": "<p><strong>RUNEBLADE</strong></p>\n<p><strong>Prerequisites</strong> Level 18, Living Sigil</p>\n<p><em>You have become a master smith of spell-script, inscribing runes that no mortal was meant to bear.</em></p>\n<p>Your activated Runeblade Runes now ignore any resistance to their damage type. Furthermore, immunity is treated as resistance.</p>\n<p><em>Automated (TRG Prime 3.684.0, G19):</em> the Runeblade Runes Runeblade adds to your infused weapon are declared to the core each time they are chosen: on your Strikes with that weapon, their damage ignores the target's resistance to its type, and an immunity to it counts as resistance instead. A category resistance (to all damage, to mundane damage) still applies. The weapon's other runes are not affected.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Runeblade",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "runeforgeMastery",
+      "eaBlock": 6,
+      "eaBookLine": 3978
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!CEk5kpITieT15fI9"
+}

@@ -1,0 +1,51 @@
+{
+  "_id": "rqrVRqIRJa4iRc3C",
+  "name": "Steelbinding",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Iron Ward",
+    "active": true,
+    "description": "<p><strong>FERROMANCER METAMAGIC</strong></p>\n<p><strong>Prerequisites</strong> Iron Ward</p>\n<p><strong>PP Cost</strong> +2</p>\n<p><strong>Requirements</strong> your spell targets a creature wearing metal armour who is within 30-ft.</p>\n<p><em>Your control of metal allows you to bind and restrain foes as if the world itself betrays them.</em></p>\n<p>The target must make a Fortitude saving throw against your Spell DC:</p>\n<p><strong>Critical</strong> No effect.</p>\n<p><strong>Success</strong> Creature is Slowed 1 until the end of its next turn.</p>\n<p><strong>Failure</strong> Creature is Immobilised until the end of your next turn.</p>\n<p><strong>Blunder</strong> Creature is Immobilised and drops one held metal weapon of your choice.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> an option in the spell's own <strong>Warp?</strong> dialog, offered when one of the creatures you target is within 30 feet and wears metal armour (equipped armour with the Metal trait, as the core tests it): <strong>+2 PP</strong>. Once the cast has gone off, that creature (you choose, if several) makes a Fortitude save against your spell's save DC (the one the cast's own saves used): Heroic or Critical, no effect; Success, Slowed 1 until the end of its next turn; Partial, Failure or Fumble, Immobilised until the end of your next turn; Blunder, Immobilised and it drops one held metal weapon of your choice (you are asked which; it is unequipped). The durations are the core's reading of \"until the end of the next turn\". The book's \"Requirements\" clause, lost in extraction, is restored on this card (m45).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Ferromancer, Metamagic",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "steelbinding",
+      "eaBlock": 6,
+      "eaBookLine": 4142
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!rqrVRqIRJa4iRc3C"
+}

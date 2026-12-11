@@ -1,0 +1,51 @@
+{
+  "_id": "9vKeTlc7FkhXtg2I",
+  "name": "Pact Channeler",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 6, Pact Archetype feat",
+    "active": true,
+    "description": "<p><strong>METAMAGIC WARLOCK WITCH</strong></p>\n<p><strong>Prerequisites</strong> Level 6, Pact Archetype feat</p>\n<p><em>You deepen your bond with your patron, allowing its essence to infuse your spells with thematic power.</em></p>\n<p>You deepen your bond with your patron, allowing its essence to infuse your spells with thematic power. When you cast a spell, you may spend +1 PP to apply your patron’s channel effect:</p>\n<p><strong>Angelic</strong> The spell gains the Healing trait. If it already heals, increase healing by +2d6.</p>\n<p><strong>Demonic</strong> The spell gains the Fire trait. If it already deals damage, add +2d6 fire damage.</p>\n<p><strong>Draconic</strong> The spell gains your chosen dragon’s energy trait. If it already deals that damage type, add +2d6 damage.</p>\n<p><strong>Elemental</strong> The spell gains your chosen element’s trait. If it already deals that damage type, add +2d6 damage.</p>\n<p><strong>Fey</strong> The spell gains the Enchantment trait. Targets take a –1 penalty on their Will save.</p>\n<p><strong>Grave</strong> The spell gains the Essence trait. If it already deals damage, add +2d6 essence damage..</p>\n<p><strong>Void</strong> The spell gains the Mental trait. The target must attempt a Will save; on a failure, it is Flat-Footed until the start of your next turn.</p>\n<p>At level 14, bonus damage increases to +4d6, or penalties increase to –2.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> an option in the spell's own <strong>Warp?</strong> dialog while you own a Pact archetype: <strong>+1 PP</strong>, your patron's channel, read from the archetype — Angelic: the Healing trait, and +2d6 to a spell that heals; Demonic: the Fire trait, and +2d6 fire on each creature a damaging spell damages; Draconic and Elemental: your chosen type's trait (Elemental: the element's), and +2d6 to that damage type's pool; Fey: the Enchantment trait, and Save DC +1 on a Will save (−1 to the target's save); Grave: the Essence trait, and +2d6 essence on each creature a damaging spell damages; Void: the Mental trait, and once the cast has gone off each target makes a Will save against your spell's save DC (the cast's own) — Failure or worse, Flat-Footed until the start of your next turn. From 14th level the dice are 4d6 and Fey's −2. The added trait reaches the check and the cast's hooks, not the saves (a core limit). A Warlock's spells are innate: the 1 PP is paid from the PP pool and raises no Casting DC (Q95). Draconic and Elemental are offered once the archetype's type is chosen. \"Pact Archetype feat\" is checked when the feat is taken; one Pact ever (Q92).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Metamagic, Warlock, Witch",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "pactChanneler",
+      "eaBlock": 6,
+      "eaBookLine": 3880
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!9vKeTlc7FkhXtg2I"
+}

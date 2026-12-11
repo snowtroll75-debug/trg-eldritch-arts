@@ -1,0 +1,84 @@
+{
+  "_id": "Y2nPaaNxpRJLQX1Q",
+  "name": "Freshmark",
+  "img": "systems/trg-prime/assets/spells/alteration.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, divinity, ethereal, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 0,
+    "castAP": 2,
+    "range": "touch",
+    "area": "",
+    "targets": "one object or 5-ft square",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [
+      {
+        "threshold": 4,
+        "recurring": false,
+        "damageDice": "",
+        "saveDC": 0,
+        "attack": 0,
+        "text": "affect another object or area."
+      }
+    ],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Cleans and freshens one object or 5-ft square (another at CL 4). The table's."
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Alteration, Cantrip, Utility",
+    "description": "<p><strong>ALTERATION CANTRIP UTILITY</strong></p>\n<p><strong>Tradition</strong> all</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> touch</p>\n<p><strong>Targets</strong> one object or 5-ft square</p>\n<p>You cleanse and rejuvenate a small area or object, leaving it looking freshly tended. Freshmark can remove surface dirt, decay, tarnish, or minor wear from tools, clothing, vegetation, or natural surfaces.</p>\n<p>CASTER LEVEL MODIFICATIONS</p>\n<p><strong>CL 4+:</strong> affect another object or area.</p>\n<p><em>Not automated:</em> cleaning and freshening an object or square is the table's.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "freshmark",
+      "targetsObject": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Y2nPaaNxpRJLQX1Q"
+}

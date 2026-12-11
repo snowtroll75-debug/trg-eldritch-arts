@@ -1,0 +1,90 @@
+{
+  "_id": "ZGuST4vth7B1gYxQ",
+  "name": "Chronostasis",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Medicine 6 ranks",
+    "active": true,
+    "description": "<p><strong>ETERNAL-VIGIL</strong></p>\n<p><strong>Prerequisites</strong> Medicine 6 ranks</p>\n<p><em>You slow the fatal march of time, locking yourself on the brink between life and death.</em></p>\n<p>Once per day, when you would gain the Dying condition, you may instead enter Chronostasis. Until the beginning of your next turn, you remain at 1 HP, cannot be reduced below 1 HP, and gain Resistance to all damage. At the beginning of your next turn, you immediately gain the Dying condition as normal (unless healed).</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> once a day, when damage would take you to 0 HP (not a blow that kills outright), you are asked (your player, else the GM): yes holds you at 1 HP instead (the core's death guard). Until the start of your next turn you cannot be reduced below 1 HP and you have resistance to all damage. As your next turn starts, unless you have been healed above 1 HP, your HP becomes 0 and you gain Dying 1 as normal. Daily preparation restores the use. Removing the Chronostasis effect by hand ends it the same way.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Eternal Vigil",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "ywxWtTs8qZflQz4X",
+      "name": "Chronostasis: Chronostasis",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "deathGuard": {
+            "label": "Chronostasis",
+            "offer": true,
+            "askOwner": true,
+            "frequency": "daily",
+            "notOutright": true
+          }
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Chronostasis: once a day, instead of gaining Dying, hold at 1 HP until your next turn.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!ZGuST4vth7B1gYxQ.ywxWtTs8qZflQz4X"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "chronostasis",
+      "eaBlock": 6,
+      "eaBookLine": 3276
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ZGuST4vth7B1gYxQ"
+}

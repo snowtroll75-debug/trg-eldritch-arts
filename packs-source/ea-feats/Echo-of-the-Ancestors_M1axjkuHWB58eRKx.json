@@ -1,0 +1,50 @@
+{
+  "_id": "M1axjkuHWB58eRKx",
+  "name": "Echo of the Ancestors",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>ELEMENTAL EMBERKIN FOCUS METAMAGIC</strong></p>\n<p><em>The blood of the elementals stirs when called—sometimes, it answers with more than just power.</em></p>\n<p><strong>PP Cost +2</strong></p>\n<p>When you cast a spell with an elemental damage type matching your heritage (e.g., fire for Cinderblood), you may duplicate the spell at half damage targeting a second creature within range.</p>\n<p>This echo manifests as a spectral remnant of your elemental ancestor, mimicking your intent in a ghostly aftershock.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> an option in the spell's own <strong>Warp?</strong> dialog (Block 6's module metamagic, G1), offered when the spell's damage type — its own, or Elemental Spell's — is your heritage's element (Stonevein acid, Galeborne electricity, Cinderblood fire, Tidemarked cold): <strong>+2 PP</strong>, one Focus use. On Elemental Spell's type, tick Elemental Spell with it: taken without it, the cast goes on, the card says there is no echo, and its PP and Focus use are still paid. As ruled (Q75): one casting and one check; choose one more creature within the spell's range, not already affected — it makes its own save (or is compared with the same attack roll), takes half the damage, rounded down, and the spell's other effects. The core's limits: on an attack spell that creature's damage is rolled again and only the damage lands; on a save spell its ladder and conditions are not halved. Learned and innate casts (an innate cast's 2 PP come from your PP pool, Q95); never an item's spell or a cantrip (Q94). The Focus use is spent when the cast pays its PP (Q96).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Emberkin",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Elemental, Focus, Metamagic",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 5,
+      "eaBookLine": 2292
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!M1axjkuHWB58eRKx"
+}

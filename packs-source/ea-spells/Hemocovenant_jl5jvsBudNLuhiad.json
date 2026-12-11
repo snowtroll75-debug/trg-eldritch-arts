@@ -1,0 +1,93 @@
+{
+  "_id": "jl5jvsBudNLuhiad",
+  "name": "Hemocovenant",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": 1,
+    "range": "touch",
+    "area": "",
+    "targets": "1 willing creature",
+    "duration": "sustained (1 minute)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "heal",
+        "target": "targets",
+        "formula": "1d8"
+      },
+      {
+        "kind": "note",
+        "text": "You lose the HP the target recovers, but not below 1 HP. The 2 AP version is 1d8 + Charisma, within 30 feet. Each Sustain repeats the transfer."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 1,
+        "text": "healing increases by +1d8.",
+        "mods": {
+          "healDice": "1d8"
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "affect an additional target.",
+        "mods": {
+          "extraTargets": 1
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Bloodmage",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": false,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Bloodmage, Hex, Utility",
+    "description": "<p><strong>BLOODMAGE HEX UTILITY</strong></p>\n<p><strong>Cast</strong> 1-2 AP</p>\n<p><strong>Range</strong> varies</p>\n<p><strong>Targets</strong> 1 willing creature</p>\n<p><strong>Duration</strong> sustained (1 minute)</p>\n<p>Through your infernal bond or whispered contract, you offer your own lifeforce to sustain another. This act is not one of kindness—it is pact, price, and power bound in flesh. A thread of crimson energy flows from your chest to theirs, transferring vitality through sheer will.</p>\n<p>This spell has an effect based upon the amount of AP you expend upon casting.</p>\n<p><strong>1 AP (somatic)</strong> Touch a willing creature. You lose 1d8 HP and they recover the same.</p>\n<p><strong>2 AP</strong> <strong>(somatic, verbal)</strong> Choose a target within 30 feet. You lose 1d8 + Charisma HP and they recover the same.</p>\n<p>Each time you sustain the spell, you repeat the transfer.</p>\n<p>Be aware that you cannot reduce yourself below 1 HP with this spell.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+1 PP:</strong> healing increases by +1d8.</p>\n<p><strong>+2 PP:</strong> affect an additional target<strong>.</strong></p>\n<p><em>Partly automated:</em> the target heals 1d8 (the 1 AP version), +1d8 per +1 PP option, and the +2 PP option adds a target. <em>Not automated:</em> the HP you lose (not below 1), the 2 AP version's 1d8 + Charisma at 30 feet, and the repeat each time you sustain — apply them by hand. The printed \"1d8 + Charisma HP +\" is read as \"1d8 + Charisma HP\" (Q22: the stray \"+\" is a typo).</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaHex": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!jl5jvsBudNLuhiad"
+}

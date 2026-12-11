@@ -1,0 +1,74 @@
+{
+  "_id": "FMO0DPwrNBUaifGF",
+  "name": "Essence Reforging",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 14,
+    "castAP": "1 hour",
+    "range": "30 feet",
+    "area": "",
+    "targets": "one creature",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Once settled, choose the use: remove a curse or transformation (the GM confirms), restore life, or change race (both by hand)."
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Highmagic, Ritual, Utility",
+    "description": "<p><strong>HIGHMAGIC RITUAL UTILITY</strong></p>\n<p><strong>Cast</strong> 1 hour (material, somatic, verbal)</p>\n<p><strong>Range</strong> 30 feet</p>\n<p><strong>Targets</strong> one creature</p>\n<p><strong>Cost</strong> Gemstones worth 200 gp x the targets level.</p>\n<p>You attempt to rewrite the essence of a creature, altering its fundamental nature. This can be used to:</p>\n<p>- Remove a permanent curse or transformation (automatically counteract equal or lower PP/level).</p>\n<p>- Change a creature’s race.</p>\n<p>- Restore life to a recently slain creature (as Resurrection).</p>\n<p>If you fumble or blunder the casting of this spell, as well as the normal rules for ritual failure, you and the target take 1d8 force damage for each of their levels.</p>\n<p><em>Partly automated (0.12.0, TRG Prime 3.687.0):</em> Performed as a Magic Ritual (Magic Ritual on the spell; never as a standard casting, Q8), its cap at Success lifted (M30). A High Magic ritual (Hard, Q14) the primary may perform alone (Q172, H14). Target the one creature before the ritual: its level sets the Cost (200 gp × its level), checked before the roll and taken whatever the degree (Q174). It has no ladder: Success (or better) works, and anything less does not (M45). Once it works, choose the use. <strong>Remove</strong>: its effects of PP no higher than this casting's are listed; pick the permanent curse or transformation, and the GM's button removes it (it is counteracted automatically). <strong>Restore life</strong> (Q176, as Resurrection, without its level limit and Cost): dead no longer than 7 days, it returns with 1 HP and 0 PP, injured 2 for a week (which nothing reduces) and its Death State 1 lower, and a failed attempt cannot be retried — <em>by hand</em>: TRG Prime applies Resurrection's consequences only from Resurrection's own effect row. <strong>Change race</strong>: <em>by hand</em> — the GM rebuilds its race as for a new character. A <strong>Fumble</strong> or <strong>Blunder</strong>: after the ritual's own failure, you and the target take 1d8 force damage per its level.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "essenceReforging"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!FMO0DPwrNBUaifGF"
+}

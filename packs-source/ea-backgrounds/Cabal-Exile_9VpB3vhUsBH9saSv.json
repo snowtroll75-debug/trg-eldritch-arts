@@ -1,0 +1,97 @@
+{
+  "_id": "9VpB3vhUsBH9saSv",
+  "name": "Cabal Exile",
+  "img": "icons/svg/book.svg",
+  "type": "background",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Background",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Once, you were part of a secretive magical cabal, a circle of practitioners who delved into knowledge forbidden to most. Whether through betrayal, ideological dispute, or discovery of truths too dangerous to ignore, you were cast out—or fled. Now you wander, carrying fragments of hidden lore and dangerous secrets that others would kill to protect or possess. Your past makes you a figure of suspicion and intrigue but also grants you insight into the veiled workings of the arcane underground.</p>\n<p><strong>BONUS FEAT</strong></p>\n<p>Esoteric Insight</p>\n<p><strong>SKILL BONUSES</strong></p>\n<p>Culture, Occultism, Stealth</p>\n<p><strong>SPECIALIST SKILL</strong></p>\n<p>Cabal Lore</p>\n<p><strong>WEALTH</strong></p>\n<p>-1</p>\n<p><em>Applied automatically:</em> the bonus feat, the skill bonuses and the specialist skill are granted when the background is added, as the core's backgrounds' are; the wealth is Chapter 6's Background Wealth.</p>",
+    "grantedFeats": "Esoteric Insight",
+    "grantedSpells": "",
+    "skillBonuses": "Culture, Occultism, Stealth",
+    "specialistSkill": "Cabal Lore",
+    "special": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": "",
+    "wealth": "-1"
+  },
+  "effects": [
+    {
+      "_id": "oEHJUeIDjrYEsQ8g",
+      "name": "Cabal Exile: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.culture.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.occultism.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.stealth.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 class bonus to Culture, Occultism, Stealth.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!9VpB3vhUsBH9saSv.oEHJUeIDjrYEsQ8g"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantedSpecialistSkills": "Cabal Lore"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!9VpB3vhUsBH9saSv"
+}

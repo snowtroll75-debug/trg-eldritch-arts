@@ -1,0 +1,71 @@
+{
+  "_id": "8l43hh0gsq3FX5FO",
+  "name": "The Emberlord",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Warlock 1st level",
+    "active": true,
+    "description": "<p>The Emberlord is a draconic entity of eternal flame, symbolizing both destruction and rebirth. It is said to have kindled the first flames of creation and holds dominion over heat and fire. Warlocks who bond with the Emberlord harness draconic flame, commanding searing energy and powerful rebirth magic.</p>\n<p><strong>BONUS SKILLS</strong></p>\n<p>Arcana & Intimidate.</p>\n<p><strong>DRACONIC FLAME</strong></p>\n<p>When using Xithra, you may choose to inflict fire damage instead of mental. Furthermore, once per day, when you use your Xithra, it causes a target to erupt into flames inflicting1d6 recurring fire damage. This effect only applies if the initial blast hits.</p>\n<p><strong>AVAILABLE SPELLS</strong></p>\n<p>Any spells from the Arcane or Divinity traditions. You are treated as one level higher when using spells with either the Fire or Healing traits.</p>\n<p><em>Automated (0.7.0, TRG Prime 3.682.0):</em> Arcana and Intimidate are class skills. Xithra may deal fire damage instead of mental, chosen at each use. Once a day, when Xithra hits, you are asked: the target takes 1d6 recurring fire damage (the core's Recurring condition). The rider is spent until your next daily preparation, and its spell is cast at its base PP (Q41); the innate level limit does not refuse it. <strong>Your spells</strong> (press Use): from the Arcane and Divinity traditions, base PP no higher than your level + 1. <strong>+1 level</strong> (TRG Prime 3.682.0's innate level bonus) with a spell carrying the Fire or Healing trait or school: its innate attack, DC, free warp budget and PP limit.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warlock",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Warlock",
+        "level": 1
+      },
+      "classSkills": [
+        "Arcana",
+        "Intimidate"
+      ],
+      "eaBondedSoul": {
+        "name": "The Emberlord",
+        "damageType": "fire",
+        "traditions": [
+          "arcane",
+          "divinity"
+        ],
+        "levelTraits": [
+          "fire",
+          "healing"
+        ],
+        "rider": {
+          "kind": "recurring",
+          "dice": "1d6",
+          "type": "fire",
+          "onHit": true
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!8l43hh0gsq3FX5FO"
+}

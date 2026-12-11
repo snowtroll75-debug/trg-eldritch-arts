@@ -1,0 +1,90 @@
+{
+  "_id": "WxwDHBzp3yW5GJSe",
+  "name": "Veil of Silence",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Umbryth Heritage",
+    "active": true,
+    "description": "<p><strong>AETHERIAL</strong></p>\n<p><strong>Prerequisites</strong> Umbryth Heritage</p>\n<p><em>The shadows cling to you, muffling your steps.</em></p>\n<p>If the light level is Dim or less, you gain +2 racial bonus to Stealth checks and Reflex saving throws.</p>\n<p><em>Automated (TRG Prime 3.683.0, C4):</em> +2 racial to Stealth checks and Reflex saves while the light where your token stands is level 5 (Dim Light) or less: the ambient light (sources, Darkness, regions and weather), not raised by your own Darkvision (Graham's Q61). A roll made with no token on the map takes nothing. Offered only to an Umbryth (C1).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Aetherial",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Veil of Silence",
+          "scope": "Stealth checks while the light is Dim or less",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "stealth"
+            ],
+            "lightLevels": {
+              "max": 5
+            }
+          },
+          "value": 2,
+          "type": "race"
+        },
+        {
+          "kind": "modifier",
+          "label": "Veil of Silence",
+          "scope": "Reflex saves while the light is Dim or less",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "subjects": [
+              "reflex"
+            ],
+            "lightLevels": {
+              "max": 5
+            }
+          },
+          "value": 2,
+          "type": "race"
+        }
+      ],
+      "eaBlock": 5,
+      "eaBookLine": 2796
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!WxwDHBzp3yW5GJSe"
+}

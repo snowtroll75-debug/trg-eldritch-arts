@@ -1,0 +1,50 @@
+{
+  "_id": "yuZ3jzT8hNODWFsD",
+  "name": "Rippling Counter",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "level 10, Duellist’s Focus",
+    "active": true,
+    "description": "<p><strong>SPELL-DUELLIST</strong></p>\n<p><strong>Prerequisites</strong> level 10, Duellist’s Focus</p>\n<p><em>Your ripostes cascade, spell and steel flowing together like water.</em></p>\n<p>When you critically hit with Spellstrike Riposte, you may immediately take a Step and make another melee Strike. This second Strike cannot channel a spell, but benefits from your weapon’s runes and traits as normal.</p>\n<p><em>Automated (0.9.0):</em> when Spellstrike Riposte's Strike is a critical hit, a 5-foot Step is armed (drag your token; no AP, no reactions), and you are asked to make another melee Strike: no cantrip, your weapon's runes and traits as normal, at your own Multiple Attack Penalty.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Spell Duellist",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 6,
+      "eaBookLine": 3958
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!yuZ3jzT8hNODWFsD"
+}

@@ -1,0 +1,59 @@
+{
+  "_id": "W1DuVAQFYOCovPAW",
+  "name": "Luminous II",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 2000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Invocation",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 6,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "description": "<p><strong>LUMINOUS</strong> (INVESTED, INVOCATION)</p>\n<p><strong>Usage</strong> inscribed onto armour or shield</p>\n<p><em>This armour is white in colour and never gets dirty.</em></p>\n<p>The armour increases the light level in a 20-foot radius based upon its power level.</p>\n<p><strong>LUMINOUS II</strong> — Level 6; Armour/Shield Price 2,000 gp/1,400 gp. The light level increases by two steps.</p>\n<p><em>Automated (0.14.0, TRG Prime 3.689.0):</em> While the armour or shield is equipped, it raises the light level by one / two / three steps in a 20-foot radius around its bearer (a light source on the token). Shield prices: 550 / 1,400 / 3,000 gp.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eaLuminous",
+        "tier": 2,
+        "on": [
+          "armour",
+          "shield"
+        ],
+        "automation": "declared"
+      }
+    },
+    "trg-eldritch-arts": {
+      "rune9b": "eaLuminous"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.689.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!W1DuVAQFYOCovPAW"
+}

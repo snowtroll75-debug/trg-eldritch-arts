@@ -1,0 +1,58 @@
+{
+  "_id": "jddyQF7D40nw1BIj",
+  "name": "Veil II",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 6000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alteration, Invested",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 9,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "description": "<p><strong>VEIL</strong> (ALTERATION, INVESTED)</p>\n<p><strong>Usage</strong> inscribed onto armour; <strong>Activate</strong> Reaction; <strong>Trigger</strong> the wielder is reduced to less than 25% hits or takes a critical hit of serious or higher severity.</p>\n<p><em>This rune shrouds the wearer in the half-light of the Shadescape.</em></p>\n<p>After the attack is resolved you may become incorporeal. All of your equipment changes with you but you may only make move actions and actions with the defend trait.</p>\n<p><strong>VEIL II</strong> — Level 9; Price 6,000 gp. You may use the rune 2/day.</p>\n<p><em>Automated (0.14.0, TRG Prime 3.689.0):</em> When an attack leaves the wearer below 25% of their maximum HP, or deals them a critical of serious or worse, they are asked to react: they become incorporeal until the end of their next turn (or until they end it, free), with their equipment, and may take only Move and Defence actions (Q196; M78: the Incorporeal trait in full). Once / twice / three times a day.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eaVeil",
+        "tier": 2,
+        "on": [
+          "armour"
+        ],
+        "automation": "declared"
+      }
+    },
+    "trg-eldritch-arts": {
+      "rune9b": "eaVeil"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.689.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!jddyQF7D40nw1BIj"
+}

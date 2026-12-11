@@ -1,0 +1,50 @@
+{
+  "_id": "nC8ONHkEMxEj2wSi",
+  "name": "Channel Siphoner",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Power Manipulation 1 rank",
+    "active": true,
+    "description": "<p><strong>Prerequisites</strong> Power Manipulation 1 rank</p>\n<p><em>You’ve practiced steadying unstable flows when drawing from magical items.</em></p>\n<p>When you attempt a Tap Magical Energy (Power Manipulation), check, treat a Partial result as a Success. Additionally, you take half damage from a Fumble result.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> a Partial on Tap Magical Energy is treated as a Success: the action's card prints the Success, and you siphon a Success's PP (TRG Prime's degree upgrade, C10). <em>Not yet automated:</em> halving a Fumble's (or Blunder's) damage — Block 2's Tap resolver rolls it; until it reads this feat, take half of the damage the card shows (the GM heals the rest back).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 5,
+      "eaBookLine": 4358
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!nC8ONHkEMxEj2wSi"
+}

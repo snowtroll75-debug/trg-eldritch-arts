@@ -1,0 +1,90 @@
+{
+  "_id": "K1Js4EFAAriwqCGE",
+  "name": "Rite of Binding Oath",
+  "img": "systems/trg-prime/assets/spells/enchantment.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "divinity, ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 6,
+    "castAP": "2 hours",
+    "range": "",
+    "area": "",
+    "targets": "up to 10 willing creatures",
+    "duration": "varies",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Once settled, the oath on its targets; the GM's card has Oath broken for each."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 1,
+        "text": "affect an additional creature.",
+        "mods": {
+          "extraTargets": 1
+        }
+      },
+      {
+        "ppCost": 1,
+        "text": "increase the damage of the oath by 1d6 (double on a critical).",
+        "mods": {
+          "damageDice": "1d6"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": false,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Enchantment, Order, Ritual, Utility",
+    "description": "<p><strong>ENCHANTMENT ORDER RITUAL UTILITY</strong></p>\n<p><strong>Tradition</strong> divinity, ethereal</p>\n<p><strong>Cast</strong> 2 hours (material, verbal, secondary casters)</p>\n<p><strong>Targets</strong> up to 10 willing creatures</p>\n<p><strong>Duration</strong> varies</p>\n<p><strong>Cost</strong> an oath circle drawn with blessed chalk or silver-mixed blood worth 250 gp, consumed.</p>\n<p>Participants swear a binding oath under Strom’s light. Breaking the oath inflicts 2d6 essence damage (basic Fort) and disadvantage on all rolls for 24 hours. The bond lasts for the duration indicated in the results below.</p>\n<p><strong>Critical</strong> Oath lasts 1 year, and oath breakers also take double damage.</p>\n<p><strong>Success</strong> Oath binds all participants for 1 month.</p>\n<p><strong>Partial</strong> Only half the participants are bound (GM chooses who) for 1 month.</p>\n<p><strong>Failure</strong> The ritual collapses; all casters suffer 2d6 essence damage (basic Fort).</p>\n<p><strong>Fumble</strong> As Failure, but the damage is 4d6.</p>\n<p><strong>Blunder</strong> As Failure, but the damage is 8d6.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+1 PP:</strong> affect an additional creature.</p>\n<p><strong>+1 PP:</strong> increase the damage of the oath by 1d6 (double on a critical).</p>\n<p><em>Automated, with a choice (0.12.0, TRG Prime 3.687.0):</em> Performed as a Magic Ritual (Magic Ritual on the spell; never as a standard casting, Q8), its cap at Success lifted (M30). The ritual dialog ticks who takes part: the secondary casters entered (they share a failure's damage, each at its own level DC — C3, Q173); the participants are its targets (up to 10 willing creatures, +1 for each first +1 PP option — Q173): the casters and the creatures ticked in the ritual dialog, with nothing to target when casting. Its Cost is checked before the roll and taken whatever the degree (Q174) (250 gp). <strong>Critical</strong> (and Heroic): the oath lasts 1 year, and an oath breaker takes double damage; <strong>Success</strong>: 1 month; <strong>Partial</strong>: half the targets (rounded down, the GM ticks which) for 1 month (its printed partial takes effect with no pp lost (q171, h13)). Each sworn creature carries the oath as an effect, and the GM's card has <strong>Oath broken</strong> for each: 2d6 essence (+1d6 per second +1 PP option; the whole doubled on a Critical), basic Fortitude at this cast's Save DC, and disadvantage on all rolls for 24 hours. <strong>Failure</strong>, <strong>Fumble</strong>, <strong>Blunder</strong>: the ritual collapses, and every caster takes 2d6 / 4d6 / 8d6 essence (basic Fortitude). <em>By hand:</em> the oath's words, and whether it was broken.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "riteOfBindingOath",
+      "targetsObject": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!K1Js4EFAAriwqCGE"
+}

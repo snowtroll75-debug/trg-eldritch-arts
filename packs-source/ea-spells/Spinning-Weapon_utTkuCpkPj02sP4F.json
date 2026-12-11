@@ -1,0 +1,90 @@
+{
+  "_id": "utTkuCpkPj02sP4F",
+  "name": "Spinning Weapon",
+  "img": "systems/trg-prime/assets/spells/invocation.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": 1,
+    "range": "see text",
+    "area": "",
+    "targets": "",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "On a Success or better you choose acid, bludgeoning, cold, electricity or fire (force or sonic too, with the warp), and your next melee Strike this turn deals 1d6 secondary damage of it (+1d6 a warp, max 4d6)."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "increase the additional damage by 1d6 (max 4d6).",
+        "mods": {
+          "damageDice": "1d6"
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "the additional damage may also be force or sonic.",
+        "mods": {
+          "unlocks": [
+            "eaForceSonic"
+          ]
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Spellblade",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": false,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Invocation, Spellblade, Utility",
+    "description": "<p><strong>INVOCATION SPELLBLADE UTILITY</strong></p>\n<p><strong>Cast</strong> 1 AP (verbal)</p>\n<p><strong>Requirements</strong> You're wielding a melee weapon</p>\n<p>You spin your weapon which charges with magical energy. Your next strike made before the end of your turn inflicts 1d6 secondary damage which can be either acid, bludgeoning, cold, electricity or fire.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> increase the additional damage by 1d6 (max 4d6).</p>\n<p><strong>+2 PP:</strong> the additional damage may also be force or sonic.</p>\n<p><em>Automated (0.7.0, TRG Prime 3.682.0):</em> cast it (1 AP); on a Success or better you choose the damage type, and your next melee Strike before the end of your turn deals 1d6 secondary damage of that type (the core's strike rider, spent on that Strike, hit or miss). Each +2 PP dice option adds 1d6 (the book's maximum is 4d6); the other +2 PP option adds force and sonic to the choice.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaSpellbladeSpell": "spinningWeapon"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!utTkuCpkPj02sP4F"
+}

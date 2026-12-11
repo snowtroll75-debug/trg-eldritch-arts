@@ -1,0 +1,144 @@
+{
+  "_id": "aiF3RCwcglMIPYEe",
+  "name": "Prismatic Guard",
+  "img": "systems/trg-prime/assets/spells/warding.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 18,
+    "castAP": 2,
+    "range": "",
+    "area": "10-foot radius",
+    "targets": "",
+    "duration": "10 minutes (D)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "defence",
+        "target": "targets",
+        "field": "resistance",
+        "value": "acid, cold, electricity, fire, sonic, essence, force"
+      },
+      {
+        "kind": "defence",
+        "target": "targets",
+        "field": "immunity",
+        "value": "blinded, dazzled"
+      },
+      {
+        "kind": "thorns",
+        "target": "targets",
+        "label": "Prismatic Guard",
+        "damage": "",
+        "damageType": "",
+        "save": {
+          "key": "fortitude",
+          "dc": "spell"
+        },
+        "reachFeet": 100,
+        "ladder": {
+          "critical": [],
+          "success": [
+            {
+              "kind": "condition",
+              "target": "targets",
+              "condition": "dazzled",
+              "duration": "until the end of its turn"
+            }
+          ],
+          "partial": [
+            {
+              "kind": "condition",
+              "target": "targets",
+              "condition": "dazzled",
+              "duration": "until the end of its next turn"
+            }
+          ],
+          "failure": [
+            {
+              "kind": "condition",
+              "target": "targets",
+              "condition": "blinded",
+              "duration": "until the end of its next turn"
+            }
+          ],
+          "fumble": [
+            {
+              "kind": "condition",
+              "target": "targets",
+              "condition": "blinded",
+              "duration": "permanent"
+            }
+          ]
+        }
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 1,
+        "text": "increase the duration to 1 hour.",
+        "mods": {
+          "durationText": "1 hour"
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "increase the duration to until next daily preparation.",
+        "mods": {
+          "durationText": "until your next daily preparations"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Light, Save, Visual, Warding",
+    "description": "<p><strong>LIGHT SAVE VISUAL WARDING</strong></p>\n<p><strong>Tradition</strong> arcane</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Area</strong> 10-foot emanation</p>\n<p><strong>Duration</strong> 10 minutes (D)</p>\n<p><strong>Saving Throw</strong> Fortitude</p>\n<p>You surround yourself and any creatures within the spells area at the time of casting with a swirling field of prismatic light. This light grants the targets energy resistance and immunity to being blinded or dazzled. Furthermore, any creature that successfully damages one of the protected targets with a melee strike must make a Fortitude saving throw:</p>\n<p><strong>Critical</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target is Dazzled until the end of their turn.</p>\n<p><strong>Partial</strong> The target is Dazzled until the end of their next turn.</p>\n<p><strong>Failure</strong> The target is Blinded until the end of their next turn.</p>\n<p><strong>Fumble</strong> The target is permanently Blinded.</p>\n<p>Be aware that the effects of the saving throw come into play as soon as the attack has been resolved.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+1 PP:</strong> increase the duration to 1 hour.</p>\n<p><strong>+2 PP:</strong> increase the duration to until next daily preparation.</p>\n<p><em>Automated (0.10.0, TRG Prime 3.685.0):</em> you and every creature within 10 feet of you when you cast it (only those: M53's energy is acid, cold, electricity, fire, sonic, essence and force) gain resistance to those types and immunity to blinded and dazzled for the duration. A creature that damages one of them with a melee strike rolls a Fortitude save at your Save DC once the attack is resolved (H1): Critical unaffected; Success dazzled until the end of its turn; Partial dazzled until the end of its next turn; Failure blinded until the end of its next turn; Fumble permanently blinded. +1 PP: 1 hour. +2 PP: until your next daily preparations.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "prismaticGuard"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!aiF3RCwcglMIPYEe"
+}

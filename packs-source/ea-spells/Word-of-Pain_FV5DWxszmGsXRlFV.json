@@ -1,0 +1,118 @@
+{
+  "_id": "FV5DWxszmGsXRlFV",
+  "name": "Word of Pain",
+  "img": "systems/trg-prime/assets/spells/soul.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, ethereal",
+    "category": "save",
+    "level": 0,
+    "ppCost": 10,
+    "castAP": 1,
+    "range": "30 feet",
+    "area": "",
+    "targets": "1 creature",
+    "duration": "varies",
+    "defence": "Fortitude",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "condition",
+        "target": "targets",
+        "condition": "weakened",
+        "onSave": [
+          "critical"
+        ],
+        "value": 1,
+        "duration": "1 round"
+      },
+      {
+        "kind": "condition",
+        "target": "targets",
+        "condition": "weakened",
+        "onSave": [
+          "success"
+        ],
+        "value": 1,
+        "duration": "1 minute"
+      },
+      {
+        "kind": "condition",
+        "target": "targets",
+        "condition": "weakened",
+        "onSave": [
+          "failure"
+        ],
+        "value": 2,
+        "duration": "10 minutes"
+      },
+      {
+        "kind": "condition",
+        "target": "targets",
+        "condition": "weakened",
+        "onSave": [
+          "fumble"
+        ],
+        "value": 4,
+        "duration": "1 hour"
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 4,
+        "text": "the spell effects all creatures in a 20 feet radius.",
+        "mods": {
+          "areaOverride": "20-foot radius"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": false,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Auditory, Mental, Save, Soul, Word",
+    "description": "<p><strong>AUDITORY MENTAL SAVE SOUL WORD</strong></p>\n<p><strong>Tradition</strong> arcane, ethereal</p>\n<p><strong>Cast</strong> 1 AP (verbal)</p>\n<p><strong>Range</strong> 30 feet</p>\n<p><strong>Targets</strong> 1 creature</p>\n<p><strong>Saving Throw</strong> Fortitude</p>\n<p><strong>Duration</strong> varies</p>\n<p>You utter a single word of magic that instantly causes one creature of your choice to feel extreme physical pain. The level of pain depends upon the targets saving throw.</p>\n<p><strong>Critical</strong> The target is weakened 1 for 1 round.</p>\n<p><strong>Success</strong> The target is weakened 1 for 1 minute.</p>\n<p><strong>Failure</strong> The target is weakened 2 for 10 minutes.</p>\n<p><strong>Fumble</strong> The target is weakened 4 for 1 hour.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+4 PP:</strong> the spell effects all creatures in a 20 feet radius.</p>\n<p><em>Automated (0.10.0, TRG Prime 3.685.0):</em> the target rolls a Fortitude save: Critical weakened 1 for 1 round; Success weakened 1 for 1 minute; Failure weakened 2 for 10 minutes; Fumble weakened 4 for 1 hour (Word of Fatigue's shape; M58). +4 PP: every creature in a 20-foot radius.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "wordOfPain"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!FV5DWxszmGsXRlFV"
+}

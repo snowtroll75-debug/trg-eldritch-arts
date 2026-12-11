@@ -1,0 +1,50 @@
+{
+  "_id": "ft7JoQTrZr4UonbP",
+  "name": "Rune Rend",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Linguistics 6 ranks",
+    "active": true,
+    "description": "<p><strong>RUNEBREAKER</strong></p>\n<p><strong>Prerequisites</strong> Linguistics 6 ranks</p>\n<p><em>You twist stolen magic into a lashing backlash.</em></p>\n<p>When you successfully absorb a spell with your Storing Rune, you may spend 1 PP to lash out with its unravelling power. The caster of the absorbed spell takes 1d6 force damage per 2 PP of the spell (basic Will).</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> after Runebreaker absorbs a spell, you are asked whether to spend 1 PP: its caster rolls a basic Will save against your Spell DC for 1d6 force per 2 PP of the spell as its caster cast it.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Runebreaker",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 6,
+      "eaBookLine": 3988
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ft7JoQTrZr4UonbP"
+}

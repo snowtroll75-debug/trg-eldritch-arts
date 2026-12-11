@@ -1,0 +1,101 @@
+{
+  "_id": "uTVAztT1cLAfHVky",
+  "name": "Starfall",
+  "img": "icons/svg/sword.svg",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 7,
+    "price": 31200,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "AR 3, Deadly, Elf, Exotic, Finesse",
+    "attackBonus": 0,
+    "damage": "1d10",
+    "damageType": "slashing",
+    "baseDamage": "1d10",
+    "damageTypeOverride": "",
+    "group": "Sword",
+    "category": "Exotic",
+    "size": "large",
+    "hands": 1,
+    "attackMode": "melee",
+    "twoHandedGrip": false,
+    "range": 0,
+    "armourRending": 0,
+    "proficiency": "",
+    "fumbleDC": 8,
+    "rangeIncrement": 0,
+    "itemLevel": 14,
+    "quality": "master",
+    "material": "",
+    "superiorTraits": "",
+    "runes": "Potency III, Chrono",
+    "loaded": false,
+    "magazine": 0,
+    "reloadProgress": 0,
+    "usedQuickLoadThisRound": false,
+    "spinBonus": 0,
+    "attackedThisTurn": false,
+    "natural": false,
+    "description": "<p><strong>STARFALL</strong> (ALTERATION, INVESTED)</p>\n<p><strong>Level</strong> 14; <strong>Price</strong> 31,200 gp; <strong>Usage</strong> held weapon; <strong>Weight</strong> 7 lbs; <strong>Activate</strong> Command 0 AP</p>\n<p><em>This slender elven longsword (Tel’dorin) gleams with a silver sheen, its blade etched with constellations that shimmer faintly in the dark. When swung, it leaves a faint trail of starlight, as though it cuts through the night sky itself.</em></p>\n<p>The weapon has the following statistics:</p>\n<p><strong>AB</strong> +3; <strong>Damage</strong> 1d10+2 S; <strong>Size</strong> L; <strong>FDC 8</strong></p>\n<p><strong>Traits</strong> AR 3, Deadly, Elf, Exotic, Finesse, Master, Potency III, Chrono</p>\n<p>You gain the quickened condition which may only be used to make an action with the attack trait.</p>\n<p><strong>Drawback</strong> At the end of each turn that you use this rune; you must make an Exhaustion check. Each consecutive round, the difficulty of this check increases by one step (easy to medium to hard etc).</p>\n<p><strong>Special</strong> When the Chrono rune is activated, the sword’s constellations flare brightly, and its wielder seems to move a heartbeat ahead of their foe.</p>\n<p><em>Automated (0.14.0, TRG Prime 3.689.0):</em> Chrono's activation (Quickened for a Strike; the Exhaustion check each turn). AR 3 as printed.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "specificItem": {
+        "runes": [
+          {
+            "key": "potency",
+            "label": "Potency",
+            "tier": 3,
+            "printed": "Potency III"
+          },
+          {
+            "key": "eaChrono",
+            "label": "Chrono",
+            "tier": 1,
+            "printed": "Chrono"
+          }
+        ],
+        "runeText": "Potency III, Chrono",
+        "traits": [
+          "AR 3",
+          "Deadly",
+          "Elf",
+          "Exotic",
+          "Finesse",
+          "Master",
+          "Potency III",
+          "Chrono"
+        ],
+        "quality": "master",
+        "material": "",
+        "printedItemBonus": 3
+      }
+    },
+    "trg-eldritch-arts": {
+      "specific9b": "STARFALL"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.689.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!uTVAztT1cLAfHVky"
+}

@@ -1,0 +1,51 @@
+{
+  "_id": "AXLPbJpb9zCbaj0p",
+  "name": "Spellblade’s Mark",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 6",
+    "active": true,
+    "description": "<p><strong>CONCENTRATE FOCUS INVOCATION SPELLBLADE</strong></p>\n<p><strong>Prerequisites</strong> Level 6</p>\n<p><strong>Action</strong> 1 AP</p>\n<p><em>You declare one foe as your arcane rival, binding them with a thread of power that guides both your blade and spell. Against your marked opponent, every movement becomes sharper, every incantation more precise.</em></p>\n<p>You may designate one enemy within 60 ft as your Mark. This mystical tether lasts until the end of the encounter or until you Mark a different foe. You gain the following benefits against your Marked target:</p>\n<p>- +1 circumstance bonus to attack rolls with both melee Strikes and spell attacks.</p>\n<p>- Your attacks against your Mark deal 1d6 secondary force damage.</p>\n<p>- +1 circumstance bonus to DB against attacks made against you by your Mark.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0, G14, G20, G25):</em> <strong>Use</strong> (1 AP, Concentrate; its Focus use) marks your targeted enemy within 60 feet, replacing any earlier Mark. Against it: +1 circumstance to your melee Strikes' attacks, and to your spell attacks' totals against DB (not the casting check); 1d6 secondary force damage on your Strikes and spell attacks that damage it (not save spells); +1 circumstance to your DB against its attacks, weapons and spell attacks (a circumstance bonus: it does not stack with another circumstance bonus to your DB, and only the higher applies, as the core stacks defence rows by type). The Mark ends when the combat ends (a Mark made outside combat, when your next combat ends) or when you Mark another.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Concentrate, Focus, Invocation, Spellblade",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "spellbladesMark",
+      "eaBlock": 6,
+      "eaBookLine": 4092
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!AXLPbJpb9zCbaj0p"
+}

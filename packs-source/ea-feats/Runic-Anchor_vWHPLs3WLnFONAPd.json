@@ -1,0 +1,50 @@
+{
+  "_id": "vWHPLs3WLnFONAPd",
+  "name": "Runic Anchor",
+  "img": "modules/trg-eldritch-arts/assets/feats/class.png",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Linguistics 10 ranks",
+    "active": true,
+    "description": "<p><strong>CLASS RUNEMAGE</strong></p>\n<p><em>Your script gives a spell something firmer than flesh to cling to.</em></p>\n<p><strong>Prerequisites</strong> Linguistics 10 ranks</p>\n<p>You gain a +2-class bonus to Spell Concentration checks made to retain, sustain or recover a spell that you cast using a Symbol component.</p>\n<p>This bonus applies only to the spell whose casting used your Runemage Symbol; it does not apply to unrelated Concentration checks.</p>\n<p><em>Automated (0.18.0):</em> every spell you cast with a Symbol is remembered for a day. When you make a Spell Concentration check and such a spell is still yours to retain, sustain or recover, you are asked which spell the check is for: a Symbol-cast spell gains +2 class; any other gains nothing.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Runemage",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 11,
+      "eaSource": "Feat Additions"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!vWHPLs3WLnFONAPd"
+}

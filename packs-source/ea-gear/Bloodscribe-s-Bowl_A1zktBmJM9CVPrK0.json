@@ -1,0 +1,48 @@
+{
+  "_id": "A1zktBmJM9CVPrK0",
+  "name": "Bloodscribe’s Bowl",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 2,
+    "price": 35,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p><strong>BLOODSCRIBE’S BOWL</strong></p>\n<p>A shallow bronze bowl etched with spiral patterns. Often used by cultists and ritualists, it is designed to collect blood for use in sacrifices or to mix with ink for binding pacts. When used in ritual preparation, it provides +1 to the Primary Caster’s Spellcraft check if blood is offered as a material component.</p>\n<p><em>Table:</em> 35 gp, size S, level 0, 2 lbs. +1 to rituals if blood is used as a component.</p>\n<p><em>Automated (0.4.0, TRG Prime 3.679.0):</em> offered as a tick in the Magic Ritual dialog while carried: +1 to the primary caster's ritual check when blood is offered.</p>",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "S",
+    "itemLevel": 0,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Goods",
+    "gearCategoryInferred": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!A1zktBmJM9CVPrK0"
+}

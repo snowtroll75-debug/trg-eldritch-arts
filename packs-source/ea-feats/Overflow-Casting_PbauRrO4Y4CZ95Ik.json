@@ -1,0 +1,50 @@
+{
+  "_id": "PbauRrO4Y4CZ95Ik",
+  "name": "Overflow Casting",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 10, Deep Weave",
+    "active": true,
+    "description": "<p><strong>FOCUS SPELL-WEAVER</strong></p>\n<p><strong>Prerequisites</strong> Level 10, Deep Weave</p>\n<p><em>You can burn your own life to channel deeper than is safe.</em></p>\n<p>You may expend charges you do not possess, taking 2d6 damage per excess charge spent (ignores resistances). If this reduces you to 0 HP or less, you gain 5 Soul Drain.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> while this feat's Focus use is ready, the Magical Reservoir's options are offered with no charges left. When the cast pays (Q96) and a charge is missing, the Focus use is spent and you take 2d6 per missing charge, ignoring your defences (the damage type is not printed, so it is untyped); if that leaves you at 0 HP or less, you gain 5 Soul Drain. Refocus or daily preparation restores the use.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus, Spell Weaver",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 6,
+      "eaBookLine": 3820
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!PbauRrO4Y4CZ95Ik"
+}

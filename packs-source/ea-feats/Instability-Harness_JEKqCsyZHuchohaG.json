@@ -1,0 +1,50 @@
+{
+  "_id": "JEKqCsyZHuchohaG",
+  "name": "Instability Harness",
+  "img": "modules/trg-eldritch-arts/assets/feats/class.png",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Crafting 12 ranks, Power Sink",
+    "active": true,
+    "description": "<p><strong>ARTIFICER CHANCE CLASS</strong></p>\n<p><em>You've fine-tuned your gear to sense arcane volatility and engineered a way to bleed off excess magical energy. What others fear as critical failure; you convert into opportunity—or at least manageable disaster.</em></p>\n<p><strong>Prerequisites</strong> Crafting 12 ranks, Power Sink</p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> You or an ally that you are aware of within 30 ft fails, fumbles or blunders a saving throw against a magical effect or suffers a Resonance Event.</p>\n<p>You may use Power Sink in the event of a fumble or blunder.</p>\n<p><em>Automated (0.18.0):</em> Power Sink is also offered on a saving throw that Fumbles or Blunders. Everything else about Power Sink is unchanged.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Artificer, Chance",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 11,
+      "eaSource": "Feat Additions"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!JEKqCsyZHuchohaG"
+}

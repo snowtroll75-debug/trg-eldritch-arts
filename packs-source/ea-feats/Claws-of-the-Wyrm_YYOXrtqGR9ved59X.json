@@ -1,0 +1,51 @@
+{
+  "_id": "YYOXrtqGR9ved59X",
+  "name": "Claws of the Wyrm",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>SCAELYN</strong></p>\n<p><em>Your hands are now equipped with retractable claws.</em></p>\n<p>You gain a claw attack appropriate to your size.</p>\n<p><em>Automated (0.8.0):</em> when the feat lands you gain the system's natural claw for your size, from the companions compendium: Claws (Tiny) 1d4, Claws (Small) 1d5 or Claws (Medium) 1d6 slashing, Agile, Finesse, Versatile (P). A Scaelyn is Small, a Wyrmdral Medium. If your size changes, press <strong>Use</strong> to resize it. The claw leaves with the feat. The system has no claw for a creature larger than Medium; the card says so, and that claw is the GM's.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Scaelyn",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "clawsOfTheWyrm",
+      "eaBlock": 5,
+      "eaBookLine": 2244
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!YYOXrtqGR9ved59X"
+}

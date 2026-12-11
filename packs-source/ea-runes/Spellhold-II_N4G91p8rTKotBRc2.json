@@ -1,0 +1,58 @@
+{
+  "_id": "N4G91p8rTKotBRc2",
+  "name": "Spellhold II",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 4300,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alteration, Invested",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 9,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "description": "<p><strong>SPELLHOLD</strong> (ALTERATION, INVESTED)</p>\n<p><strong>Usage</strong> any staff; <strong>Activate</strong> Command (1 AP) releases one stored spell using the check result rolled when it was stored; stored spells fade at your next daily preparation.</p>\n<p><em>The staff’s runes glimmer with caged power, each line of script a tether holding spells in slumber until the moment of release.</em></p>\n<p>A staff etched with this rune becomes a vessel for arcane memory. You may store spells within the staff by casting them into it ahead of time. The spell check is rolled when the spell is stored, and the result determines whether it is successfully bound within the staff. Spells stored in this way expend their PP normally at the time of storage.</p>\n<p>The rune’s power level determines the total PP capacity of the staff. You may divide this pool among multiple stored spells, but no individual spell may exceed the maximum PP you can spend on a single cast.</p>\n<p><strong>SPELLHOLD II</strong> — Level 9; Price 4,300 gp. The staff can hold 12 PP worth of spells.</p>\n<p><em>Automated (0.14.0, TRG Prime 3.689.0) — in part:</em> Holds 6 / 12 / 24 / 40 PP of stored spells, each no more than your cap per cast; the check is rolled when a spell is stored and its PP spent then; release is a Command (1 AP) using that result (Q203); stored spells fade at your next daily preparation. TRG Prime's spell storing holds one spell per item, so the staff's store is the table's to track: the card says the capacity.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eaSpellhold",
+        "tier": 2,
+        "on": [
+          "weapon"
+        ],
+        "automation": "declared"
+      }
+    },
+    "trg-eldritch-arts": {
+      "rune9b": "eaSpellhold"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.689.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!N4G91p8rTKotBRc2"
+}

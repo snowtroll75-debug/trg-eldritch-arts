@@ -1,0 +1,51 @@
+{
+  "_id": "j6008pUySwHvzM9n",
+  "name": "Grasping Shadows",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Survival 10 ranks, Shadowmantle",
+    "active": true,
+    "description": "<p><strong>SHADE-MASTER SHADOW</strong></p>\n<p><strong>Prerequisites</strong> Survival 10 ranks, Shadowmantle</p>\n<p><em>You let your shadows stretch outward, restraining those who wander too close.</em></p>\n<p>When you cast a spell with the Shadow trait or teleport with Fade Step, you may spend 1 PP to summon clutching shadow-hands.</p>\n<p>One creature within 10 ft of your destination square must make a Reflex save against your spell DC:</p>\n<p><strong>Critical</strong> No effect.</p>\n<p><strong>Success</strong> Creature is Slowed 1 until the end of its next turn.</p>\n<p><strong>Failure</strong> Creature is Immobilised until the end of its next turn.</p>\n<p><strong>Blunder</strong> Creature is Immobilised and takes 1d6 essence damage per 2-character levels (basic Fort).</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> after you cast a spell with the Shadow trait (one that resolves), or after a Fade Step, you are asked whether to spend 1 PP on the hands, and which creature: within 10 feet of you for a spell, of where you landed for Fade Step (Q121). It rolls Reflex against your Spell DC: Critical, nothing; Success, Slowed 1; Failure or Partial, Immobilised (m42); Fumble or worse, Immobilised and a basic Fortitude save against 1d6 essence per 2 character levels. Each condition lasts until the end of its next turn (a round's clock).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Shade Master, Shadow",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "graspingShadows",
+      "eaBlock": 6,
+      "eaBookLine": 3566
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!j6008pUySwHvzM9n"
+}

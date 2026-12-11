@@ -1,0 +1,91 @@
+{
+  "_id": "kCLT5jwwAdjj7Ed9",
+  "name": "Eternal Vigil",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Eternity, Medicine 2 ranks",
+    "active": true,
+    "description": "<p><strong>SORCERER</strong></p>\n<p><strong>Prerequisites</strong> Eternity Birthright, Medicine 2 ranks</p>\n<p><strong>Progression Requirements</strong> cannot progress</p>\n<p><em>Time itself bends to your will. You stand as a living conduit of divine resilience, defying death at every turn. In your darkest moments, a divine spark reignites the flame within, keeping you in the fight long after others would fall.</em></p>\n<p>Your divine connection has granted you exceptional resilience and the ability to manipulate time itself to stave off death. You gain an additional +2 bonus to your Death State.</p>\n<p>Additionally, once per day, when reduced to 0 HP, you can cast Touch of Healing on yourself as a free action, provided you have PP remaining.</p>\n<p>Finally, you gain the following warping option which may be applied to any spell that has the healing trait:</p>\n<p><strong>+2 PP:</strong> gain fast healing 5 for a number of rounds equal to the PP of the spell cast (before applying this option).</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> +2 to your Death State, on top of Eternity Resilience's (+4 in all). <strong>At 0 HP</strong> (G7, Q109): once a day, when damage would take you to 0 HP (lethal or subdual; not a blow that kills outright), while you know Touch of Healing and have the PP to cast it, you are asked (your player, else the GM). Yes casts Touch of Healing on yourself as a free action — its check, PP and warps as normal — healing from 0, and spends the day's use only if the spell is cast; cancelled, refused or failed, the use is kept and you fall as normal. Above 0 HP afterwards, you neither fall nor gain Dying. Daily preparation restores the use. <strong>The warp</strong> (Q108): every spell with the Healing trait offers \"+2 PP (Eternal Vigil): fast healing 5\"; bought, each of the spell's targets (you, if none was targeted) gains fast healing 5 for as many rounds as the PP the spell was cast at, less these 2. <em>Progression:</em> \"cannot progress\" — no later archetype (G8, EA-M3).</p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Sorcerer",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": "",
+    "progressionRequirements": "cannot progress"
+  },
+  "effects": [
+    {
+      "_id": "6qC1RznCGBXdIVMy",
+      "name": "Eternal Vigil: Death State +2",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.combat.deathState",
+          "mode": 2,
+          "value": "2",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Eternal Vigil: an additional +2 to Death State.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!kCLT5jwwAdjj7Ed9.6qC1RznCGBXdIVMy"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "eternalVigil",
+      "eaBlock": 6,
+      "eaBookLine": 2980
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!kCLT5jwwAdjj7Ed9"
+}

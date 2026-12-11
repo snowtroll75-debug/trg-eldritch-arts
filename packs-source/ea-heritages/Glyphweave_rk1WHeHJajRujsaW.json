@@ -1,0 +1,50 @@
+{
+  "_id": "rk1WHeHJajRujsaW",
+  "name": "Glyphweave",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Glyphweaves are innate rune scribes and magical scribblers. They gain an additional innate cantrip and also gain the Scribers Chant cantrip as an innate spell with the focus trait. Their understanding of magical symbols is unmatched.</p>\n<p><em>Granted:</em> Scribers Chant as an innate spell with the Focus trait. <em>Automated:</em> the \"additional innate cantrip\" (book v1.6; EA-m5): this heritage's <strong>Use</strong> chooses any cantrip, added as an innate spell with the Focus trait. Using it again replaces the pick.</p>",
+    "sourceRace": "Scaelyn",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "Scribers Chant",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantInnate": true,
+      "eaAutomation": "glyphweave"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!rk1WHeHJajRujsaW"
+}

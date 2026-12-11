@@ -1,0 +1,87 @@
+{
+  "_id": "YXnkNf0f2NLQFU0y",
+  "name": "Eidothrix",
+  "img": "icons/svg/lightning.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 4,
+    "price": 1600,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Staff, Translocation",
+    "description": "<p><strong>EIDOTHRIX</strong> (INVESTED, STAFF, TRANSLOCATION)</p>\n<p><strong>Level</strong> 6; <strong>Price</strong> 1,600 gp; <strong>Usage</strong> held in 1 hand; <strong>Weight</strong> 4 lbs; <strong>Activate</strong> Cast a Spell; <strong>Effect</strong> You expend the required PP to cast a spell from its list.</p>\n<p>Forged from petrified Silverwood wrapped with bands of planar bronze, this slender staff vibrates faintly in response to planar flux. A whispering voice occasionally speaks languages unknown, only when near teleportation wards or unstable dimensional rifts.</p>\n<p>The staff grants a +1-item bonus to Spellcraft checks when casting spells of the Translocation school.</p>\n<p><strong>Spells</strong> <em>Obscuring Mist (2), Phantom Steed (4)</em></p>\n<p><strong>Power Points</strong> 12; <strong>Recharge</strong> 2 per day</p>\n<p><strong>Craft Requirements</strong> Supply one casting of all listed spells at the indicated PP cost.</p>\n<p><em>Automated (0.15.0, TRG Prime 3.690.0):</em> +1 item to the Spellcraft check when casting a Translocation spell, while held.</p>",
+    "slot": "",
+    "uses": 12,
+    "itemSize": "medium",
+    "itemLevel": 6,
+    "heldHands": 1,
+    "formulae": "",
+    "spellbookContainer": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "chargedItem": {
+        "kind": "staff",
+        "maximumPP": 12,
+        "flexible": false,
+        "recharge": 2,
+        "printedRecharge": 2,
+        "printedPowerPoints": 12,
+        "correctedFromPrinted": false,
+        "spells": [
+          {
+            "name": "Obscuring Mist",
+            "pp": 2
+          },
+          {
+            "name": "Phantom Steed",
+            "pp": 4
+          }
+        ]
+      },
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "value": 1,
+          "type": "item",
+          "label": "Eidothrix",
+          "scope": "Spellcraft, casting a Translocation spell, while held",
+          "when": {
+            "checkTypes": [
+              "spellcraft"
+            ],
+            "traits": [
+              "translocation"
+            ]
+          },
+          "auto": true
+        }
+      ]
+    },
+    "trg-eldritch-arts": {
+      "charged9c": "EIDOTHRIX"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.690.0",
+    "createdTime": 1785700000000,
+    "modifiedTime": 1785700000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!YXnkNf0f2NLQFU0y"
+}

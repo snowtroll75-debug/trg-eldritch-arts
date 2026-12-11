@@ -1,0 +1,73 @@
+{
+  "_id": "h6CRcXWsHQz6fQ3s",
+  "name": "Darkstaff",
+  "img": "icons/svg/lightning.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 4,
+    "price": 2400,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Insight, Invested, Invocation, Staff",
+    "description": "<p><strong>DARKSTAFF</strong> (INSIGHT, INVESTED, INVOCATION, STAFF)</p>\n<p><strong>Level</strong> 7; <strong>Price</strong> 2,400 gp; <strong>Usage</strong> held in 1 hand; <strong>Weight</strong> 4 lbs; <strong>Activate</strong> Cast a Spell; <strong>Effect</strong> You expend the required PP to cast a spell from its list.</p>\n<p>Carved from densewood and capped with blackened obsidian, the Darkstaff pulses faintly in the absence of light. It is favoured by spies, and warlocks who walk unseen.</p>\n<p><strong>Spells</strong> <em>Orb of Cold (0), Darkness (4), Darkvision (4)</em></p>\n<p><strong>Power Points</strong> 14; <strong>Recharge</strong> 2 per day</p>\n<p><strong>Craft Requirements</strong> Supply one casting of all listed spells at the indicated PP cost.</p>\n<p><em>Automated (0.15.0, TRG Prime 3.690.0):</em> A TRG Prime staff: Cast from Item releases its spells and warps them from its own PP, and it recharges at daily preparation while invested.</p>",
+    "slot": "",
+    "uses": 14,
+    "itemSize": "medium",
+    "itemLevel": 7,
+    "heldHands": 1,
+    "formulae": "",
+    "spellbookContainer": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "chargedItem": {
+        "kind": "staff",
+        "maximumPP": 14,
+        "flexible": false,
+        "recharge": 2,
+        "printedRecharge": 2,
+        "printedPowerPoints": 14,
+        "correctedFromPrinted": false,
+        "spells": [
+          {
+            "name": "Orb of Cold",
+            "pp": 0
+          },
+          {
+            "name": "Darkness",
+            "pp": 4
+          },
+          {
+            "name": "Darkvision",
+            "pp": 4
+          }
+        ]
+      }
+    },
+    "trg-eldritch-arts": {
+      "charged9c": "DARKSTAFF"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.690.0",
+    "createdTime": 1785700000000,
+    "modifiedTime": 1785700000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!h6CRcXWsHQz6fQ3s"
+}

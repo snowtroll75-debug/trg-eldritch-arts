@@ -1,0 +1,51 @@
+{
+  "_id": "qh2oxpy5VgQzvFzS",
+  "name": "Ancestral Reverie",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>ELF</strong></p>\n<p><em>Graceful, long-lived, deeply attuned to magic and the natural world.</em></p>\n<p>During daily preparation, you may choose any one Intelligence or Wisdom based skill. Until the next day, you gain a +2 racial bonus on that skill.</p>\n<p><em>Automated (0.8.0):</em> at daily preparation you are asked for one Intelligence- or Wisdom-based skill (the 17 the core keys to either; specialist Lore skills carry no ability and are not offered). It takes +2 racial until your next daily preparation, which sweeps it. <strong>Use</strong> makes or changes the pick if you missed the question.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Elf",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "ancestralReverie",
+      "eaBlock": 5,
+      "eaBookLine": 2170
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!qh2oxpy5VgQzvFzS"
+}

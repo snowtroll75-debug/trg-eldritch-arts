@@ -1,0 +1,97 @@
+{
+  "_id": "FHkgJ7YvpH66DMbQ",
+  "name": "Enigmatic Scholar",
+  "img": "icons/svg/book.svg",
+  "type": "background",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Background",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Surrounded by ancient tomes and cryptic scrolls, you have spent years studying the arcane traditions and rituals that underlie the magical arts. Your deep knowledge of history and ritual magic enables you to unlock forgotten rites and wield magic that others have long forgotten. You are both a historian and a practitioner of the profound.</p>\n<p><strong>BONUS FEAT</strong></p>\n<p>Scribe Scroll</p>\n<p><strong>SKILL BONUSES</strong></p>\n<p>Arcana, Culture, Occultism</p>\n<p><strong>SPECIALIST SKILL</strong></p>\n<p>Ritual Lore</p>\n<p><strong>WEALTH</strong></p>\n<p>1</p>\n<p><em>Applied automatically:</em> the bonus feat, the skill bonuses and the specialist skill are granted when the background is added, as the core's backgrounds' are; the wealth is Chapter 6's Background Wealth.</p>",
+    "grantedFeats": "Scribe Scroll",
+    "grantedSpells": "",
+    "skillBonuses": "Arcana, Culture, Occultism",
+    "specialistSkill": "Ritual Lore",
+    "special": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": "",
+    "wealth": "1"
+  },
+  "effects": [
+    {
+      "_id": "G5p7cBBVHiEWxFsG",
+      "name": "Enigmatic Scholar: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.arcana.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.culture.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.occultism.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 class bonus to Arcana, Culture, Occultism.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!FHkgJ7YvpH66DMbQ.G5p7cBBVHiEWxFsG"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantedSpecialistSkills": "Ritual Lore"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!FHkgJ7YvpH66DMbQ"
+}

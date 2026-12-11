@@ -1,0 +1,66 @@
+{
+  "_id": "78W1ciLHujhmWOuL",
+  "name": "Resonant Crystals",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0.5,
+    "price": 10,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p><strong>RESONANT CRYSTALS</strong></p>\n<p>Palm-sized shards of crystal that naturally vibrate in the presence of spellcasting. When placed near an active spell effect, they hum audibly or glow faintly, warning their wielder of nearby arcane use. They are often used by scouts in wild magic zones. Provides advantage on checks to notice ongoing magical effects within 30 feet.</p>\n<p><em>Table:</em> 10 gp, size T, level 0, ½ lb. Hum near spellcasting; advantage to notice ongoing magic.</p>\n<p><em>Offered while carried:</em> a tick on the roll; tick it when the situation fits. Advantage on Perception.</p>",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "T",
+    "itemLevel": 0,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Goods",
+    "gearCategoryInferred": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "goodsConditionals": [
+        {
+          "kind": "advantage",
+          "label": "ongoing magic",
+          "scope": "Noticing ongoing magic",
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "perception"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!78W1ciLHujhmWOuL"
+}

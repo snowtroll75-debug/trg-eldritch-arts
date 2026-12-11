@@ -1,0 +1,53 @@
+{
+  "_id": "FEUQst6S7wi2YaqE",
+  "name": "Blood of the Wyrm",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Intimidate 2 ranks",
+    "active": true,
+    "description": "<p><strong>SORCERER</strong></p>\n<p><strong>Prerequisites</strong> Dragon Birthright, Intimidate 2 ranks</p>\n<p><strong>Progression Requirements</strong> +10 levels</p>\n<p><em>Your blood runs hot with the power of ancient wyrms, and with every breath, you feel the surge of their elemental fury. The primal call of the dragon is impossible to ignore, as your claws and magic become an unstoppable force of destruction.</em></p>\n<p>You have unlocked a deeper connection to the dragon blood coursing through your veins. You gain resistance to the energy type associated with your chosen dragon type (acid, fire, electricity, etc.).</p>\n<p>Additionally, your Draconic Infusion spell inflicts an additional die of damage.</p>\n<p>Finally, you gain following warping option which may be applied to any spell that has an elemental trait:</p>\n<p><strong>+2 PP:</strong> the spells damage type changes to that of your dragon type.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> Offered to a character with the Dragon Birthright (yours, or a High Mage's or Birthrager's Dragon pick, Q100) and Intimidate 2 ranks. You gain resistance to your dragon type's energy, laid when the feat arrives (its <strong>Use</strong> asks the dragon type if you have not chosen it). Your Draconic Infusion's claw damage gains one more d6 (after its 5d6 maximum), laid with the spell's own rider. The warp <strong>+2 PP: the spell's damage type changes to your dragon type's</strong> is offered on any damaging spell with the Elemental trait or an element or energy trait (Air, Earth, Fire, Water, Acid, Cold, Electricity, Sonic, Poison), once a cast; all its damage becomes that type (G15, Q106). The progression line \"+10 levels\" is read as ten levels gained since you took this archetype (Q90): until then no other archetype is offered. A character who took it before 0.9.0 carries no stamp and passes open.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Sorcerer",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": "",
+    "progressionRequirements": "+10 levels"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "progressionSinceTaken": true,
+      "eaAutomation": "bloodOfTheWyrm",
+      "eaBlock": 6,
+      "eaBookLine": 2916
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!FEUQst6S7wi2YaqE"
+}

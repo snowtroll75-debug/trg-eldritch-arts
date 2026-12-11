@@ -1,0 +1,90 @@
+{
+  "_id": "y7sPeb72zTdcJ4B9",
+  "name": "Wyrm’s Cunning",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>SCAELYN</strong></p>\n<p><em>You are more knowledgeable than others of your kind.</em></p>\n<p>You gain a +2 racial bonus to Wyrm Lore and Arcana checks.</p>\n<p><em>Automated (0.8.0):</em> +2 racial to Arcana, and +2 racial to Wyrm Lore, the Scaelyn's racial specialist skill, found by its label when the feat lands. If you have no Wyrm Lore yet, the card says so: add it, then press <strong>Use</strong>. Racial bonuses from different feats stack (with Scaelyn Scholar, Arcana +3 and Wyrm Lore +4).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Scaelyn",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "NsIk2Ce0bZZS0GDR",
+      "name": "Wyrm’s Cunning: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.arcana.racial",
+          "mode": 2,
+          "value": "2",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+2 racial bonus to Arcana checks.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!y7sPeb72zTdcJ4B9.NsIk2Ce0bZZS0GDR"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "wyrmLore",
+      "eaBlock": 5,
+      "eaBookLine": 2860
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!y7sPeb72zTdcJ4B9"
+}

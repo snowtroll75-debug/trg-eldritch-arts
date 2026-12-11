@@ -1,0 +1,50 @@
+{
+  "_id": "75EPl7jEdHyJdU5C",
+  "name": "Tinkerer Precision",
+  "img": "modules/trg-eldritch-arts/assets/feats/class.png",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Crafting 10 ranks",
+    "active": true,
+    "description": "<p><strong>ARTIFICER CLASS</strong></p>\n<p><em>Fine-tuned machinery, micro-arcane lenses, and you at the workbench for 14 hours? Welcome to master-level invention.</em></p>\n<p><strong>Prerequisites</strong> Crafting 10 ranks</p>\n<p>You may treat your Crafting skill as 2 ranks higher when determining creation time. Furthermore, you reduce the raw materials cost used to determine how long the item takes by 25% (not the actual cost).</p>\n<p><em>Automated (0.18.0, TRG Prime 3.713.0):</em> a Create project's daily work is priced at your Crafting ranks +2, and the value it must reach is 75% of the item's (rounded up). The check, its DC and the gold the materials cost are unchanged, and no other Crafting check gains ranks. On a core older than 3.713.0 the time is not changed: the GM applies it by hand.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Artificer",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 11,
+      "eaSource": "Feat Additions"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!75EPl7jEdHyJdU5C"
+}

@@ -1,0 +1,85 @@
+{
+  "_id": "NuD8653CkyMGNrUc",
+  "name": "Heartstrand Harness",
+  "img": "icons/svg/statue.svg",
+  "type": "armour",
+  "system": {
+    "quantity": 1,
+    "weight": 15,
+    "price": 1260,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 38,
+      "max": 38
+    },
+    "traits": "Rigid, Expert, Potency I, Ley Binding I",
+    "category": "Light",
+    "coversTorso": true,
+    "coversArms": false,
+    "coversLegs": false,
+    "isHelmet": false,
+    "speedPenalty": 0,
+    "material": "",
+    "dr": 1,
+    "hardness": 0,
+    "penalty": -1,
+    "proficiency": "",
+    "maxDexBonus": 6,
+    "itemLevel": 5,
+    "quality": "expert",
+    "superiorTraits": "",
+    "runes": "Potency I, Ley Binding I",
+    "description": "<p><strong>HEARTSTRAND HARNESS</strong> (INVESTED, WARDING)</p>\n<p><strong>Level</strong> 5; <strong>Price</strong> 1,260 gp; <strong>Usage</strong> worn armour; <strong>Weight</strong> 15 lbs</p>\n<p><em>Etched with luminous veins of silver thread, the armour hums faintly when worn near ley lines, binding the wearer to the world’s hidden arteries of magic.</em></p>\n<p>This Reinforced Leather Breastplate has the following statistics:</p>\n<p><strong>ACP</strong> -1; <strong>MAX DEX</strong> 6; <strong>DR</strong> 1; <strong>DB</strong> +1; <strong>HP</strong> 38</p>\n<p><strong>Traits</strong> Rigid, Expert, Potency I, Ley Binding I</p>\n<p>You gain a +1 bonus to DB against attack spells and spells with the save trait that inflict damage.</p>\n<p><em>Automated (0.14.0, TRG Prime 3.689.0):</em> Ley Binding I: +1 circumstance DB against a spell attack (the save-spell half is not applied; see the rune).</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "specificItem": {
+        "runes": [
+          {
+            "key": "potency",
+            "label": "Potency",
+            "tier": 1,
+            "printed": "Potency I"
+          },
+          {
+            "key": "eaLeyBinding",
+            "label": "Ley Binding",
+            "tier": 1,
+            "printed": "Ley Binding I"
+          }
+        ],
+        "runeText": "Potency I, Ley Binding I",
+        "traits": [
+          "Rigid",
+          "Expert",
+          "Potency I",
+          "Ley Binding I"
+        ],
+        "quality": "expert",
+        "material": "",
+        "printedItemBonus": 1
+      }
+    },
+    "trg-eldritch-arts": {
+      "specific9b": "HEARTSTRAND HARNESS"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.689.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!NuD8653CkyMGNrUc"
+}

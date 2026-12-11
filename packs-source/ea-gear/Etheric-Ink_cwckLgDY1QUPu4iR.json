@@ -1,0 +1,48 @@
+{
+  "_id": "cwckLgDY1QUPu4iR",
+  "name": "Etheric Ink",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 15,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p><strong>ETHERIC INK</strong></p>\n<p>Ink distilled from rare plants and minerals exposed to ley line crossings. Under normal light, it appears pale silver, but under magical sight it burns with a steady glow. Used for scribing scrolls, ritual diagrams, or recording magical formulas. Anyone attempting to forge a document written in Etheric Ink takes a –5 penalty to do so.</p>\n<p><em>Table:</em> 15 gp, size T, level 0, -. Glows under magical sight; –5 penalty to forge.</p>\n<p><em>Not automated:</em> the −5 applies to a forger's check the GM calls.</p>",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "T",
+    "itemLevel": 0,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Goods",
+    "gearCategoryInferred": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!cwckLgDY1QUPu4iR"
+}

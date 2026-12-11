@@ -1,0 +1,51 @@
+{
+  "_id": "StnCSgFKHbh9SH6g",
+  "name": "Elemental Apotheosis",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 10, Elemental Reprisal",
+    "active": true,
+    "description": "<p><strong>CONCENTRATE ELEMENTAL EMBERKIN FOCUS WARDING</strong></p>\n<p><strong>Prerequisites</strong> Level 10, Elemental Reprisal</p>\n<p><strong>Action</strong> 1 AP</p>\n<p><em>At last, the elements claim you as their scion, the barrier between flesh and primal power undone.</em></p>\n<p>You gain immunity to your heritage elemental type for 1 minute. Whilst you have the immunity, all elemental damage that you inflict of that type inflicts an additional point of damage per die.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> <strong>Use</strong> (1 AP in combat; its Focus use, restored by Refocus or daily preparation) makes you immune to your heritage's element (Stonevein acid, Galeborne electricity, Cinderblood fire, Tidemarked cold) for 1 minute. While it lasts, every pool of that type your spells roll takes +1 a die rolled — cantrips, innate and item casts included, on every pool of the type after warps — and so does Elemental Reprisal's burst (Q70). Weapons, rune riders and recurring damage take nothing. It stacks with Emberborn Fury (a Cinderblood with both adds +2 a fire die).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Emberkin",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Concentrate, Elemental, Focus, Warding",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "elementalApotheosis",
+      "eaBlock": 5,
+      "eaBookLine": 2316
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!StnCSgFKHbh9SH6g"
+}

@@ -1,0 +1,51 @@
+{
+  "_id": "W5lB7msuw7rz1mcq",
+  "name": "Crimson Rite",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 10, Sanguine Channel",
+    "active": true,
+    "description": "<p><strong>BLOODMAGE</strong></p>\n<p><strong>Prerequisites</strong> Level 10, Sanguine Channel</p>\n<p><em>Your bleeding becomes a glyph of sacrifice, empowering your presence in battle.</em></p>\n<p>While suffering from Bleed, you gain a +1-circumstance bonus per die to spell damage rolls. Furthermore, when you critically succeed on a spell attack against a creature, your Bleed increases by +1, and the creature gains Bleed (1). Finally, you may suppress your own Bleed for 1 round by spending 1 PP, but if you do, you lose the above damage bonus.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> While you are Bleeding, each damage die of your spells (and of a magical ability whose damage the core counts as yours, Q70) deals +1 circumstance (C6), laid and lifted with the condition. When a spell attack of yours is a Critical hit on a creature, that creature gains Bleeding 1 and your Bleeding rises by 1. <strong>Use</strong> (1 PP, a free action) suppresses your Bleed until the start of your next turn (1 round out of combat): no Bleeding damage, and no bonus while it lasts. Its value and its flat check are kept.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Bloodmage",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "crimsonRite",
+      "eaBlock": 6,
+      "eaBookLine": 3344
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!W5lB7msuw7rz1mcq"
+}

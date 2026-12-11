@@ -1,0 +1,89 @@
+{
+  "_id": "P1vjJe6VBh5L949G",
+  "name": "Harmonic Rift",
+  "img": "systems/trg-prime/assets/spells/translocation.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 12,
+    "castAP": 2,
+    "range": "500 feet",
+    "area": "",
+    "targets": "",
+    "duration": "1 minute",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Click the two openings, each within 500 ft and in your sight."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 1,
+        "text": "you may increase the sonic damage by 1d8.",
+        "mods": {
+          "damageDice": "1d8"
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "the duration increases to 10 minutes.",
+        "mods": {
+          "durationText": "10 minutes"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Sonic, Teleportation, Translocation, Utility",
+    "description": "<p><strong>SONIC TELEPORTATION TRANSLOCATION UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane, ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 500 feet</p>\n<p><strong>Area</strong> two 5-ft openings within range that you can see</p>\n<p><strong>Duration</strong> 1 minute</p>\n<p>You open a spatial tear, connecting two points within 500 feet. For the spell's duration, any creature can step through this rift as if walking through an open door. The rift echoes with strange music from the Grey, causing any enemies who pass through it to make a basic Fortitude save to avoid 3d8 sonic damage.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+1 PP:</strong> you may increase the sonic damage by 1d8.</p>\n<p><strong>+2 PP:</strong> the duration increases to 10 minutes.</p>\n<p><em>Automated, with a choice (0.11.0, TRG Prime 3.686.0):</em> after the cast you click the two 5-foot openings, each within 500 feet and in your line of sight. For 1 minute (10 minutes with the +2 PP option), a token that ends a move in one opening steps out of the other: each passage is a teleportation effect on whoever passes (the core's \"Teleported — Spatial Awareness\" card; a second teleport in a turn fails). An enemy of yours passing rolls a basic Fortitude save at this cast's Save DC against 3d8 sonic damage (+1d8 per +1 PP option). The cast itself teleports nobody, so no card is posted for you at the cast.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "harmonicRift"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!P1vjJe6VBh5L949G"
+}

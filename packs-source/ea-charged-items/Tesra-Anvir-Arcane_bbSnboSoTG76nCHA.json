@@ -1,0 +1,96 @@
+{
+  "_id": "bbSnboSoTG76nCHA",
+  "name": "Tesra’Anvir – Arcane",
+  "img": "icons/svg/lightning.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 4,
+    "price": 180000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Arcane, Invested, Staff",
+    "description": "<p><strong>TESRA’ANVIR - ARCANE</strong> (ARCANE, INVESTED, STAFF)</p>\n<p><strong>Level</strong> 18; <strong>Price</strong> 180,000 gp; <strong>Usage</strong> held in 1 hand; <strong>Weight</strong> 4 lbs; <strong>Activate</strong> Cast a Spell; <strong>Effect</strong> You expend the required PP to cast a spell from its list.</p>\n<p><em>A sleek, silver staff that crackles with raw arcane energy, perfect for wielders of the Arcane Tradition. It enhances spellcasting efficiency and allows mastery over multiple arcane spells in a single moment.</em></p>\n<p>As well as the spells below, the staff grants the following abilities:</p>\n<p>- +4 Spell Adder for all arcane & high magic casters</p>\n<p>- you may expend 8 PP from the rod to apply the quicken metamagic feat to a spell. This does not increase the casting DC of the spell or cost you any PP.</p>\n<p><strong>Spells</strong> <em>Shield (2), Knock (4), Eldritch Bolt (6), Eldritch Ball (10), Spell Drain (14)</em></p>\n<p><strong>Power Points</strong> 36; <strong>Recharge</strong> 4 per day</p>\n<p><strong>Craft Requirements</strong> Supply one casting of all listed spells at the indicated PP cost.</p>\n<p><em>Automated (0.15.0, TRG Prime 3.690.0):</em> +4 Spell Adder for an arcane or High Magic caster; Quicken for 8 PP from the staff on any spell of 2 AP (R18: no PP limit; a 1 AP spell cannot be quickened, R12).</p>",
+    "slot": "",
+    "uses": 36,
+    "itemSize": "medium",
+    "itemLevel": 18,
+    "heldHands": 1,
+    "formulae": "",
+    "spellbookContainer": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "chargedItem": {
+        "kind": "staff",
+        "maximumPP": 36,
+        "flexible": false,
+        "recharge": 4,
+        "printedRecharge": 4,
+        "printedPowerPoints": 36,
+        "correctedFromPrinted": false,
+        "spells": [
+          {
+            "name": "Shield",
+            "pp": 2
+          },
+          {
+            "name": "Knock",
+            "pp": 4
+          },
+          {
+            "name": "Eldritch Bolt",
+            "pp": 6
+          },
+          {
+            "name": "Eldritch Ball",
+            "pp": 10
+          },
+          {
+            "name": "Spell Drain",
+            "pp": 14
+          }
+        ],
+        "metamagic": {
+          "kind": "quicken",
+          "maxPP": 99,
+          "cost": 8
+        }
+      },
+      "wondrous": {
+        "abilities": [
+          {
+            "kind": "spellAdder",
+            "value": 4,
+            "requiresArcaneOrHighMagicCaster": true,
+            "label": "Tesra’Anvir – Arcane"
+          }
+        ]
+      }
+    },
+    "trg-eldritch-arts": {
+      "charged9c": "TESRA’ANVIR - ARCANE"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.690.0",
+    "createdTime": 1785700000000,
+    "modifiedTime": 1785700000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!bbSnboSoTG76nCHA"
+}

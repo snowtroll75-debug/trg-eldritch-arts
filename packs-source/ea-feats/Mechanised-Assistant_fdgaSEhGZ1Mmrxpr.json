@@ -1,0 +1,51 @@
+{
+  "_id": "fdgaSEhGZ1Mmrxpr",
+  "name": "Mechanised Assistant",
+  "img": "modules/trg-eldritch-arts/assets/feats/class.png",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Crafting 4 ranks",
+    "active": true,
+    "description": "<p><strong>ARTIFICER CLASS</strong></p>\n<p><em>You’ve built an automaton to assist you with tasks both mundane and mystical.</em></p>\n<p><strong>Prerequisites</strong> Crafting 4 ranks</p>\n<p>You gain a Mechanised Assistant companion, a construct you personally built. This assistant is treated as a familiar unless noted otherwise below:</p>\n<p><strong>PROGRESSION</strong></p>\n<p>At 4th level and then every 4 levels thereafter, you may improve your assistant with one of the following familiar abilities: Ability Enhancement, Amphibious, Burrower, Climber, Evasion, Fast Movement, Flier, General Adeptness, Improved Evasion, Resilience, Speak with Master, Spell Battery, Tough.</p>\n<p>Your assistant may also select from the following abilities instead: Reinforced Frame (DR +1); Storage (can carry up to 10 lbs of items and retrieve them as part of your command); Reactive Protocol (can use a Reaction once per round to Aid your checks).</p>\n<p><strong>IF DESTROYED</strong></p>\n<p>You may rebuild your assistant over the course of 8 hours of uninterrupted work. The GP cost is that of a mundane item (CRB 171).</p>\n<p><strong>MECHANISED ASSISTANT — COMPANION PROFILE</strong></p>\n<p><strong>Size</strong> Small; Initiative +15</p>\n<p><strong>Speed</strong> 20</p>\n<p><strong>Senses</strong> Darkvision</p>\n<p><strong>Abilities</strong> Str 0, Dex 1, Con 1, Int 0, Wis 2, Cha -2</p>\n<p><strong>Defence</strong> DB 15 (BDB 10, Stat +3, Class +2); DR 2</p>\n<p><strong>Skills</strong> Crafting & Perception as class skills</p>\n<p>Slam (Small) +1 (1d6 bludgeoning)</p>\n<p><strong>Special</strong> Cannot be healed by magical healing, but may be repaired with a Crafting check as any other construct.</p>\n<p>Unlike a familiar, your assistant begins play with hands which allows it to carry out manual tasks for you.</p>\n<p><strong>SPECIALTIES</strong></p>\n<p>A mechanised assistant does not gain abilities in the same way as a familiar and instead begins play with one of the following specialties:</p>\n<p>• Tool Armature +2 item bonus to your Crafting checks while it is adjacent to you.</p>\n<p>• Injector Limb: Can deliver touch-range alchemical items or spells on your behalf.</p>\n<p>• Scout Optics: Gains an additional sense (scent, tremorsense etc) and also gains Tracking as a class skill.</p>\n<p>• Spell Relay Node: Can serve as the origin point for line- or area-based spell effects (must be within 60 ft and LOS).</p>\n<p><em>Automated with GM steps (0.18.0, TRG Prime 3.713.0; audit A11-7, A11-8, A11-13):</em> <strong>Use</strong> builds the assistant through the core's familiar machinery (a linked familiar actor that mirrors your level, saves, BAB, BDB and skills) and then applies the printed profile through its <strong>Mechanised Assistant Frame</strong>: Small, speed 20, Darkvision, its ability scores, Base DR 2, the Slam (Small) in place of the familiar's Bite, Crafting and Perception as class skills, hands. You choose its specialty once: Tool Armature (+2 item to your Crafting while it is adjacent — kept on and off as tokens move), Injector Limb, Scout Optics (a sense of your choice) or Spell Relay Node (offered at the cast of a line or area spell when it is within 60 ft and in sight). Scout Optics also makes Survival a class skill (Graham's ruling: the printed Tracking is Survival). At 4th level and every 4 levels you choose an improvement from the printed list; it takes no other familiar abilities, and nothing else may add one to it (Graham's ruling A11-8). Magical healing is refused on it; repair it with Crafting. <strong>Use</strong> again rebuilds it after 8 hours of work, paying the Core Rulebook's Equipment Cost Table (p. 173) for your level from your purse (Graham's ruling A11-7). Its DB is worked out as any familiar's (10 + its Dexterity + your BDB) and its Base DR 2 scales as a familiar's does. Ordinary familiars and animal companions are not touched.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Artificer",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 11,
+      "eaSource": "Feat Additions",
+      "eaAutomation": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!fdgaSEhGZ1Mmrxpr"
+}

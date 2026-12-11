@@ -1,0 +1,68 @@
+{
+  "_id": "YPsnKYMwEZKecpX5",
+  "name": "Shadowmantle",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Survival 6 ranks",
+    "active": true,
+    "description": "<p><strong>SHADE-MASTER</strong></p>\n<p><strong>Prerequisites</strong> Survival 6 ranks</p>\n<p><em>Shadows wrap around you like a cloak, making you difficult to strike.</em></p>\n<p>While in Dim Light (light level 5) or less, you gain a +1-circumstance bonus to DB and saving throws against spells.</p>\n<p>Once per day, when you use Fade Step, you may also gain the Hidden condition until the start of your next turn (even if normally observed).</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0, G20):</em> while the light where your token stands is 5 or less (Q61), +1 circumstance to your DB against spell attacks (a circumstance bonus: it does not stack with another circumstance bonus to your DB, and only the higher applies) and to the saving throws a spell forces on you (read as Spellwarden's: the creature that forced the save holds a spell of that name; a breath or a feat's area is not a spell). Once a day, Fade Step asks whether you also become Hidden until the start of your next turn; daily preparation restores it.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Shade Master",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "shadowmantle",
+      "defenceDC": [
+        {
+          "dc": "defence",
+          "value": 1,
+          "type": "circumstance",
+          "label": "Shadowmantle",
+          "scope": "spell attacks, in light 5 or less",
+          "when": {
+            "attackKinds": [
+              "spell"
+            ],
+            "lightLevels": {
+              "max": 5
+            }
+          }
+        }
+      ],
+      "eaBlock": 6,
+      "eaBookLine": 4066
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!YPsnKYMwEZKecpX5"
+}

@@ -1,0 +1,51 @@
+{
+  "_id": "pFI7kxo5TNYqVpVD",
+  "name": "Spellthread Mastery",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BSB +12, Spellthread",
+    "active": true,
+    "description": "<p><strong>ADEPT METAMAGIC</strong></p>\n<p><strong>Prerequisites</strong> BSB +12, Spellthread</p>\n<p><em>Your weaves of magic are even more diverse.</em></p>\n<p>When using the Spellthread feat, you may weave three spells instead of two.</p>\n<p><em>Partly automated (0.9.0, TRG Prime 3.684.0):</em> Spellthread's option lets you weave a third spell into the casting, by the same rules: each woven spell's base PP join the total, which still costs +2 once, and each resolves in turn after the first on a Success or better. What Spellthread leaves to the GM is the GM's here too.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Adept, Metamagic",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "spellthreadMastery",
+      "eaBlock": 6,
+      "eaBookLine": 4122
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!pFI7kxo5TNYqVpVD"
+}

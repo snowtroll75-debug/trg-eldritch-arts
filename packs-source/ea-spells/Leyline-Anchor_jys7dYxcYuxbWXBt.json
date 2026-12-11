@@ -1,0 +1,90 @@
+{
+  "_id": "jys7dYxcYuxbWXBt",
+  "name": "Leyline Anchor",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 10,
+    "castAP": 3,
+    "range": "1 mile",
+    "area": "",
+    "targets": "1 Leyline that you are aware of",
+    "duration": "10 minutes",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Choose the ley line within 1 mile; casters within 300 ft of you gain the bonus; High Magic costs 1 PP less there; another's Tap or Channel must beat your Save DC + 5."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "duration increases to 1 hour.",
+        "mods": {
+          "durationText": "1 hour"
+        }
+      },
+      {
+        "ppCost": 6,
+        "text": "duration increases to 24 hours.",
+        "mods": {
+          "durationText": "24 hours"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Highmagic, Utility",
+    "description": "<p><strong>HIGHMAGIC UTILITY</strong></p>\n<p><strong>Cast</strong> 3 AP (material, somatic, verbal)</p>\n<p><strong>Range</strong> 1 mile</p>\n<p><strong>Target</strong> 1 Leyline that you are aware of</p>\n<p><strong>Duration</strong> 10 minutes</p>\n<p>You call upon geomantic resonance to tether a volatile Leyline in place, anchoring its flow and stabilizing the surrounding reality. The Leyline becomes fixed in its current state for the spell's duration.</p>\n<p>While the Leyline is anchored:</p>\n<p>- All casters within 300 ft of the caster gain a +1-circumstance bonus to Power Recovery (Meditation) and Spellcraft checks.</p>\n<p>- All high magic spells cast within the radius are treated as one PP lower.</p>\n<p>- Any other caster that attempts to tap the ley line must make a Power Manipulation check vs your Spell Save DC + 5 before they make their check.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> duration increases to 1 hour.</p>\n<p><strong>+6 PP:</strong> duration increases to 24 hours.</p>\n<p><em>Automated, with a choice (0.12.0, TRG Prime 3.687.0):</em> you choose the ley line, one of Block 2's within 1 mile (that you are aware of: the GM's say). For 10 minutes (1 hour or 24 hours with the options), casters within 300 feet of you (a circle that moves with you) gain +1 circumstance to Spellcraft checks and to Power Recovery (Meditation) checks. A High Magic spell cast within that radius pays 1 PP less, never below 1; its casting DC, Save DC and cap read the PP as cast (payment only, Q179). Another caster's Tap Ley Line or Channel Ley Line on the anchored line first rolls Power Manipulation against your Save DC + 5: a failure stops the attempt and spends its action (Tap's 1 AP in combat; M45, Q179). <em>By hand:</em> \"fixed in its current state\" — Block 2's ley lines have a level and nothing else to fix.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "leylineAnchor",
+      "targetsObject": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!jys7dYxcYuxbWXBt"
+}

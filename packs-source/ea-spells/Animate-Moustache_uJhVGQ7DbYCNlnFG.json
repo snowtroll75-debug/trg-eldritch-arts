@@ -1,0 +1,90 @@
+{
+  "_id": "uJhVGQ7DbYCNlnFG",
+  "name": "Animate Moustache",
+  "img": "systems/trg-prime/assets/spells/enchantment.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane",
+    "category": "save",
+    "level": 0,
+    "ppCost": 2,
+    "castAP": 2,
+    "range": "30 feet",
+    "area": "",
+    "targets": "1 creature (one moustache or eyebrow)",
+    "duration": "1 minute",
+    "defence": "Will",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "bonus",
+        "target": "targets",
+        "slots": [
+          "attack",
+          "allSkills",
+          "fortitude",
+          "reflex",
+          "will",
+          "spellcraft"
+        ],
+        "bonusType": "status",
+        "value": -1,
+        "name": "Distracted",
+        "refresh": true,
+        "onSave": [
+          "failure",
+          "fumble"
+        ]
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": false,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Enchantment, Save",
+    "description": "<p><strong>ENCHANTMENT SAVE</strong></p>\n<p><strong>Tradition</strong> arcane</p>\n<p><strong>Cast</strong> 2 AP (somatic)</p>\n<p><strong>Range</strong> 30 feet</p>\n<p><strong>Targets</strong> one moustache or eyebrow</p>\n<p><strong>Duration</strong> 1 minute</p>\n<p><strong>Saving Throw</strong> Will</p>\n<p>You cause a moustache (or eyebrow) to spring to life and wriggle uncontrollably on a target creature’s face. The animated moustache can make amusing expressions, twitch wildly, or even tickle the target, making it difficult for them to concentrate. The target must make a Will save. On a failure, they gain the Distracted condition (see appendix) for the duration.</p>\n<p><em>Automated (0.10.0, TRG Prime 3.685.0):</em> the creature rolls a Will save. On a Failure or worse it is <strong>Distracted</strong> for the minute: −1 status to attack checks, skill checks, saving throws and casting checks (Q157; not to DB or damage), shown on its sheet as one effect, \"Distracted\" (your second casting replaces your first; another caster's, or another spell's, stands beside it, and the penalty stays −1). A Partial reads as a Failure (m42).</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "animateMoustache"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!uJhVGQ7DbYCNlnFG"
+}

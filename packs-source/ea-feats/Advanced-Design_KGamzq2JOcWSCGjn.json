@@ -1,0 +1,51 @@
+{
+  "_id": "KGamzq2JOcWSCGjn",
+  "name": "Advanced Design",
+  "img": "modules/trg-eldritch-arts/assets/feats/class.png",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Crafting 8 ranks, Modular Design",
+    "active": true,
+    "description": "<p><strong>ARTIFICER CLASS</strong></p>\n<p><em>Your devices are more advanced and more versatile.</em></p>\n<p><strong>Prerequisites</strong> Crafting 8 ranks, Modular Design</p>\n<p>When applying your bonus, you may apply either a +1 bonus to two items or a +2 bonus to a single item. Furthermore, once per day, you may spend 10 minutes swapping a single bonus to another item.</p>\n<p><em>Automated (0.18.2; Graham's ruling A11-1 — the printed \"+1 bonus to items\" was a typo for \"+1 bonus to two items\"):</em> Modular Design's Use allows +2 in all — +1 on each of two items, or +2 on one item — one bonus per item. <strong>Use</strong> (once a day, out of combat, 10 minutes) moves one upgrade to another eligible item: the old effect is removed before the new one is placed, so the bonus is never doubled.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Artificer",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 11,
+      "eaSource": "Feat Additions",
+      "eaAutomation": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!KGamzq2JOcWSCGjn"
+}

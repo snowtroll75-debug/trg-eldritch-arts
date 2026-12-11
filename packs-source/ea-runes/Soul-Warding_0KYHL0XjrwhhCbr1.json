@@ -1,0 +1,58 @@
+{
+  "_id": "0KYHL0XjrwhhCbr1",
+  "name": "Soul Warding",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 4200,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Warding",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 8,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "description": "<p><strong>SOUL WARDING</strong> (INVESTED, WARDING)</p>\n<p><strong>Level</strong> 8; <strong>Price</strong> 4,200 gp; <strong>Usage</strong> inscribed onto armour</p>\n<p><em>Your armour resonates with protective glyphs woven from High Magic.</em></p>\n<p>The rune grants you resistance to essence damage.</p>\n<p><em>Automated (0.14.0, TRG Prime 3.689.0):</em> Resistance to essence damage while the armour is worn.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eaSoulWarding",
+        "tier": 1,
+        "on": [
+          "armour"
+        ],
+        "automation": "declared"
+      }
+    },
+    "trg-eldritch-arts": {
+      "rune9b": "eaSoulWarding"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.689.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!0KYHL0XjrwhhCbr1"
+}

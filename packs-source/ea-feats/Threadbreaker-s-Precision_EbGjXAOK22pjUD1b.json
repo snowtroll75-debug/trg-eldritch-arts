@@ -1,0 +1,51 @@
+{
+  "_id": "EbGjXAOK22pjUD1b",
+  "name": "Threadbreaker’s Precision",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Zhal-vryn Heritage",
+    "active": true,
+    "description": "<p><strong>NYRINN</strong></p>\n<p><strong>Prerequisites</strong> Zhal-vryn Heritage</p>\n<p><em>The Zhal-vryn pluck at the Weave as one might a harp, snapping threads with meticulous precision.</em></p>\n<p>When using Cancel Magic, you gain a +2 racial bonus to the Dispel check. Furthermore, if you successfully counter a spell, the caster is also Dazed 1 for 1 round.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> \"Cancel Magic\" is read as the Dispel action (Q67): every Dispel check you make has +2 racial, shown on the Dispel prompt — Counter Spell's free Dispel and Disrupting Magic's included, Magic Drain's not (B1-22). When a Dispel of yours counters a spell (Success or better), its caster is Dazed 1 until the end of its next turn. Where the Dispel does not name the caster, the card asks the GM to apply it.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Nyrinn",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "threadbreakersPrecision",
+      "eaBlock": 5,
+      "eaBookLine": 2730
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!EbGjXAOK22pjUD1b"
+}

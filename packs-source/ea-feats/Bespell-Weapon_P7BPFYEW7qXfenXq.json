@@ -1,0 +1,51 @@
+{
+  "_id": "P7BPFYEW7qXfenXq",
+  "name": "Bespell Weapon",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Ability to cast spells, level 5",
+    "active": true,
+    "description": "<p><strong>MAGICAL SPELLBLADE</strong></p>\n<p><strong>Prerequisites</strong> Ability to cast spells, level 5</p>\n<p><em>You enhance your weapon with magical energy.</em></p>\n<p>As a free action, you siphon the residual energy from the last spell you cast into one weapon you're wielding. Until the end of your turn, the weapon deals 1d6 secondary damage of a type depending on the school of the spell you just cast.</p>\n<p>- <strong>Alteration or Translocation</strong> an alternative physical damage type</p>\n<p>- <strong>Enchantment, Insight, or Shadow</strong> mental damage</p>\n<p>- <strong>Invocation</strong> a type the spell dealt, or force damage if the spell didn't deal damage</p>\n<p>- <strong>Soul</strong> essence damage</p>\n<p>- <strong>Warding</strong> force damage</p>\n<p>You may sustain this feat each round to continue inflicting the damage for another turn.</p>\n<p><em>Automated (0.9.0; Graham's Q143):</em> <strong>Use</strong> (free) on the turn you cast a spell (cantrips included; out of combat, after your last cast): choose a weapon you are wielding; it deals 1d6 secondary damage until the end of your turn, typed by the spell's school — Alteration or Translocation a physical type other than the weapon's (you choose), Enchantment, Insight or Shadow mental, Invocation a type the spell dealt (or force), Soul essence, Warding force. A spell with no school gives no type, and the Use says so. On a later turn, while the last one ran to the end of your previous turn, <strong>Use</strong> → <em>Sustain</em> (1 AP, Concentrate) keeps the same weapon and type for this turn. Casting a new spell and using it again replaces it.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Magical, Spellblade",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "bespellWeapon",
+      "eaBlock": 6,
+      "eaBookLine": 3238
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!P7BPFYEW7qXfenXq"
+}

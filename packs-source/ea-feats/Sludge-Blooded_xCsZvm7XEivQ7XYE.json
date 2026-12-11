@@ -1,0 +1,89 @@
+{
+  "_id": "xCsZvm7XEivQ7XYE",
+  "name": "Sludge Blooded",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Ironmuk Heritage",
+    "active": true,
+    "description": "<p><strong>SCAELYN</strong></p>\n<p><strong>Prerequisites</strong> Ironmuk Heritage</p>\n<p><em>Generations of sewer filth and alchemical runoff flow in your veins, hardening you beyond mortal limits.</em></p>\n<p>You gain a +2 racial bonus on saving throws against diseases and ingested poisons. Furthermore, you may consume spoiled or rotten food and stagnant water with no ill effects. Finally, when in urban or subterranean environments, you gain +2 racial bonus to Subsist (Culture or Survival) checks.</p>\n<p><em>Automated (0.8.0):</em> +2 racial on saving throws against an affliction with the Disease or Ingested trait, applied by itself (once, if it has both). The +2 racial to Subsist is offered as a tick when Subsist is made with Culture or Survival; tick it in an urban or subterranean environment. <em>Not automated:</em> spoiled food and stagnant water. The system models no spoilage, so there is nothing to lift.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Scaelyn",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Sludge Blooded",
+          "scope": "Saving throws against diseases and ingested poisons",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "traits": [
+              "disease",
+              "ingested"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        },
+        {
+          "kind": "modifier",
+          "label": "Sludge Blooded",
+          "scope": "Subsist in an urban or subterranean environment — tick if you are",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "actions": [
+              "subsist"
+            ],
+            "subjects": [
+              "culture",
+              "survival"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        }
+      ],
+      "eaBlock": 5,
+      "eaBookLine": 2680
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!xCsZvm7XEivQ7XYE"
+}

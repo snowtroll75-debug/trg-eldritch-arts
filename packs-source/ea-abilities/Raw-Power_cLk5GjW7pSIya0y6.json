@@ -1,0 +1,49 @@
+{
+  "_id": "cLk5GjW7pSIya0y6",
+  "name": "Raw Power",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Sorcerer 1st level",
+    "active": true,
+    "description": "<p>Unlike traditional spell casters who learn their spells from a source of knowledge or power, you were born with your powers or they have manifested naturally. It is for this reason that your ability to warp magic is somewhat more powerful than other casters. When warping high magic spells, you may increase the total PP cost of the spell to 1 higher than that normally allowed for a caster of your level.</p>\n<p><em>Automated (TRG Prime 3.680.0):</em> when a High Magic spell you cast is warped above its base PP, your cap for that casting is 1 higher; the over-the-cap prompt (Overcasting by Sacrifice) waits until you are past even that.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Sorcerer",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Sorcerer",
+        "level": 1
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!cLk5GjW7pSIya0y6"
+}

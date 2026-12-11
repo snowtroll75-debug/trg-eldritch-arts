@@ -1,0 +1,97 @@
+{
+  "_id": "CMEc3ylpae5WiXB6",
+  "name": "Arcane Wayfarer",
+  "img": "icons/svg/book.svg",
+  "type": "background",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Background",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>You are a traveller whose life has been shaped by the pursuit of magical horizons. Whether chasing tales of forgotten ruins, wandering between ley lines, or navigating the boundaries of magical storms, you have learned to survive where others falter. Your steps are guided as much by instinct as by maps, and your stories are littered with close calls, strange encounters, and moments where the Weave itself seemed to beckon you onward.</p>\n<p><strong>BONUS FEAT</strong></p>\n<p>Wanderer’s Instinct</p>\n<p><strong>SKILL BONUSES</strong></p>\n<p>Survival, Perception, Culture</p>\n<p><strong>SPECIALIST SKILL</strong></p>\n<p>Wayfarer’s Lore</p>\n<p><strong>WEALTH</strong></p>\n<p>2</p>\n<p><em>Applied automatically:</em> the bonus feat, the skill bonuses and the specialist skill are granted when the background is added, as the core's backgrounds' are; the wealth is Chapter 6's Background Wealth.</p>",
+    "grantedFeats": "Wanderer’s Instinct",
+    "grantedSpells": "",
+    "skillBonuses": "Survival, Perception, Culture",
+    "specialistSkill": "Wayfarer’s Lore",
+    "special": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": "",
+    "wealth": "2"
+  },
+  "effects": [
+    {
+      "_id": "gGFdzVDkoT5Dk6WF",
+      "name": "Arcane Wayfarer: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.survival.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.perception.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.culture.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 class bonus to Survival, Perception, Culture.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!CMEc3ylpae5WiXB6.gGFdzVDkoT5Dk6WF"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantedSpecialistSkills": "Wayfarer’s Lore"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!CMEc3ylpae5WiXB6"
+}

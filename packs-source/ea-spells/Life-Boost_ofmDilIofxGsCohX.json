@@ -1,0 +1,88 @@
+{
+  "_id": "ofmDilIofxGsCohX",
+  "name": "Life Boost",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": 1,
+    "range": "30 feet",
+    "area": "",
+    "targets": "1 creature",
+    "duration": "1 minute",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "healingRate",
+        "target": "targets",
+        "rate": "fastHealing",
+        "value": 1,
+        "label": "Life Boost"
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "increase the healing by 1 (max 5).",
+        "mods": {
+          "healingRateBump": 1,
+          "healingRateMax": 5
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "affect an additional target.",
+        "mods": {
+          "extraTargets": 1
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Witch",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": false,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Healing, Utility, Witch",
+    "description": "<p><strong>HEALING UTILITY WITCH</strong></p>\n<p><strong>Cast</strong> 1 AP (somatic)</p>\n<p><strong>Range</strong> 30 feet</p>\n<p><strong>Targets</strong> 1 creature</p>\n<p><strong>Duration</strong> 1 minute</p>\n<p>You enhance the targets natural healing process. The target gains Fast Healing 1.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> increase the healing by 1 (max 5).</p>\n<p><strong>+2 PP:</strong> affect an additional target.</p>\n<p><em>Automated (TRG Prime 3.680.0):</em> the target gains fast healing 1 for the duration (each +2 PP option adds 1, to a maximum of 5), and the other +2 PP option adds a target.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ofmDilIofxGsCohX"
+}

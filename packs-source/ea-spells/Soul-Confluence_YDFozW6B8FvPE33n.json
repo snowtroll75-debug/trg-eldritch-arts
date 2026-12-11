@@ -1,0 +1,75 @@
+{
+  "_id": "YDFozW6B8FvPE33n",
+  "name": "Soul Confluence",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 10,
+    "castAP": "1 minute",
+    "range": "",
+    "area": "",
+    "targets": "willing allies",
+    "duration": "10 minutes (D)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Choose the willing allies within 30 ft; the shared pool takes their damage first; +2 status to Will saves; Soul Drain at the end."
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Highmagic, Utility",
+    "description": "<p><strong>HIGHMAGIC UTILITY</strong></p>\n<p><strong>Cast</strong> 1 minute (somatic, verbal)</p>\n<p><strong>Area</strong> 30-foot emanation</p>\n<p><strong>Target</strong> willing allies</p>\n<p><strong>Duration</strong> 10 minutes (D)</p>\n<p><strong>Backlash</strong> At the end of the spell, all participants suffer 1d6 Soul Drain per 2 rounds the spell lasted.</p>\n<p>You merge your soul temporarily with willing allies, creating a shared essence pool. All participants share HP equal to the sum of their Constitution modifiers × 5.</p>\n<p>Damage is subtracted from this shared pool first. While linked, allies gain +2 status bonus to Will saves.</p>\n<p><em>Automated, with a choice (0.12.0, TRG Prime 3.687.0):</em> once cast, you pick the willing allies within 30 feet; with you, they are linked for the spell's 10 minutes (or until you dismiss it, C4), wherever they go. The shared pool is the sum of your Constitution modifiers × 5 (made once, never below 0; Q181). Damage to any participant comes off the pool first — after temporary HP, before its own HP — until the pool is empty. While linked, each has +2 status to Will saves. When the spell ends, each participant takes 1d6 Soul Drain per 2 rounds it lasted (rounded down, m128).</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "soulConfluence",
+      "targetsObject": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!YDFozW6B8FvPE33n"
+}

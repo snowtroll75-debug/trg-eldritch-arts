@@ -1,0 +1,74 @@
+{
+  "_id": "71N4WoOXSxCsViuv",
+  "name": "Eternal Invocation",
+  "img": "systems/trg-prime/assets/spells/invocation.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "divinity",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 20,
+    "castAP": "12 hours",
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "permanent until dispelled",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Once settled, place the flame; creatures within a mile sharing or opposing your aligned traits are marked."
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Aligned, Elemental, Invocation, Ritual, Utility",
+    "description": "<p><strong>ALIGNED ELEMENTAL INVOCATION RITUAL UTILITY</strong></p>\n<p><strong>Tradition</strong> divinity</p>\n<p><strong>Cast</strong> 12 hours (material, somatic, verbal)</p>\n<p><strong>Area</strong> 1 mile emanation</p>\n<p><strong>Duration</strong> permanent until dispelled</p>\n<p><strong>Cost</strong> A brazier made of radiant gold or fade iron, a fuel offering of rare alchemical substances (worth 10,000 gp), and a vial of holy or unholy water to consecrate/desecrate the flame.</p>\n<p>You summon a massive 10-foot by 10-foot, eternal flame at a location of your choosing. The flame never dies, requiring no fuel, and cannot be extinguished by natural or magical means. The eternal flame serves as a source of heat and light.</p>\n<p>Furthermore, any creatures that share your aligned traits that are within the spells area of effect gain the following benefits:</p>\n<p>- Double natural HP recovery</p>\n<p>- Double PP recovery</p>\n<p>- Advantage on crafting checks</p>\n<p>- Advantage on spellcraft checks</p>\n<p>- Advantage on all saving throws made against creatures with an opposed aligned trait.</p>\n<p>Finally, any of an opposed aligned trait that is within the spells area of effect suffers the following penalties:</p>\n<p>- Half natural HP recovery</p>\n<p>- Half PP recovery</p>\n<p>- Disadvantage on crafting checks</p>\n<p>- Disadvantage on spellcraft checks</p>\n<p>- Disadvantage on all saving throws made against creatures with an opposed aligned trait.</p>\n<p><em>Automated, with a choice (0.12.0, TRG Prime 3.687.0):</em> Performed as a Magic Ritual (Magic Ritual on the spell; never as a standard casting, Q8), its cap at Success lifted (M30). It prints no secondary casters, so the primary may perform it alone (Q172, H14). Its Cost is checked before the roll and taken whatever the degree (Q174) (10,000 gp; the brazier and the holy or unholy water by hand). It has no ladder: Success works, anything less does not (M45). Once it works you place the 10-foot eternal flame (a light on the map); it lasts \"permanent until dispelled\", and its PP stay locked until it is (Q170). Every creature within a mile is marked as it is found there, and unmarked when it leaves. One that shares your aligned traits: double natural HP recovery and double PP recovery (TRG Prime 3.687.0's rest rates, H15), advantage on crafting checks and on Spellcraft checks (casting checks too, Q177), and advantage on saving throws against creatures with an opposed aligned trait (offered as a tick on the save). One of an opposed aligned trait: half recovery and disadvantage on the same three. <em>By hand:</em> that the flame cannot be extinguished.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "eternalInvocation"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!71N4WoOXSxCsViuv"
+}

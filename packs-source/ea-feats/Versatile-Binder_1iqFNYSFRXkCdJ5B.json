@@ -1,0 +1,51 @@
+{
+  "_id": "1iqFNYSFRXkCdJ5B",
+  "name": "Versatile Binder",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Ability to cast at least one spell with the Summons trait",
+    "active": true,
+    "description": "<p><strong>ADEPT METAMAGIC</strong></p>\n<p><strong>Prerequisites</strong> Ability to cast at least one spell with the Summons trait</p>\n<p><strong>PP Cost</strong> +1</p>\n<p><em>You expand the reach of your binding magics, turning spells of summoning into tools of dominance.</em></p>\n<p>When you cast a spell with the Summons trait, you may instead attempt to bind a creature that already exists in the world rather than summoning a new one.</p>\n<p><em>Automated (0.11.0, TRG Prime 3.686.0):</em> an option in the spell's own <strong>Warp?</strong> dialog on a spell with the Summons trait (the eight Bindings): <strong>+1 PP</strong>, and choose a creature already in the world, within the spell's range, in place of a new summons. Once the cast has gone off the binding's own card binds it (Q133, Q184): the binding's own trait, level and range checks, then the binding's Will save against your spell's save DC, the cast's own, with a circle's and a true name's bonuses in. On a Failure or worse it is bound as the summoned creature would be: recorded against your Control Levels (TRG Prime 3.686.0), loyal on a Fumble, broken by the DC 20 Will release, and released where it stands when the spell ends, not sent anywhere. <em>By hand:</em> commanding it, as for any bound creature. A Summons spell from outside Eldritch Arts (no core spell has the trait) still rolls its own save on the card, and its control is the GM's. The prerequisite is not read and passes.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Adept, Metamagic",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "versatileBinder",
+      "eaBlock": 6,
+      "eaBookLine": 4228
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!1iqFNYSFRXkCdJ5B"
+}

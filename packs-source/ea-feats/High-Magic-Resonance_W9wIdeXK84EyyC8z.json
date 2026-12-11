@@ -1,0 +1,51 @@
+{
+  "_id": "W9wIdeXK84EyyC8z",
+  "name": "High Magic Resonance",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>SORCERER</strong></p>\n<p><em>The raw nature of High Magic causes a unique interaction with resonance events, allowing you to harness their chaotic energy.</em></p>\n<p>When you cause a resonance event with a High Magic spell, you only roll on the resonance table once. Furthermore, you may treat the first spell fumble that you make each day as a spell fail.</p>\n<p>Be aware that a Sorcerer with the Wild Birthright cannot take this feat.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0, G5, G9; Graham's Q147, Q100):</em> a Resonance event from your High Magic cast is rolled once: High Magic's disadvantage is lifted, and no other (Absolute Chaos still rolls twice more). The first casting check each day whose degree is a Fumble becomes a Failure (half PP, no fumble roll), by itself, said on the card; a Blunder is not eased, and an item's release is not a casting check. Daily preparation restores it. Not offered to a character with the Wild birthright (a High Mage's or Birthrager's pick counts).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Sorcerer",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "highMagicResonance",
+      "eaBlock": 6,
+      "eaBookLine": 3616
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!W9wIdeXK84EyyC8z"
+}

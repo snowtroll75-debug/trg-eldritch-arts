@@ -1,0 +1,51 @@
+{
+  "_id": "Nj1MH5w19bVf66Kj",
+  "name": "Extra Bond",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 4",
+    "active": true,
+    "description": "<p><strong>WITCH</strong></p>\n<p><strong>Prerequisites</strong> Level 4</p>\n<p>Your familiar grants you an additional ability each day.</p>\n<p>This feat may be selected multiple times, but no more than once every four levels.</p>\n<p><em>Automated (0.9.0):</em> each time you choose your Soulbound Familiar's daily bonus (at daily preparation or with its Use), you are asked for one more bonus per copy of this feat, each different from the others (two of one bonus would not stack; minor 6). Each is its own effect, switched on and off with the familiar's 30-foot range as the first is, and gone when the bond is severed or at the next choice. <strong>Use</strong> asks them again. <em>Printed, not enforced:</em> \"no more than once every four levels\" (the core keeps no feat cadence).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Witch",
+    "repeatable": true,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "extraBond",
+      "eaBlock": 6,
+      "eaBookLine": 3482
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Nj1MH5w19bVf66Kj"
+}

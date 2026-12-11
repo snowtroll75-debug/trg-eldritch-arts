@@ -1,0 +1,51 @@
+{
+  "_id": "gV71vIUNJOCffwdp",
+  "name": "Skyborne Waltz",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5, Skyborne Agility",
+    "active": true,
+    "description": "<p><strong>AETHERIAL FOCUS</strong></p>\n<p><strong>Prerequisites</strong> Level 5, Skyborne Agility</p>\n<p><em>The wind itself carries you, softening every fall.</em></p>\n<p>You gain Feather Fall as an innate spell with the focus trait.</p>\n<p><em>Granted:</em> the core's Feather Fall, as an innate spell with the Focus trait (one use, restored by Refocus or daily preparation), cast as a reaction as the spell prints.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Aetherial",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Feather Fall",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantInnate": true,
+      "eaBlock": 5,
+      "eaBookLine": 2670
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!gV71vIUNJOCffwdp"
+}

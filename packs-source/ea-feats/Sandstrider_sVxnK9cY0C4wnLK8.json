@@ -1,0 +1,59 @@
+{
+  "_id": "sVxnK9cY0C4wnLK8",
+  "name": "Sandstrider",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Dustscale Heritage",
+    "active": true,
+    "description": "<p><strong>SCAELYN</strong></p>\n<p><strong>Prerequisites</strong> Dustscale Heritage</p>\n<p><em>Your scales and movements blend with natural landscapes.</em></p>\n<p>You gain a burrow speed equal to half your land speed.</p>\n<p><em>Automated (0.8.0; built as printed, Graham's Q78):</em> a burrow Speed of half your land Speed, rounded down to 5 feet. It grows with your land Speed and never lowers a better burrow Speed: at a 25-foot land Speed it is the Dustscale's own 10 feet.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Scaelyn",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "creatureAbility": {
+        "derives": {
+          "movement": {
+            "key": "burrow",
+            "orLand": true,
+            "landFraction": 0.5
+          }
+        }
+      },
+      "eaBlock": 5,
+      "eaBookLine": 2588
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!sVxnK9cY0C4wnLK8"
+}

@@ -1,0 +1,1685 @@
+[
+ {
+  "line": 8039,
+  "name": "SPECIALIST SPELLS",
+  "kind": "rule",
+  "mechanics": "Specialist spells use caster's primary tradition (none printed); each carries a race/class/archetype trait. Core rules: Very Easy (DC-5), max PP = character level.",
+  "references": [
+   "Specialist Spell feat"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 8045,
+  "name": "ABSORBENT BEARD",
+  "kind": "specialist-spell",
+  "pp": 3,
+  "traits": [
+   "CURSE",
+   "HEX",
+   "UTILITY"
+  ],
+  "owner": "Hex (Witch / Warlock / Hex Weaver)",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "duration": "until next daily preparation",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "store an additional potion/fluid (max 3)"
+   }
+  ],
+  "mechanics": "Track stored potion(s) on caster; 1 AP manipulate to store; drink as reaction; drinking any ends effect; fails if no hair.",
+  "automation": "B"
+ },
+ {
+  "line": 8065,
+  "name": "ANCIENT AEGIS",
+  "kind": "specialist-spell",
+  "pp": 3,
+  "traits": [
+   "AURA",
+   "UTILITY",
+   "WARDING"
+  ],
+  "owner": "Birthright: Any",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "duration": "1 minute",
+  "warps": [
+   {
+    "pp": 1,
+    "effect": "+1 minute"
+   },
+   {
+    "pp": 1,
+    "effect": "+5 barrier HP"
+   },
+   {
+    "pp": 2,
+    "effect": "barrier also covers an ally (shared HP)"
+   }
+  ],
+  "mechanics": "20 HP damage-absorb pool applied before HP; attack negated if reduced to 0; on depletion 10-min recast lockout.",
+  "automation": "A"
+ },
+ {
+  "line": 8085,
+  "name": "ARCANE SINGULARITY",
+  "kind": "specialist-spell",
+  "pp": 3,
+  "traits": [
+   "ARCHMAGE",
+   "FORCE",
+   "SAVE"
+  ],
+  "owner": "Archmage (via Specialist Spell feat)",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "60 feet",
+  "area": "10-foot radius burst",
+  "save": "Basic Reflex",
+  "baseDamage": "1d8",
+  "damage": "2d8 (force by trait)",
+  "outcomes": [
+   "Fumble"
+  ],
+  "mechanics": "Area basic Reflex for 2d8; targets that fumble are knocked prone.",
+  "references": [
+   "prone"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 8099,
+  "name": "ARMOURING",
+  "kind": "specialist-spell",
+  "pp": 3,
+  "traits": [
+   "HEX",
+   "MORPH",
+   "UTILITY"
+  ],
+  "owner": "Hex",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "duration": "10 minutes",
+  "warps": [
+   {
+    "pp": 1,
+    "effect": "bonus +1 (max +10) and penalty -1"
+   }
+  ],
+  "mechanics": "+2 natural armour DR; -2 status to Athletics & Acrobatics; scales per warp.",
+  "automation": "A"
+ },
+ {
+  "line": 8113,
+  "name": "BANEFUL MAGIC",
+  "kind": "specialist-spell",
+  "pp": 1,
+  "traits": [
+   "CURSE",
+   "HEX",
+   "UTILITY"
+  ],
+  "owner": "Hex",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "touch",
+  "area": "20-foot radius",
+  "duration": "1 hour",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "duration 1 day"
+   },
+   {
+    "pp": 2,
+    "effect": "penalty -1 more (max -5)"
+   },
+   {
+    "pp": 6,
+    "effect": "permanent"
+   }
+  ],
+  "mechanics": "Zone: spell-casting checks Hard (+2 DC) inside; all creatures inside -2 status to saves vs magic.",
+  "automation": "B"
+ },
+ {
+  "line": 8133,
+  "name": "BANEFUL WEAPON",
+  "kind": "specialist-spell",
+  "pp": 5,
+  "traits": [
+   "CURSE",
+   "HEX",
+   "UTILITY"
+  ],
+  "owner": "Hex",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "touch",
+  "targets": "one weapon",
+  "duration": "10 minutes",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "additional weapon"
+   },
+   {
+    "pp": 2,
+    "effect": "duration 1 hour"
+   }
+  ],
+  "mechanics": "Temporarily apply core Bane weapon rune (+2d4 vs chosen creature type).",
+  "references": [
+   "Bane (core weapon rune)"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 8151,
+  "name": "BULGING EYES",
+  "kind": "specialist-spell",
+  "pp": 1,
+  "traits": [
+   "CURSE",
+   "HEX",
+   "UTILITY"
+  ],
+  "owner": "Hex",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "duration": "10 minutes",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "duration 1 hour"
+   }
+  ],
+  "mechanics": "+4 status visual Perception; -4 status Diplomacy, Deception, Intimidate.",
+  "automation": "A"
+ },
+ {
+  "line": 8165,
+  "name": "CACKLE",
+  "kind": "specialist-spell",
+  "pp": 1,
+  "traits": [
+   "HEX",
+   "UTILITY"
+  ],
+  "owner": "Hex",
+  "cast": "Free",
+  "components": [
+   "verbal"
+  ],
+  "mechanics": "Free-action Sustain a Spell for 1 PP.",
+  "references": [
+   "Sustain a Spell"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 8173,
+  "name": "CLOAK OF THE DECEIVER",
+  "kind": "specialist-spell",
+  "pp": 3,
+  "traits": [
+   "HEX",
+   "UTILITY"
+  ],
+  "owner": "Hex",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "duration": "sustained",
+  "sustained": true,
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "10 minutes, no sustain"
+   },
+   {
+    "pp": 4,
+    "effect": "any same-size body shape"
+   },
+   {
+    "pp": 4,
+    "effect": "one size different"
+   }
+  ],
+  "mechanics": "Disguise (look, voice, scent); +6 status Deception vs seeing through disguise.",
+  "references": [
+   "stored individual (undefined)"
+  ],
+  "automation": "C - Disguise appearance is narrative; bonus automatable."
+ },
+ {
+  "line": 8195,
+  "name": "DELAY AFFLICTION",
+  "kind": "specialist-spell",
+  "pp": 1,
+  "traits": [
+   "EMOTION",
+   "HEALING",
+   "HEX",
+   "UTILITY"
+  ],
+  "owner": "Hex",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "touch",
+  "targets": "1 creature",
+  "duration": "10 minutes",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "duration 10 minutes (duplicate of base)"
+   },
+   {
+    "pp": 2,
+    "effect": "add injured & doomed"
+   },
+   {
+    "pp": 2,
+    "effect": "add soul drain"
+   },
+   {
+    "pp": 4,
+    "effect": "duration 1 hour"
+   }
+  ],
+  "mechanics": "Suppress one chosen condition (fatigued/frightened/sickened) until hex ends; once per target per daily prep.",
+  "references": [
+   "fatigued",
+   "frightened",
+   "sickened",
+   "injured",
+   "doomed",
+   "soulDrain"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 8217,
+  "name": "DIMENSIONAL ASSAULT",
+  "kind": "specialist-spell",
+  "pp": 1,
+  "traits": [
+   "SPELLBLADE",
+   "TELEPORTATION",
+   "TRANSOCATION",
+   "UTILITY"
+  ],
+  "owner": "Spellblade: Path of the Ethereal Strider (L1372)",
+  "cast": "2 AP",
+  "components": [
+   "verbal"
+  ],
+  "range": "half land speed",
+  "warps": [
+   {
+    "pp": 1,
+    "effect": "+5 status to Spatial Awareness check"
+   }
+  ],
+  "mechanics": "Teleport adjacent to a creature then 0 AP melee Strike; Spatial Awareness check deferred until after attack.",
+  "references": [
+   "Spatial Awareness (Mental Focus)",
+   "Strike"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 8233,
+  "name": "DRACONIC INFUSION",
+  "kind": "specialist-spell",
+  "pp": 1,
+  "traits": [
+   "ALTERATION",
+   "UTILITY"
+  ],
+  "owner": "Sorcerer: Dragon birthright (L908)",
+  "cast": "1 AP",
+  "components": [
+   "somatic"
+  ],
+  "duration": "1 minute",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "duration 10 minutes"
+   },
+   {
+    "pp": 2,
+    "effect": "damage 1d6"
+   },
+   {
+    "pp": 4,
+    "effect": "add a weapon trait to claws"
+   }
+  ],
+  "mechanics": "Claw Strikes +1d4 secondary damage of dragon type element.",
+  "references": [
+   "Draconic Claws",
+   "Blood of the Wyrm"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 8253,
+  "name": "DISRUPT MAGIC",
+  "kind": "specialist-spell",
+  "pp": 1,
+  "traits": [
+   "SAVE",
+   "WARDING"
+  ],
+  "owner": "Sorcerer: Arcanum birthright (L865)",
+  "cast": "Reaction",
+  "components": [
+   "verbal"
+  ],
+  "range": "120 feet (trigger)",
+  "mechanics": "Reaction to a spell being cast: spellcraft check treated as Dispel (Power Manipulation) counteract; PP spent per Dispel result.",
+  "references": [
+   "Dispel (Power Manipulation)",
+   "Counteract"
+  ],
+  "automation": "C - Counterspell timing against an in-progress cast needs core hook."
+ },
+ {
+  "line": 8267,
+  "name": "EVERSHADE VEIL",
+  "kind": "specialist-spell",
+  "pp": 5,
+  "traits": [
+   "AURA",
+   "MENTAL",
+   "UTILITY"
+  ],
+  "owner": "Birthright: Any",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "duration": "Sustained (1 minute)",
+  "sustained": true,
+  "save": "basic Will (retaliation)",
+  "damage": "1d8 mental",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "30-ft aura, allies concealed"
+   },
+   {
+    "pp": 2,
+    "effect": "+1d8 mental (max 5d8)"
+   },
+   {
+    "pp": 3,
+    "effect": "missing attackers get disadvantage on next attack"
+   },
+   {
+    "pp": 4,
+    "effect": "creatures within 10 ft Will save or dazzled"
+   }
+  ],
+  "mechanics": "Caster concealed; creature that hits takes 1d8 mental (basic Will).",
+  "references": [
+   "concealed",
+   "dazzled"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 8289,
+  "name": "FAMILIAR SENSES",
+  "kind": "specialist-spell",
+  "pp": 3,
+  "traits": [
+   "HEX",
+   "MENTAL",
+   "SCRYING",
+   "UTILITY"
+  ],
+  "owner": "Hex (requires familiar)",
+  "cast": "3 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "500 feet",
+  "targets": "your familiar",
+  "duration": "10 minutes (sustained)",
+  "sustained": true,
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "one more sense"
+   },
+   {
+    "pp": 2,
+    "effect": "range 1 mile"
+   }
+  ],
+  "mechanics": "Lose chosen sense; sustain to perceive through familiar using familiar's skill bonus; caster may Aid.",
+  "automation": "C - Sense sharing is mostly narrative."
+ },
+ {
+  "line": 8307,
+  "name": "HEMOCOVENANT",
+  "kind": "specialist-spell",
+  "pp": 1,
+  "traits": [
+   "BLOODMAGE",
+   "HEX",
+   "UTILITY"
+  ],
+  "owner": "Bloodmage archetype / Hex",
+  "cast": "1-2 AP",
+  "components": [
+   "1 AP somatic",
+   "2 AP somatic, verbal"
+  ],
+  "range": "touch (1 AP) / 30 feet (2 AP)",
+  "targets": "1 willing creature",
+  "duration": "sustained (1 minute)",
+  "sustained": true,
+  "warps": [
+   {
+    "pp": 1,
+    "effect": "+1d8"
+   },
+   {
+    "pp": 2,
+    "effect": "additional target"
+   }
+  ],
+  "mechanics": "Transfer HP: 1 AP caster loses 1d8, target heals same (not below 1 HP); 2 AP transfers 1d8+Cha.",
+  "automation": "A"
+ },
+ {
+  "line": 8331,
+  "name": "HEX WARD",
+  "kind": "specialist-spell",
+  "pp": 1,
+  "traits": [
+   "HEX",
+   "UTILITY"
+  ],
+  "owner": "Hex",
+  "cast": "1 AP",
+  "components": [
+   "somatic"
+  ],
+  "range": "30 feet",
+  "targets": "1 creature",
+  "duration": "sustained (1 minute)",
+  "sustained": true,
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "+1 bonus (max +5)"
+   },
+   {
+    "pp": 2,
+    "effect": "also a resistance bonus to saves"
+   },
+   {
+    "pp": 2,
+    "effect": "additional target"
+   }
+  ],
+  "mechanics": "+1 status DB vs chosen creature type.",
+  "automation": "B"
+ },
+ {
+  "line": 8351,
+  "name": "LEY BOLT",
+  "kind": "specialist-spell",
+  "pp": 1,
+  "traits": [
+   "ATTACK",
+   "FORCE"
+  ],
+  "owner": "Birthright: Any",
+  "cast": "1 AP",
+  "components": [
+   "somatic"
+  ],
+  "range": "60 feet",
+  "targets": "1 creature",
+  "attack": true,
+  "baseDamage": "1d6",
+  "damage": "force (amount not stated)",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "+1d6 base (max 5d6)"
+   },
+   {
+    "pp": 2,
+    "effect": "+30 ft range"
+   },
+   {
+    "pp": 2,
+    "effect": "ricochet to target within 15 ft for half"
+   },
+   {
+    "pp": 4,
+    "effect": "ignores concealed/hidden"
+   },
+   {
+    "pp": 4,
+    "effect": "Fort save or stunned 1/2/3"
+   }
+  ],
+  "mechanics": "Spell attack for force damage.",
+  "references": [
+   "concealed",
+   "hidden",
+   "stunned"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 8377,
+  "name": "LEY SEVER",
+  "kind": "specialist-spell",
+  "pp": 1,
+  "traits": [
+   "ARCHMAGE",
+   "UTILITY"
+  ],
+  "owner": "Archmage (via Specialist Spell feat)",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "60 feet",
+  "targets": "1 creature, object, or magical effect",
+  "outcomes": [
+   "Critical",
+   "Success",
+   "Failure"
+  ],
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "up to 3 targets within 30 ft"
+   }
+  ],
+  "mechanics": "Counteract ongoing effect with spellcraft: crit ends it (1-min no recast); success halves one variable.",
+  "references": [
+   "Counteract"
+  ],
+  "automation": "C - Halving a chosen spell variable needs GM choice."
+ },
+ {
+  "line": 8397,
+  "name": "LIFE BOOST",
+  "kind": "specialist-spell",
+  "pp": 1,
+  "traits": [
+   "HEALING",
+   "UTILITY"
+  ],
+  "owner": "none printed",
+  "cast": "1 AP",
+  "components": [
+   "somatic"
+  ],
+  "range": "30 feet",
+  "targets": "1 creature",
+  "duration": "1 minute",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "+1 fast healing (max 5)"
+   },
+   {
+    "pp": 2,
+    "effect": "additional target"
+   }
+  ],
+  "mechanics": "Grant Fast Healing 1 for 1 minute.",
+  "references": [
+   "Fast Healing"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 8415,
+  "name": "MALICIOUS SHADOW",
+  "kind": "specialist-spell",
+  "pp": 7,
+  "traits": [
+   "HEX",
+   "UTILITY"
+  ],
+  "owner": "Hex",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "30 feet",
+  "targets": "1 creature",
+  "duration": "sustained (1 minute)",
+  "sustained": true,
+  "attack": true,
+  "damage": "1d10 + casting mod (B/P/S chosen)",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "+1d10"
+   }
+  ],
+  "mechanics": "Melee spell-attack Strike on cast and each sustain; uses MAP; ends in total dark/all-round light.",
+  "references": [
+   "Sustain a Spell",
+   "multiple attack penalty",
+   "Counteract"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 8435,
+  "name": "MISSED CHANCE",
+  "kind": "specialist-spell",
+  "pp": 3,
+  "traits": [
+   "FORTUNE",
+   "HEX",
+   "UTILITY"
+  ],
+  "owner": "Hex",
+  "cast": "Reaction",
+  "components": [
+   "verbal"
+  ],
+  "range": "30 feet",
+  "targets": "one enemy",
+  "mechanics": "On enemy success, force reroll; second result final; target immune 1 hour; not on open-ended rolls.",
+  "references": [
+   "open-ended roll"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 8451,
+  "name": "PARADOX WEAVE",
+  "kind": "specialist-spell",
+  "pp": 1,
+  "traits": [
+   "ARCHMAGE",
+   "UTILITY"
+  ],
+  "owner": "Archmage (via Specialist Spell feat)",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "30 feet",
+  "targets": "1 willing creature",
+  "duration": "Sustained (1 minute)",
+  "sustained": true,
+  "save": "Will (at end)",
+  "outcomes": [
+   "Success",
+   "Failure",
+   "Fumble"
+  ],
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "additional target"
+   }
+  ],
+  "mechanics": "Quickened each sustained turn; at end Will save: fail Slowed 1 for same rounds; fumble +2d6 essence & minor essence critical.",
+  "references": [
+   "quickened",
+   "slowed",
+   "essence critical"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 8473,
+  "name": "PHASE FAMILIAR",
+  "kind": "specialist-spell",
+  "pp": 1,
+  "traits": [
+   "HEX",
+   "UTILITY"
+  ],
+  "owner": "Hex (requires familiar)",
+  "cast": "Reaction",
+  "components": [
+   "somatic"
+  ],
+  "range": "60 feet",
+  "targets": "your familiar",
+  "warps": [
+   {
+    "pp": 10,
+    "effect": "immunity instead"
+   }
+  ],
+  "mechanics": "Familiar gains resistance to all damage and precision immunity vs triggering damage.",
+  "automation": "A"
+ },
+ {
+  "line": 8489,
+  "name": "PREHENSILE TAIL",
+  "kind": "specialist-spell",
+  "pp": 3,
+  "traits": [
+   "HEX",
+   "MORPH",
+   "UTILITY"
+  ],
+  "owner": "Hex",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "duration": "1 minute",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "duration 10 minutes"
+   }
+  ],
+  "mechanics": "+4 circumstance climb; extra carried item; Trip using Spellcraft bonus.",
+  "references": [
+   "Trip"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 8505,
+  "name": "PROPHETIC WARNING",
+  "kind": "specialist-spell",
+  "pp": 3,
+  "traits": [
+   "FORTUNE",
+   "HEX",
+   "UTILITY"
+  ],
+  "owner": "Hex",
+  "cast": "Reaction",
+  "components": [
+   "verbal"
+  ],
+  "mechanics": "Before own check: advantage; immune 1 hour.",
+  "automation": "A"
+ },
+ {
+  "line": 8517,
+  "name": "PURITY HEX",
+  "kind": "specialist-spell",
+  "pp": 1,
+  "traits": [
+   "AIR",
+   "HEX",
+   "UTILITY"
+  ],
+  "owner": "Hex",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "area": "10-foot radius",
+  "duration": "10 minutes",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "duration 1 hour"
+   }
+  ],
+  "mechanics": "Creatures in area immune to poison with PP/level <= hex PP; else +2 circumstance to resist.",
+  "references": [
+   "poison"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 8535,
+  "name": "SECOND CHANCE",
+  "kind": "specialist-spell",
+  "pp": 3,
+  "traits": [
+   "FORTUNE",
+   "HEX",
+   "UTILITY"
+  ],
+  "owner": "Hex",
+  "cast": "Reaction",
+  "components": [
+   "verbal"
+  ],
+  "range": "60 feet",
+  "targets": "one ally",
+  "mechanics": "On ally failure, reroll; second result final; immune 1 hour.",
+  "automation": "B"
+ },
+ {
+  "line": 8551,
+  "name": "SHADOW SHIFT",
+  "kind": "specialist-spell",
+  "pp": 1,
+  "traits": [
+   "SHADOW",
+   "UTILITY"
+  ],
+  "owner": "Sorcerer: Umbral birthright (L1080)",
+  "cast": "Reaction",
+  "components": [
+   "somatic"
+  ],
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "lasts to end of next turn"
+   },
+   {
+    "pp": 5,
+    "effect": "hidden instead (Shade Master -2 PP)"
+   }
+  ],
+  "mechanics": "Concealed vs triggering melee attack.",
+  "references": [
+   "concealed",
+   "hidden",
+   "Shade Master"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 8569,
+  "name": "SHIELDING STRIKE",
+  "kind": "specialist-spell",
+  "pp": 1,
+  "traits": [
+   "SPELLBLADE",
+   "UTILITY",
+   "WARDING"
+  ],
+  "owner": "Spellblade: Path of the Divine Arm (L1346)",
+  "cast": "2 AP",
+  "components": [
+   "verbal"
+  ],
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "+1 bonus (max +5)"
+   }
+  ],
+  "mechanics": "Free melee Strike plus +2 status DB (duration not stated).",
+  "references": [
+   "Strike"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 8581,
+  "name": "SHOOTING STAR",
+  "kind": "specialist-spell",
+  "pp": 1,
+  "traits": [
+   "INSIGHT",
+   "SPELLBLADE",
+   "UTILITY"
+  ],
+  "owner": "Spellblade: Path of the Arcane Duellist (L1322)",
+  "cast": "2 AP",
+  "components": [
+   "verbal"
+  ],
+  "range": "melee weapon: 30 feet",
+  "mechanics": "Strike ignoring concealment, cover -1 step; on hit allies get same vs target until start of your next turn.",
+  "references": [
+   "concealed",
+   "cover"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 8593,
+  "name": "SIPHON VITAE",
+  "kind": "specialist-spell",
+  "pp": 3,
+  "traits": [
+   "BLOODMAGE",
+   "ESSENCE",
+   "HEX"
+  ],
+  "owner": "Bloodmage archetype / Hex",
+  "cast": "1-2 AP",
+  "components": [
+   "1 AP somatic",
+   "2 AP somatic, verbal"
+  ],
+  "range": "30 feet",
+  "targets": "1 creature",
+  "baseDamage": "1d8",
+  "damage": "1d8 essence (1 AP) / 1d8+Cha essence (2 AP)",
+  "save": "basic Fortitude (2 AP)",
+  "attack": true,
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "+1d8"
+   },
+   {
+    "pp": 2,
+    "effect": "additional target"
+   },
+   {
+    "pp": 3,
+    "effect": "damage becomes Soul Drain"
+   }
+  ],
+  "mechanics": "1 AP: spell attack, heal half; 2 AP: basic Fort, heal full.",
+  "references": [
+   "soulDrain"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 8619,
+  "name": "SPINNING WEAPON",
+  "kind": "specialist-spell",
+  "pp": 1,
+  "traits": [
+   "INVOCATION",
+   "SPELLBLADE",
+   "UTILITY"
+  ],
+  "owner": "Spellblade (no path grants it)",
+  "cast": "1 AP",
+  "components": [
+   "verbal"
+  ],
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "+1d6 (max 4d6)"
+   },
+   {
+    "pp": 2,
+    "effect": "force or sonic allowed"
+   }
+  ],
+  "mechanics": "Next melee Strike this turn +1d6 secondary (acid/bludgeoning/cold/electricity/fire).",
+  "automation": "A"
+ },
+ {
+  "line": 8635,
+  "name": "STORING RUNE",
+  "kind": "specialist-spell",
+  "pp": 1,
+  "traits": [
+   "UTILITY",
+   "WARDING"
+  ],
+  "owner": "Sorcerer: Rune birthright (L994); Runemage archetype",
+  "cast": "3 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "duration": "1 minute",
+  "warps": [
+   {
+    "pp": 1,
+    "effect": "1 hour"
+   },
+   {
+    "pp": 1,
+    "effect": "until next daily preparation"
+   },
+   {
+    "pp": 2,
+    "effect": "store an additional spell"
+   },
+   {
+    "pp": 4,
+    "effect": "release as reaction"
+   },
+   {
+    "pp": 8,
+    "effect": "release as free action"
+   }
+  ],
+  "mechanics": "Next spell cast within 1 round is stored; release later as 1 AP concentrate; one stored at a time.",
+  "references": [
+   "Runemage",
+   "Runebreaker"
+  ],
+  "automation": "C - Needs core deferred-cast/stored-spell support."
+ },
+ {
+  "line": 8661,
+  "name": "STORM BOLT",
+  "kind": "specialist-spell",
+  "pp": 1,
+  "traits": [
+   "ATTACK",
+   "ELEMENTAL",
+   "INVOCATION",
+   "UTILITY"
+  ],
+  "owner": "Sorcerer: Storm birthright (L1039)",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "30 feet",
+  "targets": "1 creature",
+  "attack": true,
+  "baseDamage": "1d12",
+  "damage": "amount not stated; cold/acid/fire/electricity by location",
+  "mechanics": "Spell attack; damage type chosen by environment (GM).",
+  "references": [
+   "Stormcaller (calls it Stormbolt)"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 8675,
+  "name": "SHARD CLOUD",
+  "kind": "specialist-spell",
+  "pp": 1,
+  "traits": [
+   "EARTH",
+   "INVOCATION",
+   "SAVE"
+  ],
+  "owner": "Ferromancer archetype (L3022)",
+  "cast": "2 AP",
+  "components": [
+   "metal"
+  ],
+  "area": "5-foot radius (aura)",
+  "duration": "1 minute (S)",
+  "sustained": true,
+  "save": "Basic Reflex",
+  "baseDamage": "1d6",
+  "damage": "1d6 slashing",
+  "warps": [
+   {
+    "pp": 1,
+    "effect": "+1d6"
+   },
+   {
+    "pp": 2,
+    "effect": "+5 ft radius (max 30)"
+   }
+  ],
+  "mechanics": "Aura: creatures starting turn in/entering take 1d6 slashing (basic Reflex), bypasses non-magical DR.",
+  "automation": "A"
+ },
+ {
+  "line": 8701,
+  "name": "TENTACLE",
+  "kind": "specialist-spell",
+  "pp": 3,
+  "traits": [
+   "HEX",
+   "MORPH",
+   "UTILITY"
+  ],
+  "owner": "Hex",
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "duration": "1 minute",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "duration 10 minutes"
+   }
+  ],
+  "mechanics": "Grapple using Spellcraft bonus in place of attack bonus.",
+  "references": [
+   "Grapple"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 8715,
+  "name": "THUNDEROUS STRIKE",
+  "kind": "specialist-spell",
+  "pp": 1,
+  "traits": [
+   "ATTACK",
+   "INVOCATION",
+   "SPELLBLADE",
+   "UTILITY"
+  ],
+  "owner": "Spellblade: Path of the Verdant Warden (L1394)",
+  "cast": "2 AP",
+  "components": [
+   "verbal"
+  ],
+  "area": "15-foot cone from target",
+  "save": "basic Fortitude",
+  "damage": "1d6 secondary sonic",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "+1d6 sonic (max 5d6)"
+   }
+  ],
+  "mechanics": "Strike is the spellcasting check; creatures in 15-ft cone from target basic Fort vs 1d6 sonic.",
+  "automation": "B"
+ },
+ {
+  "line": 8729,
+  "name": "TOUCH OF HEALING",
+  "kind": "specialist-spell",
+  "pp": 1,
+  "traits": [
+   "HEALING",
+   "SOUL",
+   "UTILITY"
+  ],
+  "owner": "Sorcerer: Eternity birthright (L953)",
+  "cast": "2 AP (1 AP self)",
+  "components": [
+   "somatic or verbal"
+  ],
+  "range": "touch",
+  "targets": "1 willing creature",
+  "warps": [
+   {
+    "pp": 1,
+    "effect": "+1d6 healing"
+   }
+  ],
+  "mechanics": "Heal 2d6; self-cast is 1 AP verbal.",
+  "references": [
+   "Eternal Vigil"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 8747,
+  "name": "WEAKENED ELEMENT",
+  "kind": "specialist-spell",
+  "pp": 5,
+  "traits": [
+   "HEX",
+   "UTILITY"
+  ],
+  "owner": "Hex",
+  "cast": "1 AP",
+  "components": [
+   "somatic"
+  ],
+  "range": "30 feet",
+  "targets": "1 creature",
+  "duration": "Sustained (1 minute)",
+  "sustained": true,
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "sonic option"
+   },
+   {
+    "pp": 4,
+    "effect": "force option"
+   }
+  ],
+  "mechanics": "Target gains weakness (+50% damage) to chosen acid/cold/electricity/fire while sustained; no save.",
+  "references": [
+   "weakness"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 8767,
+  "name": "CHAPTER 8 – MAGIC ITEMS",
+  "kind": "rule",
+  "mechanics": "Chapter heading; duplicates chapter number of CHAPTER 8 - GRIMOIRE (L5990). Intro only.",
+  "automation": "D",
+  "note": "chapter introduction; no rule to automate (journal entry)"
+ },
+ {
+  "line": 8883,
+  "name": "ARMOUR & SHIELD RUNES",
+  "kind": "rule",
+  "mechanics": "New runes follow core armour/shield rune rules (investment, level, price).",
+  "references": [
+   "core Armour & Shield Runes"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 8887,
+  "name": "AEGISFLOW",
+  "kind": "rune",
+  "traits": [
+   "INVESTED",
+   "WARDING"
+  ],
+  "slot": "armour",
+  "level": "I 8 / II 14 (docx only)",
+  "price": "4,200 / 36,000 gp (docx only)",
+  "mechanics": "Apply DR to an uncovered hit location: I half armour DR, II full.",
+  "automation": "B"
+ },
+ {
+  "line": 8897,
+  "name": "ARCANUM SEAL",
+  "kind": "rune",
+  "traits": [
+   "ENCHANTMENT",
+   "INVESTED"
+  ],
+  "slot": "armour",
+  "level": "I 5 / II 10 / III 15 (docx only)",
+  "price": "1,250 / 8,000 / 55,000 gp (docx only)",
+  "mechanics": "Armour is a +1/+2/+3 Spell Adder.",
+  "references": [
+   "Spell Adder"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 8907,
+  "name": "ASTRAL ECHOES",
+  "kind": "rune",
+  "traits": [
+   "INVESTED",
+   "WARDING"
+  ],
+  "slot": "armour",
+  "level": "I 6 / II 12 / III 18 (docx only)",
+  "price": "2,000 / 16,000 / 180,000 gp (docx only)",
+  "mechanics": "Reduce critical injury roll by 5/10/15; not on UM 33/66/100.",
+  "references": [
+   "critical injury roll",
+   "UM 66"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 8919,
+  "name": "BINDING SIGILS",
+  "kind": "rune",
+  "traits": [
+   "ENCHANTMENT",
+   "INVESTED"
+  ],
+  "slot": "armour",
+  "level": "I 4 / II 8 / III 12 (docx only)",
+  "price": "750 / 4,200 / 16,000 gp (docx only)",
+  "mechanics": "Controlled summoned/bound creatures -2/-4/-6 to Will saves to resist/escape commands.",
+  "automation": "B"
+ },
+ {
+  "line": 8929,
+  "name": "CATALYST",
+  "kind": "rune",
+  "traits": [
+   "ALTERATION",
+   "INVESTED"
+  ],
+  "slot": "shield",
+  "level": "I 4 / II 8 / III 12 / IV 12 (docx only; copied from Binding Sigils)",
+  "price": "750 / 4,200 / 16,000 / 16,000 gp (docx only)",
+  "mechanics": "Embed catalysts in shield; count per tier not stated (tier text says 'penalty').",
+  "references": [
+   "catalysts"
+  ],
+  "automation": "D - Tier effect missing; embed use undefined."
+ },
+ {
+  "line": 8939,
+  "name": "BOUND CIRCLE",
+  "kind": "rune",
+  "traits": [
+   "INVESTED",
+   "WARDING"
+  ],
+  "slot": "armour",
+  "level": "I 4 / II 10 / III 16 (docx only)",
+  "price": "750 / 8,000 / 80,000 gp (docx only)",
+  "mechanics": "+1/+2/+3 to armour item DB vs conjured or summoned attackers.",
+  "references": [
+   "conjured",
+   "summoned"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 8949,
+  "name": "COMFORT",
+  "kind": "rune",
+  "traits": [
+   "ALTERATION",
+   "INVESTED"
+  ],
+  "slot": "armour",
+  "level": 5,
+  "price": "1,250 gp",
+  "mechanics": "Advantage on sleeping-in-armour Fortitude save; Max Dex +1.",
+  "references": [
+   "Sleeping in Armour"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 8961,
+  "name": "FORCE WARDING",
+  "kind": "rune",
+  "traits": [
+   "INVESTED",
+   "WARDING"
+  ],
+  "slot": "armour",
+  "level": 10,
+  "price": "8,000 gp",
+  "mechanics": "Resistance to force damage.",
+  "automation": "A"
+ },
+ {
+  "line": 8973,
+  "name": "LEY BINDING",
+  "kind": "rune",
+  "traits": [
+   "INVESTED",
+   "WARDING"
+  ],
+  "slot": "armour",
+  "level": "I 4 / II 8 / III 12 (docx only)",
+  "price": "750 / 4,200 / 16,000 gp (docx only)",
+  "mechanics": "+1/+2/+3 DB vs attack spells and damaging save spells.",
+  "automation": "B"
+ },
+ {
+  "line": 8983,
+  "name": "LUMINOUS",
+  "kind": "rune",
+  "traits": [
+   "INVESTED",
+   "INVOCATION"
+  ],
+  "slot": "armour or shield",
+  "level": "I 4 / II 6 / III 8 (docx only)",
+  "price": "750/550, 2,000/1,400, 4,200/3,000 gp (docx only)",
+  "mechanics": "Light level +1/+2/+3 steps in 20-ft radius.",
+  "references": [
+   "light level"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 8993,
+  "name": "NULLFLOW",
+  "kind": "rune",
+  "traits": [
+   "INVESTED",
+   "WARDING"
+  ],
+  "slot": "armour",
+  "level": "I 8 / II 12 / III 16 (docx only)",
+  "price": "4,200 / 16,000 / 80,000 gp (docx only)",
+  "activation": "Reaction: wearer targeted by a spell",
+  "frequency": "1/2/3 per day (docx only)",
+  "mechanics": "Suppress the targeting spell's effects on wearer for 1 minute.",
+  "automation": "B"
+ },
+ {
+  "line": 9005,
+  "name": "QUICKBIND",
+  "kind": "rune",
+  "traits": [
+   "ALTERATION",
+   "INVESTED"
+  ],
+  "slot": "armour",
+  "level": 6,
+  "price": "2,000 gp",
+  "mechanics": "Don armour as 1 AP Interact per category (light/medium/heavy).",
+  "references": [
+   "Donning & Removing Armour"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 9017,
+  "name": "RENEWAL",
+  "kind": "rune",
+  "traits": [
+   "ALTERATION",
+   "INVESTED"
+  ],
+  "slot": "armour or shield",
+  "level": "I 6 / II 10 / III 14 (docx only)",
+  "price": "2,000/1,400, 8,000/5,600, 36,000/25,200 gp (docx only)",
+  "frequency": "daily preparation",
+  "mechanics": "Item regains HP = 1x/2x/3x item level at daily prep; rune lost if item destroyed.",
+  "automation": "A"
+ },
+ {
+  "line": 9027,
+  "name": "RESONANT DEFIANCE",
+  "kind": "rune",
+  "traits": [
+   "INSIGHT",
+   "INVESTED"
+  ],
+  "slot": "shield",
+  "level": "I 5 / II 9 / III 13 (docx only)",
+  "price": "1,250 / 6,000 / 24,000 gp (docx only)",
+  "activation": "Reaction: enemy within 30 ft casts a spell; shield raised",
+  "mechanics": "Raise caster's spellcraft DC by 2/4/6.",
+  "automation": "B"
+ },
+ {
+  "line": 9041,
+  "name": "SOUL WARDING",
+  "kind": "rune",
+  "traits": [
+   "INVESTED",
+   "WARDING"
+  ],
+  "slot": "armour",
+  "level": 8,
+  "price": "4,200 gp",
+  "mechanics": "Resistance to essence damage.",
+  "automation": "A"
+ },
+ {
+  "line": 9053,
+  "name": "TRANSCENDENT",
+  "kind": "rune",
+  "traits": [
+   "ALTERATION",
+   "INVESTED"
+  ],
+  "slot": "armour or shield",
+  "level": 8,
+  "price": "4,200 / 3,000 gp",
+  "mechanics": "Negate casting-in-armour penalty; Druid metal restriction remains.",
+  "references": [
+   "Casting in Armour",
+   "Transcend Armour"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 9067,
+  "name": "VEIL",
+  "kind": "rune",
+  "traits": [
+   "ALTERATION",
+   "INVESTED"
+  ],
+  "slot": "armour",
+  "level": "I 6 / II 9 / III 12 (docx only)",
+  "price": "2,000 / 6,000 / 16,000 gp (docx only)",
+  "activation": "Reaction: <25% HP or serious+ critical",
+  "frequency": "1/2/3 per day (docx only)",
+  "mechanics": "Become incorporeal after attack; only move and defend-trait actions; no duration.",
+  "references": [
+   "incorporeal (not a core condition)",
+   "defend trait"
+  ],
+  "automation": "C - Incorporeal state and duration undefined."
+ },
+ {
+  "line": 9079,
+  "name": "WILDBANE",
+  "kind": "rune",
+  "traits": [
+   "INVESTED",
+   "WARDING"
+  ],
+  "slot": "armour or shield",
+  "level": 11,
+  "price": "11,000 / 7,700 gp",
+  "mechanics": "+2 item to saves/DB vs Wild Magic surge effects; surge within 30 ft: DC 15 flat check to suppress for you and adjacent allies.",
+  "references": [
+   "Wild Surge"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 9097,
+  "name": "SPELLGUARD",
+  "kind": "armour",
+  "traits": [
+   "ALTERATION",
+   "INVESTED"
+  ],
+  "level": 8,
+  "price": "3,320 gp",
+  "slot": "carried shield",
+  "activation": "Reaction (Resonant Defiance); Command 1 AP 1/day (Resist Energy fire)",
+  "frequency": "1/day (spell)",
+  "mechanics": "Light Steel Shield ACP -1 DR 1 DB +2 HP 44; Potency I, Resonant Defiance I (+1 printed), Resist Energy (fire) 1/day.",
+  "references": [
+   "Resonant Defiance",
+   "Resist Energy"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 9121,
+  "name": "GRAVEMELD SHIRT",
+  "kind": "armour",
+  "traits": [
+   "ALTERATION",
+   "INVESTED"
+  ],
+  "level": 12,
+  "price": "21,150 gp",
+  "slot": "worn armour",
+  "mechanics": "Graveiron chain shirt ACP -1 MaxDex 6 DR 4 CR 1 DB +2 HP 63; Reinforced (+1 DR slashing), Potency II, Quickbind (2 AP don); +1 Fort vs disease/paralysis/soul drain.",
+  "references": [
+   "Graveiron",
+   "Quickbind",
+   "Reinforced"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 9139,
+  "name": "HEARTSTRAND HARNESS",
+  "kind": "armour",
+  "traits": [
+   "INVESTED",
+   "WARDING"
+  ],
+  "level": 5,
+  "price": "1,260 gp",
+  "slot": "worn armour",
+  "mechanics": "Reinforced Leather Breastplate ACP -1 MaxDex 6 DR 1 DB +1 HP 38; Potency I, Ley Binding I (+1 DB vs damaging spells).",
+  "references": [
+   "Ley Binding"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 9157,
+  "name": "SHADESKIN",
+  "kind": "armour",
+  "traits": [
+   "ALTERATION",
+   "INVESTED"
+  ],
+  "level": 12,
+  "price": "18,230 gp",
+  "slot": "worn armour",
+  "activation": "Reaction (Veil)",
+  "mechanics": "Eversmoke full leather ACP 0 MaxDex 9 DR 1 DB +2 HP 46 Perception -1; Potency II, Shadow II (+2 Stealth), Veil II.",
+  "references": [
+   "Eversmoke Cloth",
+   "Shadow (core rune)",
+   "Veil"
+  ],
+  "automation": "C - Veil incorporeal state undefined."
+ },
+ {
+  "line": 9177,
+  "name": "WHISPERING HOLLOW",
+  "kind": "armour",
+  "traits": [
+   "INVESTED",
+   "MAGICAL"
+  ],
+  "level": 13,
+  "price": "26,200 gp",
+  "slot": "worn armour",
+  "mechanics": "Ashbone full scalemail ACP -2 MaxDex 7 DR 4 DB +3 HP 135; Lightweight, Potency III, Comfort, Soul Warding.",
+  "references": [
+   "Ashbone",
+   "Comfort",
+   "Soul Warding"
+  ],
+  "automation": "A"
+ }
+]

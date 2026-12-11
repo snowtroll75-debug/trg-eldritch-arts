@@ -1,0 +1,48 @@
+{
+  "_id": "lDys62tARpVMN5YJ",
+  "name": "Leyline Satchel",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 3,
+    "price": 50,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p><strong>LEYLINE SATCHEL</strong></p>\n<p>A specially prepared leather satchel lined with runic stitching. Items stored within are shielded from ley line interference, preventing scrolls, catalysts, or other fragile components from warping when traveling across zones of high magical activity. Holds up to 25 lbs without exposure to magical distortion.</p>\n<p><em>Table:</em> 50 gp, size M, level 1, 3 lbs. Protects items from ley line interference; holds up to 25 lbs.</p>\n<p><em>Not automated:</em> shielding carried items from ley interference has no rolled effect.</p>",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "M",
+    "itemLevel": 1,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Goods",
+    "gearCategoryInferred": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!lDys62tARpVMN5YJ"
+}

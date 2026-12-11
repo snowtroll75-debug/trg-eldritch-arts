@@ -1,0 +1,123 @@
+{
+  "_id": "NIsgAyliO4yyeEvl",
+  "name": "Sparktail",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Sparktails are tinkerers and explosive innovators, often found surrounded by failed prototypes and half-charged rods. They gain resistance to fire damage and may cast the Orb of Fire cantrip as an innate spell with the focus trait. When crafting or disarming mechanical traps, they gain a +2 racial bonus.</p>\n<p><em>Applied automatically:</em> resistance to fire. <em>Granted:</em> Orb of Fire as an innate spell with the Focus trait. The +2 racial is offered as a tick on Create (Crafting) and Disable a Device checks; tick it when you are crafting or disarming a mechanical trap.</p>",
+    "sourceRace": "Scaelyn",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "Orb of Fire",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [
+    {
+      "_id": "XZhutIzKB9RZEJ5k",
+      "name": "Sparktail: resistances",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.combat.resistances",
+          "mode": 2,
+          "value": ", fire",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Resistance to fire.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!NIsgAyliO4yyeEvl.XZhutIzKB9RZEJ5k"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantInnate": true,
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Sparktail",
+          "scope": "Crafting a mechanical trap — tick if this check is one",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "actions": [
+              "create"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        },
+        {
+          "kind": "modifier",
+          "label": "Sparktail",
+          "scope": "Disarming a mechanical trap — tick if this check is one",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "actions": [
+              "disableADevice",
+              "disablePeril"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!NIsgAyliO4yyeEvl"
+}

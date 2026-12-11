@@ -1,0 +1,52 @@
+{
+  "_id": "aG0dQbPNkywrUNPT",
+  "name": "Tuagh na nScáth",
+  "img": "systems/trg-prime/assets/weapons/battleaxe.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 6,
+    "price": 35,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Sweep, Shove, Exotic",
+    "description": "<p><strong>TUAGH NA NSCÁTH (AXE OF SHADOWS)</strong></p>\n<p>A broad-headed axe often engraved with crescent motifs. It is favoured by cultists and rebels alike for its brutal strength and the dark reputation it carries. Some warriors daub the blade in ash before battle, believing it calls on ancestral spirits.</p>\n<p><em>Traits as printed:</em> Sweep, Shove.</p>",
+    "attackBonus": 0,
+    "damage": "1d8",
+    "damageType": "slashing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "",
+    "armourRending": 0,
+    "proficiency": "",
+    "fumbleDC": 10,
+    "attackMode": "melee",
+    "rangeIncrement": 0,
+    "group": "Axe",
+    "category": "Exotic",
+    "size": "medium",
+    "itemLevel": 0
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!aG0dQbPNkywrUNPT"
+}

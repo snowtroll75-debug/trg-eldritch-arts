@@ -1,0 +1,94 @@
+{
+  "_id": "Rzq9MX2DsuYBebdJ",
+  "name": "Army of the Grave",
+  "img": "systems/trg-prime/assets/spells/soul.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, divinity",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 20,
+    "castAP": "8 hours",
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "varies",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Once settled, the GM places the undead and selects them; they are counted (one per corpse, levels to the PP) and controlled."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 4,
+        "text": "The raised undead treat their levels as half usual when determining the maximum amount summoned.",
+        "mods": {
+          "unlocks": [
+            "ea8b:armyHalfLevels"
+          ]
+        }
+      },
+      {
+        "ppCost": 6,
+        "text": "Duration is permanent, but the ritual site gains the Evil aligned trait and becomes tainted by the Shadescape.",
+        "mods": {
+          "unlocks": [
+            "ea8b:armyPermanent"
+          ],
+          "durationText": "permanent"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Evil, Ritual, Soul, Utility",
+    "description": "<p><strong>EVIL RITUAL SOUL UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane, divinity</p>\n<p><strong>Cast</strong> 8 hours (material, somatic, verbal, secondary casters)</p>\n<p><strong>Area</strong> 300‑ft radius</p>\n<p><strong>Duration</strong> varies</p>\n<p><strong>Cost</strong> provide one intact corpse per 2 PP spent; these are consumed.</p>\n<p>You pour stolen vitality through the Veil, raising the dead in mockery of life. The undead that you raise may be of various types, chosen from those you have mastered through grim study. The total combined levels of undead created cannot exceed the number of PP expended on the spell. Skeletons and zombies may be raised freely, requiring only suitable corpses, while all other forms of undead must be studied targets that you have previously researched, bound, or dissected.</p>\n<p>The undead remain animated for the ritual’s duration. They are under the control of the primary caster, limited by normal Control Level rules.</p>\n<p><strong>Critical</strong> All undead rise under control; duration is 1 month.</p>\n<p><strong>Success</strong> All undead rise under control for 1 week.</p>\n<p><strong>Partial</strong> Half rise under control for 1 day; half are uncontrolled. This result replaces the normal partial result.</p>\n<p><strong>Failure</strong> All rise uncontrolled and attack. All casters suffer 2d10 Essence Damage (basic Fort).</p>\n<p><strong>Fumble</strong> As Failure, but the damage is 4d10.</p>\n<p><strong>Blunder</strong> As Failure, but the damage is 8d10.</p>\n<p>All undead created by this spell may be commanded with a single sustain action to perform the same action.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+4 PP:</strong> The raised undead treat their levels as half usual when determining the maximum amount summoned.</p>\n<p><strong>+6 PP:</strong> Duration is permanent, but the ritual site gains the Evil aligned trait and becomes tainted by the Shadescape.</p>\n<p><em>Automated, with a choice (0.12.0, TRG Prime 3.687.0):</em> Performed as a Magic Ritual (Magic Ritual on the spell; never as a standard casting, Q8), its cap at Success lifted (M30). The ritual dialog ticks who takes part: the secondary casters entered (they share a failure's damage, each at its own level DC — C3, Q173). Its Cost is checked before the roll and taken whatever the degree (Q174): the corpses are counted on the card (one intact corpse per 2 PP spent, consumed — removed by hand). Once settled, the GM places the undead within 300 feet and selects them; the module checks each has the undead trait, that there is no more than one per corpse, and that their levels total no more than the PP expended (each counted at half with the +4 PP option, level 0 counting nothing — Q175). <strong>Critical</strong> (and Heroic, m42): all are recorded against your Control Levels for 1 month; <strong>Success</strong> 1 week; <strong>Partial</strong> (\"replaces the normal partial result\", its printed partial takes effect with no pp lost (q171, h13)): half of them (rounded down, the GM ticks which) for 1 day, the rest uncontrolled and hostile. <strong>Failure</strong>, <strong>Fumble</strong>, <strong>Blunder</strong>: none rise under control; every caster takes 2d10 / 4d10 / 8d10 essence (basic Fortitude). The +6 PP option makes it permanent (the PP stay locked until it ends, Q170) and marks the ritual site Evil and tainted by the Shadescape. <em>By hand:</em> which undead you have studied (skeletons and zombies are free), the corpses, and the command — one 1 AP command (auditory, concentrate) gives them all the same action (Q175).</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "armyOfTheGrave"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Rzq9MX2DsuYBebdJ"
+}

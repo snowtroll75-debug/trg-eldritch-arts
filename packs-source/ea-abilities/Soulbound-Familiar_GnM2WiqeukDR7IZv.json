@@ -1,0 +1,49 @@
+{
+  "_id": "GnM2WiqeukDR7IZv",
+  "name": "Soulbound Familiar",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Witch 1st level",
+    "active": true,
+    "description": "<p>You have imbued a fraction of your soul into a small living creature. This creature becomes a very important part of your character and must be protected at all costs. The creature is treated as a familiar but gains a Base DR of 2, gains additional HP equal to your level, and can add your Charisma ability score as a class bonus to all saving throws. Furthermore, it is also treated as a +1-spell adder and grants you an ability if it is within 30 feet of you which must be selected from the following:</p>\n<p>- +2 class bonus to any one Saving Throw</p>\n<p>- +20 to initiative checks</p>\n<p>- +1 circumstance bonus to DB</p>\n<p>- +2 class bonus to Stealth checks</p>\n<p>- +2 class bonus to Perception checks</p>\n<p>- +10 Hit Points</p>\n<p>- +2 circumstance bonus to all Nature & Occultism skill checks related to your chosen magical traditions (Ethereal and Verdant).</p>\n<p>- +1 to Spellcraft checks</p>\n<p>This bonus may be changed each day during daily preparation and the remains in place until the following day.</p>\n<p>Your familiar’s form is warped somewhat by this process, often appearing unnaturally intelligent or unsettling in some way.</p>\n<p><u>Severed Bond</u></p>\n<p>If your familiar is either killed, or a remains a distance of more than a mile away from you for more than 24 hours, your bond is severed and you gain the fatigued 2 condition until you can create a new bond.</p>\n<p>Creating a new bond may only be carried out during your daily preparation and takes one hour of meditation.</p>\n<p><em>Your familiar’s eyes glimmer with an unsettling light, a reflection of the fragment of your soul that dwells within it.</em></p>\n<p><em>Automated (0.5.0, TRG Prime 3.680.0):</em> press Use to make your familiar (the core's Familiar, as the Familiar feat makes it, with its abilities and Empathic Link). It gains Base DR 2, HP equal to your level and your Charisma as a class bonus to its saves; it is a +1 spell adder (one free casting a day) while it lives and the bond holds. <strong>The daily bonus:</strong> chosen at daily preparation (or with Use once bonded), applied to you while your familiar's token is within 30 feet of yours (both on the map); off the map it stays as it was. <strong>Severed Bond:</strong> when your familiar is killed you are fatigued 2, and a new bond can only be made at a daily preparation (offered then); the new bond ends the fatigue. <em>Not automated:</em> the mile-and-24-hours separation — tick it with Use (Q25).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Witch",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Witch",
+        "level": 1
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!GnM2WiqeukDR7IZv"
+}

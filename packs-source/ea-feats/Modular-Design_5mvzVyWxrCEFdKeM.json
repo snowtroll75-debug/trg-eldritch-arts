@@ -1,0 +1,51 @@
+{
+  "_id": "5mvzVyWxrCEFdKeM",
+  "name": "Modular Design",
+  "img": "modules/trg-eldritch-arts/assets/feats/class.png",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Crafting 4 ranks",
+    "active": true,
+    "description": "<p><strong>ARTIFICER CLASS</strong></p>\n<p><em>Your devices and gear are designed with universal sockets, rail clamps, and expansion slots, allowing you to rapidly insert custom augmentations to push your tools beyond their normal limits.</em></p>\n<p><strong>Prerequisites</strong> Crafting 4 ranks</p>\n<p>Once per day during your daily preparation, you may apply a temporary modular upgrade to any one piece of armour, equipment or weapon. If the item is armour or a weapon, you must be proficient in its use. This upgrade grants a bonus to one of the following, depending on the item:</p>\n<p><strong>Weapon</strong> +1 item bonus to attack rolls or +1 to damage (choose one).</p>\n<p><strong>Armour</strong> +1 item bonus to DB or DR.</p>\n<p><strong>Equipment</strong> +1 item bonus to a skill check when using the tool.</p>\n<p>The bonus lasts until your next daily preparation or until the item is broken or lost.</p>\n<p><em>Automated (0.18.0, TRG Prime 3.713.0; audit A11-1, A11-11):</em> daily preparation clears yesterday's upgrades and asks for today's. <strong>Use</strong> applies them: pick a weapon or armour you are proficient with, a shield, or a tool (gear), and its bonus. Armour and shields: +1 item bonus to DB or DR, an effect on that item that counts only while it is equipped and not broken. Tools: +1 item bonus to one skill, pre-ticked on that skill's checks only while the tool is held. Weapons: +1 item bonus to that weapon's attack rolls or damage, through the core's weapon-enhancement seam — that weapon only, never another. Item bonuses do not stack (the higher applies). The upgrade ends at your next daily preparation, or when the item breaks (it stops counting) or leaves your inventory (it is gone). On a core older than 3.713.0 a weapon upgrade is recorded and printed, and the GM applies it.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Artificer",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 11,
+      "eaSource": "Feat Additions",
+      "eaAutomation": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!5mvzVyWxrCEFdKeM"
+}

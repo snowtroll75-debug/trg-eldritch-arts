@@ -1,0 +1,97 @@
+{
+  "_id": "0bn34LZS4GNnirHJ",
+  "name": "Spirit Binder",
+  "img": "icons/svg/book.svg",
+  "type": "background",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Background",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>You have forged bonds with spirits and otherworldly forces, calling upon their aid in times of need. Whether as guides, guardians, or sources of mystical power, these spirits lend you strength and insight, helping you weave magic that transcends the mortal realm.</p>\n<p><strong>BONUS FEAT</strong></p>\n<p>Spirit Whisper</p>\n<p><strong>SKILL BONUSES</strong></p>\n<p>Diplomacy, Religion, Sense Motive</p>\n<p><strong>SPECIALIST SKILL</strong></p>\n<p>Spirits Lore</p>\n<p><strong>WEALTH</strong></p>\n<p>0</p>\n<p><em>Applied automatically:</em> the bonus feat, the skill bonuses and the specialist skill are granted when the background is added, as the core's backgrounds' are; the wealth is Chapter 6's Background Wealth.</p>",
+    "grantedFeats": "Spirit Whisper",
+    "grantedSpells": "",
+    "skillBonuses": "Diplomacy, Religion, Sense Motive",
+    "specialistSkill": "Spirits Lore",
+    "special": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": "",
+    "wealth": "0"
+  },
+  "effects": [
+    {
+      "_id": "3ICQstqXZKm4XYCW",
+      "name": "Spirit Binder: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.diplomacy.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.religion.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.senseMotive.class",
+          "mode": 0,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 class bonus to Diplomacy, Religion, Sense Motive.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!0bn34LZS4GNnirHJ.3ICQstqXZKm4XYCW"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantedSpecialistSkills": "Spirits Lore"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!0bn34LZS4GNnirHJ"
+}

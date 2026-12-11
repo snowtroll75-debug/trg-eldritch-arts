@@ -1,0 +1,43 @@
+{
+  "_id": "fHHc3VFPFLkeP74t",
+  "name": "Vir-ellian Release",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>When using Magic Drain, you drain an additional amount of PP equal to your class bonus. Furthermore, you can release the energy as a 1 AP (concentrate, focus) action inflicting 1d4 force damage per PP to all creatures within your Magic Drain aura (basic Will).</p>\n<p><em>The Vir-ellian heritage's release, as its own item so that its Focus use can be tracked; the book gives it no name.</em> <em>Automated:</em> <strong>Use</strong> (1 AP) releases the energy you hold from Magic Drain: 1d4 force damage per PP to every creature within 30 feet of you, allies included, with a basic Will save against your Level DC. That is Magic Drain's 30-foot range, because the book calls it an aura without defining one (B1-7). The energy is spent.</p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "Nyrinn",
+    "sourceClass": "",
+    "traits": "Concentrate, Focus"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "virEllianRelease"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!fHHc3VFPFLkeP74t"
+}

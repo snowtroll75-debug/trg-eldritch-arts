@@ -1,0 +1,107 @@
+{
+  "_id": "vIs9v4jgLguCLGT8",
+  "name": "Starseer’s Intuition",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Astryn Heritage",
+    "active": true,
+    "description": "<p><strong>AETHERIAL</strong></p>\n<p><strong>Prerequisites</strong> Astryn Heritage</p>\n<p><em>The constellations whisper their secrets to your mind.</em></p>\n<p>You gain a +1 racial bonus to Spellcraft checks made to cast spells of the Insight school. Furthermore, you gain a +1 racial bonus to Sense Motive skill checks.</p>\n<p><em>Automated:</em> +1 racial to Sense Motive, and +1 racial to the Spellcraft check of a spell of the Insight school (a learned spell's attack is that check; an innate spell rolls none). Offered only to an Astryn (C1).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Aetherial",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "7xvkykyE6QN3QDc9",
+      "name": "Starseer’s Intuition: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.senseMotive.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 racial bonus to Sense Motive checks.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!vIs9v4jgLguCLGT8.7xvkykyE6QN3QDc9"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Starseer’s Intuition",
+          "scope": "Spellcraft checks to cast spells of the Insight school",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "spellcraft"
+            ],
+            "traits": [
+              "insight"
+            ]
+          },
+          "value": 1,
+          "type": "race"
+        }
+      ],
+      "eaBlock": 5,
+      "eaBookLine": 2690
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!vIs9v4jgLguCLGT8"
+}

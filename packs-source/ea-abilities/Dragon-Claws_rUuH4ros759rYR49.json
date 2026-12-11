@@ -1,0 +1,50 @@
+{
+  "_id": "rUuH4ros759rYR49",
+  "name": "Dragon Claws",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Sorcerer 1st level",
+    "active": true,
+    "description": "<p>You can grow vicious claws from your fingers as a 1 AP (concentrate) action. They have the agile and finesse traits and inflict 1d6 piercing damage.</p>\n<p>When attacking with your claws you may use BSB rather than your BAB when determining your attack bonus.</p>\n<p><strong>DRAGON TYPE</strong></p>\n<p>When you first select this birthright you must select one of the following draconic types which affects how this birthright functions. The available dragon types and their respective damage types are cave (acid), cold (cold), fire (fire), forest (poison), light (electricity), sea (sonic).</p>\n<p><em>Automated (0.5.0, TRG Prime 3.680.0):</em> press Use (1 AP, concentrate) to grow your claws — a natural weapon, 1d6 piercing, agile and finesse, whose attack uses your BSB in place of your BAB when that is higher. Use again to retract them. The first Use asks your dragon type, kept for Draconic Infusion.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Sorcerer",
+    "traits": "Concentrate",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Sorcerer",
+        "level": 1
+      },
+      "eaBirthright": "Dragon"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!rUuH4ros759rYR49"
+}

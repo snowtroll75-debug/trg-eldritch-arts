@@ -1,0 +1,88 @@
+{
+  "_id": "UBcC26fa1fkJxv5b",
+  "name": "Dangerous Sorcery",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>SORCERER</strong></p>\n<p><em>Your innate heritage bestows upon you a potent, destructive force.</em></p>\n<p>Whenever you cast a damage-dealing spell without a duration, it harnesses your birthright's power, granting it a status bonus to damage equivalent to its PP cost. This remarkable aspect of your magical lineage bolsters your offensive capabilities, making your spells even more formidable in their destructive potential.</p>\n<p><em>Automated (TRG Prime 3.684.0, G12; Graham's Q146):</em> a damaging spell that prints no Duration adds its printed PP as a status bonus to its damage roll, once a cast (the primary pool; not a second pool, splash or recurring damage), named on the card. Warps and metamagic do not raise it; a cantrip adds 0.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Sorcerer",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "nR5utGH0ZwMIoapg",
+      "name": "Dangerous Sorcery: spell damage + the spell's PP",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "spellDamageBonus": {
+            "label": "Dangerous Sorcery",
+            "valueFrom": "spellPP",
+            "instantOnly": true,
+            "type": "status"
+          }
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "A damage-dealing spell without a duration gains a status bonus to damage equal to its PP cost.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!UBcC26fa1fkJxv5b.nR5utGH0ZwMIoapg"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 6,
+      "eaBookLine": 3354
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!UBcC26fa1fkJxv5b"
+}

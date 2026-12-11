@@ -1,0 +1,52 @@
+{
+  "_id": "0pBKCACK9wOEtmbZ",
+  "name": "Pyrotechnic Flair",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5, Ember Handed",
+    "active": true,
+    "description": "<p><strong>FIRE FOCUS INVOCATION SCAELYN</strong></p>\n<p><strong>Prerequisites</strong> Level 5, Ember Handed</p>\n<p><em>You no longer fear explosions—you are the explosion.</em></p>\n<p>You may cast Burning Hands as an innate spell with the focus trait.</p>\n<p><em>Automated (0.8.0):</em> Burning Hands is added as an innate spell with the Focus trait (PP 2), with its own Focus use (Refocus or daily preparation restores it). It leaves with the feat.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Scaelyn",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Fire, Focus, Invocation",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Burning Hands",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "pyrotechnicFlair",
+      "grantInnate": true,
+      "eaBlock": 5,
+      "eaBookLine": 2502
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!0pBKCACK9wOEtmbZ"
+}

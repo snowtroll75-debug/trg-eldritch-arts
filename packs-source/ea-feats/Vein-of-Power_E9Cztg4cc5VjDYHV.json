@@ -1,0 +1,52 @@
+{
+  "_id": "E9Cztg4cc5VjDYHV",
+  "name": "Vein of Power",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>EMBERKIN</strong></p>\n<p><em>Magic pulses through your veins like molten starlight or churning elemental force. You were born not merely with affinity—but with a well of arcane might that others must study years to even glimpse.</em></p>\n<p>Your veins flow with magical power and you gain the benefit of a +1 Spell Adder. At 5<sup>th</sup> level and then every 5 levels thereafter, this increases by 1.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> a +1 Spell Adder (one spell a day cast at no PP, the core's rule), +1 at 5th level and every 5 levels after: the rating on this feat follows your level, written when the feat is added, when your level changes and at daily preparation. It stacks with your other Spell Adders (R7).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Emberkin",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "spellAdder": 1,
+      "eaAutomation": "veinOfPower",
+      "eaBlock": 5,
+      "eaBookLine": 2806
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!E9Cztg4cc5VjDYHV"
+}

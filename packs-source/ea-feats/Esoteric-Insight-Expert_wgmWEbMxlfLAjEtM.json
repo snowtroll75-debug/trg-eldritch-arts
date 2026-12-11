@@ -1,0 +1,85 @@
+{
+  "_id": "wgmWEbMxlfLAjEtM",
+  "name": "Esoteric Insight Expert",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Arcana or Occultism 5 ranks, Esoteric Insight",
+    "active": true,
+    "description": "<p><strong>Prerequisites</strong> Arcana or Occultism 5 ranks, Esoteric Insight</p>\n<p><em>The veil thins as you pry it open, and secrets once hidden now bend toward your will.</em></p>\n<p>You gain an additional use each day of your Esoteric Insight. Furthermore, you gain a +2-circumstance bonus on saves against magical effects with the Shadow or Emotion traits. Finally, when using Spell Recognition, you now automatically know the tradition of any spell you attempt to identify, even on a failure.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> Esoteric Insight's reroll is offered once more each day: when an Arcana or Occultism check (Spell Recognition included) comes out a Failure, Fumble or Blunder, this feat's use is offered beside Esoteric Insight's; the new result stands. Daily preparation restores it. +2 circumstance on saving throws against effects with the Shadow or Emotion trait, applied by itself when the effect names the trait. When you use Spell Recognition, its card says that you know the spell's tradition, whatever the result: the GM tells you which (the roll is not told the spell).</p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "fumbleReroll": {
+        "checkTypes": [
+          "skill"
+        ],
+        "reaction": false,
+        "subjects": [
+          "arcana",
+          "occultism"
+        ],
+        "degrees": [
+          "failure",
+          "fumble",
+          "blunder"
+        ],
+        "label": "Esoteric Insight (Expert's additional use)"
+      },
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Esoteric Insight Expert",
+          "scope": "Saving throws against magical effects with the Shadow or Emotion trait",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "traits": [
+              "shadow",
+              "emotion"
+            ]
+          },
+          "value": 2,
+          "type": "circumstance"
+        }
+      ],
+      "eaBlock": 5,
+      "eaBookLine": 4418
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!wgmWEbMxlfLAjEtM"
+}

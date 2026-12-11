@@ -1,0 +1,192 @@
+{
+  "_id": "A51WnAsDfnB5dkZJ",
+  "name": "Zone Disruption",
+  "img": "systems/trg-prime/assets/spells/warding.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, ethereal",
+    "category": "save",
+    "level": 0,
+    "ppCost": 14,
+    "castAP": 2,
+    "range": "60 feet",
+    "area": "20-foot radius",
+    "targets": "",
+    "duration": "10 minutes",
+    "defence": "Will",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "moduleMark",
+        "target": "targets",
+        "module": "trg-eldritch-arts",
+        "key": "zoneDisruptionExempt",
+        "label": "Zone Disruption: ignores the zone",
+        "onSave": [
+          "heroic",
+          "critical"
+        ]
+      },
+      {
+        "kind": "moduleMark",
+        "target": "targets",
+        "module": "trg-eldritch-arts",
+        "key": "zoneDisruption",
+        "label": "Zone Disruption",
+        "onSave": [
+          "success",
+          "partial",
+          "failure",
+          "fumble",
+          "blunder"
+        ]
+      },
+      {
+        "kind": "entryCheck",
+        "target": "area",
+        "label": "Zone Disruption",
+        "save": "will",
+        "degrees": {
+          "heroic": {
+            "text": "ignores the zone's penalties",
+            "rows": [
+              {
+                "kind": "moduleMark",
+                "target": "targets",
+                "module": "trg-eldritch-arts",
+                "key": "zoneDisruptionExempt",
+                "label": "Zone Disruption: ignores the zone"
+              }
+            ]
+          },
+          "critical": {
+            "text": "ignores the zone's penalties",
+            "rows": [
+              {
+                "kind": "moduleMark",
+                "target": "targets",
+                "module": "trg-eldritch-arts",
+                "key": "zoneDisruptionExempt",
+                "label": "Zone Disruption: ignores the zone"
+              }
+            ]
+          },
+          "success": {
+            "text": "is subject to the zone",
+            "rows": [
+              {
+                "kind": "moduleMark",
+                "target": "targets",
+                "module": "trg-eldritch-arts",
+                "key": "zoneDisruption",
+                "label": "Zone Disruption"
+              }
+            ]
+          },
+          "partial": {
+            "text": "is subject to the zone",
+            "rows": [
+              {
+                "kind": "moduleMark",
+                "target": "targets",
+                "module": "trg-eldritch-arts",
+                "key": "zoneDisruption",
+                "label": "Zone Disruption"
+              }
+            ]
+          },
+          "failure": {
+            "text": "is subject to the zone",
+            "rows": [
+              {
+                "kind": "moduleMark",
+                "target": "targets",
+                "module": "trg-eldritch-arts",
+                "key": "zoneDisruption",
+                "label": "Zone Disruption"
+              }
+            ]
+          },
+          "fumble": {
+            "text": "is subject to the zone",
+            "rows": [
+              {
+                "kind": "moduleMark",
+                "target": "targets",
+                "module": "trg-eldritch-arts",
+                "key": "zoneDisruption",
+                "label": "Zone Disruption"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "increase the area to a 40-foot radius.",
+        "mods": {
+          "areaOverride": "40-foot radius"
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "Creatures who fumble a spellcasting roll within the zone must roll on the fumble table twice and use the higher result.",
+        "mods": {
+          "unlocks": [
+            "eaZoneFumble"
+          ]
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Save, Warding",
+    "description": "<p><strong>SAVE WARDING</strong></p>\n<p><strong>Tradition</strong> arcane, ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 60 feet</p>\n<p><strong>Area</strong> 20-foot radius</p>\n<p><strong>Saving Throw</strong> Will</p>\n<p><strong>Duration</strong> 10 minutes</p>\n<p>The area becomes suffused with unstable magical resonance. Any creature that attempts to cast a spell or use a magical effect while inside the zone suffers the following penalties:</p>\n<p>- All Spellcraft checks made within the zone are at disadvantage.</p>\n<p>- Any Spell Concentration checks or sustain actions automatically increase their DC by +2.</p>\n<p>- Innate spells (including monster abilities) require a Spellcraft check using the innate ability modifier + level against the spell's normal casting DC.</p>\n<p>Creatures in the zone attempt a Will save when they first enter; on a Critical they ignore the penalties.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> increase the area to a 40-foot radius.</p>\n<p><strong>+2 PP:</strong> Creatures who fumble a spellcasting roll within the zone must roll on the fumble table twice and use the higher result.</p>\n<p><em>Automated, with a choice (0.10.0, TRG Prime 3.685.0):</em> each creature in the zone when you cast it, and each that first enters it after, rolls a Will save; on a Critical (or Heroic) it ignores the zone, and only its first result counts. For the others, while inside: every casting check is rolled at disadvantage; a Spell Concentration check's DC rises by 2; an innate spell (the Warlock's included, and a creature's ability that is an innate spell) rolls a Spellcraft check — innate ability + level against 10 + ⌊1.5 × PP⌋ — and a failure is a failed casting with the use spent, a Fumble rolling the fumble table (Q154, H8). +2 PP: a 40-foot radius. +2 PP: a creature that fumbles a casting inside rolls the fumble table twice and takes the higher (G5's disadvantage). <em>By hand:</em> \"sustain actions\" — the core's Sustain rolls nothing but the Concentration check an interruption asks (which takes the +2); magical effects that are not spells.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "zoneDisruption"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!A51WnAsDfnB5dkZJ"
+}

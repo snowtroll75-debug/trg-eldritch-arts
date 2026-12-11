@@ -1,0 +1,49 @@
+{
+  "_id": "9hNTObJZ2TIeKczR",
+  "name": "Hexes",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Witch 1st level",
+    "active": true,
+    "description": "<p>Witches also develop a specialised form of magic known as Hexes. Hexes are treated as Specialist Spells for casting purposes. At 1st level, you may select any one hex for which you meet the requirements. You gain additional hexes at 3rd level and every three levels thereafter.</p>\n<p><em>Automated (0.5.0):</em> press Use to choose a hex you are owed — one at 1st, one more at 3rd and every three levels (1 + level ÷ 3, rounded down). Each is added as a specialist spell: its cap is your level, its casting Very Easy, and as a Witch's spell it is High Magic (Q16).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Witch",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Witch",
+        "level": 1
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!9hNTObJZ2TIeKczR"
+}

@@ -1,0 +1,96 @@
+{
+  "_id": "sn1s91ekRDcGpAmy",
+  "name": "Quiliesh",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>HERITAGE</strong></p>\n<p><em>Some bloodlines still bear the faint trace of the Ascendan — a gleam in the eyes, a talent for the arcane, or skin marked by subtle golden undertones. Those who awaken this gift are known as the Quiliesh: mortals touched by the First Race, heirs to fragments of their ancient power.</em></p>\n<p>You gain a +1 racial bonus to Arcana and Occultism checks. Furthermore, you may select any one cantrip from the Arcane or Ethereal traditions and cast it using your Spellcraft attribute. You may also select racial feats which are available to the Ascendan race. Finally, you gain the Forbidden Magic Ascendan racial trait.</p>\n<p><em>A Human Heritage feat</em> (Graham's Q60; the Heritage trait keeps it to 1st level, as the core's Half-Elf). <em>Automated (0.8.0):</em> +1 racial to Arcana and Occultism. <strong>Use</strong> chooses your cantrip from the Arcane or Ethereal traditions, added as a spell you cast with Spellcraft (not innate); using it again replaces the pick. You may take the racial feats open to the Ascendan, and the heritage picker offers the Ascendan heritages too (the core's Half-Elf rule). <em>Granted:</em> the core's Forbidden Magic ability: you cannot cast divine or verdant spells, and take −2 on saves against them, and must save against beneficial ones. Against a High Magic cast, which counts as every tradition, it applies too (Graham's Q58), unless you hold Unbound.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Human",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Heritage",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "Forbidden Magic",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "IRcF4zEnIkRHCqey",
+      "name": "Quiliesh: skill bonuses",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.skills.arcana.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.skills.occultism.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "+1 racial bonus to Arcana and Occultism checks.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!sn1s91ekRDcGpAmy.IRcF4zEnIkRHCqey"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "quiliesh",
+      "eaBlock": 5,
+      "eaBookLine": 2512
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!sn1s91ekRDcGpAmy"
+}

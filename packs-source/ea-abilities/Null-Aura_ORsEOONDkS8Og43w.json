@@ -1,0 +1,55 @@
+{
+  "_id": "ORsEOONDkS8Og43w",
+  "name": "Null Aura",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>Null Aura:</strong> You emit a 5-foot radius aura that suppresses magic. This allows you to add your class bonus to all saving throws and DB vs magical effects. Furthermore, all Spellcraft checks made within this aura (including your own) have their casting DC increased by the same amount. Your aura also disrupts beneficial spells cast upon you by other casters, and you must make a successful Will saving throw against the spell DC to benefit from them.</p>\n<p><em>Automated:</em> your class bonus is added to your saves and your DB against spells and spell attacks, named <strong>Null Aura</strong> on the card (the core's Spell Resilience rule, under its own name; TRG Prime 3.675.0). Any Spellcraft check made within 5 feet of you (10 feet for a Vel-tharis), yours included, takes your class bonus as a penalty against its casting DC. That is the same as raising the casting DC by that much (B1-5), and the card says so. An attack spell's attack against DB is not lowered (TRG Prime 3.675.0), nor is an innate spell's roll, which is not a Spellcraft check. <em>Automated (TRG Prime 3.677.0; Graham's C1):</em> when another caster casts a beneficial spell on you, you make a Will save against their Spell Save DC first; on a failure the spell has no effect on you. Your own spells on yourself are not disrupted. A beneficial spell is the system's own reading, as for the Ascendan's forbidden traditions: one aimed at allies, or one that only heals, grants temporary HP, a bonus or a ward, with no save of its own.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Nyrinn",
+    "sourceClass": "",
+    "traits": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "creatureAbility": {
+        "derives": {
+          "spellResilience": {
+            "label": "Null Aura",
+            "type": "untyped"
+          }
+        }
+      },
+      "eaNullAuraFeet": 5,
+      "beneficialSpellSave": {
+        "label": "Null Aura",
+        "otherCastersOnly": true
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ORsEOONDkS8Og43w"
+}

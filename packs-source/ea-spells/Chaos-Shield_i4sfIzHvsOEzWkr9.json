@@ -1,0 +1,82 @@
+{
+  "_id": "i4sfIzHvsOEzWkr9",
+  "name": "Chaos Shield",
+  "img": "systems/trg-prime/assets/spells/warding.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 6,
+    "castAP": 2,
+    "range": "",
+    "area": "30-foot emanation",
+    "targets": "",
+    "duration": "1 minute (S)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "While you sustain it: a surge within the aura may be nullified (2 PP, a reaction, once a round); else allies roll twice and pick, its damage to them halved, its saves at DC −2."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "aura increases to 60-ft.",
+        "mods": {
+          "areaOverride": "60-foot emanation"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Highmagic, Utility, Warding",
+    "description": "<p><strong>HIGHMAGIC UTILITY WARDING</strong></p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Area</strong> 30-foot emanation</p>\n<p><strong>Duration</strong> 1 minute (S)</p>\n<p>You manifest a translucent vortex of swirling runes and shifting fractals, shielding your allies from the chaotic energies of wild magic zones. While within the aura:</p>\n<p>- Allies gain resistance to wild surge backlash effects and roll twice, taking the preferred result, on any wild magic effect table.</p>\n<p>- Area effects caused by wild magic (including hostile spell warp effects) suffer a –2 penalty to DC’s.</p>\n<p>- Once per round, if a surge would occur within the aura, you may expend 2 PP as a reaction to nullify it entirely.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> aura increases to 60-ft.</p>\n<p><em>Automated, with a choice (0.12.0, TRG Prime 3.687.0):</em> for the minute you sustain it, a 30-foot aura around you (60 feet with the +2 PP option). When a wild surge would occur within it — a Wild Magic area's, the Wild birthright's or Wild Power's — you are offered a reaction: spend 2 PP to nullify it entirely, once per round. If you do not, a surging ally of yours (you included, Q178) rolls the Wild Surge table twice and takes the result it prefers; the row's damage to your allies inside is halved (\"resistance to wild surge backlash\", Q178) and its saves are made at DC −2. Wild Power's disadvantage in a Wild Magic area and the shield's two rolls cancel out: one roll. <em>By hand:</em> \"hostile spell warp effects\", which name no rule (Q178).</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "chaosShield"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!i4sfIzHvsOEzWkr9"
+}

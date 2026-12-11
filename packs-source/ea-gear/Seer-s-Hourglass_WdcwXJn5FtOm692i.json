@@ -1,0 +1,63 @@
+{
+  "_id": "WdcwXJn5FtOm692i",
+  "name": "Seer’s Hourglass",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 3,
+    "price": 250,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p><strong>SEER’S HOURGLASS</strong></p>\n<p>An hourglass filled with shimmering dust from shattered Leyline crystals. When inverted, the sands move in unpredictable patterns that reflect fluctuations in magic. Provides advantage on initiative checks made in Wild Magic or Magic Suppression areas.</p>\n<p><em>Table:</em> 250 gp, size T, level 3, 3 lbs. Advantage on initiative rolls in Wild Magic or Suppression zones.</p>\n<p><em>Offered while carried:</em> a tick on the roll; tick it when the situation fits. Advantage on initiative: tick it when you stand in a Wild Magic or Magic Suppression area (Chapter 7's areas, placed on the map since 0.3.0).</p>",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "T",
+    "itemLevel": 3,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Goods",
+    "gearCategoryInferred": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "goodsConditionals": [
+        {
+          "kind": "advantage",
+          "label": "wild magic",
+          "scope": "Initiative in a Wild Magic or Suppression zone",
+          "when": {
+            "checkTypes": [
+              "initiative"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!WdcwXJn5FtOm692i"
+}

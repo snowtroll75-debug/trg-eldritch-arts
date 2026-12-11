@@ -1,0 +1,65 @@
+{
+  "_id": "YWQVNUepOj1ptFtO",
+  "name": "The Void Seer",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Warlock 1st level",
+    "active": true,
+    "description": "<p>The Void seer is an ancient oracle whose form defies understanding, existing beyond the realms of mortal perception. It peers into the fabric of space and time, drawing power from the chaos of the Void. Warlocks who bond with the Void seer tap into eldritch truths and gain visions of possible futures.</p>\n<p><strong>BONUS SKILLS</strong></p>\n<p>Occultism & Sense Motive.</p>\n<p><strong>VOID GAZE</strong></p>\n<p>When using Xithra, you may choose to inflict force damage instead of mental.</p>\n<p><strong>AVAILABLE SPELLS</strong></p>\n<p>Any spells from the Arcane or Ethereal traditions. You are treated as one level higher when using spells of the Insight school.</p>\n<p><em>Automated (0.7.0, TRG Prime 3.682.0):</em> Occultism and Sense Motive are class skills. Xithra may deal force damage instead of mental, chosen at each use. It prints no once-a-day power. The rider is spent until your next daily preparation, and its spell is cast at its base PP (Q41); the innate level limit does not refuse it. <strong>Your spells</strong> (press Use): from the Arcane and Ethereal traditions, base PP no higher than your level + 1. <strong>+1 level</strong> (TRG Prime 3.682.0's innate level bonus) with a spell carrying the Insight trait or school: its innate attack, DC, free warp budget and PP limit.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warlock",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Warlock",
+        "level": 1
+      },
+      "classSkills": [
+        "Occultism",
+        "Sense Motive"
+      ],
+      "eaBondedSoul": {
+        "name": "The Void Seer",
+        "damageType": "force",
+        "traditions": [
+          "arcane",
+          "ethereal"
+        ],
+        "levelTraits": [
+          "insight"
+        ],
+        "rider": null
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!YWQVNUepOj1ptFtO"
+}

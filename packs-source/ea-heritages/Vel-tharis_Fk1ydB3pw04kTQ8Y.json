@@ -1,0 +1,50 @@
+{
+  "_id": "Fk1ydB3pw04kTQ8Y",
+  "name": "Vel-tharis",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Known as the Silent Shadows, the Vel-tharis are Nyrinn who embody the quiet void between magic’s pulses. Wherever they go, the air seems to still, as if the very essence of sound and light is drawn into their presence. Their aura deepens shadows and muffles noise, allowing them to move unseen and unheard even in places teeming with life. Among their kin, the Vel-tharis are revered as keepers of silence and subtlety, masters of slipping unnoticed through both the physical and magical worlds.</p>\n<p>You increase your Null Aura to a 10-foot radius and can cast Silence (self only) as an innate spell with the focus trait.</p>\n<p><em>Applied automatically:</em> your Null Aura reaches 10 feet. <em>Granted:</em> Silence as an innate spell with the Focus trait (PP 4, from 4th level), cast on yourself only, as printed.</p>",
+    "sourceRace": "Nyrinn",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "Silence",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantInnate": true,
+      "eaNullAuraFeet": 10
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Fk1ydB3pw04kTQ8Y"
+}

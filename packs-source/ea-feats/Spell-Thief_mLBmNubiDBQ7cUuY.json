@@ -1,0 +1,50 @@
+{
+  "_id": "mLBmNubiDBQ7cUuY",
+  "name": "Spell Thief",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Arcana 5 ranks",
+    "active": true,
+    "description": "<p><strong>Prerequisites</strong> Arcana 5 ranks</p>\n<p><em>You’ve mastered the art of skimming magic from others’ research.</em></p>\n<p>You may now use Borrow Spell on a scroll or magical text, not just another caster’s spellbook. Furthermore, if you get a critical result on a Borrow Spell check, the borrowed spell does not count against your prepared slots that day (essentially a free prep).</p>\n<p>Be aware that you may only have one free borrowed spell at any one time.</p>\n<p><em>Partly automated (0.8.0, TRG Prime 3.683.0; C13):</em> a Critical (or Heroic) on Borrow Spell makes the borrowed copy a free preparation: it is prepared and fills no memorisation slot, until it leaves your book at your next daily preparation. One at a time: a new free copy clears the last, which then counts again and is unprepared. <em>Not yet automated:</em> borrowing from a scroll or a magical text — Borrow Spell lists only other casters' spellbooks; until it reads this feat, the GM adjudicates such a borrowing.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 5,
+      "eaBookLine": 4638
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!mLBmNubiDBQ7cUuY"
+}

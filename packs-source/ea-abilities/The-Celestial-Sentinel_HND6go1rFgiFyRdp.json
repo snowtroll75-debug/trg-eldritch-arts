@@ -1,0 +1,70 @@
+{
+  "_id": "HND6go1rFgiFyRdp",
+  "name": "The Celestial Sentinel",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Warlock 1st level",
+    "active": true,
+    "description": "<p>The Celestial Sentinel is an angelic warrior, a beacon of hope and justice that descends from the realm of Tir Na Nog. It embodies the virtues of righteousness and protection, smiting evil with divine retribution. Warlocks bonded with the Celestial Sentinel wield the power of celestial light to both heal and harm.</p>\n<p><strong>BONUS SKILLS</strong></p>\n<p>Medicine & Religion.</p>\n<p><strong>JUDGEMENT OF THE RIGHTEOUS</strong></p>\n<p>When using Xithra, you may choose to inflict good damage instead of mental. Furthermore, once per day, when you use your Xithra, you may as a 0 AP action cast Cure as an innate spell upon a target within its range.</p>\n<p><strong>AVAILABLE SPELLS</strong></p>\n<p>Any spells from the Arcane or Divinity traditions. You are treated as one level higher when using spells with either the Aligned (good) or Healing trait.</p>\n<p><em>Automated (0.7.0, TRG Prime 3.682.0):</em> Medicine and Religion are class skills. Xithra may deal good damage (the core's aligned type; the alignment is not read) instead of mental, chosen at each use. Once a day, when you use Xithra, you are asked: cast Cure at 0 AP on a target within 30 feet, as an innate spell. The rider is spent until your next daily preparation, and its spell is cast at its base PP (Q41); the innate level limit does not refuse it. <strong>Your spells</strong> (press Use): from the Arcane and Divinity traditions, base PP no higher than your level + 1. <strong>+1 level</strong> (TRG Prime 3.682.0's innate level bonus) with a spell carrying the Aligned or Healing trait or school (<em>the alignment is not read:</em> any Aligned spell): its innate attack, DC, free warp budget and PP limit.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warlock",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Warlock",
+        "level": 1
+      },
+      "classSkills": [
+        "Medicine",
+        "Religion"
+      ],
+      "eaBondedSoul": {
+        "name": "The Celestial Sentinel",
+        "damageType": "aligned",
+        "traditions": [
+          "arcane",
+          "divinity"
+        ],
+        "levelTraits": [
+          "aligned",
+          "healing"
+        ],
+        "rider": {
+          "kind": "cast",
+          "spell": "Cure",
+          "onHit": false
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!HND6go1rFgiFyRdp"
+}

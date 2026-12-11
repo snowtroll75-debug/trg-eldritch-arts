@@ -1,0 +1,52 @@
+{
+  "_id": "GZ21H8NR6j26q6E8",
+  "name": "Shade Master",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Umbral Birthright, Survival 2 ranks",
+    "active": true,
+    "description": "<p><strong>SORCERER</strong></p>\n<p><strong>Prerequisites</strong> Umbral Birthright, Survival 2 ranks</p>\n<p><em>The shadows cling to you like a second skin, their whispers your closest allies. From the darkness, you emerge unseen and unstoppable, slipping between realms and bending the very fabric of reality to your will. You are the master of the unseen and the unknown.</em></p>\n<p>You gain the Fade Step ability (see below).</p>\n<p>Additionally, while in darkness or dim light, you may cast Dark Whispers as a specialist spell.</p>\n<p>Finally, the warping option to gain the hidden condition when using Shadow Shift costs your 2 PP less.</p>\n<p><em>Granted:</em> <strong>Fade Step</strong> (see its card) and <strong>Dark Whispers</strong>, cast as a specialist spell (its cap your level, its casting Very Easy). <em>Automated (0.9.0, TRG Prime 3.684.0):</em> that Dark Whispers is refused while the light where your token stands is above 5 (Q61); unknown light is the GM's. <strong>Shadow Shift</strong> gains a +3 PP option, the +5 PP hidden option less 2: on the cast you are Hidden until the start of your next turn (\"against the incoming attack\": remove it once the attack is resolved, as the concealed). <em>Gated (G9):</em> offered only to a Sorcerer whose birthright is Umbral; <em>no later archetype</em> after it (Q91). The Umbral birthright's own Dark Whispers, when it arrives, is unrestricted.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Sorcerer",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Dark Whispers",
+    "grantedAbilities": "Fade Step",
+    "grantedFeats": "",
+    "progressionRequirements": "cannot progress"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "shadeMaster",
+      "eaBlock": 6,
+      "eaBookLine": 3120
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!GZ21H8NR6j26q6E8"
+}

@@ -1,0 +1,79 @@
+{
+  "_id": "vRmYqWG3r1i0Vd4o",
+  "name": "Xithra",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "attack",
+    "level": 0,
+    "ppCost": 0,
+    "castAP": 1,
+    "range": "30 feet",
+    "area": "",
+    "targets": "1 creature you can see",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "1d6",
+    "damage": {
+      "formula": "1d6",
+      "type": "mental",
+      "persistent": "",
+      "addAbility": "charisma"
+    },
+    "casterLevelMods": [
+      {
+        "threshold": 4,
+        "recurring": true,
+        "damageDice": "1d6",
+        "saveDC": 0,
+        "attack": 0,
+        "text": "At 4th level and then every 4 levels thereafter, an additional die."
+      }
+    ],
+    "effects": [],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": true,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": false,
+      "verbal": false,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Attack, Focus, Magical, Mental",
+    "description": "<p><strong>ATTACK FOCUS MAGICAL MENTAL</strong></p>\n<p><strong>Action</strong> 1 AP</p>\n<p>You release a bolt of psychic energy at a target you can see within 30 feet, inflicting 1d6 base mental damage. You add bonus damage equal to your Cha. This attack is considered to be an innate spell for casting purposes.</p>\n<p>At 4<sup>th</sup> level and then every 4 levels thereafter, you add an additional die of bonus damage to your attack.</p>\n<p><em>Automated (0.7.0, TRG Prime 3.682.0):</em> an innate attack spell with the Focus trait, granted at 1st: your innate attack (Charisma + level) against the target's DB, 1d6 + Charisma mental damage, +1d6 at 4th and every 4 levels (Q42). One use, restored by Refocus or daily preparation (Q37). Once your bonded soul is chosen you pick, at each use, mental or the soul's damage type. Your soul's once-a-day power is offered after Xithra settles (Q41).</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaXithra": true,
+      "castingAbilityOverride": "charisma"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!vRmYqWG3r1i0Vd4o"
+}

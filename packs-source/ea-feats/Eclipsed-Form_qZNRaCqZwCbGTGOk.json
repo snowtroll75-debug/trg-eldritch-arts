@@ -1,0 +1,51 @@
+{
+  "_id": "qZNRaCqZwCbGTGOk",
+  "name": "Eclipsed Form",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 10",
+    "active": true,
+    "description": "<p><strong>CONCENTRATE FOCUS NYRINN</strong></p>\n<p><strong>Prerequisites</strong> Level 10</p>\n<p><strong>Action</strong> 2 AP</p>\n<p><em>Your silhouette melts into nothingness, leaving only a shadow where once there was substance.</em></p>\n<p>You may blur into the Void, becoming incorporeal until the start of your next turn. While incorporeal, you can move through solid objects (but not end your turn inside one) and you take half damage from non-magical physical attacks.</p>\n<p><em>Partly automated (0.8.0, TRG Prime 3.683.0):</em> <strong>Use</strong> (2 AP in combat; its Focus use) blurs you into the Void until the start of your next turn. While it lasts, a non-magical bludgeoning, piercing or slashing weapon blow deals you half damage. Q68: the printed effects only — not the core's Incorporeal trait, whose immunity is stronger. <em>Read as non-magical:</em> the attacker's wielded weapons of that damage type carry no Potency rune and are not magical strikes; magical ammunition or a declared magical attack is the GM's to see (the core does not tell the reaction). <em>Not automated:</em> moving through solid objects (walls are Foundry's), and not ending your turn inside one, are the GM's.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Nyrinn",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Concentrate, Focus",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "eclipsedForm",
+      "eaBlock": 5,
+      "eaBookLine": 2304
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!qZNRaCqZwCbGTGOk"
+}

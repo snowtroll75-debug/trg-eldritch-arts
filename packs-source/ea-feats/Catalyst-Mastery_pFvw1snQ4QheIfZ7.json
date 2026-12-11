@@ -1,0 +1,50 @@
+{
+  "_id": "pFvw1snQ4QheIfZ7",
+  "name": "Catalyst Mastery",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BSB +6, Catalyst Affinity",
+    "active": true,
+    "description": "<p><strong>Prerequisites</strong> BSB +6, Catalyst Affinity</p>\n<p><em>You’ve mastered the timing and control of catalysts, drawing out their maximum potential.</em></p>\n<p>If you roll a failure on a Spellcraft check, you do not suffer the effects of backlash. Fumble and blunder results are unaffected.</p>\n<p><em>Automated (0.13.0, TRG Prime 3.688.0):</em> read by every catalyst's backlash: on a Failure of the Spellcraft check (or of the ritual check, in a ritual) no backlash is applied, and the card says so. A Fumble or Blunder still brings it. Its Catalyst Affinity prerequisite is checked.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 5,
+      "eaBookLine": 4350
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!pFvw1snQ4QheIfZ7"
+}

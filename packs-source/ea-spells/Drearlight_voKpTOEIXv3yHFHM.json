@@ -1,0 +1,82 @@
+{
+  "_id": "voKpTOEIXv3yHFHM",
+  "name": "Drearlight",
+  "img": "systems/trg-prime/assets/spells/shadow.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 0,
+    "castAP": 1,
+    "range": "20 feet",
+    "area": "",
+    "targets": "one object or 5-ft square",
+    "duration": "1 minute",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "lightShift",
+        "target": "targets",
+        "label": "Drearlight",
+        "steps": 1,
+        "radiusFeet": 10,
+        "follows": true
+      },
+      {
+        "kind": "note",
+        "text": "The light suppresses magical darkness of PP 2 or lower (4 at CL 4; +2 at CL 8 and every 4 CL after) within its radius — applied by hand: no core darkness places darkness to suppress."
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": false,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Cantrip, Shadow, Utility",
+    "description": "<p><strong>CANTRIP SHADOW UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane, ethereal</p>\n<p><strong>Cast</strong> 1 AP (verbal)</p>\n<p><strong>Range</strong> 20 feet</p>\n<p><strong>Targets</strong> one object or 5-ft square</p>\n<p><strong>Duration</strong> 1 minute</p>\n<p>You summon a cold, greyish glow that sheds dim light in a 10-ft radius. The light suppresses magical darkness of PP 2 or lower but is otherwise harmless and quiet.</p>\n<p>CASTER LEVEL MODIFICATIONS</p>\n<p><strong>CL 4+:</strong> suppresses magical darkness of PP 4 or lower within the light's radius. At CL 8 and every 4 CL after this, PP suppression increases by another 2.</p>\n<p><em>Partly automated (0.10.0, TRG Prime 3.685.0):</em> target the token carrying the object: a 10-foot circle of dim light (one illumination step, the core's light shift) moves with it for the minute. <em>By hand:</em> a cast on an empty 5-foot square (place the light yourself), and the suppression of magical darkness (PP 2 or lower; 4 at CL 4, +2 at CL 8 and every 4 CL after) — the core's Darkness places no darkness for it to suppress.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "drearlight"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!voKpTOEIXv3yHFHM"
+}

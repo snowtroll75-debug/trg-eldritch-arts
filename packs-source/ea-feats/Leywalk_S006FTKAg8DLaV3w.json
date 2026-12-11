@@ -1,0 +1,51 @@
+{
+  "_id": "S006FTKAg8DLaV3w",
+  "name": "Leywalk",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Tradition skill 12 ranks, Confluence Master",
+    "active": true,
+    "description": "<p><strong>LEYLINE-WEAVER</strong></p>\n<p><strong>Prerequisites</strong> Tradition skill 12 ranks, Confluence Master</p>\n<p><em>You no longer just draw from leylines — you step into them, riding the current of magic itself.</em></p>\n<p>You gain the Ley Walker specialist spell. You also gain a +2-status bonus to all Cast a Spell checks made when casting the spell.</p>\n<p><em>Automated (0.9.0):</em> <em>Granted:</em> the Ley Walker specialist spell (its own card says what is automated), and +2 status to the casting check whenever you cast it, applied by itself.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Leyline Weaver",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Ley Walker",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "leywalk",
+      "eaBlock": 6,
+      "eaBookLine": 3706
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!S006FTKAg8DLaV3w"
+}

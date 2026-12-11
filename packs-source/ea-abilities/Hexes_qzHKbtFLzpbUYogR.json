@@ -1,0 +1,49 @@
+{
+  "_id": "qzHKbtFLzpbUYogR",
+  "name": "Hexes",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Warlock 1st level",
+    "active": true,
+    "description": "<p>As a Warlock you may also learn specialist spells called Hexes. At 1<sup>st</sup> level you may select any one hex for which you meet the requirements. Any Hex that you learn does not follow the normal rules for specialist spells and instead is treated as an innate spell (with the focus trait).</p>\n<p><em>Automated (0.7.0):</em> press Use to choose your hex (one, at 1st): any hex the module knows, added as an innate spell with the Focus trait (one use until Refocus), cast with Charisma at your level; its base PP may be up to your level + 1, as your spells'. More hexes come through the core's Specialist Spell feat (M28).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warlock",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Warlock",
+        "level": 1
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!qzHKbtFLzpbUYogR"
+}

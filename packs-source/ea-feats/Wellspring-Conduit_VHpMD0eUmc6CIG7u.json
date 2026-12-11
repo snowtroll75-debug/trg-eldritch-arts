@@ -1,0 +1,50 @@
+{
+  "_id": "VHpMD0eUmc6CIG7u",
+  "name": "Wellspring Conduit",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 15, Overflow Casting",
+    "active": true,
+    "description": "<p><strong>FOCUS SPELL-WEAVER</strong></p>\n<p><strong>Prerequisites</strong> Level 15, Overflow Casting</p>\n<p><em>The emptier you become, the stronger the Weave surges through you.</em></p>\n<p>If you have 0 charges left in your magical reservoir, your damaging spells deal +1d6 damage per 2 PP expended in their casting and Healing spells instead heal +1d6 per 2 PP expended.</p>\n<p><em>Automated (0.9.1, TRG Prime 3.684.1, G1):</em> while the Magical Reservoir has 0 charges and this feat's Focus use is ready, the Warp? dialog offers <strong>Wellspring Conduit</strong>: a damaging spell gains +1d6 per 2 PP expended in its casting (a new pool of its first damage type, on each creature it damages); a healing spell instead heals +1d6 per 2 PP. The PP are those the spell is cast at — its base (an innate spell's printed PP), the warps and every metamagic option taken, as Q101 reads them (Graham's ruling, 4 November 2026). Economic Spell and Signature Spell lower that figure (they lower what the spell is cast at); a PP discount from another feat or option (G4's) is taken off what you pay and does not. Its Focus use is spent when the cast pays (Q96).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus, Spell Weaver",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 6,
+      "eaBookLine": 4274
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!VHpMD0eUmc6CIG7u"
+}

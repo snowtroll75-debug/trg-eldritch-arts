@@ -1,0 +1,61 @@
+{
+  "_id": "ArqI5OCkQ3Kz5bku",
+  "name": "Rune",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Sorcerer 1st level",
+    "active": true,
+    "description": "<p>The source of your magical prowess remains an enigma of life itself. One fateful day, you awoke to find a mysterious magical rune etched upon your skin. Over time, more of these arcane symbols manifested alongside the initial one. When you weave spells, your runes illuminate in an otherworldly fashion. As you delve deeper into the realm of magic, additional runes materialize on your body, each representing the newfound magical energies you've harnessed.</p>\n<p><strong>KEY ABILITY SCORE</strong></p>\n<p>Wisdom (min +2), Strength, Intelligence</p>\n<p><strong>BONUS SKILLS</strong></p>\n<p>Your birthright skills are Crafting and Linguistics. Whenever you make a check on either of these two skills, your runes glow with a small amount of light until the end of your turn.</p>\n<p><strong>RUNIC RESILIENCE</strong></p>\n<p>You gain the Resist Magic ability.</p>\n<p><strong>SPECIALIST SPELL</strong></p>\n<p>You gain the Storing Rune Specialist Spell. You may select additional specialist spells from those available to the Cleric class.</p>\n<p><strong>TRADITION SPELLS</strong></p>\n<p>These spells may be selected from the Divinity tradition.</p>\n<p><strong>ADDITIONAL SPELLS</strong></p>\n<p>You add the following spells at the indicated Sorcerer level to your spell repertoire. These spells are in addition to any spells that you select with your class picks and don’t count towards your total of spells known.</p><p>Sorcerer Level — Spells (PP)</p>\n<p>1st — Forbidding Ward (0), Message Rune (2)\\*</p>\n<p>3rd — See Invisible (4)</p>\n<p>5th — Glyph of Protection (6)</p>\n<p>7th — Forbiddance (8)</p>\n<p>9th — Banishment (10)</p>\n<p>11th — Symbol of Fear (12)\\*</p>\n<p>13th — Contingency (14)</p>\n<p>15th — Symbol of Death (16)\\*</p>\n<p><em>Automated (0.5.0, TRG Prime 3.680.0):</em> Wisdom is your magical ability; Divinity is your tradition and the tradition of your birthright spells and cantrip. Crafting and Linguistics are class skills. <strong>Storing Rune</strong> is granted at 1st; the additional spells are added at the printed Sorcerer level (1: Forbidding Ward, 1: Message Rune, 3: See Invisible, 5: Glyph of Protection, 7: Forbiddance, 9: Banishment, 11: Symbol of Fear, 13: Contingency, 15: Symbol of Death), outside your picks. The Specialist Spell feat also offers you the Cleric list.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Sorcerer",
+    "traits": "",
+    "grantedSpells": "1: Storing Rune, 1: Forbidding Ward, 1: Message Rune, 3: See Invisible, 5: Glyph of Protection, 7: Forbiddance, 9: Banishment, 11: Symbol of Fear, 13: Contingency, 15: Symbol of Death",
+    "grantedAbilities": "Runic Resilience",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Sorcerer",
+        "level": 1
+      },
+      "classMagic": {
+        "ability": "wisdom",
+        "tradition": "divinity",
+        "tracks": {
+          "birthright": "divinity"
+        }
+      },
+      "classSkills": [
+        "Crafting",
+        "Linguistics"
+      ],
+      "eaBirthright": "Rune"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ArqI5OCkQ3Kz5bku"
+}

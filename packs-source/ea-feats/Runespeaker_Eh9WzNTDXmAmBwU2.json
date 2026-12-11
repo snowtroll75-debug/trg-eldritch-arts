@@ -1,0 +1,66 @@
+{
+  "_id": "Eh9WzNTDXmAmBwU2",
+  "name": "Runespeaker",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Linguistics 8 ranks",
+    "active": true,
+    "description": "<p><strong>Prerequisites</strong> Linguistics 8 ranks</p>\n<p><em>You know how to bend language itself into a tool for magical power.</em></p>\n<p>You reduce the rank requirement for using Lingual Casting by 1 (minimum 1). On a critical result, you may cast a scroll as if heightened by +1 per 4 Linguistics ranks. Finally, you gain a +2-circumstance bonus on skill checks to decipher magical writing, glyphs, or runes.</p>\n<p><em>Partly automated (0.8.0):</em> +2 circumstance offered as a tick on Decipher Writing and Identify Power: tick it when the writing, glyph or rune is magical. <em>Not yet automated:</em> lowering both of Lingual Casting's rank requirements by 1, minimum 1 (Graham's Q87): in TRG Prime 3.683.0 a scroll's reading path is not told who is reading, so it cannot see this feat. Until it is, the path is still offered when a rank falls short, and the GM may allow the attempt. <em>The GM's:</em> on a Critical reading, casting the scroll as if heightened by +1 per 4 Linguistics ranks (a reading path cannot heighten its spell).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Runespeaker",
+          "scope": "Deciphering magical writing, glyphs or runes — tick if so",
+          "auto": false,
+          "when": {
+            "actions": [
+              "decipherWriting",
+              "identifyPower"
+            ]
+          },
+          "value": 2,
+          "type": "circumstance"
+        }
+      ],
+      "eaBlock": 5,
+      "eaBookLine": 4578
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Eh9WzNTDXmAmBwU2"
+}

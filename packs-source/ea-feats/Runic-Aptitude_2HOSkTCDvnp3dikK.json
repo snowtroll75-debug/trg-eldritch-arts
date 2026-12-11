@@ -1,0 +1,71 @@
+{
+  "_id": "2HOSkTCDvnp3dikK",
+  "name": "Runic Aptitude",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Glyphweave Heritage",
+    "active": true,
+    "description": "<p><strong>SCAELYN</strong></p>\n<p><strong>Prerequisites</strong> Glyphweave Heritage</p>\n<p><em>Ancient symbols seem almost instinctive to you. Where others see tangled lines and forgotten script, you see patterns of power waiting to be understood.</em></p>\n<p>You gain an additional cantrip (any tradition). You also gain a +2 racial bonus to checks made when analysing magical symbols.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0; Graham's Q79):</em> <strong>Use</strong> chooses one cantrip of any tradition, added as a spell you cast with a Spellcraft check (not innate); it is kept until you choose again, when the new pick replaces it. The +2 racial is offered as a tick on Decipher Writing, Mysterious Script and Identify Power; tick it when the check analyses magical symbols.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Scaelyn",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "runicAptitude",
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Runic Aptitude",
+          "scope": "Analysing magical symbols — tick if this check is",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "actions": [
+              "decipherWriting",
+              "mysteriousScript",
+              "identifyPower"
+            ]
+          },
+          "value": 2,
+          "type": "race"
+        }
+      ],
+      "eaBlock": 5,
+      "eaBookLine": 2578
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!2HOSkTCDvnp3dikK"
+}

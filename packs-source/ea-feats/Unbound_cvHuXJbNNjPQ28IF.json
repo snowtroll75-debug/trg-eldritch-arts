@@ -1,0 +1,51 @@
+{
+  "_id": "cvHuXJbNNjPQ28IF",
+  "name": "Unbound",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 1 only",
+    "active": true,
+    "description": "<p><strong>ASCENDAN</strong></p>\n<p><strong>Prerequisites</strong> Level 1 only</p>\n<p><em>You have managed to bypass the magical limitations of your race.</em></p>\n<p>When using High Magic, you may ignore the usual restraints applied to you from Forbidden Magic.</p>\n<p><em>Automated (TRG Prime 3.683.0; Graham's Q59):</em> against a High Magic cast, your Forbidden Magic does not apply at all: no −2 on the save from that cast's traditions, and no Will save against a beneficial one. Against an ordinary cast it applies as before. Your own High Magic casting already ignores the tradition gate (TRG Prime 3.680.0). Offered at 1st level only (C1).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Ascendan",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "forbiddenSparesHighMagic": true,
+      "eaBlock": 5,
+      "eaBookLine": 2754
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!cvHuXJbNNjPQ28IF"
+}

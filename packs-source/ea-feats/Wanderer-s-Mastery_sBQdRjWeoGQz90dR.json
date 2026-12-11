@@ -1,0 +1,51 @@
+{
+  "_id": "sBQdRjWeoGQz90dR",
+  "name": "Wanderer’s Mastery",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Survival 10 ranks, Wanderer’s Sense",
+    "active": true,
+    "description": "<p><strong>Prerequisites</strong> Survival 10 ranks, Wanderer’s Sense</p>\n<p><em>The road is no longer a hazard but a companion. You stride through wild magic storms and fractured ley lines as if following a familiar path. Magic bends subtly to allow your passage, and your companions trust your guidance absolutely.</em></p>\n<p>You gain immunity to becoming magically lost (magical fog, warped terrain, extradimensional misdirection, etc.), and you automatically sense ley lines within 1 mile. Furthermore, allies travelling with you treat their Survival checks to endure natural or magical environments as though they had rolled a 10 (minimum) if they rolled lower. Finally, once per week, you may lead a ritual journey (8 hours of travel) to realign yourself with the magical world. After completing this, you and your companions gain a +2-luck bonus on saving throws against magical effects for 24 hours.</p>\n<p><em>Partly automated (0.8.0):</em> <strong>Use</strong> either lists every ley line on the map within 1 mile of you, with its level and direction; or, once a week, completes the 8-hour ritual journey: you and the companions you tick gain a +2 luck bonus on saving throws against magical effects for 24 hours, applied by itself to a save against a spell and offered as a tick on other saves. <em>The GM's:</em> your immunity to becoming magically lost, and your companions' Survival checks to endure an environment counting as at least a 10 on the die (TRG Prime has no die floor; n9).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "wanderersMastery",
+      "eaBlock": 5,
+      "eaBookLine": 4692
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!sBQdRjWeoGQz90dR"
+}

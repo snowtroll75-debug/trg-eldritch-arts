@@ -1,0 +1,85 @@
+{
+  "_id": "FXSPj4JdM3xMbbDg",
+  "name": "Dragon’s Breath",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, verdant",
+    "category": "save",
+    "level": 0,
+    "ppCost": 2,
+    "castAP": 2,
+    "range": "",
+    "area": "15-foot cone",
+    "targets": "",
+    "duration": "",
+    "defence": "Basic Reflex",
+    "baseDamage": "1d6",
+    "damage": {
+      "formula": "2d6",
+      "type": "fire",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [],
+    "warps": [
+      {
+        "ppCost": 1,
+        "text": "increase the damage by 1d6.",
+        "mods": {
+          "damageDice": "1d6"
+        }
+      },
+      {
+        "ppCost": 1,
+        "text": "increase line range by 10-ft (max 120) or cone range by 5-ft (max 60).",
+        "mods": {
+          "areaGrowth": 5,
+          "areaMax": 60
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Elemental, Save, Uncommon",
+    "description": "<p><strong>ELEMENTAL SAVE UNCOMMON</strong></p>\n<p><strong>Tradition</strong> arcane, verdant</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Area</strong> varies</p>\n<p><strong>Saving Throw</strong> Basic Reflex</p>\n<p><strong>Base Damage</strong> 1d6</p>\n<p>You unleash a breath weapon upon your foes. When you first select this spell you must select one of the following damage types: acid, cold, electricity, fire or poison.</p>\n<p>Your breath weapon inflicts 2d6 damage of your selected damage type and has an area of effect as shown below:</p>\n<p><strong>Acid/Electricity</strong> – 30-ft line</p>\n<p><strong>Cold/Fire/Poison</strong> 15-ft cone</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+1 PP:</strong> increase the damage by 1d6.</p>\n<p><strong>+1 PP:</strong> increase line range by 10-ft (max 120) or cone range by 5-ft (max 60).</p>\n<p><em>Automated (0.10.0, TRG Prime 3.685.0):</em> when the spell is added to your sheet you choose acid, cold, electricity, fire or poison (a Draconic Pact's Dragon's Breath takes the Pact's energy); the spell keeps it, with its trait (m104). Acid and electricity breathe a 30-foot line, the others a 15-foot cone: every creature in it rolls a basic Reflex save against 2d6 of that type. +1 PP: +1d6. +1 PP: the line +10 feet (to 120) or the cone +5 feet (to 60). Blood of the Wyrm's dragon-type warp still applies. A spell with no type yet asks for one when you first cast it.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "dragonsBreath"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!FXSPj4JdM3xMbbDg"
+}

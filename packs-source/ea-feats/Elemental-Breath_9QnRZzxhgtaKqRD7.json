@@ -1,0 +1,51 @@
+{
+  "_id": "9QnRZzxhgtaKqRD7",
+  "name": "Elemental Breath",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Wyrmdral Heritage",
+    "active": true,
+    "description": "<p><strong>ELEMENTAL FOCUS INVOCATION SAVE SCAELYN</strong></p>\n<p><strong>Prerequisites</strong> Wyrmdral Heritage</p>\n<p><strong>Action</strong> 2 AP</p>\n<p><em>You can unleash a powerful breath weapon.</em></p>\n<p>You must select either acid, cold, electricity, fire or poison. You gain a 20-ft line breath weapon that inflicts 1d6 damage per level. Any targets may make a basic Reflex save to avoid damage.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> <strong>Use</strong> (2 AP in combat; the Focus use, which Refocus or daily preparation restores). Target the creatures in your 20-foot line first: the line is yours to measure, and the creatures you target are the ones it reaches. Each takes 1d6 per character level of your element, with a basic Reflex save against your Level DC (none is printed; as the module's other breath and area abilities). The element is your Wyrmdral heritage's, chosen with the heritage's <strong>Use</strong>, with no separate pick (Graham's Q77). The breath is not a spell, so spell DC bonuses do not reach it.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Scaelyn",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Elemental, Focus, Invocation, Save",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "elementalBreath",
+      "eaBlock": 5,
+      "eaBookLine": 2328
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!9QnRZzxhgtaKqRD7"
+}

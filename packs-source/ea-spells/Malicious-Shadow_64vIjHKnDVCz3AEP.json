@@ -1,0 +1,91 @@
+{
+  "_id": "64vIjHKnDVCz3AEP",
+  "name": "Malicious Shadow",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "attack",
+    "level": 0,
+    "ppCost": 7,
+    "castAP": 2,
+    "range": "30 feet",
+    "area": "",
+    "targets": "1 creature",
+    "duration": "sustained (1 minute)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "1d10",
+      "type": "bludgeoning",
+      "persistent": "",
+      "addAbility": "casting"
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "damageTypeChoice",
+        "damageTypes": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "label": "Malicious Shadow"
+      },
+      {
+        "kind": "note",
+        "text": "Each time you sustain the hex the shadow Strikes again, and it uses and adds to your multiple attack penalty."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "the damage increases by 1d10",
+        "mods": {
+          "damageDice": "1d10"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Attack, Hex, Utility",
+    "description": "<p><strong>ATTACK HEX UTILITY</strong></p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 30 feet</p>\n<p><strong>Targets</strong> 1 creature</p>\n<p><strong>Duration</strong> sustained (1 minute)</p>\n<p>You reshape the target's shadow into a deadly form, such as strangling hands, a dangerous weapon, harrying runes, or the like, and command it to attack the target. When you invoke the hex, and each time you sustain it, the shadow makes a Strike against the target. The shadow moves along with the foe, always remaining within reach. If you sustain multiple times in a round, you gain this effect each time. The shadow uses and contributes to your multiple attack penalty.</p>\n<p>The shadow's Strikes are melee spell attacks. Regardless of its shape, the shadow's Strikes deal damage equal to 1d10 plus your spellcasting ability modifier. You choose the type of damage when you invoke the hex, choosing from bludgeoning, piercing, or slashing damage. The shadow doesn't take up space, grant flanking, or have any other attributes a creature would. The shadow can't make any attacks other than its Strike.</p>\n<p>The shadow vanishes if the target moves into an area of complete darkness or enters an area with light from all directions such that the target doesn't cast a shadow. If another effect is controlling the target's shadow when you cast malicious shadow, you can attempt to counteract that effect to temporarily take control of the shadow, but the original effect resumes when malicious shadow ends.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> the damage increases by 1d10</p>\n<p><em>Partly automated:</em> when you invoke the hex the shadow makes a spell attack for 1d10 plus your magical ability score, bludgeoning, piercing or slashing as you choose, and each +2 PP option adds 1d10. <em>Not automated:</em> the Strike each time you sustain it (cast its attack again from the card), the multiple attack penalty it shares with you, and the shadow vanishing in darkness or all-round light.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaHex": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!64vIjHKnDVCz3AEP"
+}

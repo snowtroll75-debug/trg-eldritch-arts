@@ -1,0 +1,138 @@
+{
+  "_id": "Gduh1Gkxm7no1gzJ",
+  "name": "Sentient Item: Item Type",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Type, as printed in Eldritch Arts, Chapter 9 (Sentient Item Tables).</p>",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "2g4cvYpqAOMKMFZD",
+      "type": "text",
+      "name": "Weapon (blade, spear, staff, bow)",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 2,
+      "range": [
+        1,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!Gduh1Gkxm7no1gzJ.2g4cvYpqAOMKMFZD"
+    },
+    {
+      "_id": "GUwdMJoafWfRjVRH",
+      "type": "text",
+      "name": "Armour (plate, leathers, robes)",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 2,
+      "range": [
+        3,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!Gduh1Gkxm7no1gzJ.GUwdMJoafWfRjVRH"
+    },
+    {
+      "_id": "Za0T3ZiJ0CZzJ9jw",
+      "type": "text",
+      "name": "Shield",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!Gduh1Gkxm7no1gzJ.Za0T3ZiJ0CZzJ9jw"
+    },
+    {
+      "_id": "w7etiJGy2gkLDbkF",
+      "type": "text",
+      "name": "Wondrous (ring, cloak, mask, charm)",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 2,
+      "range": [
+        6,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!Gduh1Gkxm7no1gzJ.w7etiJGy2gkLDbkF"
+    },
+    {
+      "_id": "lFsAuwfPmDDkziz7",
+      "type": "text",
+      "name": "Grimoire/Book/Focus",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!Gduh1Gkxm7no1gzJ.lFsAuwfPmDDkziz7"
+    },
+    {
+      "_id": "NbydoFAz1QRdZEDY",
+      "type": "text",
+      "name": "Trinket/Oddity (compass, lantern, coin)",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!Gduh1Gkxm7no1gzJ.NbydoFAz1QRdZEDY"
+    },
+    {
+      "_id": "a4rNYFITzddkSo1N",
+      "type": "text",
+      "name": "Crystal/Shard/Relic-bone",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!Gduh1Gkxm7no1gzJ.a4rNYFITzddkSo1N"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-eldritch-arts": {
+      "printedDie": "d10",
+      "line": 10513
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.694.0",
+    "createdTime": 1789516800000,
+    "modifiedTime": 1789516800000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!tables!Gduh1Gkxm7no1gzJ"
+}

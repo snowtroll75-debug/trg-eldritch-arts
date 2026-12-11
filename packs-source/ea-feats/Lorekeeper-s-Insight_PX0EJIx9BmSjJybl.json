@@ -1,0 +1,65 @@
+{
+  "_id": "PX0EJIx9BmSjJybl",
+  "name": "Lorekeeper’s Insight",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><em>The wisdom of centuries whispers in your blood, guiding your hands in study and spell alike.</em></p>\n<p>You gain a +2-class bonus to all checks relating to magic rituals and any specialist lore skill checks.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> +2 class on your ritual check as the primary caster, from the Magic Ritual dialog. Offered as a tick on your specialist skill checks: tick it on a Lore (every specialist skill in the book is a Lore; n6). As a secondary caster your check is entered by the primary as a degree: add your +2 before it is entered. Inscribe Summoning Circle is its own check, not a ritual's (n6).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Lorekeeper’s Insight",
+          "scope": "A specialist Lore skill check — tick if this one is a Lore",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "specialist"
+            ]
+          },
+          "value": 2,
+          "type": "class"
+        }
+      ],
+      "eaBlock": 5,
+      "eaBookLine": 4474
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!PX0EJIx9BmSjJybl"
+}

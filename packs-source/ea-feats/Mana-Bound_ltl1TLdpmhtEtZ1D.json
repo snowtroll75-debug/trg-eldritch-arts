@@ -1,0 +1,51 @@
+{
+  "_id": "ltl1TLdpmhtEtZ1D",
+  "name": "Mana Bound",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BSB +4",
+    "active": true,
+    "description": "<p><strong>ADEPT</strong></p>\n<p><strong>Prerequisites</strong> BSB +4</p>\n<p><em>Your repeated brushes with magical backlash have hardened your will against spellcasting mishaps.</em></p>\n<p>When you roll a Fumble on a Spellcraft check, apply a -20-circumstance modifier to the Fumble result roll on the Spell Fumble Table.</p>\n<p>Be aware that this feat does not affect Blunders or Chaos results.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> after a Fumble on a Spellcraft check — a cast's, a ritual's, or a charged item released by Spellcraft — your Spell Fumble roll takes −20 circumstance (G5). Never on a Blunder, on a release by a tradition skill, on a concentration fumble, or on a Resonance (Chaos) roll.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Adept",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "manaBound",
+      "eaBlock": 6,
+      "eaBookLine": 3782
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ltl1TLdpmhtEtZ1D"
+}

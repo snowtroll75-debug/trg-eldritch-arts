@@ -1,0 +1,73 @@
+# Eldritch Arts v1.4 implementation inventory — the source of truth for the matrix and the automation report.
+# Row: id | ref | feature | type | prerequisites | mechanics | dependencies | data model | automation | implementation | blocker
+# Ref = chapter, section, line in the v1.4 markdown cut (ea.md). Automation: A full, B with a normal user choice, C partial, D manual.
+# Blocker: EA-Cn / EA-Mn = audit entry needing Graham's ruling; Dn = core dependency (ELDRITCH_ARTS_CORE_DEPENDENCIES.md).
+#
+## SYS: High Magic and book-wide rules (Ch1, Ch7)
+SYS-01|Ch7 High Magic L5564|High Magic spells: no tradition or school|Rule||A High Magic cast counts as no tradition and no school: tradition gates, school DC bonuses and tradition-keyed fumble modifiers do not apply; identifying it is Very Hard (+5) and reveals only "magic"|cast workflow tradition/school readers|spell flag highMagic or caster-declared High Magic|A|core reads a per-cast High Magic mode|D1, EA-M4
+SYS-02|Ch7 High Magic L5568|High Magic always affected by school-specific counters|Rule||Effects that target a specific school always affect a High Magic spell|counteract/dispel|—|C|card note on counteract against High Magic|D1
+SYS-03|Ch7 L5572–5584|Learning High Magic spells; caster style per class|Rule||Archmage, Sorcerer, Warlock, Witch per class; other classes only via a High Magic archetype (Birthrager, Hex Weaver, High Mage)|class casting fields|class flags highMagic; archetype grants|A|class item declares High Magic; picker gate|EA-M19
+SYS-04|Ch7 Casting DC L5590|High Magic casting DC Hard (+2)|Rule||Spellcraft check for a High Magic spell is Hard (+2 DC)|assembledCastingDC|actor/class flag|A|core DC row "High Magic +2"|D1, EA-M4
+SYS-05|Ch7 Casting Focus L5594|No casting focus for High Magic (Arcanum or Archmage excepted)|Rule||Focus bonus ignored on High Magic casts unless the caster has the Arcanum birthright or the Archmage class|focus in cast workflow|—|A|core focus row skipped|D1
+SYS-06|Ch7 Casting in Armour L5598|High Magic armour penalty: DC + armour DR ×4|Rule||Replaces the tradition armour rule for High Magic casts: casting DC + worn armour's DR bonus × 4|prohibitedArmourPenalty|—|A|core armour row by mode|D1
+SYS-07|Ch7 Spell Fumbles L5606|High Magic spell fumble|Rule||Fumble or Blunder: spell automatically fails (attack misses); top open-ended d100 + 60 + 5/PP + 20 on a blunder on the core Spell Fumble table|rollSpellFumble|—|A|core fumble modifier by mode|D1, D6, EA-M4
+SYS-08|Ch7 Resonance L5619|High Magic Resonance with disadvantage|Rule||Resonance checks for High Magic rolled twice, higher (worse) taken; open-ended rerolls once|rollResonanceEvent|—|A|core resonance bias by mode|D1, D6
+SYS-09|Ch7 L5570|"Low magic" terminology|Rule text||Core magic is called low magic; no mechanics|n/a|journal|D|rules reference journal|
+SYS-10|Ch1 L89|High Magic introduction (flavour)|Rule text||Narrative definition of High Magic|n/a|journal|D|rules reference journal|
+SYS-11|Appendix sidebar after L10667|Distracted (new condition)|Rule||−1 penalty to all actions while it lasts|condition registry; status effects|status effect (module) with −1 to checks|A|module status effect + AE −1 untyped to attack, saves, skills, Spellcraft|
+SYS-12|Appendix L10669|New traits: Berserker, Highmagic, Orb, Relic, Ritual, Sentient, Summons|Trait||Berserker: needs Frenzy; Highmagic: uncommon, non-HM casters learn at Very Hard and cast at Hard (+2); Orb/Relic/Sentient: one invested at a time each; Ritual: only castable as a ritual; Summons: summoned beings, circles and true names apply|registerTraits; feat gate; invest rules|trait registrations|A|registerTraits + registerFeatGate(Berserker → Frenzy) + investment limits + ritual-only cast gate|D7, EA-M27
+#
+## RACES (Ch2)
+R-01|Ch2 Aetherial L121|Aetherial (race)|Race||Con−1 Int+2 Wis+1; Medium; 30 ft; PP +1; Low Tongue & Faechant; Astral Lore; Ethereal Form, Aetherial Magic, Aetherial Resonance|federated races; registerRacialPP|race item + AE ability mods; grantedAbilities; specialist skill|A|PACK:ea-races + AE + GRANT|
+R-02|Ch2 Emberkin L175|Emberkin (race)|Race||Con+1 Cha+1; Medium; 25 ft; PP +1; Low Tongue & Elemental Language; Elemental Lore; Elemental Surge, Elemental Symbiosis, Magical Instinct (Charismatic Caster), Nightvision|federated races|race item + AE; grantedFeats|A|PACK:ea-races + AE + GRANT|
+R-03|Ch2 Nyrinn L227|Nyrinn (race)|Race||Str−3 Con−1 Dex+4 Cha+2; Tiny; 25 ft; PP −1; Low Tongue & Nyxian; Spell Lore & Nyrinn Lore; Magic Drain, Null Aura, Darkvision|federated races; registerLanguage Nyxian|race item + AE|A|PACK:ea-races + AE + GRANT|EA-m2
+R-04|Ch2 Scaelyn L281|Scaelyn (race)|Race||Str−1 Con−1 Dex+2 Int+2; Small; 25 ft; PP +1; Low Tongue & Wyrmish; Wyrm Lore; Natural Armour DR 1, Darkvision, Ley Line Connection, Innate Magic|federated races|race item + AE|A|PACK:ea-races + AE + GRANT|
+R-05|Ch2 L137, L245|Faechant, Elemental Language, Nyxian (languages)|Language||Register any not already in core (Faechant, Wyrmish exist in core lists — checked at build)|registerLanguage|—|A|registerLanguage|
+#
+## RACIAL ABILITIES (Ch2)
+RA-01|Ch2 Aetherial L145|Ethereal Form|Racial ability||1/day become incorporeal for 1 minute|incorporeal effect (core trait/condition)|ability item usesPerDay 1|A|PACK:ea-abilities + AUTO applies a 1-minute incorporeal effect|
+RA-02|Ch2 Aetherial L147|Aetherial Magic|Racial ability||Mage Hand and Read Aura cantrips cast with the Spellcraft attribute|innate/cantrip grant|grantedSpells (cantrips, racial)|A|GRANT spells; cast as the character's cantrip with Spellcraft|
+RA-03|Ch2 Aetherial L149|Aetherial Resonance|Racial ability||+1 to all Spell Save DCs|save DC declared bonus|AE/declared save DC +1|A|AE declared spell save DC +1|
+RA-04|Ch2 Emberkin L199|Elemental Surge|Racial ability||Add Cha as a racial bonus to all spell damage rolls|spell damage modifier|declared spell damage bonus|A|AE declared spell damage +Cha (racial)|
+RA-05|Ch2 Emberkin L201|Elemental Symbiosis|Racial ability||Reaction: immunity to your heritage element until end of next turn; then weakness to it for 1 minute; no reuse while weak|reactions; temporary immunity helpers|ability item; timed effects|B|PACK + AUTO (reaction offer on incoming damage of that type) using grantTemporaryImmunity then weakness effect|
+RA-06|Ch2 Emberkin L203|Magical Instinct|Racial ability||Charismatic Caster as a bonus feat|grantedFeats|race grant|A|GRANT|
+RA-07|Ch2 Nyrinn L253 + sidebar|Magic Drain|Racial ability||2 AP Concentrate Focus Warding, 30 ft: Dispel (Power Manipulation) vs a magical effect or charged item; Crit negate (item −1d4 PP) and gain temporary energy = PP drained (max level × 2); Success half; energy gives +1 racial to AB, DB, saves or skills for 1 min per PP|Dispel action; charged items|ability usesPerDay (Focus) + temporary pool flag|B|PACK + AUTO Dispel check + temporary pool + timed AE|EA-M24
+RA-08|Ch2 Nyrinn L255|Null Aura|Racial ability||5-ft aura: class bonus to your saves and DB vs magical effects; Spellcraft checks in the aura (incl. yours) +class bonus to DC; beneficial spells from others need a save (undefined)|aura engine; registerSpellCheckGate|ability + aura flag|B|PACK + AE conditional (vs magical) + GATE for casters in the aura; beneficial-spell clause as a card|EA-C1, EA-M22
+RA-09|Ch2 Scaelyn L305|Natural Armour (Scaelyn)|Racial ability||Base natural DR 1|natural armour DR|AE|A|AE|
+RA-10|Ch2 Scaelyn L309|Ley Line Connection|Racial ability||Permanent Ley Bond: High Magic casting DC −1|High Magic DC row|AE/declared casting DC −1 (High Magic only)|A|AE declared casting DC −1 scoped to High Magic|D1
+RA-11|Ch2 Scaelyn L311|Innate Magic (Scaelyn)|Racial ability||One free cantrip each day from any tradition, cast with the Spellcraft attribute|daily choice; spell grant|ability with daily spell choice|B|AUTO at daily preparation: choose a cantrip; temporary grant|
+RA-12|Ch2 L157–335|Darkvision / Nightvision (Nyrinn, Scaelyn, Emberkin)|Racial ability||Core senses|core senses|grant core ability|A|GRANT core ability|
+#
+## HERITAGES (Ch2) — 18
+H-01|Ch2 Aetherial L155|Aeralis|Heritage||Electricity resistance; Gust innate (Focus)|innate grant (D5 of core — shipped)|heritage + AE resistance + innate spell|A|PACK:ea-heritages + AE + INNATE|
+H-02|Ch2 Aetherial L159|Astryn|Heritage||Force resistance; Guiding Bolt innate (Focus)|innate|heritage|A|PACK + AE + INNATE|
+H-03|Ch2 Aetherial L163|Caelari|Heritage||Essence resistance; Shield innate (Focus)|innate|heritage|A|PACK + AE + INNATE|
+H-04|Ch2 Aetherial L167|Nerathis|Heritage||Advantage on saves vs mental-trait effects; Anticipate Attack innate (Focus)|conditionals (advantage, traits)|heritage|A|PACK + COND + INNATE|
+H-05|Ch2 Aetherial L171|Umbryth|Heritage||Essence resistance; Cloak of Greying innate (Focus)|innate|heritage|A|PACK + AE + INNATE|EA-m4
+H-06|Ch2 Emberkin L211|Stonevein|Heritage||Acid resistance; Orb of Acid cantrip; Wis+1 Int−1; element acid (Symbiosis)|grants|heritage + element flag|A|PACK + AE + GRANT|
+H-07|Ch2 Emberkin L215|Galeborne|Heritage||Electricity resistance; Orb of Lightning cantrip; Dex+1 Str−1; element electricity|grants|heritage|A|PACK + AE + GRANT|
+H-08|Ch2 Emberkin L219|Cinderblood|Heritage||Fire resistance; Orb of Fire cantrip; Str+1 Wis−1; element fire|grants|heritage|A|PACK + AE + GRANT|
+H-09|Ch2 Emberkin L223|Tidemarked|Heritage||Cold resistance; Orb of Water cantrip (EA spell); Dex+1 Str−1 (as printed); element cold|grants|heritage|A|PACK + AE + GRANT|EA-m3
+H-10|Ch2 Nyrinn L263|Vel-tharis|Heritage||Null Aura 10 ft; Silence (self only) innate (Focus)|innate; aura radius|heritage|A|PACK + AE aura radius + INNATE (self-only target restriction)|
+H-11|Ch2 Nyrinn L269|Vir-ellian|Heritage||Magic Drain drains +class bonus PP; release 1 AP (concentrate, focus): 1d4 force per PP to all creatures in the "Magic Drain aura" (basic Will)|Magic Drain|heritage|B|PACK + AUTO release (area read as 30 ft)|EA-M24
+H-12|Ch2 Nyrinn L275|Zhal-vryn|Heritage||Creatures in your Null Aura pay +1 PP to cast (cantrips included); Cancel Magic innate (Focus)|cast cost modifier for others in aura|heritage|A|PACK + INNATE + cast-cost modifier for casters in the aura|D5
+H-13|Ch2 Scaelyn L317|Sparktail|Heritage||Fire resistance; Orb of Fire innate (Focus); +2 racial crafting/disarming mechanical traps|conditionals|heritage|A|PACK + AE + COND + INNATE|
+H-14|Ch2 Scaelyn L321|Glyphweave|Heritage||Additional bonus cantrip; Scribers Chant innate (Focus)|innate; extra daily cantrip|heritage|B|PACK + INNATE + second Innate Magic pick|EA-m5
+H-15|Ch2 Scaelyn L325|Dustscale|Heritage||Burrow 10 ft; advantage to hide/move silently in natural terrain|speeds; conditionals (ticked)|heritage|B|PACK + AE + COND (terrain is a ticked choice)|
+H-16|Ch2 Scaelyn L329|Ironmuk|Heritage||Poison resistance; hold breath ×2; Purify innate (Focus)|suffocation rules|heritage|A|PACK + AE + INNATE + breath multiplier flag|
+H-17|Ch2 Scaelyn L333|Wisperfin|Heritage||+2 racial Stealth; Cloak of Greying innate (Focus)|innate|heritage|A|PACK + AE + INNATE|
+H-18|Ch2 Scaelyn L337|Wyrmdral|Heritage||Replaces racial mechanics: Str+1 Dex−1 Int+1 Cha+1, Medium, 25 ft, PP +1; choose acid/cold/electricity/fire/poison: resistance + +1 Spellcraft (incl. attack) and Spell Save DC for spells of that type|heritage overriding race size/mods; spell-check gate; save DC by damage type|heritage + element choice|B|PACK + AE (replacing the race's mods) + CHOICE + GATE + declared save DC by type|
+#
+## BACKGROUNDS (Ch2) — 12
+BG-01|Ch2 L359|Arcane Investigator|Background||Bonus feat Spell Penetration; Arcana, Linguistics, Planes; specialist Spell Lore; wealth +1|core background shape|background item|A|PACK:ea-backgrounds + GRANT|
+BG-02|Ch2 L375|Arcane Wayfarer|Background||Wanderer's Instinct; Survival, Perception, Culture; Wayfarer's Lore; wealth +2|core|background|A|PACK + GRANT|
+BG-03|Ch2 L391|Cabal Exile|Background||Esoteric Insight; Culture, Occultism, Stealth; Cabal Lore; wealth −1|core|background|A|PACK + GRANT|
+BG-04|Ch2 L407|Elemental Adept|Background||Elemental Affinity; Arcana, Nature, Planes; Elemental Lore; wealth 0|core|background (feat needs element choice)|B|PACK + GRANT|
+BG-05|Ch2 L423|Enigmatic Scholar|Background||Scribe Scroll; Arcana, Culture, Occultism; Ritual Lore; wealth +1|core|background|A|PACK + GRANT|
+BG-06|Ch2 L439|Leyline Tracker|Background||Focused Ley Sense; Nature, Perception, Survival; Ley Lore; wealth 0|core|background|A|PACK + GRANT|
+BG-07|Ch2 L455|Magical Artisan|Background||Magical Crafting; Artistry, Crafting, Linguistics; specialist "Enchantment Craft"; wealth +1|core|background|A|PACK + GRANT|
+BG-08|Ch2 L471|Ritualist Initiate|Background||Ritual Expert; Linguistics, Meditation, Power Manipulation; Ritual Lore; wealth 0|core|background|A|PACK + GRANT|
+BG-09|Ch2 L487|Shadowed Seer|Background||Improved Initiative; Occultism, Perception, Stealth; Shadow Lore; wealth −1|core|background|A|PACK + GRANT|
+BG-10|Ch2 L503|Spirit Binder|Background||Spirit Whisper; Diplomacy, Religion, Sense Motive; Spirits Lore; wealth not printed|core|background|A|PACK + GRANT|EA-m58
+BG-11|Ch2 L519|Voidborn Outsider|Background||Disrupt Magic; Occultism, Power Manipulation, Stealth; specialist "Null Magic"; wealth −1|core|background|A|PACK + GRANT|
+BG-12|Ch2 L535|Wild Mage Survivor|Background||Spell Surge (prerequisite waived as granted); Acrobatics, Mental Focus, Perform; Wild Magic Lore; wealth −1|core|background|A|PACK + GRANT|

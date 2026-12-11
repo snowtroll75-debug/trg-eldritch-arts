@@ -1,0 +1,132 @@
+{
+  "_id": "HfotX1anBG8WBMzh",
+  "name": "Memory Eclipse",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "save",
+    "level": 0,
+    "ppCost": 8,
+    "castAP": 2,
+    "range": "60 feet",
+    "area": "",
+    "targets": "1 creature",
+    "duration": "10 minutes",
+    "defence": "Will",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "condition",
+        "target": "targets",
+        "condition": "dazed",
+        "onSave": [
+          "success"
+        ],
+        "value": 1,
+        "duration": "1 round"
+      },
+      {
+        "kind": "condition",
+        "target": "targets",
+        "condition": "dazed",
+        "onSave": [
+          "failure"
+        ],
+        "value": 2,
+        "duration": "10 minutes"
+      },
+      {
+        "kind": "condition",
+        "target": "targets",
+        "condition": "dazed",
+        "onSave": [
+          "fumble"
+        ],
+        "value": 2,
+        "duration": "10 minutes"
+      },
+      {
+        "kind": "condition",
+        "target": "targets",
+        "condition": "frightened",
+        "onSave": [
+          "fumble"
+        ],
+        "value": 2
+      },
+      {
+        "kind": "note",
+        "onSave": [
+          "failure",
+          "fumble"
+        ],
+        "text": "It forgets the last minute."
+      },
+      {
+        "kind": "note",
+        "onSave": [
+          "fumble"
+        ],
+        "text": "It cannot recognise allies and treats every creature as a potential threat."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "you may target one additional creature within 10 ft of the original.",
+        "mods": {
+          "extraTargets": 1
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Highmagic, Mental, Save",
+    "description": "<p><strong>HIGHMAGIC MENTAL SAVE</strong></p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 60 feet</p>\n<p><strong>Target</strong> 1 creature</p>\n<p><strong>Duration</strong> 10 minutes</p>\n<p>You sever a creature’s recent memory from the stream of consciousness, eclipsing their awareness of what just occurred. The target must make a Will save:</p>\n<p><strong>Critical</strong> No effect.</p>\n<p><strong>Success</strong> Target is Dazed 1 for 1 round.</p>\n<p><strong>Failure</strong> Target forgets the last minute and is Dazed 2 for 10 minutes.</p>\n<p><strong>Fumble</strong> As failure, and the target also cannot recognize allies, causing them to be Frightened 2 and treat all creatures as potential threats.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> you may target one additional creature within 10 ft of the original.</p>\n<p><em>Automated (0.10.0, TRG Prime 3.685.0):</em> a High Magic spell. The target rolls a Will save (no Saving Throw line is printed; the prose names it): Critical no effect; Success dazed 1 for 1 round; Failure dazed 2 for 10 minutes; Fumble that and frightened 2. A Partial reads as a Failure (m42). The forgotten minute and the threats it sees in its allies are the table's, named on the card. Each +2 PP option adds a target within 10 feet of the first.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "memoryEclipse"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!HfotX1anBG8WBMzh"
+}

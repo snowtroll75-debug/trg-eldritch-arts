@@ -1,0 +1,45 @@
+{
+  "_id": "MdJmAjNg6kShibBt",
+  "name": "Spell Surge",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "High Magic Caster",
+    "active": true,
+    "description": "<p><strong>Prerequisites</strong> High Magic Caster</p>\n<p>You may expend 1 additional PP when casting a spell to trigger a surge of magical energy. Choose one of the following effects (which has the focus trait) when you surge:</p>\n<p>- Increase the spell’s range by 50%</p>\n<p>- Increase the spell’s duration by 50%</p>\n<p>- Add a +2-class bonus to the spell’s Save DC</p>\n<p>- Add +1 die of damage if the spell deals damage</p>\n<p>If the casting of this spell triggers either a Spell Fumble or Magical Resonance, then such a check is made at disadvantage.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> an option in the spell's own <strong>Warp?</strong> dialog (Block 6's module metamagic, G1): <strong>+1 PP</strong>, one Focus use (Q132: one surge, one effect, until Refocus or daily preparation), choose one — range +50% (a range in feet), duration +50% (a number of rounds, minutes or hours), +2 class bonus to the Save DC (a spell with a save; it does not stack with another class bonus to it), or +1 die of damage (one die of the spell's damage). That cast's Spell Fumble and Resonance rolls have disadvantage (EA-M20: the higher kept). Offered only where the choice can apply; learned and innate casts, never an item's spell or a cantrip (Q94). The Focus use is spent when the cast pays its PP (Q96). A copy taken before 0.9.0 has no Focus trait: re-add it from the compendium to get its use. Its prerequisite is a High Magic caster; a background grant ignores prerequisites.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!MdJmAjNg6kShibBt"
+}

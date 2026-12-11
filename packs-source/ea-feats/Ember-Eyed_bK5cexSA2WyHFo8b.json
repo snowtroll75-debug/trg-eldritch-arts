@@ -1,0 +1,50 @@
+{
+  "_id": "bK5cexSA2WyHFo8b",
+  "name": "Ember Eyed",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 1 only",
+    "active": true,
+    "description": "<p><strong>EMBERKIN</strong></p>\n<p><strong>Prerequisites</strong> Level 1 only</p>\n<p><em>The elemental spark within your blood sharpens your sight, allowing you to pierce the deepest shadows with the clarity of flame.</em></p>\n<p>You gain darkvision, enabling you to see in complete darkness as easily as in dim light, though your vision in darkness is limited to shades of black and white.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> the core's <strong>Darkvision</strong> ability is granted with the feat; your sight uses the better of it and your race's Nightvision. \"Level 1 only\" is gated by the Racial Feat picker (Q57).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Emberkin",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "Darkvision",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 5,
+      "eaBookLine": 2384
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!bK5cexSA2WyHFo8b"
+}

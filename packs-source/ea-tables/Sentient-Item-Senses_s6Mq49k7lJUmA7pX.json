@@ -1,0 +1,153 @@
+{
+  "_id": "s6Mq49k7lJUmA7pX",
+  "name": "Sentient Item: Senses",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Senses, as printed in Eldritch Arts, Chapter 9 (Sentient Item Tables). Printed as a d6 over eight entries; rolled as a d8 (Q219).</p>",
+  "formula": "1d8",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "DWBGceQ6Bq4kijZF",
+      "type": "text",
+      "name": "Darkvision",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!s6Mq49k7lJUmA7pX.DWBGceQ6Bq4kijZF"
+    },
+    {
+      "_id": "lcZGiAJohmztK8Mm",
+      "type": "text",
+      "name": "Life Sense",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!s6Mq49k7lJUmA7pX.lcZGiAJohmztK8Mm"
+    },
+    {
+      "_id": "zBX3J4sOeCvUPc08",
+      "type": "text",
+      "name": "Nightvision",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!s6Mq49k7lJUmA7pX.zBX3J4sOeCvUPc08"
+    },
+    {
+      "_id": "8wx6OFFoSJRdlnnA",
+      "type": "text",
+      "name": "See Invisible",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!s6Mq49k7lJUmA7pX.8wx6OFFoSJRdlnnA"
+    },
+    {
+      "_id": "euNm6cnyo097rR0g",
+      "type": "text",
+      "name": "Sense Power",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!s6Mq49k7lJUmA7pX.euNm6cnyo097rR0g"
+    },
+    {
+      "_id": "EYApKy04kBKXFfXB",
+      "type": "text",
+      "name": "Scent",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!s6Mq49k7lJUmA7pX.EYApKy04kBKXFfXB"
+    },
+    {
+      "_id": "6VyLaoGL1hKtGFNT",
+      "type": "text",
+      "name": "Tremorsense",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!s6Mq49k7lJUmA7pX.6VyLaoGL1hKtGFNT"
+    },
+    {
+      "_id": "8926GrjOgOCQS0Tn",
+      "type": "text",
+      "name": "True Seeing",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!s6Mq49k7lJUmA7pX.8926GrjOgOCQS0Tn"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-eldritch-arts": {
+      "printedDie": "d6",
+      "line": 10567
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.694.0",
+    "createdTime": 1789516800000,
+    "modifiedTime": 1789516800000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!tables!s6Mq49k7lJUmA7pX"
+}

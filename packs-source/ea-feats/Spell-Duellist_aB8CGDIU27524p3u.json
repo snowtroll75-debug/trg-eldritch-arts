@@ -1,0 +1,68 @@
+{
+  "_id": "aB8CGDIU27524p3u",
+  "name": "Spell Duellist",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 2",
+    "active": true,
+    "description": "<p><strong>SPELLBLADE</strong></p>\n<p><strong>Prerequisites</strong> Level 2</p>\n<p><strong>Progression Requirements</strong> +10 levels.</p>\n<p><em>For you, combat is an art form where blade and spell are one. Each feint is a distraction for an incantation, each ward a setup for a riposte. Spell Duellists thrive in the clash of one-on-one combat, turning every missed strike into an opening for devastating counterattacks.</em></p>\n<p>You gain a +2-class bonus to rolls made to Identify Spells cast that you are aware of. Furthermore, you gain the Spellstrike Riposte action (see below).</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> +2 class to the core's Spell Recognition (identify a spell as it is cast), applied by itself. <em>Granted:</em> <strong>Spellstrike Riposte</strong> (see its card). Progression \"+10 levels.\": ten levels gained since you took this archetype (Q90, G8: the level is stamped when the feat is added; a character made before 0.9.0 passes open).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Spellblade",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "Spellstrike Riposte",
+    "grantedFeats": "",
+    "progressionRequirements": "+10 levels."
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "progressionSinceTaken": true,
+      "eaAutomation": "spellDuellist",
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Spell Duellist",
+          "scope": "Spell Recognition (Identify Spells) checks",
+          "auto": true,
+          "when": {
+            "actions": [
+              "spellRecognition"
+            ]
+          },
+          "value": 2,
+          "type": "class"
+        }
+      ],
+      "eaBlock": 6,
+      "eaBookLine": 3146
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!aB8CGDIU27524p3u"
+}

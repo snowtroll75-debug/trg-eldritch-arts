@@ -1,0 +1,51 @@
+{
+  "_id": "yqtITyLzpATkkxKA",
+  "name": "Spellthread Unbound",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BSB +12, Spellthread",
+    "active": true,
+    "description": "<p><strong>ADEPT METAMAGIC</strong></p>\n<p><strong>Prerequisites</strong> BSB +12, Spellthread</p>\n<p><em>The boundaries between magical traditions have become little more than lines on a page.</em></p>\n<p>When using the Spellthread feat, you may weave spells of different traditions.</p>\n<p><em>Partly automated (0.9.0, TRG Prime 3.684.0):</em> Spellthread's option offers spells of any tradition to weave, not only the first spell's. What Spellthread leaves to the GM is the GM's here too.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Adept, Metamagic",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "spellthreadUnbound",
+      "eaBlock": 6,
+      "eaBookLine": 4132
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!yqtITyLzpATkkxKA"
+}

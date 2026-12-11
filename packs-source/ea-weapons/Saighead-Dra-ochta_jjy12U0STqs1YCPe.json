@@ -1,0 +1,52 @@
+{
+  "_id": "jjy12U0STqs1YCPe",
+  "name": "Saighead Draíochta",
+  "img": "systems/trg-prime/assets/weapons/longbow.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 3,
+    "price": 90,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Deadly, Volley 30 ft, Versatile S, Range 80, Exotic",
+    "description": "<p><strong>SAIGHEAD DRAÍOCHTA (WITCHBOW)</strong></p>\n<p>A bow favoured by spellcasters, its limbs are inscribed with runes and bound with fine threads of silver or hair. It is said that arrows loosed from a Witchbow leave faint trails of light in their wake, as if guided by arcane power.</p>\n<p><em>Traits as printed:</em> Deadly, Volley 30 ft, Versatile S, Range 80.</p>",
+    "attackBonus": 0,
+    "damage": "1d8",
+    "damageType": "piercing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "80 ft",
+    "armourRending": 0,
+    "proficiency": "",
+    "fumbleDC": 10,
+    "attackMode": "missile",
+    "rangeIncrement": 80,
+    "group": "Bow",
+    "category": "Exotic",
+    "size": "medium",
+    "itemLevel": 1
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!jjy12U0STqs1YCPe"
+}

@@ -1,0 +1,51 @@
+{
+  "_id": "6C6p5SyVgbqxPC37",
+  "name": "Triggered Sigil",
+  "img": "modules/trg-eldritch-arts/assets/feats/class.png",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Linguistics 12 ranks, Runic Reservoir",
+    "active": true,
+    "description": "<p><strong>CLASS RUNEMAGE</strong></p>\n<p><em>The rune waits in silence until the exact instant for which it was written.</em></p>\n<p><strong>Prerequisites</strong> Linguistics 12 ranks, Runic Reservoir</p>\n<p>During your daily preparation, you may designate one of your Prepared Sigils as a Triggered Sigil and define a simple, observable trigger involving you, such as being struck, becoming the target of an attack, falling, or entering an area of fire.</p>\n<p>The stored spell must have a normal casting time of 2 AP or less and must be capable of legally targeting you or the creature responsible for the trigger. When the trigger occurs, you may activate the sigil as a Reaction. You still expend the spell’s normal PP and must satisfy its normal range, line of sight, target and other requirements.</p>\n<p>After activation the sigil fades normally. A Triggered Sigil that has not activated expires at your next daily preparation.</p>\n<p><em>Automated with a manual trigger (0.18.2; Graham's ruling A11-9):</em> during your daily preparation — once today's Prepared Sigils are inscribed, and before you cast a spell, enter combat or an hour passes — <strong>Use</strong> designates one as triggered: a spell of 2 AP or less that can target you or a creature, and a trigger. Being struck and becoming the target of an attack are detected, and you are asked; falling, entering fire and any other trigger are activated from the Use when they happen. Activation is your reaction and the sigil's cast — the spell's PP, range, line of sight and targets as normal — and respects the one-sigil-a-round rule. The sigil then fades as any sigil does (Living Script may reform it as a plain Prepared Sigil). An unused designation ends at your next daily preparation.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Runemage",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 11,
+      "eaSource": "Feat Additions",
+      "eaAutomation": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!6C6p5SyVgbqxPC37"
+}

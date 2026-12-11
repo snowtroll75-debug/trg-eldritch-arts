@@ -1,0 +1,333 @@
+{
+  "_id": "1YnMYGbY9vzSf0nR",
+  "name": "Sentient Item: Quirks",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Trait, as printed in Eldritch Arts, Chapter 9 (Sentient Item Tables). Printed under a second \"Aligned Trait\" header; its entries are quirks.</p>",
+  "formula": "1d20",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "kW8J2sDAO6BfQfo6",
+      "type": "text",
+      "name": "Demands a name be spoken each dawn",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!1YnMYGbY9vzSf0nR.kW8J2sDAO6BfQfo6"
+    },
+    {
+      "_id": "N8PqXFDO1bxtVpVE",
+      "type": "text",
+      "name": "Refuses to be sheathed near undead",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!1YnMYGbY9vzSf0nR.N8PqXFDO1bxtVpVE"
+    },
+    {
+      "_id": "lz9vbuhDWj4d6OBY",
+      "type": "text",
+      "name": "Insists on fair payment for services rendered",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!1YnMYGbY9vzSf0nR.lz9vbuhDWj4d6OBY"
+    },
+    {
+      "_id": "mZalZrJEWHy6uXS3",
+      "type": "text",
+      "name": "Glows when lies are spoken",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!1YnMYGbY9vzSf0nR.mZalZrJEWHy6uXS3"
+    },
+    {
+      "_id": "CNhgsFCPRJVvpJhM",
+      "type": "text",
+      "name": "Hums near ley lines (audible)",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!1YnMYGbY9vzSf0nR.CNhgsFCPRJVvpJhM"
+    },
+    {
+      "_id": "ZhBunc7G88KOVmMD",
+      "type": "text",
+      "name": "Jealous of other magic items",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!1YnMYGbY9vzSf0nR.ZhBunc7G88KOVmMD"
+    },
+    {
+      "_id": "TGHG0Pa710xxeINH",
+      "type": "text",
+      "name": "Collect secrets; wants you to trade one",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!1YnMYGbY9vzSf0nR.TGHG0Pa710xxeINH"
+    },
+    {
+      "_id": "ZN6XBuksgOWfmEsE",
+      "type": "text",
+      "name": "Speaks only in rhyme/proverbs",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!1YnMYGbY9vzSf0nR.ZN6XBuksgOWfmEsE"
+    },
+    {
+      "_id": "YatFU4i2RMwDShbw",
+      "type": "text",
+      "name": "Requires weekly offering (oil, blood, incense)",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!1YnMYGbY9vzSf0nR.YatFU4i2RMwDShbw"
+    },
+    {
+      "_id": "9hJwM9FTiwKT2b2H",
+      "type": "text",
+      "name": "Falls silent during eclipses/new moon",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!1YnMYGbY9vzSf0nR.9hJwM9FTiwKT2b2H"
+    },
+    {
+      "_id": "d8iUSeI8FtpRqCL3",
+      "type": "text",
+      "name": "Echoes former wielder’s voice at random",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!1YnMYGbY9vzSf0nR.d8iUSeI8FtpRqCL3"
+    },
+    {
+      "_id": "3isFmSmzMBEF7Qaq",
+      "type": "text",
+      "name": "Dislikes water; penalties while submerged",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!1YnMYGbY9vzSf0nR.3isFmSmzMBEF7Qaq"
+    },
+    {
+      "_id": "IPM5mJVHKGyiq81c",
+      "type": "text",
+      "name": "Will not strike the helpless",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!1YnMYGbY9vzSf0nR.IPM5mJVHKGyiq81c"
+    },
+    {
+      "_id": "204ViWmoCLs3Ip5l",
+      "type": "text",
+      "name": "Compels mercy—or cruelty—on surrender",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!1YnMYGbY9vzSf0nR.204ViWmoCLs3Ip5l"
+    },
+    {
+      "_id": "CTbuD8HuqtnzFLKA",
+      "type": "text",
+      "name": "Keeps count of foes slain aloud",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!1YnMYGbY9vzSf0nR.CTbuD8HuqtnzFLKA"
+    },
+    {
+      "_id": "ppzJBNObBwt5Hwj5",
+      "type": "text",
+      "name": "Projects the scent of ozone or roses",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!1YnMYGbY9vzSf0nR.ppzJBNObBwt5Hwj5"
+    },
+    {
+      "_id": "KsTehFdw38eSmU2d",
+      "type": "text",
+      "name": "Laughs when critting; sulks on misses",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!1YnMYGbY9vzSf0nR.KsTehFdw38eSmU2d"
+    },
+    {
+      "_id": "16L5ImqPUZAuAKWj",
+      "type": "text",
+      "name": "Seeks an ancient place/person repeatedly",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!1YnMYGbY9vzSf0nR.16L5ImqPUZAuAKWj"
+    },
+    {
+      "_id": "IZ6nz0ds21d38MP7",
+      "type": "text",
+      "name": "Warns of betrayal… sometimes falsely",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!1YnMYGbY9vzSf0nR.IZ6nz0ds21d38MP7"
+    },
+    {
+      "_id": "u53mFOyhlLDv00pK",
+      "type": "text",
+      "name": "Occasionally swaps memories with wielder in dreams",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!1YnMYGbY9vzSf0nR.u53mFOyhlLDv00pK"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-eldritch-arts": {
+      "printedDie": "d20",
+      "line": 10613
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.694.0",
+    "createdTime": 1789516800000,
+    "modifiedTime": 1789516800000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!tables!1YnMYGbY9vzSf0nR"
+}

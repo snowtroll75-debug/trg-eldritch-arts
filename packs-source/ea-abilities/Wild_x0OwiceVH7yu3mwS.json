@@ -1,0 +1,61 @@
+{
+  "_id": "x0OwiceVH7yu3mwS",
+  "name": "Wild",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Sorcerer 1st level",
+    "active": true,
+    "description": "<p>Sometimes an individual will be imbued with more magic than they can handle. With these individuals they have been exposed to the raw forces of chaos, the very primordial energies that flow through the multiverse.</p>\n<p>You are one of these individuals. Perhaps your power is the result of the tampering of a powerful fey or demon. Perhaps you were born in the vicinity of an earth node or ley line, or perhaps there is simply no explanation as to how you received your power.</p>\n<p><strong>KEY ABILITY SCORE</strong></p>\n<p>Charisma (min +2), Dexterity, Constitution</p>\n<p><strong>BONUS SKILLS</strong></p>\n<p>Your birthright skills are Perform and Acrobatics. Whenever you make a check on either of these two skills, your eyes glow with a faint white light.</p>\n<p><strong>WILD POWER</strong></p>\n<p>You hold more magical power than other Sorcerer and gain an additional +1 PP per level.</p>\n<p>Unfortunately, you are often prone to surges of power which you simply cannot control. Whenever you cast a spell of PP 2 or greater and roll an unmodified 13, you must roll on the Wild Surge table (see chapter 7).</p>\n<p><strong>SPECIALIST SPELL</strong></p>\n<p>Due to the chaotic nature of your power, you gain a random PP 1, specialist spell (from any class) each day during your daily preparation.</p>\n<p><strong>TRADITION SPELLS</strong></p>\n<p>These spells may be selected from any tradition.</p>\n<p><strong>ADDITIONAL SPELLS</strong></p>\n<p>Your magic is wild and uncontrolled, and it is for this reason that your power can manifest in all manner of ways. Unlike other Sorcerers, you do not gain a specific spell when reaching key levels. Instead, you gain random spells at these levels. At 1<sup>st</sup> level and then every two levels thereafter (until level 15), you add a random spell to your spell repertoire of the required level. To determine the magical tradition of each spell, you must first roll a d20 and consult the following table:</p>\n<p>Once the spell tradition has been determined your GM will provide of a list of available spells of the appropriate PP and tradition for you to determine which spell is added to your repertoire.</p>\n<p>These spells are in addition to any spells that you select with your class picks and don’t count towards your total of spells known</p><p>D20 roll — Magical Tradition</p>\n<p>1-5 — Arcane</p>\n<p>6-10 — Divinity</p>\n<p>11-15 — Ethereal</p>\n<p>16-20 — Verdant</p>\n<p>SORCERER TABLE —  —  —  —  —  —  —  —  —  —</p>\n<p>Level — BAB — BDB — Fort — Ref — Will — Bonus Feats — Caster Level — PP — BSB —</p>\n<p>1st — 0 — 0 — 0 — 0 — 6 — 0 — 1 — 6 — 1 —</p>\n<p>2nd — 1 — 1 — 1 — 1 — 7 — 0 — 2 — 12 — 2 —</p>\n<p>3rd — 1 — 1 — 2 — 2 — 8 — 0 — 3 — 18 — 3 —</p>\n<p>4th — 2 — 2 — 3 — 3 — 9 — 0 — 4 — 24 — 4 —</p>\n<p>5th — 2 — 2 — 4 — 4 — 10 — 1 — 5 — 30 — 5 —</p>\n<p>6th — 3 — 3 — 5 — 5 — 11 — 1 — 6 — 36 — 6 —</p>\n<p>7th — 3 — 3 — 6 — 6 — 12 — 1 — 7 — 42 — 7 —</p>\n<p>8th — 4 — 4 — 7 — 7 — 13 — 1 — 8 — 48 — 8 —</p>\n<p>9th — 4 — 4 — 8 — 8 — 14 — 1 — 9 — 54 — 9 —</p>\n<p>10th — 5 — 5 — 9 — 9 — 15 — 2 — 10 — 60 — 10 —</p>\n<p>11th — 5 — 5 — 10 — 10 — 16 — 2 — 11 — 66 — 11 —</p>\n<p>12th — 6 — 6 — 11 — 11 — 17 — 2 — 12 — 72 — 12 —</p>\n<p>13th — 6 — 6 — 12 — 12 — 18 — 2 — 13 — 78 — 13 —</p>\n<p>14th — 7 — 7 — 13 — 13 — 19 — 2 — 14 — 84 — 14 —</p>\n<p>15th — 7 — 7 — 14 — 14 — 20 — 3 — 15 — 90 — 15 —</p>\n<p>16th — 8 — 8 — 15 — 15 — 21 — 3 — 16 — 96 — 16 —</p>\n<p>17th — 8 — 8 — 16 — 16 — 22 — 3 — 17 — 102 — 17 —</p>\n<p>18th — 9 — 9 — 17 — 17 — 23 — 3 — 18 — 108 — 18 —</p>\n<p>19th — 9 — 9 — 18 — 18 — 24 — 3 — 19 — 114 — 19 —</p>\n<p>20th — 10 — 10 — 19 — 19 — 25 — 4 — 20 — 120 — 20 —</p>\n<p><em>Automated (0.5.0, TRG Prime 3.680.0):</em> Charisma is your magical ability; your birthright spells may be of any tradition, and you have no single tradition of your own. Perform and Acrobatics are class skills. Your additional spells and your daily specialist spell are rolled for you (see Wild Power).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Sorcerer",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "Wild Power",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Sorcerer",
+        "level": 1
+      },
+      "classMagic": {
+        "ability": "charisma",
+        "tradition": "",
+        "tracks": {
+          "birthright": "any"
+        }
+      },
+      "classSkills": [
+        "Perform",
+        "Acrobatics"
+      ],
+      "eaBirthright": "Wild"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!x0OwiceVH7yu3mwS"
+}

@@ -1,0 +1,51 @@
+{
+  "_id": "4hyOBwA16gB6WEHK",
+  "name": "Forbidden Lore",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BSB +10",
+    "active": true,
+    "description": "<p><strong>WITCH</strong></p>\n<p><strong>Prerequisites</strong> BSB +10</p>\n<p>You can learn and develop a single spell from either the Arcane or Divinity tradition and add it to your repertoire.</p>\n<p><em>Automated (0.9.0):</em> press <strong>Use</strong> once to choose your spell: any Arcane or Divinity spell (not a specialist spell, a hex or a cantrip) whose base PP is no higher than your caster level + 1. It is added to your repertoire outside your picks and leaves with the feat. It is cast as High Magic (Graham's Q99): the copy carries the Highmagic trait. To change it, delete the spell and press Use again.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Witch",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "forbiddenLore",
+      "eaBlock": 6,
+      "eaBookLine": 3546
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!4hyOBwA16gB6WEHK"
+}

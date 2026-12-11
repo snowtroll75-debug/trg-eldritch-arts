@@ -1,0 +1,51 @@
+{
+  "_id": "Iy5K9KVjDGtE01kL",
+  "name": "Elemental Step",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5",
+    "active": true,
+    "description": "<p><strong>CONCENTRATE EMBERKIN FOCUS TELEPORTATION</strong></p>\n<p><strong>Prerequisites</strong> Level 5</p>\n<p><strong>Action</strong> 1 AP</p>\n<p><em>With a flicker of will and a surge of elemental resonance, your body dissolves into pure energy—flame, mist, stone dust, or lightning spark—vanishing from one point and reforming in another with supernatural grace.</em></p>\n<p>You may teleport up to your land speed into an unoccupied space you can see, leaving behind a visual trail of your elemental energy. This movement does not provoke attacks of opportunity.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> <strong>Use</strong> (1 AP in combat; its Focus use) asks you to click where you teleport, up to your land speed. The core refuses an occupied end square, and a refused teleport spends nothing. The Teleportation trait's once a turn is the core's. A teleport provokes no attacks of opportunity; that the space is one you can see is yours to keep.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Emberkin",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Concentrate, Focus, Teleportation",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "elementalStep",
+      "eaBlock": 5,
+      "eaBookLine": 2362
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Iy5K9KVjDGtE01kL"
+}

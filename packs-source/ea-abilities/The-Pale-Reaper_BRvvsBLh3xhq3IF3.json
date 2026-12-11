@@ -1,0 +1,70 @@
+{
+  "_id": "BRvvsBLh3xhq3IF3",
+  "name": "The Pale Reaper",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Warlock 1st level",
+    "active": true,
+    "description": "<p>The Pale Reaper is a deathly figure from the realm of Hades, embodying the inevitability of death and decay. It moves in the shadow of mortality, wielding the power to sever life from the living. Warlocks who bond with the Pale Reaper gain control over life-draining magic and the fear of death.</p>\n<p><strong>BONUS SKILLS</strong></p>\n<p>Intimidate & Religion.</p>\n<p><strong>REAPER’S TOUCH</strong></p>\n<p>When using Xithra, you may choose to inflict essence damage instead of mental. Furthermore, once per day, when you use your Xithra, you may infuse it with a fear spell, which the target must make a saving throw to avoid (as detailed in the spells description). This effect only applies if the initial blast hits.</p>\n<p><strong>AVAILABLE SPELLS</strong></p>\n<p>Any spells from the Divinity or Ethereal traditions. You are treated as one level higher when using spells with either the Fear trait or of the Soul school.</p>\n<p><em>Automated (0.7.0, TRG Prime 3.682.0):</em> Intimidate and Religion are class skills. Xithra may deal essence damage instead of mental, chosen at each use. Once a day, when Xithra hits, you are asked: cast Fear on the target at 0 AP, as an innate spell at your innate level and DC (its save as the spell's). The rider is spent until your next daily preparation, and its spell is cast at its base PP (Q41); the innate level limit does not refuse it. <strong>Your spells</strong> (press Use): from the Divinity and Ethereal traditions, base PP no higher than your level + 1. <strong>+1 level</strong> (TRG Prime 3.682.0's innate level bonus) with a spell carrying the Fear or Soul trait or school: its innate attack, DC, free warp budget and PP limit.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warlock",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Warlock",
+        "level": 1
+      },
+      "classSkills": [
+        "Intimidate",
+        "Religion"
+      ],
+      "eaBondedSoul": {
+        "name": "The Pale Reaper",
+        "damageType": "essence",
+        "traditions": [
+          "divinity",
+          "ethereal"
+        ],
+        "levelTraits": [
+          "fear",
+          "soul"
+        ],
+        "rider": {
+          "kind": "cast",
+          "spell": "Fear",
+          "onHit": true
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!BRvvsBLh3xhq3IF3"
+}

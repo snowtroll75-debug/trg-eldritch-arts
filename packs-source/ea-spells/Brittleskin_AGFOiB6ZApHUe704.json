@@ -1,0 +1,119 @@
+{
+  "_id": "AGFOiB6ZApHUe704",
+  "name": "Brittleskin",
+  "img": "systems/trg-prime/assets/spells/warding.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 0,
+    "castAP": 1,
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "1 round",
+    "defence": "",
+    "baseDamage": "1d4",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [
+      {
+        "threshold": 4,
+        "recurring": true,
+        "damageDice": "",
+        "saveDC": 0,
+        "attack": 0,
+        "text": "the DR increases by 1 and the damage increases by 1d4.",
+        "rows": [
+          {
+            "match": {
+              "kind": "bonus",
+              "slot": "dr"
+            },
+            "add": {
+              "value": 1
+            }
+          },
+          {
+            "match": {
+              "kind": "thorns"
+            },
+            "add": {
+              "damage": "1d4"
+            }
+          }
+        ]
+      }
+    ],
+    "effects": [
+      {
+        "kind": "bonus",
+        "target": "self",
+        "slot": "dr",
+        "bonusType": "status",
+        "value": 1,
+        "duration": "until the start of your next turn"
+      },
+      {
+        "kind": "thorns",
+        "target": "self",
+        "label": "Brittleskin",
+        "damage": "1d4",
+        "damageType": "piercing",
+        "save": {
+          "key": "fortitude",
+          "dc": "spell"
+        },
+        "reachFeet": 100,
+        "duration": "until the start of your next turn"
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": false,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Cantrip, Warding, Utility",
+    "description": "<p><strong>CANTRIP WARDING UTILITY</strong></p>\n<p><strong>Tradition</strong> verdant</p>\n<p><strong>Cast</strong> 1 AP (verbal)</p>\n<p><strong>Duration</strong> 1 round</p>\n<p><strong>Base Damage</strong> 1d4</p>\n<p>Your skin momentarily hardens into a rough bark-like texture lined with thorny bristles. Until the start of your next turn, you gain +1 DR and any creature that hits you with a melee Strike takes 1d4 piercing damage (basic Fort).</p>\n<p>CASTER LEVEL MODIFICATIONS</p>\n<p><strong>CL 4+:</strong> the DR increases by 1 and the damage increases by 1d4.</p>\n<p><em>Automated (0.10.0, TRG Prime 3.685.0):</em> until the start of your next turn you gain +1 DR (a status bonus, as the core's Iron Body writes DR), and any creature that hits you with a melee Strike, at any reach, rolls a basic Fortitude save at your Save DC against 1d4 piercing damage (the core's thorns, H1). At CL 4 and every 4 levels after, the DR rises by 1 and the damage by 1d4 (H2).</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "brittleskin"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!AGFOiB6ZApHUe704"
+}

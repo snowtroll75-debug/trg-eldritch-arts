@@ -1,0 +1,153 @@
+{
+  "_id": "wyI8mdRjm9TUG53P",
+  "name": "Sentient Item: Communication",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Communication Type, as printed in Eldritch Arts, Chapter 9 (Sentient Item Tables).</p>",
+  "formula": "1d8",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "md6PGXzFXhVQgWkL",
+      "type": "text",
+      "name": "Dream-whispers",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!wyI8mdRjm9TUG53P.md6PGXzFXhVQgWkL"
+    },
+    {
+      "_id": "s2o52R0HSt3Y5nNr",
+      "type": "text",
+      "name": "Empathic",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!wyI8mdRjm9TUG53P.s2o52R0HSt3Y5nNr"
+    },
+    {
+      "_id": "Ri5Fh9XkqQUd4xah",
+      "type": "text",
+      "name": "Pulse of light/heat/cold",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!wyI8mdRjm9TUG53P.Ri5Fh9XkqQUd4xah"
+    },
+    {
+      "_id": "D68gGt1vMl9P2orl",
+      "type": "text",
+      "name": "Runes writing/glow",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!wyI8mdRjm9TUG53P.D68gGt1vMl9P2orl"
+    },
+    {
+      "_id": "oGMCp5GVgOGVAG8S",
+      "type": "text",
+      "name": "Singing/chanting",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!wyI8mdRjm9TUG53P.oGMCp5GVgOGVAG8S"
+    },
+    {
+      "_id": "eXfeOpaC9oTuzoHu",
+      "type": "text",
+      "name": "Speech",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!wyI8mdRjm9TUG53P.eXfeOpaC9oTuzoHu"
+    },
+    {
+      "_id": "Iqo34vocdSI4wDAp",
+      "type": "text",
+      "name": "Telepathy",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!wyI8mdRjm9TUG53P.Iqo34vocdSI4wDAp"
+    },
+    {
+      "_id": "vIVUnw8Uqiqwf4NL",
+      "type": "text",
+      "name": "Visions",
+      "description": "",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!wyI8mdRjm9TUG53P.vIVUnw8Uqiqwf4NL"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-eldritch-arts": {
+      "printedDie": "d8",
+      "line": 10559
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.694.0",
+    "createdTime": 1789516800000,
+    "modifiedTime": 1789516800000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!tables!wyI8mdRjm9TUG53P"
+}

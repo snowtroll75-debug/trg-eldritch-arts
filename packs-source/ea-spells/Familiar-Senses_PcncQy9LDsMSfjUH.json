@@ -1,0 +1,84 @@
+{
+  "_id": "PcncQy9LDsMSfjUH",
+  "name": "Familiar Senses",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 3,
+    "castAP": 3,
+    "range": "500 feet",
+    "area": "",
+    "targets": "your familiar",
+    "duration": "10 minutes (S)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "One of your senses is linked to your familiar's; checks with it use the familiar's skill bonus, and you may Aid. Kept by hand."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "use an additional sense of the targets.",
+        "mods": {}
+      },
+      {
+        "ppCost": 2,
+        "text": "increase the range to 1 mile.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Hex, Mental, Scrying, Utility",
+    "description": "<p><strong>HEX MENTAL SCRYING UTILITY</strong></p>\n<p><strong>Cast</strong> 3 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 500 feet</p>\n<p><strong>Targets</strong> your familiar</p>\n<p><strong>Duration</strong> 10 minutes (S)</p>\n<p>When you invoke this hex you link one of your senses (chosen at the time of casting) to your familiar. You lose that sense for the duration of the hex but may use a sustain action each round to use the sense as if you were your familiar, sensing anything that your familiar does with the sense. All checks made whilst the sense is linked are made using the Familiars skill bonus, but you may make an Aid check to assist. Any penalty from the assist check is ignored.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> use an additional sense of the targets.</p>\n<p><strong>+2 PP:</strong> increase the range to 1 mile.</p>\n<p><em>Not automated:</em> the linked sense is the table's; roll its checks on the familiar's sheet. The duration is 10 minutes (S) (m150).</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaHex": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!PcncQy9LDsMSfjUH"
+}

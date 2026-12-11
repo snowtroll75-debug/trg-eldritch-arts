@@ -1,0 +1,51 @@
+{
+  "_id": "CxSauFGuHWiIpUb1",
+  "name": "Runic Overload",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Linguistics 14 ranks, Glyph Shatter",
+    "active": true,
+    "description": "<p><strong>FOCUS FORCE RUNEBREAKER SAVE</strong></p>\n<p><strong>Prerequisites</strong> Linguistics 14 ranks, Glyph Shatter</p>\n<p><em>The more power you absorb, the closer you come to detonation — and you have learned to weaponize that dangerous edge.</em></p>\n<p>When you release a spell stored in your Storing Rune, you may choose to overload it. Doing so increases its effective PP by +2 and adds 1d6 force damage per 2 PP to all targets hit (basic Will).</p>\n<p>After overloading, you take 1d6 backlash damage per 2 PP (basic Fort) of the spell as the unstable rune burns across your skin.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0, G16):</em> releasing a spell from your Storing Rune offers <strong>Overload</strong> on the Casting Conditions prompt while this Focus use is ready. Taken, the released spell counts 2 PP higher (Q116; it buys no warp): its Save DC +2 and its Casting DC +3; once it has settled, every creature it hit (its spell attack) or made save rolls a basic Will save against your Spell DC for 1d6 force per 2 PP, and you roll a basic Fortitude save against your own Spell DC for the same backlash. The Focus use is spent; Refocus restores it. <em>Not reached:</em> a per-PP rider of the spell itself (a damage or healing rider that reads its PP) still reads its PP as stored — the core has no cast-option PP shift for a stored release.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus, Force, Runebreaker, Save",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "runicOverload",
+      "eaBlock": 6,
+      "eaBookLine": 3998
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!CxSauFGuHWiIpUb1"
+}

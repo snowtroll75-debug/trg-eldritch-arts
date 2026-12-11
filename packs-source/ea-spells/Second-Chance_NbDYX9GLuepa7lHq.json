@@ -1,0 +1,73 @@
+{
+  "_id": "NbDYX9GLuepa7lHq",
+  "name": "Second Chance",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 3,
+    "castAP": "Reaction",
+    "range": "60 feet",
+    "area": "",
+    "targets": "one ally",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "An ally within 60 feet that fails an attack check, saving throw or skill check rerolls and takes the second result. Immune for 1 hour after."
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": false,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Fortune, Hex, Utility",
+    "description": "<p><strong>FORTUNE HEX UTILITY</strong></p>\n<p><strong>Cast</strong> R (verbal)</p>\n<p><strong>Trigger</strong> an ally fails a check</p>\n<p><strong>Range</strong> 60 feet</p>\n<p><strong>Targets</strong> one ally</p>\n<p>When an ally that you are aware of fails an attack check, saving throw or skill check within the range of the hex, you may invoke it to allow them to reroll. The target must take the result of the 2<sup>nd</sup> check which cannot be modified further or rerolled using any other affect.</p>\n<p>After using this hex, the target is immune to its effects for 1 hour.</p>\n<p><em>Automated (0.6.0, TRG Prime 3.681.0):</em> when an ally within 60 feet misses with an attack, or fails (Failure or worse, Q26) a saving throw or skill check, you are asked (your player, else the GM; 30 seconds). Yes casts this hex as your reaction, with its casting check and PP; once it is cast they reroll: fresh dice under the same modifiers less any Conviction die (Q27), and the second result is locked against every other effect. They are then immune to Second Chance for an hour (Q30).</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaHex": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!NbDYX9GLuepa7lHq"
+}

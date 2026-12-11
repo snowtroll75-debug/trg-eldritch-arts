@@ -1,0 +1,51 @@
+{
+  "_id": "EgFv0cvVVVHDRRK6",
+  "name": "Damaging Gambit",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Sense Motive 10 ranks",
+    "active": true,
+    "description": "<p><strong>FATESPINNER</strong></p>\n<p><strong>Prerequisites</strong> Sense Motive 10 ranks</p>\n<p><em>You gamble with the threads of fate, channelling their power into a decisive strike.</em></p>\n<p>When casting a spell with the attack trait, you may choose to expend a conviction point to gain advantage on the attack element of the check.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> when you cast a spell with an attack (its casting check is its attack) and you may spend a conviction point (one a round in combat), you are asked before the roll: yes spends it and the check has advantage — the one roll, so it helps the casting degree too (Q111).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Fatespinner",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "damagingGambit",
+      "eaBlock": 6,
+      "eaBookLine": 3362
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!EgFv0cvVVVHDRRK6"
+}

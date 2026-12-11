@@ -1,0 +1,53 @@
+{
+  "_id": "fuetJQ15w6i6VJat",
+  "name": "Void Pact",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>WARLOCK WITCH</strong></p>\n<p><strong>Progression Requirements</strong> +10 levels</p>\n<p><em>Your patron is a power from the far void — an alien star, a vast nothingness, or a forgotten cosmic hunger. You are granted knowledge no mortal mind should hold.</em></p>\n<p>You may add Dark Tendrils to your spell repertoire. Furthermore, you gain Darkvision. Finally, when a creature gets a critical or higher result against one of your spells, you gain a +2-circumstance bonus to your DB until the beginning of your next turn.</p>\n<p>If you already have Darkvision, its range is increased by 30-ft.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> <strong>Dark Tendrils</strong> is granted on taking the Pact: a Warlock's copy becomes an innate spell with the Focus trait, cast with Charisma (the Warlock's own picks' rule, Q37), counted as High Magic; a Witch's is a repertoire spell outside her picks, cast as High Magic as every spell of hers is (Graham's ruling, 4 November 2026) (delete it if you do not want it: \"may\"). The core's <strong>Darkvision</strong> is granted. If you already have Darkvision from anything else (now or later), the feat adds 30 ft to it (G13), and not to the copy it granted itself. When a creature's save against one of your spells is a Critical or better, you gain +2 circumstance to DB until the start of your next turn (1 round out of combat). You may hold only one Pact (Q92). The progression line \"+10 levels\" is read as ten levels gained since you took this archetype (Q90): until then no other archetype is offered. A character who took it before 0.9.0 carries no stamp and passes open.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Warlock, Witch",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Dark Tendrils",
+    "grantedAbilities": "Darkvision",
+    "grantedFeats": "",
+    "progressionRequirements": "+10 levels"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "progressionSinceTaken": true,
+      "eaAutomation": "voidPact",
+      "eaBlock": 6,
+      "eaBookLine": 3192
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!fuetJQ15w6i6VJat"
+}

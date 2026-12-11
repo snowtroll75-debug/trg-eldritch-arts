@@ -1,0 +1,94 @@
+{
+  "_id": "T3OOLWNNGYmDPvje",
+  "name": "Orb of the Shattered Veils",
+  "img": "icons/svg/lightning.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 4,
+    "price": 11250,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Highmagic, Invested, Orb",
+    "description": "<p><strong>ORB OF THE SHATTERED VEILS</strong> (HIGHMAGIC, INVESTED, ORB)</p>\n<p><strong>Level</strong> 11; <strong>Price</strong> 11,250 gp; <strong>Usage</strong> held in 1 hand; <strong>Weight</strong> 4 lbs; <strong>Activate</strong> Cast a Spell; <strong>Effect</strong> You expend the required PP to cast a spell from its list.</p>\n<p><em>This orb is a sphere of cracked violet crystal; its fractures filled with silvery motes that shift as though alive. It hums faintly when near ley lines, and its light dims in the presence of planar instability.</em></p>\n<p>The orb grants you a +2-item bonus to all checks related to ley lines.</p>\n<p>Furthermore, when you get a critical result using the Tap Ley Line (Power Manipulation) action, you gain the effects of a See Invisible spell (with the +4 PP warping option) for 10 minutes.</p>\n<p><strong>Spells</strong> <em>Decoherence (0), Leyline Burst (4), See Invisible (4), Planar Anchor (8)</em></p>\n<p><strong>Power Points</strong> 33</p>\n<p><strong>Craft Requirements</strong> Supply one casting of all listed spells at the indicated PP cost.</p>\n<p><em>Automated (0.15.0, TRG Prime 3.690.0):</em> A Critical Tap Ley Line while it holds 3 PP or more: See Invisible with its +4 PP warp (invisible creatures seen clearly) for 10 minutes.</p>",
+    "slot": "",
+    "uses": 33,
+    "itemSize": "medium",
+    "itemLevel": 11,
+    "heldHands": 1,
+    "formulae": "",
+    "spellbookContainer": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "chargedItem": {
+        "kind": "orb",
+        "maximumPP": 33,
+        "flexible": false,
+        "recharge": 0,
+        "printedRecharge": 0,
+        "printedPowerPoints": 33,
+        "correctedFromPrinted": false,
+        "spells": [
+          {
+            "name": "Decoherence",
+            "pp": 0
+          },
+          {
+            "name": "Leyline Burst",
+            "pp": 4
+          },
+          {
+            "name": "See Invisible",
+            "pp": 4
+          },
+          {
+            "name": "Planar Anchor",
+            "pp": 8
+          }
+        ]
+      },
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "value": 2,
+          "type": "item",
+          "label": "Orb of the Shattered Veils (ley lines)",
+          "scope": "Ley Sense, Tap Ley Line and Channel Ley Line, while held",
+          "when": {
+            "actions": [
+              "leySense",
+              "tapLeyLine",
+              "channelLeyLine"
+            ]
+          },
+          "auto": true
+        }
+      ]
+    },
+    "trg-eldritch-arts": {
+      "charged9c": "ORB OF THE SHATTERED VEILS"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.690.0",
+    "createdTime": 1785700000000,
+    "modifiedTime": 1785700000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!T3OOLWNNGYmDPvje"
+}

@@ -1,0 +1,160 @@
+{
+  "_id": "ItNWhjRyqkFVCRfG",
+  "name": "Bubble Buffet",
+  "img": "systems/trg-prime/assets/spells/shadow.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 4,
+    "castAP": 2,
+    "range": "30 feet",
+    "area": "10-foot radius",
+    "targets": "",
+    "duration": "1 minute",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "turnLadder",
+        "target": "area",
+        "save": "will",
+        "on": "casterTurnStart",
+        "atCast": true,
+        "replace": "worse",
+        "stopAt": "failure",
+        "degrees": {
+          "heroic": {
+            "unaffected": true
+          },
+          "critical": {
+            "unaffected": true
+          },
+          "success": {
+            "rows": [
+              {
+                "kind": "bonus",
+                "target": "targets",
+                "slots": [
+                  "attack",
+                  "allSkills",
+                  "fortitude",
+                  "reflex",
+                  "will",
+                  "spellcraft"
+                ],
+                "bonusType": "status",
+                "value": -1,
+                "name": "Distracted",
+                "refresh": true,
+                "duration": "until the end of its next turn"
+              }
+            ]
+          },
+          "partial": {
+            "rows": [
+              {
+                "kind": "bonus",
+                "target": "targets",
+                "slots": [
+                  "attack",
+                  "allSkills",
+                  "fortitude",
+                  "reflex",
+                  "will",
+                  "spellcraft"
+                ],
+                "bonusType": "status",
+                "value": -1,
+                "name": "Distracted",
+                "refresh": true
+              }
+            ]
+          },
+          "failure": {
+            "rows": [
+              {
+                "kind": "condition",
+                "target": "targets",
+                "condition": "fixated"
+              }
+            ]
+          },
+          "fumble": {
+            "rows": [
+              {
+                "kind": "condition",
+                "target": "targets",
+                "condition": "fixated"
+              },
+              {
+                "kind": "condition",
+                "target": "targets",
+                "condition": "slowed",
+                "value": 1
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 4,
+        "text": "increase the duration of the spell to 10 minutes.",
+        "mods": {
+          "durationText": "10 minutes"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Olfactory, Save, Shadow",
+    "description": "<p><strong>OLFACTORY SAVE SHADOW</strong></p>\n<p><strong>Tradition</strong> arcane, ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 30 feet</p>\n<p><strong>Area</strong> 10-foot radius</p>\n<p><strong>Duration</strong> 1 minute</p>\n<p><strong>Saving Throw</strong> Will</p>\n<p>You conjure a floating mass of bubbles that smells deliciously of various foods, enticing nearby creatures. When the spell is cast and at the beginning of each of your turns, the bubbles burst, releasing fragrant aromas and tiny, harmless food-shaped puffs (pies, loaves of bread, roasted meats, etc.). Creatures within the spells radius must make a Will save:</p>\n<p><strong>Critical</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target is distracted until the end of their next turn.</p>\n<p><strong>Partial</strong> The target is distracted for the duration of the spell.</p>\n<p><strong>Failure</strong> The target becomes obsessed with the bubbles and gains the fixated condition for the duration of the spell.</p>\n<p><strong>Fumble</strong> As failure, but the target is also slowed 1 for the duration.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+4 PP:</strong> increase the duration of the spell to 10 minutes.</p>\n<p><em>Automated (0.10.0, TRG Prime 3.685.0):</em> at the cast and at the start of each of your turns, every creature in the 10-foot radius rolls a Will save at your Save DC (H3b): Critical unaffected; Success <strong>Distracted</strong> until the end of its next turn; Partial Distracted for the spell's duration; Failure fixated for the duration; Fumble fixated and slowed 1. As ruled (m100), a creature that has failed rolls no more, and a later worse result replaces a better one. Distracted is −1 status to attack checks, skill checks, saving throws and casting checks (Q157). The +4 PP option: 10 minutes.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "bubbleBuffet"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ItNWhjRyqkFVCRfG"
+}

@@ -1,0 +1,51 @@
+{
+  "_id": "gapjhtWGtAO5sFh4",
+  "name": "Symbiotic Witch",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BSB +4",
+    "active": true,
+    "description": "<p><strong>WITCH</strong></p>\n<p><strong>Prerequisites</strong> BSB +4</p>\n<p><em>The magical link between you and your familiar runs deep. It can now act as an extension of your will, casting spells and sustaining your hexes with ease.</em></p>\n<p>Once per day, you may use your familiar as a conduit to cast any spell of 4 PP or less, even if your familiar is out of sight. Additionally, your familiar can sustain any one spell you cast without needing you to concentrate on it.</p>\n<p><em>Partly automated (0.9.0, TRG Prime 3.684.0, G24):</em> <strong>Use</strong>, then choose: <strong>Cast through your familiar</strong> (once a day) — one of your spells of base PP 4 or less, cast as usual, its range and area measured from your familiar's token, seen or not. <strong>Sustain</strong> — hand one sustained spell to your familiar: you no longer Sustain it and may recover PP; damage to the familiar asks your Spell Concentration check; its death ends the spell at your next turn (Q137). One spell at a time; Use again takes it back. <em>Partly:</em> warps that take the conduit's cast above 4 PP are not refused by the system (it checks the base PP only); the card names a cast that went over, for the GM.</p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Witch",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "symbioticWitch",
+      "eaBlock": 6,
+      "eaBookLine": 4174
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!gapjhtWGtAO5sFh4"
+}

@@ -1,0 +1,88 @@
+{
+  "_id": "mHAZ3wW2nm98AjeM",
+  "name": "Prehensile Tail",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 3,
+    "castAP": 2,
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "1 minute",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "bonus",
+        "target": "self",
+        "slot": "climbing",
+        "bonusType": "circumstance",
+        "value": 4
+      },
+      {
+        "kind": "note",
+        "text": "The tail carries an extra item, and may Trip using your Spellcraft bonus in place of your attack bonus."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "increase the duration to 10 minutes.",
+        "mods": {
+          "durationText": "10 minutes"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Hex, Morph, Utility",
+    "description": "<p><strong>HEX MORPH UTILITY</strong></p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Duration</strong> 1 minute</p>\n<p>You grow a prehensile tail. The tail is strong enough to support your weight and grants you a +4-circumstance bonus to climb checks. The tail may also be used as a third limb, enabling you to carry an additional item. Finally, the tail may be used to take the trip action, using your Spellcraft bonus in place of your usual Attack bonus.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> increase the duration to 10 minutes.</p>\n<p><em>Partly automated:</em> +4 circumstance to Climbing for the duration, and the +2 PP 10 minutes. <em>Not automated:</em> the third limb and the Trip made with your Spellcraft bonus — roll it by hand.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaHex": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!mHAZ3wW2nm98AjeM"
+}

@@ -1,0 +1,51 @@
+{
+  "_id": "O8MF36mFWqAm291g",
+  "name": "Veil of Honour",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5",
+    "active": true,
+    "description": "<p><strong>FOCUS KORNARGON</strong></p>\n<p><strong>Prerequisites</strong> Level 5</p>\n<p><strong>Action</strong> R:</p>\n<p><strong>Trigger</strong> you take damage from a melee attack.</p>\n<p><em>When you are struck down, the shadow itself responds, wrapping you in an aura of planar dignity and vengeance.</em></p>\n<p>You enter Shadow Stance, immediately gaining the concealed condition (or if already in this stance, concealed triggers as if you had moved). Furthermore, you trigger an innate Daze spell against your attacker.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0, C19):</em> when a melee Strike damages you and this feat's Focus use and your reaction are ready, you are asked. Yes spends both, then enters Shadow Stance as a reaction (no AP; the Open trait is not asked; the Stance trait's wait still is), Concealed until the start of your next turn; if you are already in the stance, Concealed is renewed as if you had moved. Then an innate Daze is cast at your attacker, at no AP, PP or further use; it saves as the spell prints.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Kornargon",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "veilOfHonour",
+      "eaBlock": 5,
+      "eaBookLine": 2774
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!O8MF36mFWqAm291g"
+}

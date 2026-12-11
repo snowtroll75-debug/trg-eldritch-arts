@@ -1,0 +1,98 @@
+{
+  "_id": "vEDaRO8s3H5Qclas",
+  "name": "Ley Bolt",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "attack",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": 1,
+    "range": "60 feet",
+    "area": "",
+    "targets": "1 creature",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "1d6",
+    "damage": {
+      "formula": "2d6",
+      "type": "force",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "increase the base damage by 1d6 (max 5d6).",
+        "mods": {
+          "damageDice": "1d6"
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "increase range by 30 feet.",
+        "mods": {
+          "rangeOverride": "90 feet"
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "the bolt ricochets to a secondary target within 15 feet, dealing half damage to the new target (original attack -2 per additional target). This warping option may be applied a maximum of 3 times.",
+        "mods": {}
+      },
+      {
+        "ppCost": 4,
+        "text": "the bolt gains ley sensitivity and targets concealed and hidden targets normally.",
+        "mods": {}
+      },
+      {
+        "ppCost": 4,
+        "text": "the target of the bolt must make a fortitude save to avoid gaining stun (partial – stunned 1; failure – stunned 2; fumble – stunned 3).",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Sorcerer",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": false,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Attack, Force, Sorcerer",
+    "description": "<p><strong>ATTACK FORCE SORCERER</strong></p>\n<p><strong>Birthright</strong> Any</p>\n<p><strong>Cast</strong> 1 AP (somatic)</p>\n<p><strong>Range</strong> 60 feet</p>\n<p><strong>Targets</strong> 1 creature</p>\n<p><strong>Base Damage</strong> 1d6</p>\n<p>You release a concentrated Ley Bolt, drawing from the ancient ley lines beneath the world’s surface. The bolt courses through the air, striking a target within range dealing 2d6 force damage.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> increase the base damage by 1d6 (max 5d6).</p>\n<p><strong>+2 PP:</strong> increase range by 30 feet.</p>\n<p><strong>+2 PP:</strong> the bolt ricochets to a secondary target within 15 feet, dealing half damage to the new target (original attack -2 per additional target). This warping option may be applied a maximum of 3 times.</p>\n<p><strong>+4 PP:</strong> the bolt gains ley sensitivity and targets concealed and hidden targets normally.</p>\n<p><strong>+4 PP:</strong> the target of the bolt must make a fortitude save to avoid gaining stun (partial – stunned 1; failure – stunned 2; fumble – stunned 3).</p>\n<p><em>Partly automated:</em> a spell attack for 2d6 force damage (Base Damage 1d6 is the step the first warp adds), and the +2 PP range option (90 feet). <em>Not automated:</em> the ricochet (half damage, −2 to the original attack per extra target, at most three), the ley-sensitive bolt against concealed and hidden targets, and the stunning Fortitude save — apply them by hand.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBirthright": "Any"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!vEDaRO8s3H5Qclas"
+}

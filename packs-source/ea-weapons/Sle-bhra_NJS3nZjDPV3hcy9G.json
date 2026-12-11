@@ -1,0 +1,53 @@
+{
+  "_id": "NJS3nZjDPV3hcy9G",
+  "name": "Sleábhra",
+  "img": "systems/trg-prime/assets/weapons/flail.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 3,
+    "price": 10,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Agile, Finesse, Trip, Disarm, Reach, Thrown 20 ft, Exotic",
+    "description": "<p><strong>SLEÁBHRA (CHAIN-DAGGER)</strong></p>\n<p>A dagger on a length of chain, used both for stabbing and entangling. When hurled, the weapon whips out unpredictably, allowing its wielder to trip, disarm, or strike from unexpected angles. Its origins lie in duels fought within cramped city alleys.</p>\n<p><em>Traits as printed:</em> Agile, Finesse, Trip, Disarm, Reach 10 ft, Thrown 20 ft.</p>",
+    "attackBonus": 0,
+    "damage": "1d4",
+    "damageType": "piercing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "",
+    "armourRending": 0,
+    "proficiency": "",
+    "fumbleDC": 18,
+    "attackMode": "melee",
+    "rangeIncrement": 0,
+    "group": "Flail",
+    "category": "Exotic",
+    "size": "medium",
+    "itemLevel": 0,
+    "reachFeet": 10
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!NJS3nZjDPV3hcy9G"
+}

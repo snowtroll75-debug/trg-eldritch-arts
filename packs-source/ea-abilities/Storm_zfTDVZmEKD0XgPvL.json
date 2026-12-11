@@ -1,0 +1,61 @@
+{
+  "_id": "zfTDVZmEKD0XgPvL",
+  "name": "Storm",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Sorcerer 1st level",
+    "active": true,
+    "description": "<p>Your magical prowess draws its strength from the awe-inspiring forces of storms and the elemental powers that govern the world. Within your veins, the essence of elementals may flow, or you could have received a divine blessing from one of these otherworldly beings. Alternatively, your birth might have occurred in close proximity to an elemental plane, infusing you with its potent energies. It's even conceivable that there is Storm Giant lineage somewhere in your ancestral history, contributing to the wellspring of your power.</p>\n<p>Regardless of the source of your power, you feel most at home in the outdoors and especially during a storm.</p>\n<p><strong>KEY ABILITY SCORE</strong></p>\n<p>Constitution (min +2), Dexterity, Intelligence</p>\n<p><strong>BONUS SKILLS</strong></p>\n<p>Your birthright skills are Nature and Survival. Whenever you make a check on either of these two skills, your eyes glow with a faint white light.</p>\n<p><strong>GALE STEP</strong> AIR FOCUS TELEPORTATION TRANSLOCATION</p>\n<p><strong>Action</strong> 1 AP</p>\n<p>Harnessing the wind, you can momentarily become as swift and intangible as a gust. You teleport up to 15 feet in any direction.</p>\n<p><strong>SPECIALIST SPELL</strong></p>\n<p>You gain the Storm Bolt Specialist Spell. You may select additional specialist spells from those available to the Druid class.</p>\n<p><strong>TRADITION SPELLS</strong></p>\n<p>These spells may be selected from the Verdant tradition.</p>\n<p><strong>ADDITIONAL SPELLS</strong></p>\n<p>You add the following spells at the indicated Sorcerer level to your spell repertoire. These spells are in addition to any spells that you select with your class picks and don’t count towards your total of spells known.</p><p>Sorcerer Level — Spells (PP)</p>\n<p>1st — Orb of Electricity (0), Breeze Strike (2)</p>\n<p>3rd — Conjure Elemental (4)</p>\n<p>5th — Fly (6)</p>\n<p>7th — Lightning Bolt (8)</p>\n<p>9th — Shape of the Elemental (10)</p>\n<p>11th — Chain Lightning (12)</p>\n<p>13th — Sunburst (14)</p>\n<p>15th — Punishing Winds (16)</p>\n<p><em>Automated (0.5.0, TRG Prime 3.680.0):</em> Constitution is your magical ability; Verdant is your tradition and the tradition of your birthright spells and cantrip. Nature and Survival are class skills. <strong>Storm Bolt</strong> is granted at 1st; the additional spells are added at the printed Sorcerer level (1: Orb Of Lightning, 1: Breeze Strike, 3: Conjure Elemental, 5: Fly, 7: Lightning Bolt, 9: Shape of the Elemental, 11: Chain Lightning, 13: Sunburst, 15: Punishing Winds), outside your picks. The Specialist Spell feat also offers you the Druid list. <em>As ruled (Q15):</em> the printed \"Orb of Electricity (0)\" is Orb Of Lightning: the core has no Orb of Electricity; its electricity cantrip is Orb of Lightning.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Sorcerer",
+    "traits": "",
+    "grantedSpells": "1: Storm Bolt, 1: Orb Of Lightning, 1: Breeze Strike, 3: Conjure Elemental, 5: Fly, 7: Lightning Bolt, 9: Shape of the Elemental, 11: Chain Lightning, 13: Sunburst, 15: Punishing Winds",
+    "grantedAbilities": "Gale Step",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Sorcerer",
+        "level": 1
+      },
+      "classMagic": {
+        "ability": "constitution",
+        "tradition": "verdant",
+        "tracks": {
+          "birthright": "verdant"
+        }
+      },
+      "classSkills": [
+        "Nature",
+        "Survival"
+      ],
+      "eaBirthright": "Storm"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!zfTDVZmEKD0XgPvL"
+}

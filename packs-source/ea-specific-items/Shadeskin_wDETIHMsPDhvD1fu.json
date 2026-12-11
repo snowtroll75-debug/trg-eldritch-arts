@@ -1,0 +1,112 @@
+{
+  "_id": "wDETIHMsPDhvD1fu",
+  "name": "Shadeskin",
+  "img": "icons/svg/statue.svg",
+  "type": "armour",
+  "system": {
+    "quantity": 1,
+    "weight": 9,
+    "price": 18230,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 46,
+      "max": 46
+    },
+    "traits": "Eversmoke Cloth, Master, Full, Lightweight, Potency II, Shadow II (+2 Stealth), Veil II",
+    "category": "Light",
+    "coversTorso": true,
+    "coversArms": true,
+    "coversLegs": true,
+    "isHelmet": false,
+    "speedPenalty": 0,
+    "material": "eversmokeCloth",
+    "dr": 1,
+    "hardness": 0,
+    "penalty": 0,
+    "proficiency": "",
+    "maxDexBonus": 9,
+    "itemLevel": 12,
+    "quality": "master",
+    "superiorTraits": "",
+    "runes": "Potency II, Shadow II, Veil II",
+    "description": "<p><strong>SHADESKIN</strong> (ALTERATION, INVESTED)</p>\n<p><strong>Level</strong> 12; <strong>Price</strong> 18,230 gp; <strong>Usage</strong> worn armour; <strong>Weight</strong> 9 lbs; <strong>Activate</strong> Reaction; <strong>Trigger</strong> the wielder is reduced to less than 25% hits or takes a critical hit of serious or higher severity.</p>\n<p><em>The supple hide seems ordinary at first, but under moonlight its surface shimmers faintly, as if woven with threads of shadow. Along its seams are etched delicate spirals that twist and blur when stared at too long, as though the leather itself is sliding in and out of the world. The Veil Rune hums quietly against the senses, cloaking its wearer in a mantle of half-seen movement and whispered concealment. To don such armour is to step closer to the Shadescape itself—half-hidden, half-forgotten, but always beyond the easy grasp of blade or spell.</em></p>\n<p>This Eversmoke Cloth full leather armour has the following statistics:</p>\n<p><strong>ACP</strong> 0; <strong>MAX DEX</strong> 9; <strong>DR</strong> 1; <strong>DB</strong> +2; <strong>HP</strong> 46; Perception -1</p>\n<p><strong>Traits</strong> Eversmoke Cloth, Master, Full, Lightweight, Potency II, Shadow II (+2 Stealth), Veil II</p>\n<p>After the attack is resolved you may become incorporeal. All of your equipment changes with you but you may only make move actions and actions with the defend trait.</p>\n<p><em>Automated (0.14.0, TRG Prime 3.689.0):</em> Shadow II (TRG Prime's rune), Veil II's reaction (twice a day), Eversmoke Cloth (Eldritch Arts' material) and the printed −1 to Perception (an item penalty while worn).</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "specificItem": {
+        "runes": [
+          {
+            "key": "potency",
+            "label": "Potency",
+            "tier": 2,
+            "printed": "Potency II"
+          },
+          {
+            "key": "shadow",
+            "label": "Shadow",
+            "tier": 2,
+            "printed": "Shadow II"
+          },
+          {
+            "key": "eaVeil",
+            "label": "Veil",
+            "tier": 2,
+            "printed": "Veil II"
+          }
+        ],
+        "runeText": "Potency II, Shadow II, Veil II",
+        "traits": [
+          "Eversmoke Cloth",
+          "Master",
+          "Full",
+          "Lightweight",
+          "Potency II",
+          "Shadow II (+2 Stealth)",
+          "Veil II"
+        ],
+        "quality": "master",
+        "material": "eversmokeCloth",
+        "printedItemBonus": 2
+      },
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "value": -1,
+          "type": "item",
+          "label": "Shadeskin (printed)",
+          "scope": "Perception, while worn",
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "perception"
+            ]
+          },
+          "auto": true
+        }
+      ]
+    },
+    "trg-eldritch-arts": {
+      "specific9b": "SHADESKIN"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.689.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!wDETIHMsPDhvD1fu"
+}

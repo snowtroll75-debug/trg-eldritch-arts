@@ -1,0 +1,69 @@
+{
+  "_id": "Dtc6SyYVtOFoix1D",
+  "name": "Staff of Flame",
+  "img": "icons/svg/lightning.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 4,
+    "price": 600,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Invocation, Staff",
+    "description": "<p><strong>STAFF OF FLAME</strong> (INVESTED, INVOCATION, STAFF)</p>\n<p><strong>Level</strong> 4; <strong>Price</strong> 600 gp; <strong>Usage</strong> held in 1 hand; <strong>Weight</strong> 4 lbs; <strong>Activate</strong> Cast a Spell; <strong>Effect</strong> You expend the required PP to cast a spell from its list.</p>\n<p>This staff resembles a blackened and burned length of ashen wood. It smells faintly of soot and glows as if lit by embers. You can use an Interact action to touch the tip of this staff to a torch, tinder, or a flammable substance to ignite a flame.</p>\n<p><strong>Spells</strong> <em>Orb of Fire (0), Burning Hands (2)</em></p>\n<p><strong>Power Points</strong> 8; <strong>Recharge</strong> 1 per day</p>\n<p><strong>Craft Requirements</strong> Supply one casting of all listed spells at the indicated PP cost.</p>\n<p><em>Automated (0.15.0, TRG Prime 3.690.0):</em> Lighting a flame with the staff's tip is an Interact action: the table's.</p>",
+    "slot": "",
+    "uses": 8,
+    "itemSize": "medium",
+    "itemLevel": 4,
+    "heldHands": 1,
+    "formulae": "",
+    "spellbookContainer": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "chargedItem": {
+        "kind": "staff",
+        "maximumPP": 8,
+        "flexible": false,
+        "recharge": 1,
+        "printedRecharge": 1,
+        "printedPowerPoints": 8,
+        "correctedFromPrinted": false,
+        "spells": [
+          {
+            "name": "Orb of Fire",
+            "pp": 0
+          },
+          {
+            "name": "Burning Hands",
+            "pp": 2
+          }
+        ]
+      }
+    },
+    "trg-eldritch-arts": {
+      "charged9c": "STAFF OF FLAME"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.690.0",
+    "createdTime": 1785700000000,
+    "modifiedTime": 1785700000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Dtc6SyYVtOFoix1D"
+}

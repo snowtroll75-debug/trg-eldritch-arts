@@ -1,0 +1,50 @@
+{
+  "_id": "EApUUVltltQbDGM9",
+  "name": "Battle Mage",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Spellblade 1st level",
+    "active": true,
+    "description": "<p>You may use your Base Attack Bonus (BAB) in place of your Base Spell Bonus (BSB) when making attack rolls with spells that have the Attack trait. You still roll only once for the attack portion of the spell.</p>\n<p><em>Automated (TRG Prime 3.682.0; maneuver spells 3.682.2):</em> a spell attack with the Attack trait adds your BAB less your BSB as one named row when your BAB is the higher; the casting check and its degree are untouched. So does the Spellcraft check of a spell that performs a maneuver (Tanglefoot, Spectral Grasp, Telekinetic Manoeuvre, Tangling Creepers' vine), which is its attack (Q53). Not Spiritual Weapon's strikes, which have no Attack trait (Q54).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Spellblade",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Spellblade",
+        "level": 1
+      },
+      "spellAttackBase": "bab"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!EApUUVltltQbDGM9"
+}

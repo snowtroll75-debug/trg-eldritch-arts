@@ -1,0 +1,51 @@
+{
+  "_id": "y2NpWQImwaYy14tU",
+  "name": "Overclocked Weaponry",
+  "img": "modules/trg-eldritch-arts/assets/feats/class.png",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Crafting 6 ranks, Weapon Focus",
+    "active": true,
+    "description": "<p><strong>ARTIFICER CLASS</strong></p>\n<p><em>Through copper coils, runic relays, or volatile ether cores—you’ve upgraded your weapons for extra punch.</em></p>\n<p><strong>Prerequisites</strong> Crafting 6 ranks, Weapon Focus</p>\n<p>Choose one weapon you are proficient with and have crafted or modified. You can spend one minute overclocking it for one of the following effects:</p>\n<p>Plasma Edge: +1d4 secondary elemental damage (choose acid, fire, or electricity)</p>\n<p>Gyroscopic Repeater: Reduces reload AP by 1</p>\n<p>Impact Amplifier: Increase the weapon’s base damage by 1</p>\n<p>This effect lasts until your next daily preparation.</p>\n<p><em>Automated (0.18.0, TRG Prime 3.713.0; audit A11-12):</em> <strong>Use</strong> (out of combat, 1 minute) overclocks one weapon you are proficient with and say you crafted or modified: Plasma Edge (1d4 acid, fire or electricity, resolved as a rune's secondary packet against the target's defences), Gyroscopic Repeater (that weapon's reload costs 1 AP less, never below 0; offered only on a weapon that reloads) or Impact Amplifier (+1 damage, untyped). One weapon at a time; it lasts until your next daily preparation. On a core older than 3.713.0 the choice is recorded and printed, and the GM applies it.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Artificer",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 11,
+      "eaSource": "Feat Additions",
+      "eaAutomation": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!y2NpWQImwaYy14tU"
+}

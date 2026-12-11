@@ -1,0 +1,51 @@
+{
+  "_id": "VxkuFkAaTnjewaP7",
+  "name": "Astral Crossing",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 10, Astral Step",
+    "active": true,
+    "description": "<p><strong>AETHERIAL FOCUS TRANSLOCATION</strong></p>\n<p><strong>Prerequisites</strong> Level 10, Astral Step</p>\n<p><strong>Action</strong> 0 AP</p>\n<p><em>Your bond to the unseen paths deepens, letting you vanish into the Aether.</em></p>\n<p>You may become incorporeal for 1 round as a free action at the start of your turn. While incorporeal, you may pass through objects and creatures.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> <strong>Use</strong> (0 AP) at the start of your turn, before you have spent any AP (refused after), makes you <strong>incorporeal</strong> until the start of your next turn (1 round out of combat): the core's Incorporeal trait. While it lasts you may move through occupied squares, though not end your move in one (C18). Walls and solid objects are the GM's: the map's walls still block the token. A Focus feat: one use, restored by Refocus or daily preparation.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Aetherial",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus, Translocation",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "astralCrossing",
+      "eaBlock": 5,
+      "eaBookLine": 2192
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!VxkuFkAaTnjewaP7"
+}

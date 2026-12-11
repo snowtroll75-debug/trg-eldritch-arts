@@ -1,0 +1,51 @@
+{
+  "_id": "hyABVaLAsIkLjpLx",
+  "name": "Arcane Preparation",
+  "img": "modules/trg-eldritch-arts/assets/feats/racial.png",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5, Spellcraft 5 ranks",
+    "active": true,
+    "description": "<p><strong>ASCENDAN CONCENTRATE</strong></p>\n<p><em>You have learned that even the most complex magical workings become easier when their essential structure is understood before the first words are spoken.</em></p>\n<p><strong>Prerequisites</strong> Level 5, Spellcraft 5 ranks</p>\n<p><strong>Action</strong> 1 AP</p>\n<p>Choose an arcane or ethereal spell you know and intend to cast before the end of your next turn.</p>\n<p>You gain a +2 circumstance bonus to your next Spellcraft check to cast that spell.</p>\n<p>This preparation is lost if you cast a different spell, become unconscious or fail to cast the chosen spell before the end of your next turn.</p>\n<p>You may benefit from Arcane Preparation only once per spellcasting attempt.</p>\n<p><em>Automated (0.18.0):</em> <strong>Use</strong> (1 AP in combat) picks an arcane or ethereal spell you know. Your next Spellcraft check to cast it gains +2 circumstance, once. The preparation ends when you cast another spell, fall unconscious or reach the end of your next turn without casting it.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Ascendan",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Concentrate",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 11,
+      "eaSource": "Feat Additions",
+      "eaAutomation": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!hyABVaLAsIkLjpLx"
+}

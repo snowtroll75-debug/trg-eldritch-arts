@@ -1,0 +1,51 @@
+{
+  "_id": "GuKY3uDhvy0BFLVx",
+  "name": "Dual Channel",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "level 6",
+    "active": true,
+    "description": "<p><strong>ADEPT</strong></p>\n<p><strong>Prerequisites</strong> level 6</p>\n<p><em>You have trained your mind and body to balance the volatile energies of multiple conduits at once. Where most spellcasters dare not risk wielding two charged items, you flourish in the storm.</em></p>\n<p>You may wield two charged items simultaneously. You may activate each item normally (spending the required AP and charges). This does not allow you to activate both in the same action, they are still separate activations. If you fumble an activation check with one of the items, both items immediately lose 1 additional PP (as the resonance between them backlashes).</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> you may wield two charged items (the sheet's warning reads two), each activated separately. When a Cast from Item release check comes out a Fumble or a Blunder, every charged item you wield loses 1 more PP once the item's own spend is written; another wielded item taken below 0 rolls Charge Depletion, as the core does; the released item's own depletion stays the core's, so it is never rolled twice (when its own spend left it exactly empty, the card leaves that roll to the GM).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Adept",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "dualChannel",
+      "eaBlock": 6,
+      "eaBookLine": 3402
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!GuKY3uDhvy0BFLVx"
+}

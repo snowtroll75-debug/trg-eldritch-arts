@@ -1,0 +1,51 @@
+{
+  "_id": "EPNLrrBMqVo0oCVr",
+  "name": "Aetherial Concord",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>AETHERIAL FOCUS</strong></p>\n<p><em>The Weave hums through you, harmonizing with your very soul.</em></p>\n<p>When you successfully cast a spell, you may grant an ally within 30 ft a +2-circumstance bonus to their next saving throw or skill check before the end of their next turn.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> when a spell you cast settles at Success or better (a cantrip or an innate spell too; Q26; not a spell released from an item) and this feat's Focus use is ready, you are asked which ally within 30 feet to grant. That ally gains +2 circumstance to its next saving throw or skill check before the end of its next turn: applied by itself to that roll, then spent (out of combat, it lasts 1 round). The Focus use is spent; Refocus or daily preparation restores it. Declining spends nothing.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Aetherial",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "aetherialConcord",
+      "eaBlock": 5,
+      "eaBookLine": 2132
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!EPNLrrBMqVo0oCVr"
+}

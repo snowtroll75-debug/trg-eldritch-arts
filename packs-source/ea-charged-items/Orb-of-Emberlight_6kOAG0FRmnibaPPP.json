@@ -1,0 +1,113 @@
+{
+  "_id": "6kOAG0FRmnibaPPP",
+  "name": "Orb of Emberlight",
+  "img": "icons/svg/lightning.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 5,
+    "price": 4375,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Magical, Orb",
+    "description": "<p><strong>ORB OF EMBERLIGHT</strong> (INVESTED, MAGICAL, ORB)</p>\n<p><strong>Level</strong> 8; <strong>Price</strong> 4,375 gp; <strong>Usage</strong> held in 1 hand; <strong>Weight</strong> 5 lbs; <strong>Activate</strong> Cast a Spell; <strong>Effect</strong> You expend the required PP to cast a spell from its list.</p>\n<p><em>This orb appears as a deep crimson crystal threaded with veins of molten gold, glowing faintly as if containing an eternal ember. When held, faint warmth radiates outward, and the glow pulses like a heartbeat. The Orb was said to have been forged in the volcanic forges beneath the Dunestorm Confederacy, infused with fire-ley energy to stabilize volatile elemental eruptions.</em></p>\n<p>The orb grants you a +1-item bonus to all checks related to ley lines.</p>\n<p>Furthermore, while the Orb has at least 3 PP remaining, you gain fire resistance, and the Orb acts as a +1 Spell Adder for spells with the fire trait.</p>\n<p><strong>Spells</strong> <em>Orb of Fire (0), Burning Hands (2), Fire Bolt (4), Fireball (6)</em></p>\n<p><strong>Power Points</strong> 24</p>\n<p><strong>Craft Requirements</strong> Supply one casting of all listed spells at the indicated PP cost.</p>\n<p><em>Automated (0.15.0, TRG Prime 3.690.0):</em> Fire resistance and a +1 Spell Adder for fire spells while it holds 3 PP or more.</p>",
+    "slot": "",
+    "uses": 24,
+    "itemSize": "medium",
+    "itemLevel": 8,
+    "heldHands": 1,
+    "formulae": "",
+    "spellbookContainer": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "chargedItem": {
+        "kind": "orb",
+        "maximumPP": 24,
+        "flexible": false,
+        "recharge": 0,
+        "printedRecharge": 0,
+        "printedPowerPoints": 24,
+        "correctedFromPrinted": false,
+        "spells": [
+          {
+            "name": "Orb of Fire",
+            "pp": 0
+          },
+          {
+            "name": "Burning Hands",
+            "pp": 2
+          },
+          {
+            "name": "Fire Bolt",
+            "pp": 4
+          },
+          {
+            "name": "Fireball",
+            "pp": 6
+          }
+        ]
+      },
+      "wondrous": {
+        "abilities": [
+          {
+            "kind": "resistance",
+            "damageType": "fire",
+            "minItemPP": 3,
+            "label": "Orb of Emberlight"
+          },
+          {
+            "kind": "spellAdder",
+            "value": 1,
+            "spellTraits": [
+              "fire"
+            ],
+            "minItemPP": 3,
+            "label": "Orb of Emberlight"
+          }
+        ]
+      },
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "value": 1,
+          "type": "item",
+          "label": "Orb of Emberlight (ley lines)",
+          "scope": "Ley Sense, Tap Ley Line and Channel Ley Line, while held",
+          "when": {
+            "actions": [
+              "leySense",
+              "tapLeyLine",
+              "channelLeyLine"
+            ]
+          },
+          "auto": true
+        }
+      ]
+    },
+    "trg-eldritch-arts": {
+      "charged9c": "ORB OF EMBERLIGHT"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.690.0",
+    "createdTime": 1785700000000,
+    "modifiedTime": 1785700000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!6kOAG0FRmnibaPPP"
+}

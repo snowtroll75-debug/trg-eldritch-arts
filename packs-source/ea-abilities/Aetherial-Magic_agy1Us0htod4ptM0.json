@@ -1,0 +1,39 @@
+{
+  "_id": "agy1Us0htod4ptM0",
+  "name": "Aetherial Magic",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>Aetherial Magic:</strong> You gain both the Mage Hand and Read Aura cantrips which you may cast using your Spellcraft attribute.</p>\n<p><em>Granted by the race:</em> Mage Hand and Read Aura are added as spells you cast with a Spellcraft check (not innate), as the core's racial cantrips are.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Aetherial",
+    "sourceClass": "",
+    "traits": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!agy1Us0htod4ptM0"
+}

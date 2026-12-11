@@ -1,0 +1,94 @@
+{
+  "_id": "C0DoPN223nRPmZsH",
+  "name": "Concord of Stone",
+  "img": "systems/trg-prime/assets/spells/alteration.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 8,
+    "castAP": "4 hours",
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "1 month",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Once settled, a Region around the ritual site: allies inside +2 circumstance to DB; structures' DR by hand."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 4,
+        "text": "double the radius.",
+        "mods": {
+          "unlocks": [
+            "ea8b:concordDouble"
+          ]
+        }
+      },
+      {
+        "ppCost": 6,
+        "text": "duration becomes permanent.",
+        "mods": {
+          "unlocks": [
+            "ea8b:concordPermanent"
+          ],
+          "durationText": "permanent"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": false,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Alteration, Earth, Ritual, Utility",
+    "description": "<p><strong>ALTERATION EARTH RITUAL UTILITY</strong></p>\n<p><strong>Tradition</strong> verdant</p>\n<p><strong>Cast</strong> 4 hours (material, verbal, secondary casters)</p>\n<p><strong>Area</strong> 120-ft radius around ritual site</p>\n<p><strong>Duration</strong> 1 month</p>\n<p><strong>Cost</strong> rare minerals and offerings worth 100 gp per PP, buried in the ground.</p>\n<p>The land itself awakens, hardening against intrusion. Structures gain DR 5. Allies defending within the zone gain +2 circumstance bonus to DB.</p>\n<p><strong>Critical</strong> DR increases to 10; duration 6 months.</p>\n<p><strong>Partial</strong> DR only 2; duration 1 week.</p>\n<p><strong>Failure</strong> primary casters take 2d6 essence damage (basic Fort).</p>\n<p><strong>Blunder</strong> as Failure, but the damage is 8d6.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+4 PP:</strong> double the radius.</p>\n<p><strong>+6 PP:</strong> duration becomes permanent.</p>\n<p><em>Partly automated (0.12.0, TRG Prime 3.687.0):</em> Performed as a Magic Ritual (Magic Ritual on the spell; never as a standard casting, Q8), its cap at Success lifted (M30). The ritual dialog ticks who takes part: the secondary casters entered (they share a failure's damage, each at its own level DC — C3, Q173). Its Cost is checked before the roll and taken whatever the degree (Q174): 100 gp per PP as cast, warps included. Once settled, a Region of a 120-foot radius around the ritual site (your token; 240 feet with the +4 PP option): your allies (and you) defending within it gain +2 circumstance to DB while they stand there. <strong>Success</strong> (the base, M38): structures DR 5, for 1 month; <strong>Critical</strong> (and Heroic): DR 10, 6 months; <strong>Partial</strong>: DR 2, 1 week (its printed partial takes effect with no pp lost (q171, h13)); the +6 PP option makes it permanent (the PP stay locked until it ends, Q170). <strong>Failure</strong> (and Fumble, m42): the primary takes 2d6 essence (basic Fortitude; \"primary casters\", M38); <strong>Blunder</strong> 8d6. <em>By hand:</em> the structures' DR — TRG Prime gives objects no DR row; the Region's name carries it.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "concordOfStone"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!C0DoPN223nRPmZsH"
+}

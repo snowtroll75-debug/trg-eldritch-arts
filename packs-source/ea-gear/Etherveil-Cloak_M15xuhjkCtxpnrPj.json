@@ -1,0 +1,68 @@
+{
+  "_id": "M15xuhjkCtxpnrPj",
+  "name": "Etherveil Cloak",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 2,
+    "price": 120,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p><strong>ETHERVEIL CLOAK</strong></p>\n<p>A light grey, hooded cloak woven with faint silver thread. Though not magical, its fabric is cut and layered to distort outlines in low light. Provides +1 item bonus to Hide (Stealth) checks in dim or shadowy environments.</p>\n<p><em>Table:</em> 120 gp, size M, level 1, 2 lbs. +1 to Hide in dim light or shadows.</p>\n<p><em>Offered while carried:</em> a tick on the roll; tick it when the situation fits. +1 item on Hide.</p>",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "M",
+    "itemLevel": 1,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Goods",
+    "gearCategoryInferred": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "goodsConditionals": [
+        {
+          "kind": "modifier",
+          "value": 1,
+          "type": "item",
+          "label": "dim light",
+          "scope": "Hiding in dim light or shadows",
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "actions": [
+              "hide"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!M15xuhjkCtxpnrPj"
+}

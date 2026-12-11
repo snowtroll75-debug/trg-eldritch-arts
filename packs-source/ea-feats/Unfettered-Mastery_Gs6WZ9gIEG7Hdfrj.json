@@ -1,0 +1,51 @@
+{
+  "_id": "Gs6WZ9gIEG7Hdfrj",
+  "name": "Unfettered Mastery",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BSB +10",
+    "active": true,
+    "description": "<p><strong>ARCHMAGE FOCUS METAMAGIC SORCERER</strong></p>\n<p><strong>Prerequisites</strong> BSB +10</p>\n<p><em>Your connection to High Magic runs so deep that you can cast its most powerful spells while in motion or under duress.</em></p>\n<p>You may cast any High Magic spell as if you were using the Quicken Spell feat (1 AP less to cast).</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> an option in the spell's own <strong>Warp?</strong> dialog on a High Magic cast of 2 AP or more: <strong>0 PP</strong>, the spell takes 1 AP less to cast, as Quicken Spell (EA-R4: as printed, free). It is a Quicken, so it never stacks with Quicken Spell or a Quicken rod. Not a Flourish. A Focus feat: one use, spent when the cast pays its PP (Q96), restored by Refocus or daily preparation.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Archmage, Focus, Metamagic, Sorcerer",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "unfetteredMastery",
+      "eaBlock": 6,
+      "eaBookLine": 4218
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Gs6WZ9gIEG7Hdfrj"
+}

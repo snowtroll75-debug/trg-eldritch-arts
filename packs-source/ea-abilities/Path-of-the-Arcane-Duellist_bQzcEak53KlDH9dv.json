@@ -1,0 +1,58 @@
+{
+  "_id": "bQzcEak53KlDH9dv",
+  "name": "Path of the Arcane Duellist",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Spellblade 1st level",
+    "active": true,
+    "description": "<p>You are a disciplined student of war and wizardry—a duellist who views combat as a refined art. You strike with precision and use calculated bursts of arcane power to tip the flow of battle. Arcane Duellists often come from academies or knightly orders that teach magical fencing, but many are self-taught wanderers, chasing mastery across ancient ruins and forgotten towers.</p>\n<p>Whether wielding a rapier charged with starlight or casting spells mid-flourish, you see no boundary between blade and spell—only a seamless dance of force and finesse.</p>\n<p><strong>KEY ABILITY SCORE</strong></p>\n<p>Intelligence (min +2)</p>\n<p><strong>BONUS SKILLS</strong></p>\n<p>Arcana & Linguistics</p>\n<p><strong>ARCANE ECHO</strong> FOCUS INVOCATION</p>\n<p>After casting a spell, your next melee attack is granted a +1-circumstance bonus to both attack and base damage. This attack must be made before the beginning of your next turn.</p>\n<p><strong>PATH SPELL</strong></p>\n<p>You gain the Shooting Star specialist spell.</p>\n<p><em>Automated (0.7.0, TRG Prime 3.682.0):</em> Intelligence is your magical ability and Arcane your tradition (your Spellcraft, your PP's static bonus, your book's spells). Arcana and Linguistics are class skills. <strong>Arcane Echo</strong> and <strong>Shooting Star</strong> (a specialist spell, always ready) are granted at 1st.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Spellblade",
+    "traits": "",
+    "grantedSpells": "1: Shooting Star",
+    "grantedAbilities": "Arcane Echo",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Spellblade",
+        "level": 1
+      },
+      "classMagic": {
+        "ability": "intelligence",
+        "tradition": "arcane"
+      },
+      "classSkills": [
+        "Arcana",
+        "Linguistics"
+      ],
+      "eaSpellbladePath": "Path of the Arcane Duellist"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!bQzcEak53KlDH9dv"
+}

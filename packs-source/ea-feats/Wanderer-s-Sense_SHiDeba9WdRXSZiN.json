@@ -1,0 +1,104 @@
+{
+  "_id": "SHiDeba9WdRXSZiN",
+  "name": "Wanderer’s Sense",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Survival 5 ranks, Wanderer’s Instinct",
+    "active": true,
+    "description": "<p><strong>Prerequisites</strong> Survival 5 ranks, Wanderer’s Instinct</p>\n<p><em>Through long journeys across ley-crossed deserts and shadowed ruins, your instincts sharpen. You not only sense danger but can adapt to it, letting you endure environments that would break lesser travellers.</em></p>\n<p>You gain advantage on Survival checks to resist fatigue, starvation, or exhaustion from harsh or magically charged environments. In addition, you and allies within 10 feet gain a +2-circumstance bonus on saving throws against environmental effects in magical areas (wild surges, corrupted ground, magical storms, etc.). Finally, once per day, you may automatically succeed at a Survival check to avoid becoming lost in a magically active or distorted terrain.</p>\n<p><em>Automated (0.8.0):</em> advantage offered as a tick on your Survival checks: tick it on one to resist fatigue, starvation or exhaustion in a harsh or magically charged place. You, and each ally within 10 feet of your token (the core's ally aura), are offered +2 circumstance as a tick on saving throws: tick it against an environmental effect in a magical area. <strong>Use</strong>, once a day: your Survival check to avoid becoming lost in magically active or distorted terrain succeeds, and the card says so. Daily preparation restores it.</p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "wanderersSense",
+      "conditionals": [
+        {
+          "kind": "advantage",
+          "label": "Wanderer’s Sense",
+          "scope": "Survival checks to resist fatigue, starvation or exhaustion from harsh or magically charged environments — tick if so",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "survival"
+            ]
+          }
+        },
+        {
+          "kind": "modifier",
+          "label": "Wanderer’s Sense",
+          "scope": "Saving throws against environmental effects in magical areas (wild surges, corrupted ground, magical storms) — tick if so",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "save"
+            ]
+          },
+          "value": 2,
+          "type": "circumstance"
+        }
+      ],
+      "auras": [
+        {
+          "kind": "ally",
+          "radius": 10,
+          "text": "Wanderer’s Sense: allies within 10 feet gain a +2 circumstance bonus on saving throws against environmental effects in magical areas.",
+          "allyEffect": {
+            "conditionals": [
+              {
+                "kind": "modifier",
+                "value": 2,
+                "type": "circumstance",
+                "label": "Wanderer’s Sense",
+                "scope": "Saving throws against environmental effects in magical areas (wild surges, corrupted ground, magical storms) — tick if so",
+                "auto": false,
+                "when": {
+                  "checkTypes": [
+                    "save"
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "eaBlock": 5,
+      "eaBookLine": 4700
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!SHiDeba9WdRXSZiN"
+}

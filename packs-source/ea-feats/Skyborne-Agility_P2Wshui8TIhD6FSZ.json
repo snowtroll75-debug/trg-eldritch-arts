@@ -1,0 +1,51 @@
+{
+  "_id": "P2Wshui8TIhD6FSZ",
+  "name": "Skyborne Agility",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Aeralis Heritage",
+    "active": true,
+    "description": "<p><strong>AETHERIAL</strong></p>\n<p><strong>Prerequisites</strong> Aeralis Heritage</p>\n<p><em>Your body moves like a drifting current, swift and elusive.</em></p>\n<p>While moving at least 15 feet on your turn, you gain +2 circumstance bonus to DB until the start of your next turn.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> once your own moves on your turn reach 15 feet (measured feet, not terrain cost; a teleport is not a move; C17), you gain +2 circumstance to DB until the start of your next turn. Once a turn. Offered only to an Aeralis (C1).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Aetherial",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "skyborneAgility",
+      "eaBlock": 5,
+      "eaBookLine": 2660
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!P2Wshui8TIhD6FSZ"
+}

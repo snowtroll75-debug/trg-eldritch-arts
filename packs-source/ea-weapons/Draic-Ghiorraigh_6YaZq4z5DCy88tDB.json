@@ -1,0 +1,52 @@
+{
+  "_id": "6YaZq4z5DCy88tDB",
+  "name": "Draic-Ghiorraigh",
+  "img": "systems/trg-prime/assets/weapons/spear.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 3,
+    "price": 30,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Thrown 20 ft, Agile, Versatile S, Scaelyn, Exotic",
+    "description": "<p><strong>DRAIC-GHIORRAIGH (DRAGONSPIKE)</strong></p>\n<p>A short, barbed spear forged from bone or scavenged steel, designed to pierce scales and armour alike. Scaelyn hunters use them in narrow tunnels and ruins where agility is key. The barbs often bear etched glyphs, symbols of their cunning bond to draconic heritage.</p>\n<p><em>Traits as printed:</em> Thrown 20 ft, Agile, Versatile S, Scaelyn.</p>\n<p><em>Racial:</em> one category easier for a Scaelyn, so martial.</p>",
+    "attackBonus": 0,
+    "damage": "1d6",
+    "damageType": "piercing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "",
+    "armourRending": 0,
+    "proficiency": "",
+    "fumbleDC": 14,
+    "attackMode": "melee",
+    "rangeIncrement": 0,
+    "group": "Spear",
+    "category": "Exotic",
+    "size": "small",
+    "itemLevel": 0
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!6YaZq4z5DCy88tDB"
+}

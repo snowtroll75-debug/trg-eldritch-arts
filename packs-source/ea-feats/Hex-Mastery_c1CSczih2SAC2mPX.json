@@ -1,0 +1,50 @@
+{
+  "_id": "c1CSczih2SAC2mPX",
+  "name": "Hex Mastery",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>ADEPT WITCH</strong></p>\n<p><em>Whispers in the dark and secrets of the shadows have become your constant companions. Through relentless study and innate talent, you've unravelled the intricate threads that bind curses to fate.</em></p>\n<p>Your expertise with hexes allows you to cast them more efficiently. Reduce the PP cost of your hex spells by 1 (min 1).</p>\n<p><em>Automated (TRG Prime 3.684.0, G4):</em> a hex you cast with PP costs 1 PP less to pay, never below 1. The casting DC, the cap and the save DC read the PP as cast (Graham's Q93). A Warlock's hexes are innate and cost nothing, so for a Warlock this feat does nothing.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Adept, Witch",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 6,
+      "eaBookLine": 3600
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!c1CSczih2SAC2mPX"
+}

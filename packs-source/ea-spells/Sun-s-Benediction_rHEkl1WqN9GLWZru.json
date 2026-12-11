@@ -1,0 +1,109 @@
+{
+  "_id": "rHEkl1WqN9GLWZru",
+  "name": "Sun’s Benediction",
+  "img": "systems/trg-prime/assets/spells/soul.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "divinity",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 4,
+    "castAP": "1 hour",
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "varies",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Once settled, up to 6 (20) participants within 30 ft heal, lower a condition and are blessed against fear."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 4,
+        "text": "+1d8+1 healing and reduce the condition by 1 more.",
+        "mods": {
+          "bonusValue": 1
+        }
+      },
+      {
+        "ppCost": 4,
+        "text": "add injured to the list of conditions healed.",
+        "mods": {
+          "unlocks": [
+            "ea8b:sunInjured"
+          ]
+        }
+      },
+      {
+        "ppCost": 6,
+        "text": "affect up to 20 creatures.",
+        "mods": {
+          "unlocks": [
+            "ea8b:sunTwenty"
+          ]
+        }
+      },
+      {
+        "ppCost": 6,
+        "text": "blessing lasts 1 week (or 1 month on a critical) instead of 1 hour.",
+        "mods": {
+          "unlocks": [
+            "ea8b:sunLong"
+          ]
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Healing, Light, Ritual, Soul, Utility",
+    "description": "<p><strong>HEALING LIGHT RITUAL SOUL UTILITY</strong></p>\n<p><strong>Tradition</strong> divinity</p>\n<p><strong>Cast</strong> 1 hour (material, somatic, verbal, secondary casters)</p>\n<p><strong>Area</strong> 30‑ft radius centred on the ritual focus</p>\n<p><strong>Duration</strong> varies</p>\n<p><strong>Cost</strong> a sacred flame kindled at dawn and blessed oils worth 250 gp, consumed.</p>\n<p>You call upon Strom’s dawnlight to heal and fortify allies. Up to 6 participants regain 2d8+3 HP and reduce one of the following conditions by 1: dazed, fatigued, sickened or weakened. For 1 hour, they gain a +2-status bonus to saving throws against fear.</p>\n<p><strong>Critical</strong> Healing increases to 4d8+6 HP; blessing lasts 24 hours.</p>\n<p><strong>Success</strong> As written (2d8+3 HP; 1-hour blessing).</p>\n<p><strong>Partial</strong> Half healing only.</p>\n<p><strong>Failure</strong> No healing; all casters suffer 1d6 Essence Damage (basic Fort).</p>\n<p><strong>Fumble</strong> As Failure, but the damage is 2d6.</p>\n<p><strong>Blunder</strong> As Failure, but the damage is 4d6.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+4 PP:</strong> +1d8+1 healing and reduce the condition by 1 more.</p>\n<p><strong>+4 PP:</strong> add injured to the list of conditions healed.</p>\n<p><strong>+6 PP:</strong> affect up to 20 creatures.</p>\n<p><strong>+6 PP:</strong> blessing lasts 1 week (or 1 month on a critical) instead of 1 hour.</p>\n<p><em>Automated, with a choice (0.12.0, TRG Prime 3.687.0):</em> Performed as a Magic Ritual (Magic Ritual on the spell; never as a standard casting, Q8), its cap at Success lifted (M30). The ritual dialog ticks who takes part: the secondary casters entered (they share a failure's damage, each at its own level DC — C3, Q173), and the other creatures taking part (the participants, with the casters; Q173). Its Cost is checked before the roll and taken whatever the degree (Q174) (250 gp). Up to 6 participants within 30 feet of the ritual focus (you; 20 with the first +6 PP option) each regain 2d8+3 HP (<strong>Critical</strong> and Heroic: 4d8+6; +1d8+1 for each first +4 PP option), lower one of dazed, fatigued, sickened or weakened by 1 (asked of each; +1 for each first +4 PP option; injured joins the list with the second; a condition held by a curse does not lower), and gain +2 status to saving throws against fear for 1 hour (<strong>Critical</strong>: 24 hours; with the second +6 PP option 1 week, or 1 month on a Critical). <strong>Partial</strong> (its printed partial takes effect with no pp lost (q171, h13)): \"Half healing only\" — half the healing, and no condition lowered and no blessing. <strong>Failure</strong>, <strong>Fumble</strong>, <strong>Blunder</strong>: no healing, and every caster takes 1d6 / 2d6 / 4d6 essence (basic Fortitude).</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "sunsBenediction"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!rHEkl1WqN9GLWZru"
+}

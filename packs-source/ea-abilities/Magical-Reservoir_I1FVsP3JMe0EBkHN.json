@@ -1,0 +1,44 @@
+{
+  "_id": "I1FVsP3JMe0EBkHN",
+  "name": "Magical Reservoir",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>You gain a Magical Reservoir with a number of charges equal to your Intelligence modifier (minimum 1). These charges replenish during your daily preparation each day.</p>\n<p>When you cast a spell, you may spend 1 charge to:</p>\n<p>- Reduce its PP cost by 2 (minimum 0)</p>\n<p>- Increase its damage or healing dice by one step (d6 → d8, d8 → d10, etc.)</p>\n<p>- Extend its duration, range or area by 50%.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0, G1):</em> the charges are this ability's daily uses: your Intelligence (at least 1: the module adds the use an Intelligence of 0 or less would leave out), with Deep Weave's +1 and Extra Reservoir's +2 (G21), restored at daily preparation. When you cast a learned or innate spell (Q94; never a cantrip, scroll, potion or stored spell), the Warp? dialog offers the three options (Spell Weaver), each 1 charge, one a cast: −2 PP off what you pay (to 0; payment only, Q93), every damage die one size up (the core's die step: not caster-level dice or a second pool; a healing warp's dice too), or ×1.5 duration, range or area (chosen; area rounded down to 5 ft). The charge is spent when the cast pays its PP (Q96).</p>",
+    "usesPerDay": "intelligence",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "traits": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 6,
+      "eaAutomation": "magicalReservoir"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!I1FVsP3JMe0EBkHN"
+}

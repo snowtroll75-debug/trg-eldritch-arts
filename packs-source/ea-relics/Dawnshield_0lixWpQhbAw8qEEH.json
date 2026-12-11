@@ -1,0 +1,153 @@
+{
+  "_id": "0lixWpQhbAw8qEEH",
+  "name": "Dawnshield",
+  "img": "icons/svg/shield.svg",
+  "type": "shield",
+  "system": {
+    "quantity": 1,
+    "weight": 10,
+    "price": 38500,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 110,
+      "max": 110
+    },
+    "traits": "Invested, Light, Sentient, Warding",
+    "description": "<p><strong>DAWNSHIELD</strong></p>\n<p><strong>INVESTED LIGHT SENTIENT WARDING</strong></p>\n<p><strong>Level</strong> 15; <strong>Price</strong> 38,500 gp</p>\n<p><strong>Usage</strong> held shield; <strong>Weight</strong> 10 lbs</p>\n<p><em>The Dawnshield was said to have been wrought in the aftermath of the First Radiant Crusade, when a mighty gold dragon, ally to the faithful of Strom, fell in battle against a tide of abyssal horrors. Rather than see the dragon’s sacrifice forgotten, Strom’s high priests worked with mortal smiths to fashion a shield from its sacred scales, binding his divine essence into the artifact.</em></p>\n<p><em>Thus, the Dawnshield bears both the courage of the dragon and the blessing of Strom, the Dawnbringer. It has passed through the hands of guardians, paladins, and champions of light, always resurfacing in ages when shadow threatens to consume the world. Its voice is warm yet stern, urging its wielder to rise with the sun, to shield the weak, and to let no darkness linger unchallenged.</em></p>\n<p>A masterwork heavy shield crafted from the scales of a gold dragon, their surface polished to a brilliant mirror finish that glows faintly with dawnlight. The edges are rimmed in enchanted steel, and veins of radiant essence ripple across the hide when it catches the first rays of the sun.</p>\n<p>The shield has the following statistics:</p>\n<p><strong>ACP</strong> 0; <strong>DR</strong> 3; <strong>DB</strong> +4; <strong>HP</strong> 110; <strong>Traits</strong> Dragonhide, Organic, Master, Potency II, +2 DB vs Fire, Constant Light Spell</p>\n<p><strong>SENTIENCE</strong></p>\n<p><strong>Aligned Traits</strong> Balanced, Good</p>\n<p><strong>Communication</strong> Warm, paternal telepathic voice; visions of sunrise.</p>\n<p><strong>Senses</strong> Darkvision 70 ft; Life Sense 50 ft; Aberration/Undead Sense 50 ft</p>\n<p><strong>Mental Scores</strong> INT +3, WIS +4, CHA +6.</p>\n<p><strong>Personality</strong> Stern but compassionate; demands the wielder greet the dawn and protect the helpless.</p>\n<p><strong>POWERS</strong></p>\n<p>Wielder and allies within 10 ft gain <strong>+2 to saves vs fear</strong> (morale-steadying light).</p>\n<p>- <strong>1/day</strong> Dawnshield can independently cast a Cure Spell as an innate spell.</p>\n<p>- While raised, its light <strong>reveals</strong> invisible undead and shadow-creatures in the 30-ft bright radius.</p>\n<p>- <strong>1/day</strong> flare that <strong>dispels magical darkness</strong> of PP 6 or less in its bright radius.</p>\n<p><strong>EGO & INFLUENCE</strong></p>\n<p><strong>Ego</strong> 24 (Ego DC 34).</p>\n<p><strong>Conflict Triggers</strong> Cruelty, abandoning innocents, alliance with Evil.</p>\n<p><strong>Will Save DC 34</strong> to resist item’s will, use results below in place of the core results.</p>\n<p><strong>Success</strong> You resist, but Dawnshield withholds guidance (–2 circumstance to Charisma-based skill checks for 24h).</p>\n<p><strong>Failure:</strong> Dawnshield <strong>dims</strong>—you lose its special powers and superior-trait benefits until you atone with a protective act.</p>\n<p><strong>Fumble</strong> Dawnshield compels protective/self-sacrificial actions for 1 hour (GM control).</p>\n<p><em>Automated (0.17.1, TRG Prime 3.694.0):</em> Sentient: investing it costs two slots (L10441), and SENTIENT is one-invested. Invested, it grants its wielder the fear aura (you and allies within 10 ft, +2 to saves vs fear; Q214) and Cure once a day as an innate spell (cast at the shield's level 15), and puts an Influence button on the wielder: only the GM presses it (Q218), rolling the wielder's Will save against Ego DC 34 with Dawnshield's own Success, Failure and Fumble. A Failure dims it: its powers are withdrawn until the GM, on the same button, restores them after a protective act. Its printed +2 DB vs fire is TRG Prime's own Dragonhide shield bonus (a fire dragon's hide). By hand: the constant Light, the revealing light, the darkness-dispelling flare, its senses and its voice.</p>",
+    "category": "heavy",
+    "metal": true,
+    "defenceBonus": 4,
+    "penalty": 0,
+    "dr": 3,
+    "hardness": 0,
+    "brokenThreshold": 0,
+    "shieldBashDamage": "1d6",
+    "shieldBashFumbleDC": 8,
+    "shieldBashDamageType": "bludgeoning",
+    "proficiency": "",
+    "itemLevel": 15,
+    "quality": "master",
+    "material": "dragonhide",
+    "dragonType": "fire",
+    "superiorTraits": "",
+    "runes": "Potency II"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "specificItem": {
+        "runes": [
+          {
+            "key": "potency",
+            "label": "Potency",
+            "tier": 2,
+            "printed": "Potency II"
+          }
+        ],
+        "runeText": "Potency II",
+        "traits": [
+          "Dragonhide",
+          "Organic",
+          "Master",
+          "Potency II",
+          "+2 DB vs Fire",
+          "Constant Light Spell"
+        ],
+        "quality": "master",
+        "material": "dragonhide",
+        "printedItemBonus": 2
+      }
+    },
+    "trg-eldritch-arts": {
+      "sentient": {
+        "key": "dawnshield",
+        "ego": 24,
+        "egoDC": 34,
+        "overrides": {
+          "success": "You resist, but Dawnshield withholds guidance (–2 circumstance to Charisma-based skill checks for 24h).",
+          "failure": "Dawnshield dims—you lose its special powers and superior-trait benefits until you atone with a protective act.",
+          "fumble": "Dawnshield compels protective/self-sacrificial actions for 1 hour (GM control)."
+        },
+        "dimsOnFailure": true,
+        "dimmed": false,
+        "influenceBlockedUntil": 0,
+        "blockedBy": "",
+        "powers": [
+          {
+            "key": "dawnFear",
+            "name": "Dawnshield: Morale-Steadying Light",
+            "text": "Wielder and allies within 10 ft gain +2 to saves vs fear (morale-steadying light).",
+            "self": [
+              {
+                "kind": "modifier",
+                "value": 2,
+                "type": "untyped",
+                "label": "Dawnshield",
+                "scope": "Saving throws vs fear",
+                "auto": true,
+                "when": {
+                  "checkTypes": [
+                    "save"
+                  ],
+                  "traits": [
+                    "fear"
+                  ]
+                }
+              }
+            ],
+            "auras": [
+              {
+                "kind": "ally",
+                "radius": 10,
+                "name": "Dawnshield",
+                "allyEffect": {
+                  "conditionals": [
+                    {
+                      "kind": "modifier",
+                      "value": 2,
+                      "type": "untyped",
+                      "label": "Dawnshield",
+                      "scope": "Saving throws vs fear",
+                      "auto": true,
+                      "when": {
+                        "checkTypes": [
+                          "save"
+                        ],
+                        "traits": [
+                          "fear"
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ],
+        "spells": [
+          {
+            "name": "Cure",
+            "perDay": 1
+          }
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.693.0",
+    "createdTime": 1789430400000,
+    "modifiedTime": 1789430400000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!0lixWpQhbAw8qEEH"
+}

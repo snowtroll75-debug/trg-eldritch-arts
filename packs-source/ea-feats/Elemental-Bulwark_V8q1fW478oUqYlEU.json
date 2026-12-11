@@ -1,0 +1,51 @@
+{
+  "_id": "V8q1fW478oUqYlEU",
+  "name": "Elemental Bulwark",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>ELEMENTAL EMBERKIN FOCUS</strong></p>\n<p><strong>Action</strong> 0 AP:</p>\n<p><strong>Trigger</strong> you take damage of your heritages elemental type.</p>\n<p><em>The primal essence within you doesn’t just protect—it flows, shifts, and reshapes to meet the enemy’s force. Your bond with your heritage element makes you a living conduit of balance.</em></p>\n<p>Until the start of your next turn, you gain a +1 racial bonus to DB and saving throws.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> when you take damage of your heritage's element (any amount after your resistances), you are asked — your own screen, else the GM's — whether to use it. Yes spends its Focus use and gives you +1 racial to DB and to every saving throw until the start of your next turn. It costs no AP and no reaction. Refocus or daily preparation restores the use.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Emberkin",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Elemental, Focus",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "elementalBulwark",
+      "eaBlock": 5,
+      "eaBookLine": 2340
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!V8q1fW478oUqYlEU"
+}

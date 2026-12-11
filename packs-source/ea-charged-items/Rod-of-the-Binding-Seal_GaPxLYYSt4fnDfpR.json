@@ -1,0 +1,60 @@
+{
+  "_id": "GaPxLYYSt4fnDfpR",
+  "name": "Rod of the Binding Seal",
+  "img": "icons/svg/lightning.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 3,
+    "price": 1800,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Translocation, Rod",
+    "description": "<p><strong>ROD OF THE BINDING SEAL</strong> (INVESTED, TRANSLOCATION, ROD)</p>\n<p><strong>Level</strong> 7; <strong>Price</strong> 1,800 gp; <strong>Usage</strong> held in 1 hand; <strong>Weight</strong> 3 lbs; <strong>Activate</strong> Cast a Spell; <strong>Action</strong> Free; <strong>Effect</strong> When casting a spell with the Summons trait, you may draw a PP from this rod to reduce the casting DC by 1.</p>\n<p><em>Crafted of black iron etched with rune-locks, it flares when binding magic is invoked.</em></p>\n<p><strong>Power Points</strong> 10; <strong>Recharge</strong> 1 per day</p>\n<p><em>Automated (0.15.0, TRG Prime 3.690.0):</em> On a spell with the Summons trait: a casting option, 1 PP from the rod for casting DC −1 (once a cast, Q208).</p>",
+    "slot": "",
+    "uses": 10,
+    "itemSize": "medium",
+    "itemLevel": 7,
+    "heldHands": 1,
+    "formulae": "",
+    "spellbookContainer": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "chargedItem": {
+        "kind": "rod",
+        "maximumPP": 10,
+        "flexible": false,
+        "recharge": 1,
+        "printedRecharge": 1,
+        "printedPowerPoints": 10,
+        "correctedFromPrinted": false,
+        "spells": []
+      }
+    },
+    "trg-eldritch-arts": {
+      "charged9c": "ROD OF THE BINDING SEAL"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.690.0",
+    "createdTime": 1785700000000,
+    "modifiedTime": 1785700000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!GaPxLYYSt4fnDfpR"
+}

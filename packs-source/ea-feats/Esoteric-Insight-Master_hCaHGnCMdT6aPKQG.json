@@ -1,0 +1,80 @@
+{
+  "_id": "hCaHGnCMdT6aPKQG",
+  "name": "Esoteric Insight Master",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Arcana or Occultism 8 ranks, Esoteric Insight Expert",
+    "active": true,
+    "description": "<p><strong>Prerequisites</strong> Arcana or Occultism 8 ranks, Esoteric Insight Expert</p>\n<p><em>The hidden tongue of the Weave answers to you now; what was once unknowable bends to your insight.</em></p>\n<p>You may reroll any failed Arcana or Occultism. Furthermore, when using Spell Recognition, a Critical result also allows you to reflect a fragment of magical resonance back at the caster, granting you a +2-circumstance bonus on your next saving throw against that caster’s spells before the end of your next turn. Finally, you gain advantage on all checks to recognize magical effects with the Rare or Unique traits.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0; Graham's Q81):</em> every Arcana or Occultism check that comes out a Failure, Fumble or Blunder may be rerolled, once, with no daily limit; the new result stands (Esoteric Insight's and Expert's daily rerolls are offered first while they last). A Critical (or Heroic) on Spell Recognition gives you +2 circumstance on your next saving throw against that caster's spells before the end of your next turn: applied by itself against the creature you have targeted, or offered as a tick when you have targeted none. Advantage is offered as a tick on Identify Power and Spell Recognition: tick it when the effect has the Rare or Unique trait. A Spell Recognition Critical reached by a reroll is not read again (a rerolled check is locked): the GM grants the +2.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "fumbleReroll": {
+        "checkTypes": [
+          "skill"
+        ],
+        "reaction": false,
+        "subjects": [
+          "arcana",
+          "occultism"
+        ],
+        "degrees": [
+          "failure",
+          "fumble",
+          "blunder"
+        ],
+        "label": "Esoteric Insight Master"
+      },
+      "conditionals": [
+        {
+          "kind": "advantage",
+          "label": "Esoteric Insight Master",
+          "scope": "Recognising a magical effect with the Rare or Unique trait — tick if so",
+          "auto": false,
+          "when": {
+            "actions": [
+              "identifyPower",
+              "spellRecognition"
+            ]
+          }
+        }
+      ],
+      "eaBlock": 5,
+      "eaBookLine": 4426
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!hCaHGnCMdT6aPKQG"
+}

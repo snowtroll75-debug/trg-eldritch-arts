@@ -1,0 +1,91 @@
+{
+  "_id": "l4sj1glVW9P0Zo6U",
+  "name": "Arcane Feedback",
+  "img": "systems/trg-prime/assets/spells/warding.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane",
+    "category": "save",
+    "level": 0,
+    "ppCost": 14,
+    "castAP": "Reaction",
+    "range": "30 feet",
+    "area": "",
+    "targets": "the triggering enemy",
+    "duration": "",
+    "defence": "Will",
+    "baseDamage": "1d8",
+    "damage": {
+      "formula": "",
+      "type": "force",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "saveLadder",
+        "target": "targets",
+        "damageType": "force",
+        "ladder": {
+          "critical": "",
+          "success": "2d8",
+          "partial": "4d8",
+          "failure": "4d8",
+          "fumble": "8d8"
+        }
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "increase the severity of any potential critical by one step (max deadly).",
+        "mods": {
+          "bonusValue": 1,
+          "bonusMax": 2
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": false,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Force, Save, Warding",
+    "description": "<p><strong>FORCE SAVE WARDING</strong></p>\n<p><strong>Tradition</strong> arcane</p>\n<p><strong>Cast</strong> R (verbal)</p>\n<p><strong>Trigger</strong> an enemy within range declares a cast a spell action.</p>\n<p><strong>Range</strong> 30 feet</p>\n<p><strong>Saving Throw</strong> Will</p>\n<p><strong>Base Damage</strong> 1d8</p>\n<p>You disrupt the flow of an enemy's magic as they cast, causing them to suffer force damage and potentially lose their spell, based upon the result of the saving throw.</p>\n<p><strong>Critical</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target takes 2d8 force damage which is immediately applied as a penalty to their casting check.</p>\n<p><strong>Partial</strong> As a success, but the damage is 4d8.</p>\n<p><strong>Failure</strong> As partial but the target also takes a Minor Force critical.</p>\n<p><strong>Fumble</strong> The target takes 8d8 force damage and a Serious Force critical.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> increase the severity of any potential critical by one step (max deadly).</p>\n<p><em>Automated, with a choice (0.10.0, TRG Prime 3.685.0):</em> when an enemy within 30 feet of you casts a spell, you are asked (your player, else the GM) before its casting check is rolled. Yes casts this spell as your reaction, with its own casting check and PP, at that enemy: a Will save — Critical nothing; Success 2d8 force; Partial 4d8; Failure 4d8 and a Minor force critical; Fumble (and Blunder, m42) 8d8 and a Serious force critical. The damage it takes is a penalty to its casting check (Q158). An innate spell rolls no check, so it only takes the damage. Each +2 PP option makes the critical a step worse (Minor → Serious → Deadly).</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "arcaneFeedback"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!l4sj1glVW9P0Zo6U"
+}

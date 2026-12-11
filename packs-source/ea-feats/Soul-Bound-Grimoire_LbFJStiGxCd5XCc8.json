@@ -1,0 +1,51 @@
+{
+  "_id": "LbFJStiGxCd5XCc8",
+  "name": "Soul-Bound Grimoire",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BSB +4",
+    "active": true,
+    "description": "<p><strong>WITCH</strong></p>\n<p><strong>Prerequisites</strong> BSB +4</p>\n<p><em>Your familiar may hold a trove of whispered spells in its soul, but only one may rise to the surface each dawn.</em></p>\n<p>Through esoteric bonding rituals, you have transformed your familiar into a living grimoire. During your daily preparation, you may scribe any number of Ethereal or Verdant spells from scrolls directly into your familiar. These spells are permanently stored (until erased or replaced) and do not count against your spell repertoire. The scrolls are consumed during scribing.</p>\n<p>Each day during preparation, you may choose one of these stored spells to imprint into your familiar’s active memory, allowing it to be cast that day as if it were in your repertoire.</p>\n<p>If the memorised spell is already part of your repertoire, you instead gain a –1 PP reduction to its warping cost (minimum 1) for the day.</p>\n<p><em>Automated (0.9.0):</em> at each daily preparation, while your Soulbound bond holds, you are offered the Ethereal and Verdant scrolls you carry: each one chosen is used up (one of its quantity) and its spell is stored in your familiar, outside your repertoire, with no limit (Q138). Then you choose one stored spell for the day: a copy joins your repertoire until the next daily preparation; if you already know it, it instead takes −1 PP off its warping cost (minimum 1) for the day (the core's warp discount). <strong>Use</strong> erases a stored spell. With the bond severed, nothing is imprinted; if the familiar dies, its stored spells are lost.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Witch",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "soulBoundGrimoire",
+      "eaBlock": 6,
+      "eaBookLine": 4078
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!LbFJStiGxCd5XCc8"
+}

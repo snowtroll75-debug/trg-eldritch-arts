@@ -1,0 +1,51 @@
+{
+  "_id": "1HDqJhCr3u0HOTT4",
+  "name": "Sanguine Channel",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 6",
+    "active": true,
+    "description": "<p><strong>BLOODMAGE</strong></p>\n<p><strong>Prerequisites</strong> Level 6</p>\n<p><em>You shape blood not only into fuel, but into the raw current of magic itself.</em></p>\n<p>Whenever you gain Bleed from casting a spell through Bloodmage, you may increase the Bleed by +1 to gain +1 to the spell’s attack roll or save DC. If the spell has multiple targets, only one target benefits from the increased DC.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> when you have drawn Bleed for a cast through Bloodmage, the casting prompt offers <strong>Sanguine Channel</strong> (not otherwise). Ticked, you choose +1 to the spell's attack (against DB only, never the casting check) or +1 to one target's Save DC (the one you name if several are targeted) (G14). When the cast settles, if the Bleed paid any of it, your Bleeding rises by 1 more (a refunded cast adds none).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Bloodmage",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "sanguineChannel",
+      "eaBlock": 6,
+      "eaBookLine": 4022
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!1HDqJhCr3u0HOTT4"
+}

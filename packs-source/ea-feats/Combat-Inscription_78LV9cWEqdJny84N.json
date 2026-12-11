@@ -1,0 +1,54 @@
+{
+  "_id": "78LV9cWEqdJny84N",
+  "name": "Combat Inscription",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Linguistics 6 ranks",
+    "active": true,
+    "description": "<p><strong>RUNEMAGE</strong></p>\n<p><strong>Prerequisites</strong> Linguistics 6 ranks</p>\n<p><em>Where lesser rune casters require broad, deliberate strokes, you can write power between sword blows, tracing perfect symbols in spaces barely larger than your hand.</em></p>\n<p>You have learnt to create extremely compact Symbols without sacrificing their magical precision. When using Defensive Casting, you ignore the +2 increase to Defensive Casting DC normally imposed by the Runemage archetype.</p>\n<p>Furthermore, you may draw a Symbol within an extremely confined area. Provided that you are physically capable of making the necessary movements, a space approximately the size of your hand is sufficient for you to trace the rune.</p>\n<p>Be aware that this does not remove Somatic components or allow you to cast while otherwise incapable of performing the movements required by the spell.</p>\n<p><em>Automated (TRG Prime 3.684.0, G25):</em> when you cast defensively, the Runemage's +2 to the Casting DC is not added: the DC part reads \"Runemage, defensive (Combat Inscription)\" at −1 (the Runemage −1 stands). The cast card's room line says a hand-sized space suffices; the room is still the table's call, as the core leaves it. The free hand the Symbol needs, and Somatic components, are unchanged.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Runemage",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "runemage": {
+        "defensiveIncrease": 0,
+        "roomNote": "a hand-sized space suffices (Combat Inscription)"
+      },
+      "eaBlock": 6,
+      "eaBookLine": 3302
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!78LV9cWEqdJny84N"
+}

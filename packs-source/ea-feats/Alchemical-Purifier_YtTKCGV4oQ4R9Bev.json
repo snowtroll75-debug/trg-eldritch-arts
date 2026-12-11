@@ -1,0 +1,52 @@
+{
+  "_id": "YtTKCGV4oQ4R9Bev",
+  "name": "Alchemical Purifier",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5, Sludge Blooded",
+    "active": true,
+    "description": "<p><strong>FOCUS SCAELYN</strong></p>\n<p><strong>Prerequisites</strong> Level 5, Sludge Blooded</p>\n<p><em>The poisons that once threatened your kin now answer your will.</em></p>\n<p>You may cast Stinking Cloud and Neutralise Poison as innate spells with the focus trait.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> Stinking Cloud and Neutralise Poison are added as innate spells with the Focus trait when the feat lands, each with its own Focus use (Refocus or daily preparation restores it). Both are PP 6, so each copy carries an innate allowance of one PP above your level (Graham's Q76): both can be cast from 5th level, when the feat is taken. <strong>Use</strong> puts that allowance back on the two copies if either has lost it. Both spells leave with the feat.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Scaelyn",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Stinking Cloud, Neutralise Poison",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "alchemicalPurifier",
+      "grantInnate": true,
+      "eaBlock": 5,
+      "eaBookLine": 2148
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!YtTKCGV4oQ4R9Bev"
+}

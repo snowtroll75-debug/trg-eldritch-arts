@@ -1,0 +1,99 @@
+{
+  "_id": "E8WUKdCd9AEvMJZG",
+  "name": "Armouring",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 3,
+    "castAP": 2,
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "10 minutes",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "bonus",
+        "target": "self",
+        "slot": "naturalArmourFlat",
+        "bonusType": "naturalArmour",
+        "value": 2
+      },
+      {
+        "kind": "bonus",
+        "target": "self",
+        "slot": "athletics",
+        "bonusType": "status",
+        "value": -2
+      },
+      {
+        "kind": "bonus",
+        "target": "self",
+        "slot": "acrobatics",
+        "bonusType": "status",
+        "value": -2
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "the bonus increases by +1 (max +5) and the penalty by -1.",
+        "mods": {
+          "bonusValue": 1,
+          "bonusMax": 5
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Hex, Morph, Utility",
+    "description": "<p><strong>HEX MORPH UTILITY</strong></p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Duration</strong> 10 minutes</p>\n<p>Your skin and subcutaneous fat are transformed into a protective layer of protection. You gain a +2 natural armour bonus to DR. Due to the physical change; you suffer a -2-status penalty to all Athletics and Acrobatics checks for the duration of the hex.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> the bonus increases by +1 (max +5) and the penalty by -1.</p>\n<p><em>Automated (TRG Prime 3.680.0):</em> a +2 natural armour DR and a −2 status penalty to Athletics and Acrobatics for the duration; each +2 PP option raises both by 1, to a +5 bonus and a −5 penalty.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaHex": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!E8WUKdCd9AEvMJZG"
+}

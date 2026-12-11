@@ -1,0 +1,50 @@
+{
+  "_id": "GacKOyCu86PiePy1",
+  "name": "Piercing Insight",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Power Manipulation 1 rank",
+    "active": true,
+    "description": "<p><strong>Prerequisites</strong> Power Manipulation 1 rank</p>\n<p><em>Through precision and control, you shape your magical senses like a blade, cutting through deceit and resistance with the same clarity you bring to your spellcraft.</em></p>\n<p>You may apply any metamagic feats that you have when using either of the Sense Magic (Power Manipulation) actions. You must expend PP normally but need to make no additional check.</p>\n<p><em>Partly automated (0.9.0, TRG Prime 3.684.0):</em> once you resolve either Sense Magic (Power Manipulation) action, you are asked which of your metamagic options to apply — the core's and Eldritch Arts' (Block 6's catalogue, G1), less those that need a spell (Spellthread, Echo of the Ancestors, Resonant Harmony) and Subconscious Casting. Options that only lower a price (Ley-Etched Symbol, the Reservoir's −2) are left out. Their PP are spent from your pool, and a Focus option (Resonant Pulse, Spell Surge, Unfettered Mastery) is offered only while its feat has its use, which is then spent (Q96); no further check is made. The card names what each changes (Reach: range ×2, Widen: area ×2, Extend: duration ×2 …); <em>the GM applies it</em> to the detection, which the GM adjudicates.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 5,
+      "eaBookLine": 4546
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!GacKOyCu86PiePy1"
+}

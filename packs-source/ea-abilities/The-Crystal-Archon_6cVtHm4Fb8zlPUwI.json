@@ -1,0 +1,70 @@
+{
+  "_id": "6cVtHm4Fb8zlPUwI",
+  "name": "The Crystal Archon",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Warlock 1st level",
+    "active": true,
+    "description": "<p>The Crystal Archon is a being of divine light and structure, originating from the radiance. It embodies clarity, protection, and the power to bend light into shields and weapons. Warlocks bonded with the Crystal Archon wield radiant energy to protect allies and banish evil with dazzling might.</p>\n<p><strong>BONUS SKILLS</strong></p>\n<p>Diplomacy & Religion.</p>\n<p><strong>PRISMATIC STRIKE</strong></p>\n<p>When using Xithra, you may choose to inflict essence damage instead of mental. Furthermore, once per day, when you use your Xithra, you may infuse it with a blindness spell , which the target must make a saving throw to avoid (as detailed in the spells description). This effect only applies if the initial blast hits.</p>\n<p><strong>AVAILABLE SPELLS</strong></p>\n<p>Any spells from the Arcane or Divinity traditions. You are treated as one level higher when using spells with either the Light trait or of the Warding school.</p>\n<p><em>Automated (0.7.0, TRG Prime 3.682.0):</em> Diplomacy and Religion are class skills. Xithra may deal essence damage instead of mental, chosen at each use. Once a day, when Xithra hits, you are asked: cast Blindness on the target at 0 AP, as an innate spell at your innate level and DC (its save as the spell's). The rider is spent until your next daily preparation, and its spell is cast at its base PP (Q41); the innate level limit does not refuse it. <strong>Your spells</strong> (press Use): from the Arcane and Divinity traditions, base PP no higher than your level + 1. <strong>+1 level</strong> (TRG Prime 3.682.0's innate level bonus) with a spell carrying the Light or Warding trait or school: its innate attack, DC, free warp budget and PP limit.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Warlock",
+    "traits": "",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Warlock",
+        "level": 1
+      },
+      "classSkills": [
+        "Diplomacy",
+        "Religion"
+      ],
+      "eaBondedSoul": {
+        "name": "The Crystal Archon",
+        "damageType": "essence",
+        "traditions": [
+          "arcane",
+          "divinity"
+        ],
+        "levelTraits": [
+          "light",
+          "warding"
+        ],
+        "rider": {
+          "kind": "cast",
+          "spell": "Blindness",
+          "onHit": true
+        }
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!6cVtHm4Fb8zlPUwI"
+}

@@ -1,0 +1,86 @@
+{
+  "_id": "2VRbZxG7I8OaCqQp",
+  "name": "Invoke True Name",
+  "img": "systems/trg-prime/assets/spells/enchantment.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, divinity, ethereal, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 0,
+    "castAP": 1,
+    "range": "30 feet",
+    "area": "",
+    "targets": "1 creature whose true name you know",
+    "duration": "until the end of your turn",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [
+      {
+        "threshold": 8,
+        "recurring": false,
+        "damageDice": "",
+        "saveDC": 0,
+        "attack": 0,
+        "text": "The penalty increases to -4."
+      }
+    ],
+    "effects": [
+      {
+        "kind": "moduleMark",
+        "target": "targets",
+        "module": "trg-eldritch-arts",
+        "key": "invokeTrueName",
+        "label": "Invoke True Name"
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": false,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Cantrip, Enchantment, Utility",
+    "description": "<p><strong>CANTRIP ENCHANTMENT UTILITY</strong></p>\n<p><strong>Tradition</strong> all</p>\n<p><strong>Cast</strong> 1 AP (verbal)</p>\n<p><strong>Range</strong> 30 feet</p>\n<p><strong>Targets</strong> 1 creature whose true name you know</p>\n<p><strong>Duration</strong> until the end of your turn</p>\n<p>You speak the true name of a creature to more surely affect it with your magic. The target is flat-footed against your spells and takes a –2 circumstance penalty to saving throws against your spells. In addition, the first time this turn the target takes damage from one of your spells, it has weakness to that damage.</p>\n<p>CASTER LEVEL MODIFICATIONS</p>\n<p><strong>CL 8+:</strong> The penalty increases to -4</p>\n<p><em>Automated, with a choice (0.10.0, TRG Prime 3.685.0):</em> the creature is marked until the end of your turn. While it is: your spell attacks against it add what flat-footed takes from its DB (its Dexterity and dodge); it takes a −2 circumstance penalty to saving throws against your spells (−4 from CL 8, once: Q164); and the first time this turn it takes damage from one of your spells, it has weakness to that damage (TRG Prime 3.685.0's damage-reaction weakness). <em>By hand:</em> that you know its true name — the cast is not refused on a creature whose name you do not know.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "invokeTrueName"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!2VRbZxG7I8OaCqQp"
+}

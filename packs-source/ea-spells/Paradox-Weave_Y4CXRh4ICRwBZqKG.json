@@ -1,0 +1,86 @@
+{
+  "_id": "Y4CXRh4ICRwBZqKG",
+  "name": "Paradox Weave",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": 2,
+    "range": "30 feet",
+    "area": "",
+    "targets": "1 willing creature",
+    "duration": "Sustained (1 minute)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "condition",
+        "target": "targets",
+        "condition": "quickened"
+      },
+      {
+        "kind": "note",
+        "text": "The extra action may only be used for Strike, Stride or Step."
+      },
+      {
+        "kind": "note",
+        "text": "When the spell ends the target rolls a Will save against your Spell DC: Failure, slowed 1 for as many rounds as it was quickened; Fumble, also 2d6 essence damage and a minor essence critical. Applied by hand."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "you may affect an additional target.",
+        "mods": {
+          "extraTargets": 1
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Archmage",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Archmage, Utility",
+    "description": "<p><strong>ARCHMAGE UTILITY</strong></p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 30 feet</p>\n<p><strong>Target</strong> 1 willing creature</p>\n<p><strong>Duration</strong> Sustained (1 minute)</p>\n<p>You fracture the Leyline around a creature, briefly allowing them to exist in two possible timelines at once. The target is Quickened (Strike, Stride or Step only) on their next turn. Each round that you sustain the spell; the target receives the benefit again. As soon as the spell ends the target must make a Will save against your Spell DC with the following results:</p>\n<p><strong>Success</strong> No ill effect</p>\n<p><strong>Failure</strong> They become Slowed 1 for the same amount of rounds that they were Quickened.</p>\n<p><strong>Fumble</strong> As failure, but they also take 2d6 essence damage and a minor essence critical.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> you may affect an additional target.</p>\n<p><em>Partly automated:</em> the target is quickened (Strike, Stride or Step only, as Haste's note), and the +2 PP option adds a target. <em>Not automated:</em> renewing it each round you sustain, and the Will save when the spell ends (slowed 1 for as many rounds; on a Fumble 2d6 essence and a minor essence critical) — roll and apply them by hand.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Y4CXRh4ICRwBZqKG"
+}

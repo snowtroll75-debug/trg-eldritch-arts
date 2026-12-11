@@ -1,0 +1,58 @@
+{
+  "_id": "jACRPX8LnDFlls5j",
+  "name": "Leybound",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 3000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Insight, Invested",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 8,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "description": "<p><strong>LEYBOUND</strong> (INSIGHT, INVESTED)</p>\n<p><strong>Level</strong> 8; <strong>Price</strong> 3,000 gp; <strong>Usage</strong> any weapon</p>\n<p><em>Threads of unseen energy course through the weapon, resonating in harmony with the world’s ley lines.</em></p>\n<p>When you are within 30 feet of a ley line, the weapon thrums with resonance. Your Strikes gain +1 circumstance bonus and deal an additional die of base damage.</p>\n<p><strong>Drawback</strong> Leyline resonance is unpredictable. Each time you roll a fumble while using this weapon, the GM also rolls on the Wild Surge table (area level = ley line level) in addition to resolving the fumble.</p>\n<p><em>Automated (0.14.0, TRG Prime 3.689.0):</em> Within 30 feet of a ley line: +1 circumstance to your Strikes with it, and one more die of its base damage. When you fumble with it, a wild surge is rolled too, area level the ley line's level (the nearest line's, if any; else none).</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eaLeybound",
+        "tier": 1,
+        "on": [
+          "weapon"
+        ],
+        "automation": "declared"
+      }
+    },
+    "trg-eldritch-arts": {
+      "rune9b": "eaLeybound"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.689.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!jACRPX8LnDFlls5j"
+}

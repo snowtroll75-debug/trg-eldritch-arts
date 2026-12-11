@@ -1,0 +1,105 @@
+{
+  "_id": "9CpZwMkq0HZ6Fnw2",
+  "name": "Feltwarp",
+  "img": "systems/trg-prime/assets/spells/alteration.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 0,
+    "castAP": 2,
+    "range": "touch",
+    "area": "",
+    "targets": "the creature wearing the item",
+    "duration": "1 hour",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [
+      {
+        "threshold": 4,
+        "recurring": true,
+        "damageDice": "",
+        "saveDC": 0,
+        "attack": 0,
+        "text": "the duration increases by 1 hour.",
+        "duration": {
+          "amount": 1,
+          "unit": "hours"
+        }
+      }
+    ],
+    "effects": [
+      {
+        "kind": "conditional",
+        "label": "Feltwarp",
+        "target": "targets",
+        "grants": [
+          {
+            "kind": "modifier",
+            "value": 1,
+            "type": "item",
+            "label": "Feltwarp",
+            "scope": "Sneak (Stealth) checks involving worn soft gear",
+            "when": {
+              "checkTypes": [
+                "skill"
+              ],
+              "subjects": [
+                "stealth"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Alteration, Cantrip, Polymorph, Utility",
+    "description": "<p><strong>ALTERATION CANTRIP POLYMORPH UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane, verdant</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> touch</p>\n<p><strong>Targets</strong> one object of fabric, leather, or hide</p>\n<p><strong>Duration</strong> 1 hour</p>\n<p>You reshape the texture and form of a small worn item—gloves, a hood, boots, belt, cloak, or other fabric or leather accessory—subtly altering its appearance or fit. You can either soften or stiffen the material, change its apparent colour within the same general palette, add or remove minor features like patches, folds, or decorative trim or slightly muffle its sound when moving, granting +1 item bonus to Sneak (Stealth) checks involving worn soft gear</p>\n<p>CASTER LEVEL MODIFICATIONS</p>\n<p><strong>CL 4+:</strong> the duration increases by 1 hour.</p>\n<p><em>Automated, with a choice (0.10.0, TRG Prime 3.685.0):</em> target the creature wearing the item (Q165: it gets the bonus while it wears it). Its Stealth checks offer a +1 item bonus as a tick — tick it on a Sneak check involving worn soft gear. 1 hour, +1 hour at CL 4 and every 4 levels after (H2). The item's look is the table's.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "feltwarp"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!9CpZwMkq0HZ6Fnw2"
+}

@@ -1,0 +1,50 @@
+{
+  "_id": "WiNJgzOKtwXxRsq6",
+  "name": "Resist Magic",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Sorcerer 1st level",
+    "active": true,
+    "description": "<p><strong>WARDING</strong></p>\n<p>Actions R; Trigger you take damage from a magical spell or effect.</p>\n<p>You gain resistance to the spells damage type. This resistance ends as soon as the spell has been resolved.</p>\n<p><em>Automated (0.6.0, TRG Prime 3.681.0):</em> when a spell (cast from anything) or damage the system marks magical is about to reach you, you are asked (your player, else the GM). Yes spends your reaction, and you resist that spell's damage, every type it deals and every instance, until it has been resolved (Q32); other magical damage, its types for that blow. Not a weapon's own damage. Damage a spell goes on dealing on a later turn (a wall, a storm, an emanation, a hazard) is asked about too, and resisted for that blow.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Sorcerer",
+    "traits": "Warding",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Sorcerer",
+        "level": 1
+      },
+      "eaBirthright": "Rune"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!WiNJgzOKtwXxRsq6"
+}

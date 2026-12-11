@@ -1,0 +1,51 @@
+{
+  "_id": "r7JGKMlkXXQsTPD3",
+  "name": "Metamagic Conduit",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "at least any one metamagic feat, BSB +8",
+    "active": true,
+    "description": "<p><strong>ADEPT</strong></p>\n<p><strong>Prerequisites</strong> at least any one metamagic feat, BSB +8</p>\n<p><em>You have mastered the dangerous art of forcing charged items to bear the weight of altered spellforms. By threading metamagic through a conduit, you unlock options thought impossible — though every enhancement strains the vessel.</em></p>\n<p>You may apply metamagic feats to spells cast from charged items, even if the modification would increase the spell’s PP cost beyond the item’s normal charge value. To do so, you must spend your own PP equal to the difference.</p>\n<p>You cannot increase the total modified PP cost to more than double the item’s normal maximum.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> a spell you cast from a charged item (Cast from Item) opens its Warp? dialog to your Eldritch Arts metamagic options (G6). The item pays what it releases the spell at; the metamagic's PP come from your own pool. The total may not exceed double the PP the item releases that spell at (Q130); a heavier choice is refused, not trimmed. The release check is rolled at the item's PP, before the dialog. The core's own metamagic table is not offered on an item's spell (a core limit), nor is anything on a scroll or potion (Q94). \"At least any one metamagic feat\" is checked when the feat is taken.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Adept",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "metamagicConduit",
+      "eaBlock": 6,
+      "eaBookLine": 3808
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!r7JGKMlkXXQsTPD3"
+}

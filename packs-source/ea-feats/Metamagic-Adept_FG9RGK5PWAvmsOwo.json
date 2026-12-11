@@ -1,0 +1,51 @@
+{
+  "_id": "FG9RGK5PWAvmsOwo",
+  "name": "Metamagic Adept",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BSB +4",
+    "active": true,
+    "description": "<p><strong>FLOURISH SORCERER</strong></p>\n<p><strong>Prerequisites</strong> BSB +4</p>\n<p><strong>Requirements</strong> Must have the feat that you are emulating.</p>\n<p>You can apply the effects of any one of the following metamagic feats to any one spell by expending an additional AP instead of increasing PP cost when casting the spell: <em>Extend, Reach, Silent or Still.</em></p>\n<p>Be aware that this feat only applies to Spells which have a casting time of 1-2 AP.</p>\n<p>Be aware that the DC to cast the spell is still increased when using this feat (as if the additional PP had been expended).</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0, G3):</em> on a spell whose casting time is 1 or 2 AP, the Warp? dialog puts a \"pay in 1 AP instead\" tick on Extend, Reach, Silent and Still Spell — each only when you own that feat (the core offers the row only then). One option a cast: its PP are not paid, not capped and not in the save DC, while the Casting DC still counts them, and the cast costs 1 AP more. Not on an item cast. A Flourish: in combat the tick is not offered once you have used a Flourish this turn, and a cast that took it records this turn's Flourish when it settles (the core's trait record).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Flourish, Sorcerer",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "metamagicAdept",
+      "eaBlock": 6,
+      "eaBookLine": 3794
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!FG9RGK5PWAvmsOwo"
+}

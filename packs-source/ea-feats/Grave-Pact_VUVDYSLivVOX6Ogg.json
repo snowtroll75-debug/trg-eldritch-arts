@@ -1,0 +1,129 @@
+{
+  "_id": "VUVDYSLivVOX6Ogg",
+  "name": "Grave Pact",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>WARLOCK WITCH</strong></p>\n<p><strong>Progression Requirements</strong> +10 levels</p>\n<p><em>You have allied yourself with powers of death, entropy, or ancestral spirits. They grant you dominion over the boundary between the living and the dead.</em></p>\n<p>You may add Dead Tongue to your spell repertoire. Furthermore, you gain a +2-class bonus to saving throws made against effects with the soul trait. Finally, when you cast a spell with the soul trait, the Spell Save DC is increased by one.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> <strong>Dead Tongue</strong> is granted on taking the Pact: a Warlock's copy becomes an innate spell with the Focus trait, cast with Charisma (the Warlock's own picks' rule, Q37), counted as High Magic; a Witch's is a repertoire spell outside her picks, cast as High Magic as every spell of hers is (Graham's ruling, 4 November 2026) (delete it if you do not want it: \"may\"). +2 class to saves against an effect with the Soul trait (auto when the roll names it, a tick otherwise). A spell you cast with the Soul trait has its Save DC +1, your innate spells included. You may hold only one Pact (Q92). The progression line \"+10 levels\" is read as ten levels gained since you took this archetype (Q90): until then no other archetype is offered. A character who took it before 0.9.0 carries no stamp and passes open.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Warlock, Witch",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Dead Tongue",
+    "grantedAbilities": "",
+    "grantedFeats": "",
+    "progressionRequirements": "+10 levels"
+  },
+  "effects": [
+    {
+      "_id": "E93bFl2LyIaGOIZM",
+      "name": "Grave Pact: Save DC +1 (soul)",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true,
+          "spellDCBonus": {
+            "label": "Grave Pact",
+            "value": 1,
+            "type": "untyped",
+            "traits": [
+              "soul"
+            ]
+          }
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "The Save DC of a spell you cast with the soul trait is increased by 1.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!VUVDYSLivVOX6Ogg.E93bFl2LyIaGOIZM"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "progressionSinceTaken": true,
+      "eaAutomation": "pact",
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Grave Pact",
+          "scope": "Saving throws against effects with the soul trait",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "traits": [
+              "soul"
+            ]
+          },
+          "value": 2,
+          "type": "class"
+        },
+        {
+          "kind": "modifier",
+          "label": "Grave Pact",
+          "scope": "Saving throws against an effect with the soul trait — tick if this save is one",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "save"
+            ],
+            "not": {
+              "traits": [
+                "soul"
+              ]
+            }
+          },
+          "value": 2,
+          "type": "class"
+        }
+      ],
+      "eaBlock": 6,
+      "eaBookLine": 3032
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!VUVDYSLivVOX6Ogg"
+}

@@ -1,0 +1,98 @@
+{
+  "_id": "1oPlCwN24CP8TT4R",
+  "name": "Spirit Arrow",
+  "img": "systems/trg-prime/assets/spells/shadow.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "ethereal, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 12,
+    "castAP": 2,
+    "range": "touch",
+    "area": "",
+    "targets": "one arrow or bolt (you, the archer)",
+    "duration": "1 minute (until dispersed)",
+    "defence": "",
+    "baseDamage": "1d6",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "strikeRider",
+        "target": "self",
+        "label": "Spirit Arrow",
+        "dice": "6d6",
+        "damageType": "piercing",
+        "scope": "ranged",
+        "once": true,
+        "replacesDamage": true,
+        "flat": true
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "the duration increases to 10 minutes (until dispersed).",
+        "mods": {
+          "durationText": "10 minutes"
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "imbue an additional arrow or bolt (max 5).",
+        "mods": {
+          "bonusValue": 1,
+          "bonusMax": 4
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Attack, Fear, Shadow",
+    "description": "<p><strong>ATTACK FEAR SHADOW</strong></p>\n<p><strong>Tradition</strong> ethereal, verdant</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> touch</p>\n<p><strong>Target</strong> one arrow or bolt</p>\n<p><strong>Duration</strong> 1 minute (until dispersed)</p>\n<p><strong>Base Damage</strong> 1d6</p>\n<p>You infuse an arrow with the essence of powerful animal spirits, binding the spirits of wolves, bears, or wildcats to the projectile. The enchanted arrow must be fired from an appropriate weapon using its normal attack bonus before the end of the spell’s duration. Upon a successful hit, ghostly beasts materialize around the arrow's shaft and assault the target.</p>\n<p>The arrow deals 6d6 piercing damage (in place of the arrows normal damage), and is also treated as a Feint, Grapple (1 round), Shove or Trip action using the attackers attack result to determine success.</p>\n<p>Additionally, regardless of whether the manoeuvre succeeds, the target is struck with supernatural dread. They must make a Will save against your spell DC or become Frightened with a value equal to half the amount they failed the save by.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> the duration increases to 10 minutes (until dispersed).</p>\n<p><strong>+2 PP:</strong> imbue an additional arrow or bolt (max 5).</p>\n<p><em>Automated, with a choice (0.16.0, TRG Prime 3.692.0):</em> your next ranged Strike within the duration fires the arrow: its damage is exactly 6d6 piercing in place of the arrow's damage — nothing else adds, no BAB, attribute or feat (Graham's ruling, \"Flat 6d6\") — and it doubles on a critical as weapon damage does (H10, `flat`). On a hit you choose Feint, Grapple (1 round), Shove or Trip, and it is resolved at your attack total as that action (TRG Prime 3.692.0): against the action's own DC, at its printed difficulty (a Feint is Hard) and size penalty, landing its conditions, a Shove's push and the action's clock (the Grapple lasts 1 round), on the GM's client when the target is not yours. As the action's own rules come with it (Graham's Tanglefoot ruling), a Fumble lands the action's own fumble on you. Then the target rolls a Will save against your spell DC: on a failure it is frightened by half the amount it failed by, rounded down, at least 1 (Q161). Each +2 PP option imbues one more arrow (max 5), each fired by its own Strike. +2 PP: 10 minutes.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "spiritArrow",
+      "targetsObject": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!1oPlCwN24CP8TT4R"
+}

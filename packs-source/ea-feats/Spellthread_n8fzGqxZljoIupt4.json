@@ -1,0 +1,51 @@
+{
+  "_id": "n8fzGqxZljoIupt4",
+  "name": "Spellthread",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BSB +6",
+    "active": true,
+    "description": "<p><strong>ADEPT METAMAGIC</strong></p>\n<p><strong>Prerequisites</strong> BSB +6</p>\n<p><strong>PP Cost</strong> +2</p>\n<p><em>You no longer think of magic as separate incantations — to you, spells are threads, strands to be woven together into new designs.</em></p>\n<p>You thread two individual spells into a single weave of magic. Both spells resolve simultaneously, but you choose the order of their effects. Both spells must share the same tradition of magic. If both spells target creatures, the same creature(s) can be affected by both spells if valid. This combined casting counts as a single spell for concentration and counterspell purposes. The total PP cost of the spell is the total of both spells +2.</p>\n<p><em>Partly automated (0.9.0, TRG Prime 3.684.0):</em> an option in the spell's own <strong>Warp?</strong> dialog on the first spell: <strong>+2 PP</strong>, and choose the spell woven into it — one you can cast now, of the same tradition, not a cantrip. Its base PP join the first spell's base, so the one casting check is rolled at the Casting DC of the total and the total counts against your maximum PP per cast (Q126); the casting time is the longer of the two. Sidebar 15 applies: a Heroic saves only half the base PP and a Critical saves none; a Partial is treated as a Failure and a Failure as a Fumble; that casting's Spell Fumble and Resonance rolls have disadvantage. On a Success or better the woven spell resolves straight after the first, under the same check and degree, at the targets already chosen, paying nothing more. You choose the order by casting first the spell you want resolved first. A reaction that stops the casting stops both. <em>Not automated:</em> the woven spell's own warps (it resolves as printed: add them by hand), and the one concentration check for both sustained spells (the GM's).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Adept, Metamagic",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "spellthread",
+      "eaBlock": 6,
+      "eaBookLine": 4110
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!n8fzGqxZljoIupt4"
+}

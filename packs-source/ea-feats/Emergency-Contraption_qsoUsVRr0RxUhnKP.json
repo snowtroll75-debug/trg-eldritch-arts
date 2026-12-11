@@ -1,0 +1,51 @@
+{
+  "_id": "qsoUsVRr0RxUhnKP",
+  "name": "Emergency Contraption",
+  "img": "modules/trg-eldritch-arts/assets/feats/class.png",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Crafting 6 ranks",
+    "active": true,
+    "description": "<p><strong>ARTIFICER CLASS PREPARED</strong></p>\n<p><em>You excel at whipping up field tools from broken parts, duct tape, and sheer panic.</em></p>\n<p><strong>Prerequisites</strong> Crafting 6 ranks</p>\n<p><strong>Action</strong> R; <strong>Trigger</strong> A trap is sprung or you or an ally fail a disable device check.</p>\n<p>You produce a hasty gadget, granting the target (or yourself) a reroll on the triggering check with a +2 item bonus.</p>\n<p><strong>PREPARED (trait)</strong> An ability with this trait can be replenished and used again if you take a 3 AP (manipulate) Crafting action (level based DC). Such an ability will recharge within ten minutes if the action is not taken.</p>\n<p><em>Automated with GM steps (0.18.0; audit A11-10):</em> when you or an ally fails a Disable Device check, you are asked: your reaction and the Prepared use give a reroll with a +2 item bonus on that reroll only (item bonuses do not stack); the second result stands. A trap that springs without a failed check to reroll is not reversed: Use posts the contraption for the GM, who decides what it changes.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Artificer, Prepared",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 11,
+      "eaSource": "Feat Additions",
+      "eaAutomation": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!qsoUsVRr0RxUhnKP"
+}

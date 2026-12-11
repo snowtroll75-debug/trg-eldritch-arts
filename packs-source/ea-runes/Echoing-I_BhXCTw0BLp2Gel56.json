@@ -1,0 +1,58 @@
+{
+  "_id": "BhXCTw0BLp2Gel56",
+  "name": "Echoing I",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 900,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Invocation, Sonic",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 5,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "description": "<p><strong>ECHOING</strong> (INVESTED, INVOCATION, SONIC)</p>\n<p><strong>Usage</strong> any melee weapon</p>\n<p><em>Each strike leaves behind a ghostly reverberation, a lingering echo that gnaws at the target’s essence.</em></p>\n<p>When you critically hit with this weapon, a spectral echo of the strike reverberates in the target’s essence. The target suffers recurring sonic damage based upon the runes power level.</p>\n<p><strong>Drawback</strong> The weapon produces faint whispers after each strike, audible within 30 feet.</p>\n<p><strong>ECHOING I</strong> — Level 5; Price 900 gp. The weapon inflicts 1 recurring sonic damage.</p>\n<p><em>Automated (0.14.0, TRG Prime 3.689.0):</em> On a critical: 1 / 2 / 3 recurring sonic damage on the target. The faint whispers after each strike (audible within 30 feet) are said on the card.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eaEchoing",
+        "tier": 1,
+        "on": [
+          "weapon"
+        ],
+        "automation": "declared"
+      }
+    },
+    "trg-eldritch-arts": {
+      "rune9b": "eaEchoing"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.689.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!BhXCTw0BLp2Gel56"
+}

@@ -1,0 +1,51 @@
+{
+  "_id": "dj47PtDfXsGPAtNw",
+  "name": "Grand Inscription",
+  "img": "modules/trg-eldritch-arts/assets/feats/class.png",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Linguistics 16 ranks, Combat Inscription, Living Script",
+    "active": true,
+    "description": "<p><strong>CLASS RUNEMAGE</strong></p>\n<p><em>Your symbols are written with such authority that reality accepts them before the spell is finished.</em></p>\n<p><strong>Prerequisites</strong> Linguistics 16 ranks, Combat Inscription, Living Script</p>\n<p>When using the Symbol component, the +1 increase to your spell Save DC granted by the Runemage archetype increases to +2.</p>\n<p>In addition, your +2-class bonus on checks made to identify runic symbols increases to +4. These increases replace, rather than stack with, the original Runemage bonuses.</p>\n<p><em>Automated (0.18.0):</em> when you cast with the Symbol component, the cast adds one more to the Save DC so the Runemage's +1 becomes +2 (one labelled part; never +1 and +2). The Runemage's queued +2 class bonus to identify runic symbols is rewritten to +4 while you hold this feat, and back to +2 if you retrain it. Casting DC, Defensive Casting and components are unchanged.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Runemage",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 11,
+      "eaSource": "Feat Additions",
+      "eaAutomation": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!dj47PtDfXsGPAtNw"
+}

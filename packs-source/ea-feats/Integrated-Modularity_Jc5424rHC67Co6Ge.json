@@ -1,0 +1,51 @@
+{
+  "_id": "Jc5424rHC67Co6Ge",
+  "name": "Integrated Modularity",
+  "img": "modules/trg-eldritch-arts/assets/feats/class.png",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Crafting 12 ranks, Modular Design",
+    "active": true,
+    "description": "<p><strong>ARTIFICER CLASS</strong></p>\n<p><em>You’ve mastered the art of on-the-fly augmentation, incorporating socketed tuning arrays, magnetic slot-latches, and flexible glyph matrices into your tools and weapons. Your gear evolves as fast as the battlefield changes.</em></p>\n<p><strong>Prerequisites</strong> Crafting 12 ranks, Modular Design</p>\n<p>You can now reconfigure your modular upgrades in the field. You gain the Quick Swap ability.</p>\n<p>Furthermore, you may also maintain any combination of +3 amongst your bonus.</p>\n<p><em>Automated (0.18.2; Graham's ruling A11-2):</em> Modular Design's Use allows any combination of +3 — three +1s, a +2 and a +1, or a +3 — and an item's share may be split between its two bonuses (a weapon's attack and damage, armour's DB and DR) or put on one. You also gain <strong>Quick Swap</strong> (granted, not a feat): its own Use moves an upgrade between two items you are wielding or wearing for 2 AP, a Prepared ability.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Artificer",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "Quick Swap",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 11,
+      "eaSource": "Feat Additions",
+      "eaAutomation": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Jc5424rHC67Co6Ge"
+}

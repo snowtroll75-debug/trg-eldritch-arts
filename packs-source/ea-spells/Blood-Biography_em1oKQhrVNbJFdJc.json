@@ -1,0 +1,74 @@
+{
+  "_id": "em1oKQhrVNbJFdJc",
+  "name": "Blood Biography",
+  "img": "systems/trg-prime/assets/spells/insight.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, divinity, ethereal, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 6,
+    "castAP": "1 minute",
+    "range": "touch",
+    "area": "",
+    "targets": "",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "The GM's card rolls the blood's owner's Will save, if it is living or undead; the four answers are the GM's."
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Insight, Revelation, Save",
+    "description": "<p><strong>INSIGHT REVELATION SAVE</strong></p>\n<p><strong>Tradition</strong> all</p>\n<p><strong>Cast</strong> 1 minute (material, somatic, verbal)</p>\n<p><strong>Range</strong> touch</p>\n<p>You learn the answers to a specific set of questions about a creature so long as you have access to at least one drop of its blood. You can cast this spell on the blood of the living or the dead, but living or undead creatures are entitled to a Will Saving Throw to resist the spell (success or higher blocks the spell). You can cast the spell on dried or fresh blood. Once you cast the spell the answers to the following four questions appear on any flat surface you designate (a wall, a piece of paper, and so on).</p>\n<p>- Who are you? (The name by which the creature is most commonly known)</p>\n<p>- What are you? (Gender, race, profession/role)</p>\n<p>- How was your blood shed? (Brief outline of the events that caused its wound, to the best of the victim’s knowledge)</p>\n<p>- When was your blood shed?</p>\n<p>These answers always appear in a language you can read even if the creature cannot speak that or any language.</p>\n<p><em>Partly automated (0.11.0, TRG Prime 3.686.0):</em> once cast, the GM's card asks about the blood's owner. If it is living or undead, the GM selects its token and its Will save is rolled against this cast's Save DC: Success or better blocks the spell (M35). If it is dead (and not undead), there is no save. Otherwise the four questions appear on your card for the GM to answer. <em>By hand:</em> the answers, and a save rolled by hand when the creature is not on the map.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "bloodBiography"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!em1oKQhrVNbJFdJc"
+}

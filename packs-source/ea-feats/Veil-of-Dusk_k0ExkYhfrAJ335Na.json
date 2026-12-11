@@ -1,0 +1,51 @@
+{
+  "_id": "k0ExkYhfrAJ335Na",
+  "name": "Veil of Dusk",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5, Veil of Silence",
+    "active": true,
+    "description": "<p><strong>AETHERIAL FOCUS</strong></p>\n<p><strong>Prerequisites</strong> Level 5, Veil of Silence</p>\n<p><em>You command darkness itself, enshrouding the battlefield.</em></p>\n<p>You may cast Darkness as an innate spell with the focus trait.</p>\n<p><em>Granted:</em> the core's Darkness, as an innate spell with the Focus trait (one use, restored by Refocus or daily preparation). Its PP 4 is within an innate spell's limit from 5th level, the feat's own.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Aetherial",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Darkness",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantInnate": true,
+      "eaBlock": 5,
+      "eaBookLine": 2764
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!k0ExkYhfrAJ335Na"
+}

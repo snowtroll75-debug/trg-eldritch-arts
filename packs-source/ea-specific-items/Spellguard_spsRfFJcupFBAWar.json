@@ -1,0 +1,86 @@
+{
+  "_id": "spsRfFJcupFBAWar",
+  "name": "Spellguard",
+  "img": "icons/svg/shield.svg",
+  "type": "shield",
+  "system": {
+    "quantity": 1,
+    "weight": 6,
+    "price": 3320,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 44,
+      "max": 44
+    },
+    "traits": "Metal, Expert, Potency I, Resonant Defiance I, Spell (Resist Energy – Fire 1/day)",
+    "category": "light",
+    "metal": true,
+    "shieldBashDamage": "1d4",
+    "shieldBashFumbleDC": 6,
+    "shieldBashDamageType": "bludgeoning",
+    "defenceBonus": 1,
+    "brokenThreshold": 0,
+    "dr": 1,
+    "hardness": 0,
+    "proficiency": "",
+    "penalty": -1,
+    "itemLevel": 8,
+    "quality": "expert",
+    "material": "metal",
+    "superiorTraits": "",
+    "runes": "Potency I, Resonant Defiance I",
+    "description": "<p><strong>SPELLGUARD</strong> (ALTERATION, INVESTED)</p>\n<p><strong>Level</strong> 8; <strong>Price</strong> 3,320 gp; <strong>Usage</strong> carried shield; <strong>Weight</strong> 6 lbs; <strong>Activate</strong> Command (1 AP); <strong>Trigger</strong> an enemy within 30 feet casts a spell.; <strong>Frequency</strong> 1/day.</p>\n<p><em>This light round steel shield, its porous surface veined with faint streaks of red crystal. When raised, the shield emits a subtle warmth, as though holding the last glow of ancient fire.</em></p>\n<p>This Light Steel Shield has the following statistics:</p>\n<p><strong>ACP</strong> -1; <strong>DR</strong> 1; <strong>DB</strong> +2; <strong>HP</strong> 44</p>\n<p><strong>Traits</strong> Metal, Expert, Potency I, Resonant Defiance I, Spell (Resist Energy – Fire 1/day)</p>\n<p>The casters Spellcraft DC to cast the spell is increased by 1.</p>\n<p>The armour grants the wearer the effects of a Resist Energy (Fire) spell.</p>\n<p><em>Automated (0.14.0, TRG Prime 3.689.0):</em> Resonant Defiance I's reaction raises the caster's Casting DC by 1, as this shield prints (M79: leave as printed; an inscribed Resonant Defiance I gives +2). Its Resist Energy (Fire), Command 1 AP, 1/day, is a card: TRG Prime reads its Spell Effect rune on armour and weapons, not on a shield, so cast it from the item's text and mark the day's use by hand.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "specificItem": {
+        "runes": [
+          {
+            "key": "potency",
+            "label": "Potency",
+            "tier": 1,
+            "printed": "Potency I"
+          },
+          {
+            "key": "eaResonantDefiance",
+            "label": "Resonant Defiance",
+            "tier": 1,
+            "printed": "Resonant Defiance I"
+          }
+        ],
+        "runeText": "Potency I, Resonant Defiance I",
+        "traits": [
+          "Metal",
+          "Expert",
+          "Potency I",
+          "Resonant Defiance I",
+          "Spell (Resist Energy – Fire 1/day)"
+        ],
+        "quality": "expert",
+        "material": "metal",
+        "printedItemBonus": 1
+      }
+    },
+    "trg-eldritch-arts": {
+      "specific9b": "SPELLGUARD"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.689.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!spsRfFJcupFBAWar"
+}

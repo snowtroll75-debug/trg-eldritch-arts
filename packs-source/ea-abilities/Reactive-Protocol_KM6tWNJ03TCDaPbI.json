@@ -1,0 +1,45 @@
+{
+  "_id": "KM6tWNJ03TCDaPbI",
+  "name": "Reactive Protocol",
+  "img": "modules/trg-eldritch-arts/assets/feats/class.png",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><em>Mechanised Assistant improvement:</em> Reactive Protocol (can use a Reaction once per round to Aid your checks).</p>\n<p><em>Automated (0.18.0): before your check, while the assistant is adjacent and its reaction is unspent this round, you are asked whether it Aids (the core's Aid, its reaction spent).</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "traits": "Construct"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 11,
+      "eaSource": "Feat Additions",
+      "assistantImprovement": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!KM6tWNJ03TCDaPbI"
+}

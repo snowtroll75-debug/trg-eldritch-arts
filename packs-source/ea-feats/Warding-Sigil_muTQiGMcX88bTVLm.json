@@ -1,0 +1,51 @@
+{
+  "_id": "muTQiGMcX88bTVLm",
+  "name": "Warding Sigil",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 6",
+    "active": true,
+    "description": "<p><strong>FOCUS WARLOCK</strong></p>\n<p><strong>Prerequisites</strong> Level 6</p>\n<p><em>You inscribe a mark of eldritch power that shields you from your enemies.</em></p>\n<p>You inscribe a glowing rune on your skin or armour. Until the end of your next turn, you gain resistance to any damage type that your Xithra Blast is capable of inflicting.</p>\n<p><em>Automated (0.9.0):</em> <strong>Use</strong> (1 AP, Graham's Q139; Focus): until the end of your next turn you have resistance to every damage type your Xithra can deal — mental, your bonded soul's type and today's Elemental Blast element. Refocus or daily preparation restores the use.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus, Warlock",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "wardingSigil",
+      "eaBlock": 6,
+      "eaBookLine": 4240
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!muTQiGMcX88bTVLm"
+}

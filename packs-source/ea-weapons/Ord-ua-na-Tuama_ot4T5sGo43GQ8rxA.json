@@ -1,0 +1,52 @@
+{
+  "_id": "ot4T5sGo43GQ8rxA",
+  "name": "Ord ua na Tuama",
+  "img": "systems/trg-prime/assets/weapons/warhammer.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 14,
+    "price": 50,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Mighty +2, Shove, Exotic",
+    "description": "<p><strong>ORD UA NA TUAMA (GRAVEHAMMER)</strong></p>\n<p>This enormous hammer is the weapon of tomb wardens and guardians of the dead. Its head is often carved with skull motifs or runic wards, and when it strikes stone or armour it resounds like a tolling funeral bell.</p>\n<p><em>Traits as printed:</em> Mighty +2, Shove.</p>",
+    "attackBonus": 0,
+    "damage": "1d12",
+    "damageType": "bludgeoning",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "",
+    "armourRending": 0,
+    "proficiency": "",
+    "fumbleDC": 14,
+    "attackMode": "melee",
+    "rangeIncrement": 0,
+    "group": "Hammer",
+    "category": "Exotic",
+    "size": "large",
+    "itemLevel": 0
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ot4T5sGo43GQ8rxA"
+}

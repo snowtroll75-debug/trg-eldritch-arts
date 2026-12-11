@@ -1,0 +1,51 @@
+{
+  "_id": "xDoXh4mXJkJ9PTaG",
+  "name": "Voidborn Wings",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5",
+    "active": true,
+    "description": "<p><strong>FOCUS NYRINN</strong></p>\n<p><strong>Prerequisites</strong> Level 5</p>\n<p><em>Some Nyrinn learn to ride the unseen currents between worlds, letting the Void itself bear their weight. In the half-light, their forms blur, lifted not by wind, but by absence.</em></p>\n<p>You gain a fly speed equal to your land speed with the focus trait. You may use this fly speed for an amount of rounds equal to your level + your Dexterity modifier each time you use it. Once you land, the effect ends and you must wait for it (or refocus) before you can use it again.</p>\n<p>Be aware, if you end your turn in midair with no remaining flight rounds, you fall normally.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> <strong>Use</strong> (its Focus use) gives you a fly speed equal to your land speed for your level + your Dexterity rounds, counted at the end of each of your turns (6 seconds each out of combat). Landing ends it, and so does <strong>Use</strong> again. If its rounds run out while you are in the air, your token is lowered and the core's Falling from Height is rolled (Voidborn Grace glides instead). Refocus or daily preparation restores the use.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Nyrinn",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Focus",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "voidbornWings",
+      "eaBlock": 5,
+      "eaBookLine": 2838
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!xDoXh4mXJkJ9PTaG"
+}

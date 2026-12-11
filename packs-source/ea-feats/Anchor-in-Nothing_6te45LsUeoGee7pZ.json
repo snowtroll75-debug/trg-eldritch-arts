@@ -1,0 +1,51 @@
+{
+  "_id": "6te45LsUeoGee7pZ",
+  "name": "Anchor in Nothing",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 10, Voidbound Resolve",
+    "active": true,
+    "description": "<p><strong>NYRINN</strong></p>\n<p><strong>Prerequisites</strong> Level 10, Voidbound Resolve</p>\n<p><strong>Action</strong> 0 AP:</p>\n<p><strong>Trigger</strong> you are asked to make a Will save.</p>\n<p><strong>Frequency</strong> 1/day</p>\n<p><em>There is no fear, no temptation, and no magic that can move you—only the stillness of the Void remains.</em></p>\n<p>You may choose to get a success result on the save before the dice are rolled.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> before the dice of any Will save, you are asked — your own screen, else the GM's — whether to use it. Yes spends the day's use, and the save is a Success: the card says the dice do not count, and nothing rerolls or changes it. No AP and no reaction. Daily preparation restores it.</p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "Nyrinn",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "anchorInNothing",
+      "eaBlock": 5,
+      "eaBookLine": 2178
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!6te45LsUeoGee7pZ"
+}

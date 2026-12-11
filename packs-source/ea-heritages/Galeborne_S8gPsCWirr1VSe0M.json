@@ -1,0 +1,132 @@
+{
+  "_id": "S8gPsCWirr1VSe0M",
+  "name": "Galeborne",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Galeborne move with the effortless grace of wind-chased leaves, their elemental blood lending them uncanny agility and fluidity. They react before others blink, often evading danger with instinctive flickers of movement. Yet for all their speed, their wiry frames lack brute force, relying on precision over power. Galeborne are quick to act, quick to adapt, but rarely able to hold their ground by sheer strength alone. You gain resistance to electricity damage and learn the Orb of Lightning cantrip. Your Dexterity increases by 1, and your Strength decreases by 1.</p>\n<p><em>Applied automatically:</em> resistance to electricity; the adjustment Dex +1, Str -1. <em>Granted:</em> Orb of Lightning, cast with Spellcraft (the book's \"learn\"). Your element, for Elemental Symbiosis, is electricity. <em>Language:</em> Aeolian, your heritage's elemental tongue (B1-1).</p>",
+    "sourceRace": "Emberkin",
+    "abilityModifiers": "Dex +1, Str -1",
+    "grantedFeats": "",
+    "grantedSpells": "Orb of Lightning",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "Aeolian",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [
+    {
+      "_id": "r5o0OyaWxupjyqxf",
+      "name": "Galeborne: racial adjustments",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.attributes.dexterity.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.strength.racial",
+          "mode": 2,
+          "value": "-1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Dex +1, Str -1",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!S8gPsCWirr1VSe0M.r5o0OyaWxupjyqxf"
+    },
+    {
+      "_id": "oyrhauWD14ByYKn3",
+      "name": "Galeborne: resistances",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.combat.resistances",
+          "mode": 2,
+          "value": ", electricity",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Resistance to electricity.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!S8gPsCWirr1VSe0M.oyrhauWD14ByYKn3"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaElement": "electricity"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!S8gPsCWirr1VSe0M"
+}

@@ -1,0 +1,51 @@
+{
+  "_id": "5E53FchiLNEKTApw",
+  "name": "Leyline Anchor",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Tradition skill 6 ranks",
+    "active": true,
+    "description": "<p><strong>LEYLINE-WEAVER</strong></p>\n<p><strong>Prerequisites</strong> Tradition skill 6 ranks</p>\n<p><em>You tether the current of magic to yourself, bending the flow of power to remain steady beneath your feet.</em></p>\n<p>Once per day, when you succeed at Tap Ley Line (Power Manipulation), you may “anchor” that Leyline to your location for 1 minute. While anchored, you are always considered to be within 30 ft of the Leyline (even if you move) and may use Leyline Power once per round without re-tapping.</p>\n<p><em>Partly automated (0.9.0):</em> once a day, when your Tap Ley Line succeeds (Success or better; M45), you are asked whether you anchor that line: yes spends the day's use and anchors it for 1 minute. While it is anchored, Leyline Power's <strong>Use</strong> regains 1d8 PP without re-tapping, once a round (still your reaction and its Focus use; Q114), and Ley Walker counts you within 30 feet of a ley line. <em>Not automated:</em> Tap and Channel Ley Line still offer only the lines within 30 feet of your token on the map; that the anchored line counts as within 30 feet for them is the GM's.</p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Leyline Weaver",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "leylineAnchor",
+      "eaBlock": 6,
+      "eaBookLine": 3696
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!5E53FchiLNEKTApw"
+}

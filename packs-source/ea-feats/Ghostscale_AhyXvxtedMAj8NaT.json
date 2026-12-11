@@ -1,0 +1,58 @@
+{
+  "_id": "AhyXvxtedMAj8NaT",
+  "name": "Ghostscale",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Wisperfin Heritage",
+    "active": true,
+    "description": "<p><strong>SCAELYN</strong></p>\n<p><strong>Prerequisites</strong> Wisperfin Heritage</p>\n<p><em>Your scales blur into the Weave, cloaking more than your body.</em></p>\n<p>If the light level is Dim (light level 5) or less, you gain concealment until you attack or cast a spell. Once an action has broken concealment, you may not gain the benefits again until the beginning of your next turn. Furthermore, you may also make Hide (Stealth) checks even while observed in these light levels.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> while the ambient light where you stand is level 5 (Dim Light) or lower, attacks against you meet concealment, read at each attack as the system's Shadowy rule is. When you attack or cast a spell in that light, the concealment is broken until the start of your next turn (out of combat, after 6 seconds of world time), and a card says so. <em>Not automated:</em> Hide while observed. The system's Hide does not test whether you are observed, so nothing refuses it; that permission is the GM's to honour in Dim Light or darker.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Scaelyn",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "ghostscale",
+      "creatureAbility": {
+        "derives": {
+          "light": {
+            "concealedAtOrBelow": 5
+          }
+        }
+      },
+      "eaBlock": 5,
+      "eaBookLine": 2436
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!AhyXvxtedMAj8NaT"
+}

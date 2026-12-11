@@ -1,0 +1,52 @@
+{
+  "_id": "CWTYtBEhSnVJCWck",
+  "name": "Living Sigil",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 12, Twinflare Rune",
+    "active": true,
+    "description": "<p><strong>RUNEBLADE</strong></p>\n<p><strong>Prerequisites</strong> Level 12, Twinflare Rune</p>\n<p><em>Your weapon becomes more than a vessel — the rune etchings crawl and shift like living glyphs.</em></p>\n<p>You may activate three Runeblade Runes during your daily preparation instead of two.</p>\n<p><em>Automated (0.9.0):</em> Runeblade asks for three Runeblade Runes each time you infuse a weapon, instead of two.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Runeblade",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "livingSigil",
+      "eaRunebladeRunes": 3,
+      "eaBlock": 6,
+      "eaBookLine": 3752
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!CWTYtBEhSnVJCWck"
+}

@@ -1,0 +1,58 @@
+{
+  "_id": "bqCPOgkY5LDesrFA",
+  "name": "Draconic Wings",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 10",
+    "active": true,
+    "description": "<p><strong>SCAELYN</strong></p>\n<p><strong>Prerequisites</strong> Level 10</p>\n<p><em>The dragon blood is stronger still, one day you will ascend and become one of them.</em></p>\n<p>You grow dragon-like wings from your back. You gain a fly speed equal to your land speed.</p>\n<p><em>Automated (0.8.0):</em> a fly Speed equal to your land Speed, recalculated whenever your land Speed changes. It never lowers a better fly Speed you already have.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Scaelyn",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "creatureAbility": {
+        "derives": {
+          "movement": {
+            "key": "fly",
+            "orLand": true
+          }
+        }
+      },
+      "eaBlock": 5,
+      "eaBookLine": 2282
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!bqCPOgkY5LDesrFA"
+}

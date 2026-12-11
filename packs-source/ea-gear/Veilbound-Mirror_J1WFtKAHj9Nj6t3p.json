@@ -1,0 +1,68 @@
+{
+  "_id": "J1WFtKAHj9Nj6t3p",
+  "name": "Veilbound Mirror",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 5,
+    "price": 75,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p><strong>VEILBOUND MIRROR</strong></p>\n<p>A polished steel hand-mirror framed in black wood, often carried by occultists and high mages. While mundane in construction, its finely crafted surface is prized for rituals of reflection, divination, and warding. Provides +1 to Occultism checks made to identify illusions or spirit manifestations when used as a focus.</p>\n<p><em>Table:</em> 75 gp, size S, level 1, 5 lbs. +1 to Occultism to identify illusions or spirit manifestations.</p>\n<p><em>Offered while carried:</em> a tick on the roll; tick it when the situation fits. +1 item on Occultism.</p>",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "S",
+    "itemLevel": 1,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Goods",
+    "gearCategoryInferred": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "goodsConditionals": [
+        {
+          "kind": "modifier",
+          "value": 1,
+          "type": "item",
+          "label": "illusions and spirits",
+          "scope": "Occultism to identify illusions or spirit manifestations",
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "occultism"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!J1WFtKAHj9Nj6t3p"
+}

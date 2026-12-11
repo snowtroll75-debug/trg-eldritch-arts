@@ -1,0 +1,39 @@
+{
+  "_id": "jxnnd9Bpyas2Oh2v",
+  "name": "Ethereal Form",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>Ethereal Form:</strong> Once per day, you can become incorporeal for 1 minute.</p>\n<p><em>Automated:</em> <strong>Use</strong> spends the day's use and puts a 1-minute effect on you that grants the <strong>incorporeal</strong> trait. That is the core's Incorporeal: immune to non-magical attack forms and precision damage, and resistant to all damage except force. It ends by itself after the minute; delete it to end it early. Daily preparation restores the use.</p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "Aetherial",
+    "sourceClass": "",
+    "traits": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!jxnnd9Bpyas2Oh2v"
+}

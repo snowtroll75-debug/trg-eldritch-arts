@@ -1,0 +1,139 @@
+{
+  "_id": "OURaQWsIHWP6C0tO",
+  "name": "Aetherial",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "race",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Race",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><em>The Aetherials are beings forged from the very essence of pure magical energy, their existence intertwined with both the material world and the elusive astral planes. They inhabit the shimmering borders between reality and the unseen, their forms often flickering like starlight caught in a gentle breeze. Drawn to places where the fabric of magic is thinnest—ancient ley lines, forgotten ruins, and arcane nexuses—they serve as vigilant guardians of cosmic equilibrium. These enigmatic entities act as living conduits for raw magical power, channelling and balancing the energies that sustain the Weave itself. Their presence resonates with the hum of creation, making them both revered and mysterious figures in the realms of mortal and immortal alike.</em></p>\n<p>Aetherial society is a delicate tapestry woven from loosely connected mystic circles, each dedicated to different aspects of magical understanding and cosmic harmony. These circles prioritize transcendence of the self, the pursuit of boundless knowledge, and a deep, reverent attunement to the magical Weave that threads through all existence. While many Aetherials live solitary lives—drifting quietly among ley lines or ancient ruins—they gather in rare, solemn congregations to exchange insights, renew their bonds, and perform sacred rituals. These gatherings are crucial for maintaining the balance of arcane energies and ensuring the Weave’s stability, binding their disparate paths into a unified purpose that transcends individuality.</p>\n<p><strong>DESCRIPTION</strong></p>\n<p>Aetherials appear as slender, graceful humanoids with translucent, glowing skin shifting in blues, purples, and silvers. Their ethereal forms move fluidly, sometimes seeming to float. Their eyes shimmer like stars, reflecting their deep connection to the arcane. They pursue mastery of spellcraft, astral knowledge, and cosmic mysteries, often choosing a life of contemplation and magic rather than physical conflict.</p>\n<p><strong>RACIAL MECHANICS</strong></p>\n<p><strong>Ability Modifiers</strong> Con -1, Int +2, Wis +1; <strong>Size:</strong> Medium; <strong>Speed:</strong> 30 feet <strong>Power Points:</strong> +1</p>\n<p><strong>LANGUAGES</strong></p>\n<p><strong>Core Languages:</strong> Low Tongue & Faechant; <strong>Additional Languages:</strong> Choose from any common or regional language.</p>\n<p><strong>SPECIALIST SKILLS</strong></p>\n<p>You gain Astral Lore as a specialist skill.</p>\n<p><strong>OTHER ABILITIES</strong></p>\n<p><strong>Ethereal Form:</strong> Once per day, you can become incorporeal for 1 minute.</p>\n<p><strong>Aetherial Magic:</strong> You gain both the Mage Hand and Read Aura cantrips which you may cast using your Spellcraft attribute.</p>\n<p><strong>Aetherial Resonance:</strong> All of your Spell Save DC’s are increased by 1.</p>\n<p><em>Granted when the race is added:</em> Ethereal Form, Aetherial Magic and Aetherial Resonance as ability items; Mage Hand and Read Aura as spells cast with Spellcraft; Astral Lore as a specialist skill. Power Points +1 per level.</p>",
+    "abilityModifiers": "Con -1, Int +2, Wis +1",
+    "maximumSize": "",
+    "languages": "Core: Low Tongue, Faechant. Additional: common, regional.",
+    "coreLanguages": "Low Tongue, Faechant",
+    "additionalLanguages": "common, regional",
+    "languageChoices": "",
+    "grantedFeats": "",
+    "racialAbilities": "Ethereal Form, Aetherial Magic, Aetherial Resonance",
+    "grantedWeapons": "",
+    "grantedSpells": "Mage Hand, Read Aura",
+    "specialistSkills": "Astral Lore"
+  },
+  "effects": [
+    {
+      "_id": "Oadbvaf8xuZZMjCl",
+      "name": "Aetherial: ability modifiers",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.attributes.constitution.racial",
+          "mode": 2,
+          "value": "-1",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.intelligence.racial",
+          "mode": 2,
+          "value": "2",
+          "priority": 20
+        },
+        {
+          "key": "system.attributes.wisdom.racial",
+          "mode": 2,
+          "value": "1",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Con -1, Int +2, Wis +1",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!OURaQWsIHWP6C0tO.Oadbvaf8xuZZMjCl"
+    },
+    {
+      "_id": "eBJoMI1FnOY8kV4v",
+      "name": "Aetherial: size and speed",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.identity.size",
+          "mode": 5,
+          "value": "medium",
+          "priority": 10
+        },
+        {
+          "key": "system.combat.movement.land",
+          "mode": 5,
+          "value": "30",
+          "priority": 10
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Medium size and a base land speed of 30 feet.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!OURaQWsIHWP6C0tO.eBJoMI1FnOY8kV4v"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!OURaQWsIHWP6C0tO"
+}

@@ -1,0 +1,50 @@
+{
+  "_id": "81WynZV1xsTjaYfB",
+  "name": "Arcane Echo",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Spellblade 1st level",
+    "active": true,
+    "description": "<p><strong>FOCUS INVOCATION</strong></p>\n<p>After casting a spell, your next melee attack is granted a +1-circumstance bonus to both attack and base damage. This attack must be made before the beginning of your next turn.</p>\n<p><em>Automated (0.7.0):</em> when you cast a spell successfully (a cantrip too; Q50) and Arcane Echo has its use, the use is spent and your next melee attack before the start of your next turn gains +1 circumstance to the attack and +1 to its damage. It is spent on that attack, hit or miss. A Focus ability: one use, restored by Refocus or daily preparation (Q36).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Spellblade",
+    "traits": "Focus, Invocation",
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Spellblade",
+        "level": 1
+      },
+      "eaSpellbladePath": "Path of the Arcane Duellist"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!81WynZV1xsTjaYfB"
+}

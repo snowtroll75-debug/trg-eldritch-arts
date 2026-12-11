@@ -1,0 +1,59 @@
+{
+  "_id": "dQzJianb4LKchWBg",
+  "name": "Ferromancer",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Arcana 2 ranks, Crafting 2 ranks, Metal Lore Specialty skill",
+    "active": true,
+    "description": "<p><strong>SORCERER SPELLBLADE WIZARD</strong></p>\n<p><strong>Prerequisites</strong> Arcana 2 ranks, Crafting 2 ranks, Metal Lore Specialty skill</p>\n<p><strong>Progression Requirements</strong> Arcana & Crafting +10 ranks</p>\n<p><em>You have studied the power of metal and utilise it to enhance and empower your magic.</em></p>\n<p>You replace material and somatic components when casting arcane spells with various shards of metal. These metal shards are kept in a component pouch which must be topped up on a regular basis. Furthermore, you gain the Shard Cloud specialist spell.</p>\n<p><em>Automated (TRG Prime 3.684.0, G22; Graham's Q112):</em> when you cast an arcane spell (your tradition and the spell's both arcane), your shards stand in for its somatic and material components: no free hand is needed, but an equipped material component pouch with a use is, and one use is spent each such cast (topping it up is the pouch's own uses and purchase). Not on a scroll's cast; a Sorcerer whose birthright tradition is not arcane gains nothing on those casts. <em>Granted:</em> the Shard Cloud specialist spell (its own card says what is automated). The prerequisite's Metal Lore Specialty skill is not checked by the picker (the GM's). <em>Progression:</em> Arcana & Crafting +10 ranks (both).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Sorcerer, Spellblade, Wizard",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Shard Cloud",
+    "grantedAbilities": "",
+    "grantedFeats": "",
+    "progressionRequirements": "Arcana & Crafting +10 ranks"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "ferromancer",
+      "freeSomatic": {
+        "traditions": [
+          "arcane"
+        ],
+        "needsPouch": true,
+        "label": "Ferromancer"
+      },
+      "eaBlock": 6,
+      "eaBookLine": 3010
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!dQzJianb4LKchWBg"
+}

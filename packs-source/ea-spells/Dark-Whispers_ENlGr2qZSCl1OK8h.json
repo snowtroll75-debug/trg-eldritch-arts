@@ -1,0 +1,80 @@
+{
+  "_id": "ENlGr2qZSCl1OK8h",
+  "name": "Dark Whispers",
+  "img": "systems/trg-prime/assets/spells/shadow.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "divinity, ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 4,
+    "castAP": 2,
+    "range": "500 feet",
+    "area": "",
+    "targets": "1 creature",
+    "duration": "1 minute",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [],
+    "warps": [
+      {
+        "ppCost": 1,
+        "text": "you may affect an additional target.",
+        "mods": {
+          "extraTargets": 1
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "the duration increases to 10 minutes.",
+        "mods": {
+          "durationText": "10 minutes"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Auditory, Shadow, Utility",
+    "description": "<p><strong>AUDITORY SHADOW UTILITY</strong></p>\n<p><strong>Tradition</strong> divinity, ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 500 feet</p>\n<p><strong>Targets</strong> 1 creature</p>\n<p><strong>Duration</strong> 1 minute</p>\n<p>You communicate through the shadows of one target within range. The shadow has no physical presence and doesn’t move or animate. Instead, your words emerge from the shadow as a clear whisper, absent any accent or other identifying features. The target can make conversation with the shadow but must speak aloud to do so. Their replies emerge from your own shadow. You hear only words spoken to the shadow, not other sounds.. Their responses also emerge as clear whispers, absent identifying features. Once the spell has been cast, you don’t need to have line of effect to the targets or their shadows to communicate back and forth.</p>\n<p>The shadow communication is audible, so it can be intercepted by adversaries who succeed at a DC 20 Perception check. The spell can be silenced. You can’t cast spells on subjects or otherwise establish line of effect through the shadows, but spells that allow you to speak or understand languages work normally across dark whispers.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+1 PP:</strong> you may affect an additional target.</p>\n<p><strong>+2 PP:</strong> the duration increases to 10 minutes.</p>\n<p><em>Not automated (a Grimoire spell, built early for the Umbral birthright):</em> the whispered conversation is the table's; the warps set the targets and duration.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ENlGr2qZSCl1OK8h"
+}

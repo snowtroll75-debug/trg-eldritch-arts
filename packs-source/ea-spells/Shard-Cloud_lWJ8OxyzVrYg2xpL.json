@@ -1,0 +1,85 @@
+{
+  "_id": "lWJ8OxyzVrYg2xpL",
+  "name": "Shard Cloud",
+  "img": "systems/trg-prime/assets/spells/invocation.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": 2,
+    "range": "",
+    "area": "5-ft radius",
+    "targets": "",
+    "duration": "1 minute (S)",
+    "defence": "",
+    "baseDamage": "1d6",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Each round, a creature other than you that starts its turn within the shard aura, or enters it for the first time that round, takes 1d6 slashing damage (basic Reflex against your Spell DC). It bypasses non-magical DR. The shards follow you; you are unaffected."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 1,
+        "text": "increase the damage by 1d6.",
+        "mods": {
+          "damageDice": "1d6"
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "increase the radius by 5-ft (max 30-ft).",
+        "mods": {
+          "areaGrowth": 5,
+          "areaMax": 30
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": false,
+      "verbal": false,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Earth, Invocation, Save",
+    "description": "<p><strong>EARTH INVOCATION SAVE</strong></p>\n<p><strong>Cast</strong> 2 AP (metal)</p>\n<p><strong>Area</strong> 5-ft radius</p>\n<p><strong>Duration</strong> 1 minute (S)</p>\n<p><strong>Saving Throw</strong> Basic Reflex</p>\n<p><strong>Base Damage</strong> 1d6</p>\n<p>You erupt in a cyclone of razor-edged steel shards, suspended by arcane force and spinning with lethal velocity. The cloud whirls around you, defending your position and lacerating enemies who stray too close.</p>\n<p>Each round, any creature other than you that starts its turn within the shard aura or enters it for the first time that round takes 1d6 slashing damage. This bypasses any non-magical DR.</p>\n<p>The shards follow your movements, and you are unaffected by your own shard cloud.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+1 PP:</strong> increase the damage by 1d6.</p>\n<p><strong>+2 PP:</strong> increase the radius by 5-ft (max 30-ft).</p>\n<p><em>Partly automated (0.9.0):</em> the cast rolls nothing. While you sustain the spell, each creature other than you whose turn starts within the cloud's radius of your token takes 1d6 slashing damage on a basic Reflex save against your Spell DC; in combat, a creature that moves into it takes the same, once a round. The +1 PP option adds 1d6 and the +2 PP option 5 feet of radius (to 30), each as many times as you buy it. A creature the cloud reaches only because you moved is not bitten until its turn starts (the GM's, if the table reads that as \"entering\"). The damage is a spell's, so magical; DR that is not \"non-magical\" is the GM's to judge. Ferromancer's pouch is the spell's (metal) component.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!lWJ8OxyzVrYg2xpL"
+}

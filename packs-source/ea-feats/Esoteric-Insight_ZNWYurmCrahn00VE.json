@@ -1,0 +1,91 @@
+{
+  "_id": "ZNWYurmCrahn00VE",
+  "name": "Esoteric Insight",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Arcana or Occultism 2 ranks",
+    "active": true,
+    "description": "<p><strong>Prerequisites</strong> Arcana or Occultism 2 ranks</p>\n<p>You’ve learned to notice patterns and connections others overlook, granting you an instinctive edge when facing concealed or obscure arcana. You gain a +2-circumstance bonus on checks made to identify rare or uncommon spells, magical effects, or runes. Furthermore, once per day, when you get a failure or fumble result on an Arcana or Occultism check, you may reroll the check. You must use the new result. Finally, whenever you use the Spell Recognition feat (if you have it), you gain advantage when identifying spells with the Uncommon or Rare traits.</p>\n<p><em>Automated:</em> the +2 circumstance is offered as a tick on Identify Power and Recall Knowledge; tick it when the spell, effect or rune is uncommon or rare. The once-a-day reroll is offered when an Arcana or Occultism check comes out a Failure, Fumble or Blunder (book v1.6: \"a failure or fumble result\"); it is not a reaction, and you must use the new result (TRG Prime 3.677.0). Advantage is offered as a tick on Spell Recognition's roll: tick it when the spell has the Uncommon or Rare trait (TRG Prime 3.683.0: the roll names itself, C11, so the tick and the reroll both reach it).</p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Esoteric Insight",
+          "scope": "Identifying a rare or uncommon spell, magical effect or rune — tick if so",
+          "auto": false,
+          "when": {
+            "actions": [
+              "identifyPower",
+              "recallKnowledge"
+            ]
+          },
+          "value": 2,
+          "type": "circumstance"
+        },
+        {
+          "kind": "advantage",
+          "label": "Esoteric Insight",
+          "scope": "Spell Recognition on a spell with the Uncommon or Rare trait — tick if so",
+          "auto": false,
+          "when": {
+            "actions": [
+              "spellRecognition"
+            ]
+          }
+        }
+      ],
+      "fumbleReroll": {
+        "checkTypes": [
+          "skill"
+        ],
+        "reaction": false,
+        "subjects": [
+          "arcana",
+          "occultism"
+        ],
+        "degrees": [
+          "failure",
+          "fumble",
+          "blunder"
+        ],
+        "label": "Esoteric Insight"
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ZNWYurmCrahn00VE"
+}

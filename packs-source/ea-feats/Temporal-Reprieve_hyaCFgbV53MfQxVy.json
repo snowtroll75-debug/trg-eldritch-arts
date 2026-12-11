@@ -1,0 +1,51 @@
+{
+  "_id": "hyaCFgbV53MfQxVy",
+  "name": "Temporal Reprieve",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Medicine 8 ranks, Chronostasis",
+    "active": true,
+    "description": "<p><strong>ETERNAL-VIGIL FLOURISH FOCUS HEALING OPEN</strong></p>\n<p><strong>Prerequisites</strong> Medicine 8 ranks, Chronostasis</p>\n<p><strong>Action</strong> 0 AP</p>\n<p><em>You tear a single heartbeat from the flow of time to mend yourself.</em></p>\n<p>With a brief gesture, you immediately heal yourself of 1d8 HP per PP expended. This does not provoke reactions.</p>\n<p><em>Automated (0.9.0; Graham's Q122):</em> <strong>Use</strong> (0 AP; Flourish and Open, as the core reads them): choose how many PP to expend — any number up to your level and your current PP — and you heal 1d8 HP for each. It provokes no reactions. A Focus feat: one use, restored by Refocus or daily preparation.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Eternal Vigil, Flourish, Focus, Healing, Open",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "temporalReprieve",
+      "eaBlock": 6,
+      "eaBookLine": 4184
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!hyaCFgbV53MfQxVy"
+}

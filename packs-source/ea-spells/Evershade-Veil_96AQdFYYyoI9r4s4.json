@@ -1,0 +1,99 @@
+{
+  "_id": "96AQdFYYyoI9r4s4",
+  "name": "Evershade Veil",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 5,
+    "castAP": 2,
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "Sustained (1 minute)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "condition",
+        "target": "self",
+        "condition": "concealed"
+      },
+      {
+        "kind": "note",
+        "text": "A creature that strikes you through the veil takes 1d8 mental damage (basic Will). Rolled by hand."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "extend the aura to 30 feet, granting concealment to all allies within range.",
+        "mods": {}
+      },
+      {
+        "ppCost": 2,
+        "text": "increase the mental damage by 1d8 (max 5d8).",
+        "mods": {}
+      },
+      {
+        "ppCost": 3,
+        "text": "attacking creatures that miss you (due to the concealment) become momentarily disoriented, suffering disadvantage on their next attack roll.",
+        "mods": {}
+      },
+      {
+        "ppCost": 4,
+        "text": "the veil gains a shattering aura; each creature within 10 feet must succeed on a Will save when the spell is cast and when you Sustain it or be dazzled until the end of its next turn.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": true,
+    "sustainType": "duration",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "Sorcerer",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Aura, Mental, Sorcerer, Utility",
+    "description": "<p><strong>AURA MENTAL SORCERER UTILITY</strong></p>\n<p><strong>Birthright</strong> Any</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Duration</strong> Sustained (1 minute)</p>\n<p>As the Evershade Veil unfurls, a haze of shifting shadows and translucent reflections cloaks you, distorting your form and making it difficult to pinpoint. For the duration, you gain the Concealed condition. Any creature that successfully strikes through the veil is met with a backlash of disorienting energy, taking 1d8 mental damage (basic Will) as the illusion fractures briefly before reforming in swirling patterns of shadow and light.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> extend the aura to 30 feet, granting concealment to all allies within range.</p>\n<p><strong>+2 PP:</strong> increase the mental damage by 1d8 (max 5d8).</p>\n<p><strong>+3 PP:</strong> attacking creatures that miss you (due to the concealment) become momentarily disoriented, suffering disadvantage on their next attack roll.</p>\n<p><strong>+4 PP:</strong> the veil gains a shattering aura; each creature within 10 feet must succeed on a Will save when the spell is cast and when you Sustain it or be dazzled until the end of its next turn.</p>\n<p><em>Partly automated:</em> you are concealed while you sustain the veil. <em>Not automated:</em> the 1d8 mental backlash (basic Will) on a creature that strikes through it, and all four warping options — roll and apply them by hand.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBirthright": "Any"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!96AQdFYYyoI9r4s4"
+}

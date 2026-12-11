@@ -1,0 +1,97 @@
+{
+  "_id": "WpYLmWdM2nigZ74G",
+  "name": "Arcane Bastion",
+  "img": "systems/trg-prime/assets/spells/warding.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 14,
+    "castAP": 2,
+    "range": "",
+    "area": "",
+    "targets": "",
+    "duration": "10 minutes",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "defence",
+        "target": "self",
+        "field": "resistance",
+        "value": "all damage"
+      },
+      {
+        "kind": "declare",
+        "target": "self",
+        "label": "Arcane Bastion",
+        "flags": {
+          "deathGuard": {
+            "label": "Arcane Bastion",
+            "auto": true,
+            "once": true
+          }
+        }
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "the critical is lowered by a further step (max 3).",
+        "mods": {
+          "bonusValue": 1,
+          "bonusMax": 2
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Force, Utility, Warding",
+    "description": "<p><strong>FORCE UTILITY WARDING</strong></p>\n<p><strong>Tradition</strong> arcane</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Duration</strong> 10 minutes</p>\n<p>You conjure an invisible, magical barrier around yourself that absorbs incoming physical and elemental attacks. The shield grants you resistance to all damage. If an attack reduces you to 0 HP, the shield shatters but leaves you on 1 HP (allowing you to ignore the usual penalties for dropping to 0 HP). If the effect of a critical injury grants you the dying condition or incapacitates you, the shield also shatters but lowers the severity of the critical by one step (negating a minor).</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> the critical is lowered by a further step (max 3).</p>\n<p><em>Automated, with a choice (0.10.0, TRG Prime 3.685.0):</em> for the duration you have resistance to all damage. If damage would reduce you to 0 HP, the shield shatters and you are left on 1 HP instead (the core's death guard), and the spell ends. If a critical injury you are dealt would leave you dying or incapacitated, the shield shatters, the same d100 is read one severity lower — Minor becomes no injury — and the spell ends (Q151, H7). Each +2 PP option lowers it a further step, to 3 in all. \"Incapacitated\" is read as unconscious, paralysed, petrified or helpless (not stunned: for Graham).</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "arcaneBastion"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!WpYLmWdM2nigZ74G"
+}

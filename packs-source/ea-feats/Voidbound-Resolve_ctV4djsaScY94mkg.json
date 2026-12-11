@@ -1,0 +1,51 @@
+{
+  "_id": "ctV4djsaScY94mkg",
+  "name": "Voidbound Resolve",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5, Mindshroud",
+    "active": true,
+    "description": "<p><strong>NYRINN</strong></p>\n<p><strong>Prerequisites</strong> Level 5, Mindshroud</p>\n<p><strong>Action</strong> R:</p>\n<p><strong>Trigger</strong> you are targeted by a spell that requires a Will save.</p>\n<p><strong>Frequency</strong> a number of times per day equal to your class bonus</p>\n<p><em>Your spirit has learned to anchor itself in emptiness, tethered to nothing but your own will.</em></p>\n<p>You may strengthen your defences by drawing on your Null Aura, gaining a +2 racial bonus to the saving throw. If this causes you to succeed, the caster suffers 1d4 mental (basic Will) damage per two levels as the backlash of their own magic rattles through them.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> before the dice of a Will save against a spell that targets you (not an area, Q73), you are asked whether to use it. Yes spends your reaction in combat and one of the day's uses (your class bonus a day), and the save has +2 racial. If the +2 made the difference — a Success that would have failed without it — the caster takes 1d4 mental a two of your levels, a basic Will save against its own Level DC. A save forced by something other than a spell is yours to decline.</p>",
+    "usesPerDay": "2, 3 at 5th, 4 at 10th, 5 at 15th, 6 at 20th",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Nyrinn",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "voidboundResolve",
+      "eaBlock": 5,
+      "eaBookLine": 2824
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!ctV4djsaScY94mkg"
+}

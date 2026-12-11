@@ -1,0 +1,88 @@
+{
+  "_id": "7wOT6Zm2VYwzibRE",
+  "name": "Aeralis",
+  "img": "icons/svg/mystery-man.svg",
+  "type": "heritage",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Heritage",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Aeralis embody the free-flowing currents of wind and astral energy. Their airy presence is marked by a constant gentle rustling, as if caught in an unseen breeze. They favour open spaces, high peaks, or floating isles where they can dance with the wind. You gain electricity resistance and may cast Gust as an innate spell with the focus trait.</p>\n<p><em>Applied automatically:</em> resistance to electricity. <em>Granted:</em> Gust as an innate spell with the Focus trait. An innate spell cannot be cast above its PP's level, so Gust (PP 2) waits for 2nd level.</p>",
+    "sourceRace": "Aetherial",
+    "abilityModifiers": "",
+    "grantedFeats": "",
+    "grantedSpells": "Gust",
+    "grantedWeapons": "",
+    "racialAbilities": "",
+    "removedAbilities": "",
+    "loyalties": "",
+    "specialistSkills": "",
+    "coreLanguages": "",
+    "additionalLanguages": "",
+    "languageChoices": ""
+  },
+  "effects": [
+    {
+      "_id": "T5cdSSsD84npPuCs",
+      "name": "Aeralis: resistances",
+      "img": "icons/svg/upgrade.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [
+        {
+          "key": "system.combat.resistances",
+          "mode": 2,
+          "value": ", electricity",
+          "priority": 20
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "Resistance to electricity.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!7wOT6Zm2VYwzibRE.T5cdSSsD84npPuCs"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantInnate": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!7wOT6Zm2VYwzibRE"
+}

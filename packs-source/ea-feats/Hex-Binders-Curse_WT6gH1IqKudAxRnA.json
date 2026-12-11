@@ -1,0 +1,51 @@
+{
+  "_id": "WT6gH1IqKudAxRnA",
+  "name": "Hex Binders Curse",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 5",
+    "active": true,
+    "description": "<p><strong>CONCENTRATE WARLOCK WITCH</strong></p>\n<p><strong>Prerequisites</strong> Level 5</p>\n<p><strong>Action</strong> 1 AP</p>\n<p>You can place a curse on an enemy that is within 30 feet of you and that you can see. A cursed enemy is more vulnerable to your attacks. If you damage a cursed enemy, you deal 1d6 additional damage.</p>\n<p>You can have only one creature affected by your curse at a time. If you use Hex Binders Curse against a creature when you already have a creature targeted, the prior creature loses their curse.</p>\n<p>At 10th level and every 5 levels thereafter, the additional damage increases by 1d6.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0, G23):</em> <strong>Use</strong> (1 AP, Concentrate: the core's trait rules) with one enemy targeted within 30 feet: it is cursed, and the creature you cursed before loses its curse. The curse is kept on your sheet (an effect naming the creature), not on the creature's. The curse lasts until you curse another, it dies, or your next daily preparation (Q135). Each Strike or spell of yours that damages it deals 1d6 more (2d6 at 10th, 3d6 at 15th, 4d6 at 20th), once a Strike or spell, of the triggering damage's type and through its defences; recurring damage does not trigger it. <em>The GM's:</em> \"that you can see\".</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Concentrate, Warlock, Witch",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "hexBindersCurse",
+      "eaBlock": 6,
+      "eaBookLine": 3586
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!WT6gH1IqKudAxRnA"
+}

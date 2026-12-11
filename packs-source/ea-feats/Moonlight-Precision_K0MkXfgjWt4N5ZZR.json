@@ -1,0 +1,89 @@
+{
+  "_id": "K0MkXfgjWt4N5ZZR",
+  "name": "Moonlight Precision",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>ELF</strong></p>\n<p><em>Elves strike truest when bathed in the calm of starlight and shadow.</em></p>\n<p>When in Dim Light or Twilight (light levels 5 & 6), you gain a +1 racial bonus to ranged attacks and Spellcraft checks.</p>\n<p><em>Automated (TRG Prime 3.683.0, C4):</em> +1 racial to ranged attacks and Spellcraft checks (a learned spell's attack is its Spellcraft check) while the light where you stand is level 5 or 6: the ambient light at the attacker's square, not raised by your Nightvision (Graham's Q61). A roll made with no token on the map takes nothing.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Elf",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Moonlight Precision",
+          "scope": "Ranged attacks in Dim Light or Twilight",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "attack"
+            ],
+            "attackModes": [
+              "ranged"
+            ],
+            "lightLevels": [
+              5,
+              6
+            ]
+          },
+          "value": 1,
+          "type": "race"
+        },
+        {
+          "kind": "modifier",
+          "label": "Moonlight Precision",
+          "scope": "Spellcraft checks in Dim Light or Twilight",
+          "auto": true,
+          "when": {
+            "checkTypes": [
+              "spellcraft"
+            ],
+            "lightLevels": [
+              5,
+              6
+            ]
+          },
+          "value": 1,
+          "type": "race"
+        }
+      ],
+      "eaBlock": 5,
+      "eaBookLine": 2476
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!K0MkXfgjWt4N5ZZR"
+}

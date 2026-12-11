@@ -1,0 +1,51 @@
+{
+  "_id": "BwAkkU5ARMaoyviz",
+  "name": "Elemental Blast",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>WARLOCK</strong></p>\n<p>You may alter your Xithra Blast to inflict elemental damage instead of mental. Each day during your daily preparation you may select any one element type (acid, cold, electricity, fire or sonic). When using your Xithra Blast you may choose to inflict the chosen damage type instead of mental damage.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> at each daily preparation you are asked for today's element — acid, cold, electricity, fire or sonic (or press <strong>Use</strong> to choose it). Xithra then offers that type at each use beside mental and your bonded soul's type (the core's damage-type choice on the spell). The choice holds until you choose again.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Warlock",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "elementalBlast",
+      "eaBlock": 6,
+      "eaBookLine": 3446
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!BwAkkU5ARMaoyviz"
+}

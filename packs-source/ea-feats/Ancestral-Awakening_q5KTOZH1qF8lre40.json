@@ -1,0 +1,51 @@
+{
+  "_id": "q5KTOZH1qF8lre40",
+  "name": "Ancestral Awakening",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 10, Scaled Focus",
+    "active": true,
+    "description": "<p><strong>CONCENTRATE FOCUS SCAELYN WARDING</strong></p>\n<p><strong>Action</strong> 0 AP</p>\n<p><strong>Prerequisites</strong> Level 10, Scaled Focus</p>\n<p><em>Your scales shimmer with forgotten power, your eyes blaze with wyrmfire, and your very voice echoes with the authority of ancient dragons</em></p>\n<p>You gain resistance to either acid, cold, electricity, fire or poison for 1 minute. Furthermore, all Spell Save DCs with that element gain a +1 bonus for the same amount of time.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> <strong>Use</strong> (0 AP, read as a free action on your turn) chooses acid, cold, electricity, fire or poison and spends the Focus use (Refocus or daily preparation restores it). For 1 minute you resist that element, and the save DC of every spell you cast with that element's trait is +1, named on the cast card. The +1 is untyped, so it adds to a Wyrmdral's own +1 on the same element; a resistance you already have adds nothing.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Scaelyn",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Concentrate, Focus, Warding",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "ancestralAwakening",
+      "eaBlock": 5,
+      "eaBookLine": 2158
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!q5KTOZH1qF8lre40"
+}

@@ -1,0 +1,81 @@
+{
+  "_id": "8765cXbtEFHZ7zrA",
+  "name": "Traveller’s Charm",
+  "img": "systems/trg-prime/assets/spells/enchantment.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 8,
+    "castAP": 2,
+    "range": "touch",
+    "area": "",
+    "targets": "one mundane, wearable item",
+    "duration": "until next daily preparation",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "The wearer travels at twice normal speed on long journeys without fatigue, and needs no food or water — the table's."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 2,
+        "text": "you may create an additional charm.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": true
+    },
+    "traits": "Enchantment, Utility",
+    "description": "<p><strong>ENCHANTMENT UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane, verdant</p>\n<p><strong>Cast</strong> 2 AP (focus, somatic, verbal)</p>\n<p><strong>Range</strong> touch</p>\n<p><strong>Target</strong> one mundane, wearable item</p>\n<p><strong>Duration</strong> until next daily preparation</p>\n<p>You enchant a target with a charm that bolsters their endurance during travel. For the duration, the creature wearing the item can travel at twice their normal speed for long-distance journeys without suffering from fatigue. Additionally, the target can go without food or water for the duration without penalty while under the effects of the spell.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+2 PP:</strong> you may create an additional charm.</p>\n<p><em>Not automated:</em> TRG Prime has no overland travel; the doubled journey speed and going without food or water are the table's. The spell targets the item (an object). One more charm per +2 PP option.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "travellersCharm",
+      "targetsObject": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!8765cXbtEFHZ7zrA"
+}

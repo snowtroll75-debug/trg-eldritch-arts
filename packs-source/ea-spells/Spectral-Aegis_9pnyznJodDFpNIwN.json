@@ -1,0 +1,105 @@
+{
+  "_id": "9pnyznJodDFpNIwN",
+  "name": "Spectral Aegis",
+  "img": "systems/trg-prime/assets/spells/warding.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "divinity, ethereal",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 16,
+    "castAP": 2,
+    "range": "30 feet",
+    "area": "",
+    "targets": "one creature",
+    "duration": "1 hour (D)",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "defence",
+        "target": "targets",
+        "field": "resistance",
+        "value": "all damage"
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 1,
+        "text": "the spell absorbs an additional spell.",
+        "mods": {
+          "declareUses": 1
+        }
+      },
+      {
+        "ppCost": 1,
+        "text": "increase the PP cost of the absorbed spell by 1.",
+        "mods": {
+          "heldUses": 1
+        }
+      },
+      {
+        "ppCost": 1,
+        "text": "you may target an additional creature.",
+        "mods": {
+          "extraTargets": 1
+        }
+      },
+      {
+        "ppCost": 2,
+        "text": "increase the duration to until next daily preparation.",
+        "mods": {
+          "durationText": "until your next daily preparations"
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Utility, Warding",
+    "description": "<p><strong>UTILITY WARDING</strong></p>\n<p><strong>Tradition</strong> divinity, ethereal</p>\n<p><strong>Cast</strong> 2 AP (somatic, verbal)</p>\n<p><strong>Range</strong> 30 feet</p>\n<p><strong>Target</strong> one creature</p>\n<p><strong>Duration</strong> 1 hour (D)</p>\n<p>You summon a shimmering, spectral shield that hovers around a creature of your choice within range. The shield grants the target Resistance (all damage). Additionally, the shield absorbs 1 spell cast at the target (of 10 PP or lower), negating the spell's effects entirely. After absorbing a spell, the Spectral Aegis vanishes.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+1 PP:</strong> the spell absorbs an additional spell.</p>\n<p><strong>+1 PP:</strong> increase the PP cost of the absorbed spell by 1.</p>\n<p><strong>+1 PP:</strong> you may target an additional creature.</p>\n<p><strong>+2 PP:</strong> increase the duration to until next daily preparation.</p>\n<p><em>Automated, with a choice (0.10.0, TRG Prime 3.685.0):</em> the creature gains resistance to all damage. The first hostile spell of 10 PP or lower whose targets include it is absorbed (Q152): a spell aimed at it is negated for it, and it is left out of an area spell's area (H5). For an area spell, its player (else the GM) is asked whether it stands in the area as aimed. Then the Aegis, and its resistance, end. A beneficial spell passes. +1 PP: one more spell. +1 PP: the PP limit +1. +1 PP: one more creature. +2 PP: until your next daily preparation.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "spectralAegis"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!9pnyznJodDFpNIwN"
+}

@@ -1,0 +1,43 @@
+{
+  "_id": "7GmO8SCqJBASb4Wg",
+  "name": "Magic Drain",
+  "img": "icons/svg/aura.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>Magic Drain:</strong> You gain the Magic Drain ability (see below).</p>\n<p>CONCENTRATE FOCUS WARDING</p>\n<p>Actions 2 AP; Range 30 feet</p>\n<p>You can choose one magical effect or charged magic item within 30 feet and attempt to drain its energy. You make a Dispel (Power Manipulation) check against the DC of the effect or item with the following effects:</p>\n<p>Critical The effect is negated or its PP reduced by 1d4 in the case of a charged item. You gain temporary magical energy equal to the drained PP (max your level × 2).</p>\n<p>Success As critical but you only gain temporary magical energy equal to half the drained PP (max your level × 2).</p>\n<p>The absorbed energy grants you a +1 racial bonus to AB, DB, saving throws or skill checks for 1 minute per PP drained.</p>\n<p><em>Automated:</em> <strong>Use</strong> (2 AP) first asks what you are draining (a magical effect or a charged item) and where the energy's +1 racial bonus will go (AB, DB, saving throws or skill checks). Then it rolls Magic Drain, a Power Manipulation check against the DC of the effect or item, which the GM sets. The Focus use is spent whatever the result. On a Critical or Success the effect's PP is entered (the GM knows it), or 1d4 PP is rolled and taken off the charged item (or the GM is told to, when it is not yours to change). You gain the energy, capped at your level × 2, for 1 minute per PP drained. The energy is a pool, not PP you can cast with (B1-8); a Vir-ellian's release spends it. Refocus restores the use.</p>",
+    "usesPerDay": "1",
+    "bonusUses": 0,
+    "usesValue": 1,
+    "sourceRace": "Nyrinn",
+    "sourceClass": "",
+    "traits": "Concentrate, Focus, Warding"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "magicDrain"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!7GmO8SCqJBASb4Wg"
+}

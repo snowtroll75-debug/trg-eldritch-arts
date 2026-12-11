@@ -1,0 +1,50 @@
+{
+  "_id": "agj0yHB1j3Fcra3W",
+  "name": "Duellist’s Supremacy",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "level 15, Rippling Counter",
+    "active": true,
+    "description": "<p><strong>SPELL-DUELLIST</strong></p>\n<p><strong>Prerequisites</strong> level 15, Rippling Counter</p>\n<p><em>In single combat, you are unmatched, blade and magic inseparable.</em></p>\n<p>You may use Spellstrike Riposte once per round without expending PP (still requires a Reaction). If the triggering attack is from your marked opponent (see Spellblade’s Mark feat), you gain Advantage on the Spellstrike Riposte attack.</p>\n<p><em>Automated (0.9.0):</em> once a round, Spellstrike Riposte costs no PP (still your reaction and its Focus use, Q114). When the creature that missed you is your Spellblade's Mark, the riposte's Strike has advantage (read off your Spellblade's Mark effect).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Spell Duellist",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 6,
+      "eaBookLine": 3422
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!agj0yHB1j3Fcra3W"
+}

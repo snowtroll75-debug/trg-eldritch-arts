@@ -1,0 +1,52 @@
+{
+  "_id": "nmlcSfMdmbUNEVeK",
+  "name": "Runebreaker",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Rune Birthright, Linguistics 2 ranks",
+    "active": true,
+    "description": "<p><strong>SORCERER</strong></p>\n<p><strong>Prerequisites</strong> Rune Birthright, Linguistics 2 ranks</p>\n<p><em>The runes etched into your skin pulse with arcane might, eager to unravel the magic of others. Your mastery over the hidden forces of the universe allows you to break the bonds of spellcraft, turning enemy spells into raw power you control.</em></p>\n<p>You may cast your Storing Rune spell as a reaction triggered by you being targeted by an incoming spell. You make a Will saving throw and if successful, you absorb the incoming spell and may then release it as if it had been cast into your Storing Rune as normal.</p>\n<p>Finally, when using the Dispel (Power Manipulation) action, it costs you 2 PP less (min 1).</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> <strong>Dispel (Power Manipulation)</strong> costs you 2 PP less, never below 1, by every route (the action, a counter, Disrupting Magic). <strong>The absorb (G16, Q115):</strong> when a creature casts a spell whose sole target is you, you are asked while your reaction is ready, Storing Rune is on your sheet and you have its 1 PP. Yes spends both and rolls your Will save against the caster's Spell DC; on a Success or better the spell is stopped and copied into your Storing Rune at the PP it was cast at (an innate spell's printed PP and warps), to be released with Storing Rune's own release (1 AP concentrate) as your casting (your check and DC; no PP moves). The caster's warps are not carried (the reaction does not see them): the card says so. Area and multi-target spells are not absorbed. <em>Gated (G9):</em> offered only to a Sorcerer whose birthright is Rune; <em>no later archetype</em> after it (Q91).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Sorcerer",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": "",
+    "progressionRequirements": "cannot progress"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "runebreaker",
+      "eaBlock": 6,
+      "eaBookLine": 3108
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!nmlcSfMdmbUNEVeK"
+}

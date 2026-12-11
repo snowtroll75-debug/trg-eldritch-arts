@@ -1,0 +1,48 @@
+{
+  "_id": "cXjdQhoUHR6n6gw1",
+  "name": "Umbral Lantern",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 5,
+    "price": 230,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p><strong>UMBRAL LANTERN</strong></p>\n<p>A blackened lantern that burns with pale violet flame when lit with mundane oil. It illuminates normally, but its light passes harmlessly through illusions and reveals invisible creatures as faint silhouettes. Range 10 feet bright light, 20 feet dim light.</p>\n<p><em>Table:</em> 230 gp, size S, level 3, 5 lbs. Reveals invisible creatures as silhouettes; ignores illusions.</p>\n<p><em>Not yet automated:</em> seeing invisible creatures as silhouettes and ignoring illusions is revealed by the GM.</p>",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "S",
+    "itemLevel": 3,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Goods",
+    "gearCategoryInferred": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!cXjdQhoUHR6n6gw1"
+}

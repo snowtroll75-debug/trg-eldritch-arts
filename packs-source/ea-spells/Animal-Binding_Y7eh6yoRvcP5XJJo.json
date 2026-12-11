@@ -1,0 +1,82 @@
+{
+  "_id": "Y7eh6yoRvcP5XJJo",
+  "name": "Animal Binding",
+  "img": "systems/trg-prime/assets/spells/translocation.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, verdant",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 4,
+    "castAP": "10 minutes",
+    "range": "30 feet",
+    "area": "",
+    "targets": "",
+    "duration": "Until dismissed",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Animal Binding: once the cast is settled, the GM places or selects the creature (animal, level 1 or lower, +1 a warp, within 30 ft) and its Will save is rolled at this cast's Save DC."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 1,
+        "text": "increase the level of the creature by 1.",
+        "mods": {
+          "bonusValue": 1
+        }
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": true,
+      "material": true,
+      "focus": false
+    },
+    "traits": "Save, Summons, Translocation",
+    "description": "<p><strong>SAVE SUMMONS TRANSLOCATION</strong></p>\n<p><strong>Tradition</strong> arcane, verdant</p>\n<p><strong>Cast</strong> 10 minutes (material, somatic, verbal)</p>\n<p><strong>Range</strong> 30 feet</p>\n<p><strong>Duration</strong> Until dismissed</p>\n<p><strong>Saving Throw</strong> Will</p>\n<p>You summon a creature with the animal trait, binding it to your service. The animal must be level 1 or lower. The outcome of the binding is based upon the results of the creatures saving throw:</p>\n<p><strong>Critical</strong> The animal arrives enraged and hostile, the duration ends.</p>\n<p><strong>Success</strong> The animal appears but resists, acting freely.</p>\n<p><strong>Failure</strong> The animal is bound and serves as a minion.</p>\n<p><strong>Fumble</strong> The animal is unusually loyal, gaining +2 circumstance bonus to all checks while serving you.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+1 PP:</strong> increase the level of the creature by 1.</p>\n<p><em>Automated, with a choice (0.11.0, TRG Prime 3.686.0):</em> the creature is not invented: TRG Prime ships no stat blocks, so once the cast is settled the GM's card asks for it. The GM places a token for a creature with the animal trait (the Creature Codex builds one from a type, a class and a level; Fiends & Fables has many) and selects it, or selects one already within 30 feet. Its trait, its level (1 or lower, +1 per warp bought, no ceiling but your maximum PP per cast, Q169) and the distance are checked, then it rolls its Will save against this cast's Save DC, with a summoning circle's and Ward Twine's bonuses and a true name's +4 in. <strong>Critical</strong> (and Heroic, m42): it arrives enraged and hostile and the spell ends; it stays, and the GM runs it (Q168). <strong>Success</strong>: it appears but acts freely, counts against no control levels, and is sent back when you dismiss the spell. <strong>Failure</strong> (and Partial): it is bound and serves as your minion — recorded against your Control Levels as \"Bound\" (H12) with a \"Bound to you\" effect. <strong>Fumble</strong> (and Blunder): bound, and +2 circumstance to all its checks while it serves you (Q169). A true name invoked and a Success or better: it is permanently hostile to you (Block 2b). A Fumble circle: it arrives hostile and unbound, whatever it rolls. The duration is \"Until dismissed\": the PP stay locked until the spell ends (Q170, TRG Prime 3.686.0). Over your Control Levels, the highest-level creature rolls a DC 20 Will save at the start of each of your turns to break free; breaking free, being dismissed (1 AP), dispelled or counteracted ends the spell, and a bound creature returns to where it was summoned from (Q168, Q169: all eight alike). With Versatile Binder the creature already there is bound instead, by the same save and checks, and released where it stands. <em>By hand:</em> the command — a 1 AP verbal command with the auditory and concentrate traits (Q169), spent from your sheet — and the GM removing a returned creature's token.</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "animalBinding"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Y7eh6yoRvcP5XJJo"
+}

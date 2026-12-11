@@ -1,0 +1,51 @@
+{
+  "_id": "CLN8NHt6nEmKkFKn",
+  "name": "Glyph Shatter",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Linguistics 10 ranks, Rune Rend",
+    "active": true,
+    "description": "<p><strong>RUNEBREAKER RUNEMAGE</strong></p>\n<p><strong>Prerequisites</strong> Linguistics 10 ranks, Rune Rend</p>\n<p><em>Your mastery of arcane script lets you unravel magical protections as easily as tearing paper.</em></p>\n<p>When you successfully use the Dispel (Power Manipulation) action against a magical effect, you may choose to fracture it violently. All creatures within 10 ft of the dispelled effect take 1d6 force damage per 2 PP of the dispelled spell or effect (basic Reflex).</p>\n<p>If the dispelled effect was a ward or barrier, you also gain +1 circumstance bonus to your next Dispel attempt if made within the next minute.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> after your Dispel (Power Manipulation) succeeds (Success or better; a counter that stops the spell), you are asked whether to fracture it: every creature within 10 feet of the dispelled effect (its caster's token for a counter, the target's for a Dispel on a creature) rolls a basic Reflex save against your Spell DC for 1d6 force per 2 PP of the dispelled spell or effect (its counteract value). You are then asked whether it was a ward or barrier: if so your next Dispel within 1 minute takes +1 circumstance, applied by itself and spent. Open to a core Runemage too (any of its traits).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Runebreaker, Runemage",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "glyphShatter",
+      "eaBlock": 6,
+      "eaBookLine": 3554
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!CLN8NHt6nEmKkFKn"
+}

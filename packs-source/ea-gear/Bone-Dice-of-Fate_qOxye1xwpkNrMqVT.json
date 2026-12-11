@@ -1,0 +1,68 @@
+{
+  "_id": "qOxye1xwpkNrMqVT",
+  "name": "Bone Dice of Fate",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 25,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p><strong>BONE DICE OF FATE</strong></p>\n<p>Carved from the knucklebones of ancient animals and etched with obscure sigils, these dice are used in divination games and ritual auguries. When rolled, they provide no true foresight, but in play grant advantage on one Arcana, Occultism, or Religion check per day.</p>\n<p><em>Table:</em> 25 gp, size T, level 0, -. Once per day, advantage Arcana, Occultism, or Religion check.</p>\n<p><em>Offered while carried:</em> a tick on the roll; tick it when the situation fits. Advantage on Arcana, Occultism or Religion; once a day is yours to keep.</p>",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "T",
+    "itemLevel": 0,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Goods",
+    "gearCategoryInferred": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "goodsConditionals": [
+        {
+          "kind": "advantage",
+          "label": "once a day",
+          "scope": "Once per day: an Arcana, Occultism or Religion check",
+          "when": {
+            "checkTypes": [
+              "skill"
+            ],
+            "subjects": [
+              "arcana",
+              "occultism",
+              "religion"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!qOxye1xwpkNrMqVT"
+}

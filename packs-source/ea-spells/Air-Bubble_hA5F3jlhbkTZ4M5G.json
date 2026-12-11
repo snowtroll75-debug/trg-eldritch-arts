@@ -1,0 +1,83 @@
+{
+  "_id": "hA5F3jlhbkTZ4M5G",
+  "name": "Air Bubble",
+  "img": "systems/trg-prime/assets/spells/translocation.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "arcane, divinity",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 2,
+    "castAP": "Reaction",
+    "range": "60 feet",
+    "area": "",
+    "targets": "the triggering creature",
+    "duration": "1 minute",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "marker",
+        "target": "targets",
+        "marker": "waterBreathing"
+      },
+      {
+        "kind": "conditionRemove",
+        "target": "targets",
+        "conditions": [
+          "suffocating"
+        ],
+        "note": "Air Bubble: it breathes normally."
+      }
+    ],
+    "warps": [],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": false,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": false,
+      "verbal": true,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Air, Translocation, Utility",
+    "description": "<p><strong>AIR TRANSLOCATION UTILITY</strong></p>\n<p><strong>Tradition</strong> arcane, divinity</p>\n<p><strong>Cast</strong> R (verbal)</p>\n<p><strong>Trigger</strong> A creature within range enters an environment where it can't breathe.</p>\n<p><strong>Range</strong> 60 feet</p>\n<p><strong>Targets</strong> the triggering creature</p>\n<p><strong>Duration</strong> 1 minute</p>\n<p>A bubble of pure air appears around the target's head, allowing it to breathe normally. The effect ends as soon as the target returns to an environment where it can breathe normally.</p>\n<p><em>Automated, with a choice (0.10.0, TRG Prime 3.685.0):</em> cast it from the sheet as your reaction when a creature within 60 feet enters a place where it cannot breathe (the table says when). For the minute it breathes normally — the core's water-breathing marker, so drowning does not run — and suffocating is removed. <em>By hand:</em> ending the bubble as soon as it is back in breathable air (dismiss the spell).</p>",
+    "availability": "uncommon"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaGrimoire": "airBubble"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!hA5F3jlhbkTZ4M5G"
+}

@@ -1,0 +1,51 @@
+{
+  "_id": "Oohnih0xsvzXKGOJ",
+  "name": "Mantle of Essence",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>CONCENTRATE EMBERKIN FOCUS WARDING</strong></p>\n<p><strong>Action</strong> R</p>\n<p><strong>Trigger</strong> you cast a spell</p>\n<p><em>As your spell leaves your fingertips, the air around you hardens with a shimmer of raw, coalesced energy.</em></p>\n<p>You gain a +1-circumstance bonus to your DB until the beginning of your next turn. At 5<sup>th</sup> level and then every 5 levels thereafter, this bonus increases by +1.</p>\n<p><em>Automated (0.8.0, TRG Prime 3.683.0):</em> when a spell you cast lands (Success or better; cantrips, innate and item casts included), you are asked whether to use it. Yes spends your reaction in combat and its Focus use, and gives you +1 circumstance to DB until the start of your next turn, +1 more at 5th level and every 5 levels after (+2 at 5th, +5 at 20th). Refocus or daily preparation restores the use.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Emberkin",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Concentrate, Focus, Warding",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "mantleOfEssence",
+      "eaBlock": 5,
+      "eaBookLine": 2458
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Oohnih0xsvzXKGOJ"
+}

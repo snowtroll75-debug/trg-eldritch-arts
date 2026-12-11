@@ -1,0 +1,136 @@
+{
+  "_id": "Wjl7cX0npMjxTk5N",
+  "name": "Mechanised Assistant Frame",
+  "img": "modules/trg-eldritch-arts/assets/feats/class.png",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p><strong>MECHANISED ASSISTANT — COMPANION PROFILE</strong></p>\n<p><strong>Size</strong> Small; Initiative +15</p>\n<p><strong>Speed</strong> 20</p>\n<p><strong>Senses</strong> Darkvision</p>\n<p><strong>Abilities</strong> Str 0, Dex 1, Con 1, Int 0, Wis 2, Cha -2</p>\n<p><strong>Defence</strong> DB 15 (BDB 10, Stat +3, Class +2); DR 2</p>\n<p><strong>Skills</strong> Crafting & Perception as class skills</p>\n<p>Slam (Small) +1 (1d6 bludgeoning)</p>\n<p><strong>Special</strong> Cannot be healed by magical healing, but may be repaired with a Crafting check as any other construct.</p>\n<p>Unlike a familiar, your assistant begins play with hands which allows it to carry out manual tasks for you.</p>\n<p><em>Automated (0.18.0): placed on the assistant by Mechanised Assistant's Use. Its size, ability scores, speed and Base DR are this ability's effect (over the familiar stat block's); Darkvision replaces Nightvision, the Slam (Small) replaces the Bite when it is built, and Crafting and Perception are class skills while it carries this frame. Magical healing is refused while it carries this frame.</em></p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "traits": "Construct"
+  },
+  "effects": [
+    {
+      "_id": "GrI2q7mhPjH20BzD",
+      "name": "Mechanised Assistant Frame: profile",
+      "img": "modules/trg-eldritch-arts/assets/feats/class.png",
+      "transfer": true,
+      "disabled": false,
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "tint": "#ffffff",
+      "description": "Small; Str 0, Dex 1, Con 1, Int 0, Wis 2, Cha -2; speed 20; Base DR 2.",
+      "changes": [
+        {
+          "key": "system.attributes.strength.base",
+          "mode": 5,
+          "value": "1",
+          "priority": 30
+        },
+        {
+          "key": "system.attributes.dexterity.base",
+          "mode": 5,
+          "value": "0",
+          "priority": 30
+        },
+        {
+          "key": "system.attributes.constitution.base",
+          "mode": 5,
+          "value": "1",
+          "priority": 30
+        },
+        {
+          "key": "system.attributes.intelligence.base",
+          "mode": 5,
+          "value": "0",
+          "priority": 30
+        },
+        {
+          "key": "system.attributes.wisdom.base",
+          "mode": 5,
+          "value": "2",
+          "priority": 30
+        },
+        {
+          "key": "system.attributes.charisma.base",
+          "mode": 5,
+          "value": "-2",
+          "priority": 30
+        },
+        {
+          "key": "system.identity.size",
+          "mode": 5,
+          "value": "small",
+          "priority": 30
+        },
+        {
+          "key": "system.combat.movement.land.base",
+          "mode": 5,
+          "value": "20",
+          "priority": 30
+        },
+        {
+          "key": "system.combat.naturalArmourBase.natural",
+          "mode": 5,
+          "value": "2",
+          "priority": 30
+        }
+      ],
+      "flags": {
+        "trg-prime": {
+          "featPassive": true
+        }
+      },
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!Wjl7cX0npMjxTk5N.GrI2q7mhPjH20BzD"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaBlock": 11,
+      "eaSource": "Feat Additions",
+      "assistantFrame": true,
+      "classSkills": [
+        "Crafting",
+        "Perception"
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!Wjl7cX0npMjxTk5N"
+}

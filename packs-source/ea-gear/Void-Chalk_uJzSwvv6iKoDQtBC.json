@@ -1,0 +1,48 @@
+{
+  "_id": "uJzSwvv6iKoDQtBC",
+  "name": "Void Chalk",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 5,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "",
+    "description": "<p><strong>VOID CHALK</strong></p>\n<p>Made from powdered obsidian infused with residue from magical rifts, Void Chalk leaves lines that shimmer faintly under magical sight. Circles drawn with it are resistant to casual scuffing and cannot be broken by wind or water. A circle remains intact for 24 hours unless deliberately disrupted. Favoured for summoning circles and warding glyphs.</p>\n<p><em>Table:</em> 5 gp, size T, level 0, -. Ritual lines resist scuffing/weather; last 24 hours.</p>\n<p><em>Automated (0.4.0, TRG Prime 3.679.0):</em> a summoning circle drawn in it (ticked when you Inscribe Summoning Circle while carrying it) lasts 24 hours, or 1 hour per caster level if longer. That it resists scuffing is the table's.</p>",
+    "slot": "",
+    "uses": {
+      "value": 0,
+      "max": 0
+    },
+    "itemSize": "T",
+    "itemLevel": 0,
+    "heldHands": 0,
+    "formulae": "",
+    "gearCategory": "Goods",
+    "gearCategoryInferred": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!uJzSwvv6iKoDQtBC"
+}

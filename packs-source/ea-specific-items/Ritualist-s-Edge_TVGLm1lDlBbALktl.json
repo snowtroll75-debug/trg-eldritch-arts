@@ -1,0 +1,100 @@
+{
+  "_id": "TVGLm1lDlBbALktl",
+  "name": "Ritualist's Edge",
+  "img": "icons/svg/sword.svg",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 1,
+    "price": 7602,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Agile, Finesse, Thrown 10 ft, Versatile S",
+    "attackBonus": 0,
+    "damage": "1d4",
+    "damageType": "piercing",
+    "baseDamage": "1d4",
+    "damageTypeOverride": "",
+    "group": "Knife",
+    "category": "Simple",
+    "size": "tiny",
+    "hands": 1,
+    "attackMode": "melee",
+    "twoHandedGrip": false,
+    "range": 0,
+    "armourRending": 0,
+    "proficiency": "",
+    "fumbleDC": 5,
+    "rangeIncrement": 0,
+    "itemLevel": 10,
+    "quality": "expert",
+    "material": "coldIron",
+    "superiorTraits": "",
+    "runes": "Potency II, Summoner's Brand",
+    "loaded": false,
+    "magazine": 0,
+    "reloadProgress": 0,
+    "usedQuickLoadThisRound": false,
+    "spinBonus": 0,
+    "attackedThisTurn": false,
+    "natural": false,
+    "description": "<p><strong>RITUALISTS EDGE</strong> (INVESTED, TRANSLOCATION)</p>\n<p><strong>Level</strong> 11; <strong>Price</strong> 7,602 gp; <strong>Usage</strong> held weapon; <strong>Weight</strong> 1 lb</p>\n<p><em>A slim ceremonial dagger forged of polished cold iron; its blade is covered in etched glyphs that glow faintly during spellcasting. Once wielded by a high priest, the dagger resonates with conjurations and summoning circles.</em></p>\n<p>The weapon has the following statistics:</p>\n<p><strong>AB</strong> +2; <strong>Damage</strong> 1d4+1 P; <strong>Size</strong> T; <strong>FDC 5</strong></p>\n<p><strong>Traits</strong> Agile, Finesse, Thrown 10 ft, Versatile S, Expert, Potency II, Summoner’s Brand</p>\n<p>Whilst wielding this weapon you increase your control levels by 2. Furthermore, you gain a +1-item bonus to all checks made against creatures with either the Summoned or Conjured trait. Finally, your caster level is considered to be one higher when using spells with either of those traits.</p>\n<p><strong>Special</strong> The dagger’s glyphs pulse in rhythm with the chanting of summoning rituals, reinforcing bonds between summoner and spirit.</p>\n<p><em>Automated (0.14.0, TRG Prime 3.689.0):</em> Summoner's Brand, read as the rune (M95; Q204): control levels +2 while wielded, +1 item against conjured or summoned creatures, caster level +1 for Summons spells. Level 10 (m201: its 7,602 gp is a level-10 price; the book prints 11).</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "specificItem": {
+        "runes": [
+          {
+            "key": "potency",
+            "label": "Potency",
+            "tier": 2,
+            "printed": "Potency II"
+          },
+          {
+            "key": "eaSummonersBrand",
+            "label": "Summoner's Brand",
+            "tier": 1,
+            "printed": "Summoner's Brand"
+          }
+        ],
+        "runeText": "Potency II, Summoner's Brand",
+        "traits": [
+          "Agile",
+          "Finesse",
+          "Thrown 10 ft",
+          "Versatile S",
+          "Expert",
+          "Potency II",
+          "Summoner's Brand"
+        ],
+        "quality": "expert",
+        "material": "coldIron",
+        "printedItemBonus": 2
+      }
+    },
+    "trg-eldritch-arts": {
+      "specific9b": "RITUALISTS EDGE"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.689.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!TVGLm1lDlBbALktl"
+}

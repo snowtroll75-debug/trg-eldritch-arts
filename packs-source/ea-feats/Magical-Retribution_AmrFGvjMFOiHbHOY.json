@@ -1,0 +1,51 @@
+{
+  "_id": "AmrFGvjMFOiHbHOY",
+  "name": "Magical Retribution",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "BAB +6",
+    "active": true,
+    "description": "<p><strong>SPELLBLADE</strong></p>\n<p><strong>Prerequisites</strong> BAB +6</p>\n<p><strong>Action</strong> Reaction</p>\n<p><strong>Trigger</strong> A creature within melee strikes you and inflicts HP damage whilst you are casting a spell.</p>\n<p>You make an attack of opportunity against the attacking creature. This attack is resolved before any potential spell fumbles are rolled.</p>\n<p><em>Partly automated (0.9.0, TRG Prime 3.684.0, G26; Graham's Q149):</em> while a spell's extra casting time holds your casting open, a melee Strike that damages you asks you (your reaction ready): yes spends it and makes an attack of opportunity at the attacker, resolved before the interruption's Failure or Fumble is rolled. An ordinary cast resolves in one moment, so there the provoked attack is the table's call: <strong>Use</strong> (your reaction) makes the attack of opportunity at your targeted attacker when the GM rules it landed during your casting.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Spellblade",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "magicalRetribution",
+      "eaBlock": 6,
+      "eaBookLine": 3762
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!AmrFGvjMFOiHbHOY"
+}

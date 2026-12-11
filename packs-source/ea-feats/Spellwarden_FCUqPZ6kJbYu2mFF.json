@@ -1,0 +1,67 @@
+{
+  "_id": "FCUqPZ6kJbYu2mFF",
+  "name": "Spellwarden",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Archetype",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Arcana skill 2 ranks",
+    "active": true,
+    "description": "<p><strong>ARCHMAGE</strong></p>\n<p><strong>Prerequisites</strong> Arcana skill 2 ranks</p>\n<p><strong>Progression Requirements</strong> Arcana +10 ranks</p>\n<p><em>The Spellwarden is more than a mage — they are a sentinel of arcane law. Where others unleash destruction, you deny it. Where magic seeks to run wild, you weave the bars that bind it. Archmages who walk this path stand as bulwarks against rival casters, unravelling incantations and shielding their allies with absolute authority.</em></p>\n<p>You gain a +2-class bonus to all saving throws against magic. Furthermore, you gain the Counter Channel ability (see below).</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> +2 class to every saving throw a spell forces on you (another creature's spell, any tradition: the creature that forced the save holds a spell of that name), applied by itself before the dice. Against other magic (a magic item, a magical effect that is not a spell's save) it is a tick on the save's dialog. <em>Granted:</em> <strong>Counter Channel</strong> (see its card). Progression: Arcana +10 ranks (parsed by the core).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Archmage",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "Counter Channel",
+    "grantedFeats": "",
+    "progressionRequirements": "Arcana +10 ranks"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "spellwarden",
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Spellwarden",
+          "scope": "A saving throw against magic that is not a spell's (a spell's +2 is applied by itself — do not tick it then)",
+          "auto": false,
+          "when": {
+            "checkTypes": [
+              "save"
+            ]
+          },
+          "value": 2,
+          "type": "class"
+        }
+      ],
+      "eaBlock": 6,
+      "eaBookLine": 3134
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!FCUqPZ6kJbYu2mFF"
+}

@@ -1,0 +1,63 @@
+{
+  "_id": "8qoiiZseW5LpjcxI",
+  "name": "Disrupt Magic",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Power Manipulation 1 rank",
+    "active": true,
+    "description": "<p><strong>Prerequisites</strong> Power Manipulation 1 rank</p>\n<p>Your knowledge of magical structures allows you to more easily unravel them. You gain a +2-class bonus to your check when using the Dispel action.</p>\n<p><em>Automated:</em> +2 class on your Dispel checks.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "conditionals": [
+        {
+          "kind": "modifier",
+          "label": "Disrupt Magic",
+          "scope": "Dispel checks",
+          "auto": true,
+          "when": {
+            "actions": [
+              "dispel"
+            ]
+          },
+          "value": 2,
+          "type": "class"
+        }
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!8qoiiZseW5LpjcxI"
+}

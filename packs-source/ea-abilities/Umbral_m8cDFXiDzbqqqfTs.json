@@ -1,0 +1,61 @@
+{
+  "_id": "m8cDFXiDzbqqqfTs",
+  "name": "Umbral",
+  "img": "icons/svg/book.svg",
+  "type": "ability",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 1,
+    "prerequisites": "Sorcerer 1st level",
+    "active": true,
+    "description": "<p>Your eyes bear an unsettling absence of colour, and your skin boasts an unnaturally pallid hue, a stark departure from the norm for your kind. The stain of the Fade might course through your lineage, or perhaps you or one of your forebears struck a sinister bargain with a shadowy entity from the Shadescape. Regardless of the origins of your power, one thing is certain: shadows are your allies, and you adeptly wield them to achieve your desired outcomes.</p>\n<p><strong>KEY ABILITY SCORE</strong></p>\n<p>Charisma (min +2), Dexterity, Wisdom</p>\n<p><strong>BONUS SKILLS</strong></p>\n<p>Your birthright skills are Planes and Stealth. Whenever you make a check on either of these two skills, your eyes turn jet black.</p>\n<p><strong>UMBRAL AFFINITY</strong></p>\n<p>You gain Darkvision. At 5<sup>th</sup> level, you gain the Darkness spell which you may cast as a Specialist Spell.</p>\n<p><strong>SPECIALIST SPELL</strong></p>\n<p>You gain the Shadow Shift Specialist Spell. You may select additional specialist spells that have the shadow trait.</p>\n<p><strong>TRADITION SPELLS</strong></p>\n<p>These spells may be selected from the Ethereal tradition.</p>\n<p><strong>ADDITIONAL SPELLS</strong></p>\n<p>You add the following spells at the indicated Sorcerer level to your spell repertoire. These spells are in addition to any spells that you select with your class picks and don’t count towards your total of spells known.</p><p>Sorcerer Level — Spells (PP)</p>\n<p>1st — Ghost Sound (0), Dark Tendrils (2)</p>\n<p>3rd — Dark Whispers (4)\\*</p>\n<p>5th — Speak with Dead (6)</p>\n<p>7th — Swallow Soul (8)</p>\n<p>9th — Displacement (10)</p>\n<p>11th — Vision of Havoc (12)</p>\n<p>13th — Umbral Blast (14)</p>\n<p>15th — Orb of the Void (16)</p>\n<p><em>Automated (0.5.0, TRG Prime 3.680.0):</em> Charisma is your magical ability; Ethereal is your tradition and the tradition of your birthright spells and cantrip. Planes and Stealth are class skills. <strong>Shadow Shift</strong> is granted at 1st; the additional spells are added at the printed Sorcerer level (1: Ghost Sound, 1: Dark Tendrils, 3: Dark Whispers, 5: Speak with Dead, 7: Swallow Soul, 9: Displacement, 11: Vision of Havoc, 13: Umbral Blast, 15: Orb of the Void), outside your picks. The Specialist Spell feat also offers you every specialist spell with the shadow trait.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "Sorcerer",
+    "traits": "",
+    "grantedSpells": "1: Shadow Shift, 1: Ghost Sound, 1: Dark Tendrils, 3: Dark Whispers, 5: Speak with Dead, 7: Swallow Soul, 9: Displacement, 11: Vision of Havoc, 13: Umbral Blast, 15: Orb of the Void",
+    "grantedAbilities": "Umbral Affinity",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "classAbility": {
+        "class": "Sorcerer",
+        "level": 1
+      },
+      "classMagic": {
+        "ability": "charisma",
+        "tradition": "ethereal",
+        "tracks": {
+          "birthright": "ethereal"
+        }
+      },
+      "classSkills": [
+        "Planes",
+        "Stealth"
+      ],
+      "eaBirthright": "Umbral"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!m8cDFXiDzbqqqfTs"
+}

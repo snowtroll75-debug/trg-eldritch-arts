@@ -1,0 +1,45 @@
+{
+  "_id": "QaooEud0RDHDyroV",
+  "name": "Focused Ley Sense",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "General",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "",
+    "active": true,
+    "description": "<p>Your attunement to the weave allows you to sift through magical noise with practiced clarity. When using the Ley Sense action, you apply the following modifiers; 10 minutes (+2), 1 minute (+0), 1 round (-2), 1 AP (-5), 0 AP (-10).</p>\n<p><em>Automated (TRG Prime 3.675.0):</em> Ley Sense offers you this feat's five rungs instead of its own four.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!QaooEud0RDHDyroV"
+}

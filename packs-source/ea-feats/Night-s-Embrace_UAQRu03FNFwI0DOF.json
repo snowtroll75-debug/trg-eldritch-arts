@@ -1,0 +1,83 @@
+{
+  "_id": "UAQRu03FNFwI0DOF",
+  "name": "Night’s Embrace",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Racial",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Level 10, Veilstride",
+    "active": true,
+    "description": "<p><strong>NYRINN</strong></p>\n<p><strong>Prerequisites</strong> Level 10, Veilstride</p>\n<p><em>You are no longer a figure within the night—you are the night itself.</em></p>\n<p>You gain Invisibility as an innate spell with the focus trait. While invisible using this spell, you leave no tracks or scent.</p>\n<p><em>Partly automated (0.8.0, TRG Prime 3.683.0):</em> the core's <strong>Invisibility</strong> is granted as an innate spell with the Focus trait (PP 4, within your level). <em>Not automated:</em> that you leave no tracks or scent while invisible by it is the GM's (tracking is the GM's).</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "Nyrinn",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "Invisibility",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [
+    {
+      "_id": "16yLdHBzRcOE8Bsq",
+      "name": "Night’s Embrace: no tracks",
+      "img": "icons/svg/book.svg",
+      "transfer": true,
+      "disabled": false,
+      "changes": [],
+      "flags": {
+        "trg-prime": {
+          "featNote": true
+        }
+      },
+      "type": "base",
+      "system": {},
+      "origin": null,
+      "duration": {},
+      "statuses": [],
+      "description": "While invisible using this spell, you leave no tracks or scent.",
+      "tint": "#ffffff",
+      "_stats": {
+        "coreVersion": "14",
+        "systemId": "trg-prime",
+        "systemVersion": "3.674.2",
+        "createdTime": 1789000000000,
+        "modifiedTime": 1789000000000,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!items.effects!UAQRu03FNFwI0DOF.16yLdHBzRcOE8Bsq"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "grantInnate": true,
+      "eaBlock": 5,
+      "eaBookLine": 2484
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!UAQRu03FNFwI0DOF"
+}

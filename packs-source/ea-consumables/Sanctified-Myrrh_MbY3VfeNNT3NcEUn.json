@@ -1,0 +1,52 @@
+{
+  "_id": "MbY3VfeNNT3NcEUn",
+  "name": "Sanctified Myrrh",
+  "img": "icons/svg/item-bag.svg",
+  "type": "consumable",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 50,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Consumable Uncommon",
+    "description": "<p><strong>SANCTIFIED MYRRH</strong> (UNCOMMON)</p>\n<p>A resin harvested from trees grown beside sacred springs, blessed in rites passed down by divine orders. When burned, it produces smoke that sharpens prayer and binds mortal voices closer to the divine.</p>\n<p><strong>Effect:</strong> Grants advantage on Spellcraft checks to cast Divinity tradition spells.</p>\n<p><strong>Backlash:</strong> On failure, the caster suffers a –2 penalty to Religion checks for 1 hour as their body rejects the divine flow.</p>\n<p><em>Table:</em> 50 gp, level 1. Advantage on Divinity Spellcraft checks. <em>Backlash:</em> −2 to Religion checks for 1 hour.</p>\n<p><em>Automated (0.13.1, TRG Prime 3.688.1):</em> Offered on a Divinity spell: advantage on its Spellcraft check. Backlash on a Failure, Fumble or Blunder of the Spellcraft check: −2 to Religion checks for 1 hour (an effect). When you cast a spell, TRG Prime asks which catalyst to use (one per spell), offering only those that fit the spell; it is consumed whether the spell succeeds or fails (a cast called off and refunded spends nothing). Also offered to a ritual's primary, before the ritual check. Not offered on a cast from an item, a stored or threaded spell, an innate spell, a cast whose check is a Strike's roll, or a cantrip with no attack. A catalyst's added damage on a spell with neither an attack nor a save lands in full (no basic Reflex). Catalyst Affinity (the backlash's HP damage, recurring damage and Bleeding included, −2 per level in all; Soul Drain unchanged; condition rounds −1 to at least 1; Stunned 3 → 2), Catalyst Mastery (no backlash on a Failure) and Catalyst Conservation (a DC 15 flat check to keep it; never on a Fumble or Blunder) are read by themselves. Backlash damage is applied to you, conditions with their clocks.</p>",
+    "uses": {
+      "value": 1,
+      "max": 1
+    },
+    "activation": "",
+    "itemLevel": 1
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "consumable": {
+        "kind": "other"
+      }
+    },
+    "trg-eldritch-arts": {
+      "catalyst": "sanctifiedMyrrh"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.688.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!MbY3VfeNNT3NcEUn"
+}

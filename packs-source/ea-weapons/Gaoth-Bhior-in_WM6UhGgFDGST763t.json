@@ -1,0 +1,52 @@
+{
+  "_id": "WM6UhGgFDGST763t",
+  "name": "Gaoth Bhioráin",
+  "img": "systems/trg-prime/assets/weapons/glaive.png",
+  "type": "weapon",
+  "system": {
+    "quantity": 1,
+    "weight": 8,
+    "price": 40,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Reach, Deadly, Exotic",
+    "description": "<p><strong>GAOTH BHIORÁIN (WIND-PIKE)</strong></p>\n<p>A long pike tipped with an elegantly barbed head, the Wind-Pike is often used by guardians of shrines or battlefield wardens. Its long reach allows its wielder to halt advancing foes, striking with the force of sudden wind.</p>\n<p><strong>Brace:</strong> A weapon with the Brace trait is designed to counter charging or fast-approaching enemies. If a foe moves into your reach using a Stride, Charge, or similar movement ability, you may use a Reaction to make a melee Strike with this weapon against that creature.</p>\n<p><em>Not yet automated — B1-12:</em> Inner Tempest also prints a Brace trait, with a different rule, and TRG Prime applies that one to every weapon carrying the trait. Until you rule which applies, the Brace trait is printed here but kept out of the weapon's trait line.</p>\n<p><em>Traits as printed:</em> Reach, Brace, Deadly.</p>",
+    "attackBonus": 0,
+    "damage": "1d10",
+    "damageType": "piercing",
+    "baseDamage": 0,
+    "hands": 1,
+    "range": "",
+    "armourRending": 0,
+    "proficiency": "",
+    "fumbleDC": 12,
+    "attackMode": "melee",
+    "rangeIncrement": 0,
+    "group": "Polearm",
+    "category": "Exotic",
+    "size": "medium",
+    "itemLevel": 0
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!WM6UhGgFDGST763t"
+}

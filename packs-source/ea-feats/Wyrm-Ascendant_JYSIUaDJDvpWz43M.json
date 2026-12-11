@@ -1,0 +1,52 @@
+{
+  "_id": "JYSIUaDJDvpWz43M",
+  "name": "Wyrm Ascendant",
+  "img": "icons/svg/upgrade.svg",
+  "type": "feat",
+  "system": {
+    "source": "Eldritch Arts",
+    "category": "Class",
+    "tier": "",
+    "level": 0,
+    "prerequisites": "Arcana or Nature 12 ranks",
+    "active": true,
+    "description": "<p><strong>BLOOD-OF-THE-WYRM FOCUS INVOCATION</strong></p>\n<p><strong>Prerequisites</strong> Arcana or Nature 12 ranks</p>\n<p><em>Your heritage can no longer be contained — draconic traits erupt as your mortal shell struggles to hold the wyrm within. \\`</em></p>\n<p>You sprout scaled wings of your dragon’s type, granting a fly speed equal to your land speed for 10 minutes.</p>\n<p><em>Automated (0.9.0, TRG Prime 3.684.0):</em> Offered with Arcana or Nature at 12 ranks (G9). <strong>Use</strong> (1 AP: the book prints no action) spends its Focus use: a fly speed equal to your land speed for 10 minutes of world time. When it ends with your token in the air (elevation above 0) you fall, by the core's Falling from Height. Use it again to fold your wings early. Refocus or daily preparation restores the use.</p>",
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "sourceRace": "",
+    "sourceClass": "",
+    "sourceArchetype": "",
+    "traits": "Blood of the Wyrm, Focus, Invocation",
+    "repeatable": false,
+    "repeatLimit": 0,
+    "grantedSpells": "",
+    "grantedAbilities": "",
+    "grantedFeats": ""
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaAutomation": "wyrmAscendant",
+      "compoundSkillPrerequisites": true,
+      "eaBlock": 6,
+      "eaBookLine": 4284
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!JYSIUaDJDvpWz43M"
+}

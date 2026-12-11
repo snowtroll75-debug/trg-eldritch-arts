@@ -1,0 +1,79 @@
+{
+  "_id": "5mTQY4HoWYTSrWZf",
+  "name": "Phase Familiar",
+  "img": "icons/svg/book.svg",
+  "type": "spell",
+  "system": {
+    "tradition": "",
+    "category": "utility",
+    "level": 0,
+    "ppCost": 1,
+    "castAP": "Reaction",
+    "range": "60 feet",
+    "area": "",
+    "targets": "your familiar",
+    "duration": "",
+    "defence": "",
+    "baseDamage": "",
+    "damage": {
+      "formula": "",
+      "type": "",
+      "persistent": ""
+    },
+    "casterLevelMods": [],
+    "effects": [
+      {
+        "kind": "note",
+        "text": "Against the triggering damage only, your familiar gains resistance to all damage and immunity to precision damage (immunity with the +10 PP option)."
+      }
+    ],
+    "warps": [
+      {
+        "ppCost": 10,
+        "text": "your familiar instead gains immunity.",
+        "mods": {}
+      }
+    ],
+    "apOptions": [],
+    "prepared": false,
+    "sustained": false,
+    "sustainType": "",
+    "areaTargeting": "all",
+    "specialist": true,
+    "specialistClass": "",
+    "innate": false,
+    "usesPerDay": "",
+    "bonusUses": 0,
+    "usesValue": 0,
+    "components": {
+      "somatic": true,
+      "verbal": false,
+      "material": false,
+      "focus": false
+    },
+    "traits": "Hex, Utility",
+    "description": "<p><strong>HEX UTILITY</strong></p>\n<p><strong>Cast</strong> R (somatic)</p>\n<p><strong>Trigger</strong> Your familiar would take damage.</p>\n<p><strong>Range</strong> 60 feet</p>\n<p><strong>Targets</strong> your familiar</p>\n<p>You draw upon your power to momentarily shift your familiar from its solid, physical form into an ephemeral version of itself shaped of mist. Your familiar gains resistance to all damage and is immune to precision damage. This applies only against the triggering damage.</p>\n<p>WARPING OPTIONS</p>\n<p><strong>+10 PP:</strong> your familiar instead gains immunity<strong>.</strong></p>\n<p><em>Automated (0.6.0, TRG Prime 3.681.0):</em> when your familiar within 60 feet is about to take damage (a weapon's, a spell's or typed damage), you are asked. Yes casts this hex as your reaction, and against that damage the familiar has resistance to all damage and immunity to its precision part; take the +10 PP warp in the cast for immunity instead. A spell's damage is covered for that whole casting, and a weapon's for the whole strike, its runes and riders included. Damage a spell goes on dealing on a later turn (a wall, a storm, an emanation, a hazard) is asked about too, for that blow. <em>Not offered:</em> a turn's bleeding or burning, or damage of no type.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "eaHex": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.674.2",
+    "createdTime": 1789000000000,
+    "modifiedTime": 1789000000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!5mTQY4HoWYTSrWZf"
+}

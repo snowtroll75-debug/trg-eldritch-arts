@@ -1,0 +1,1646 @@
+[
+ {
+  "line": 6004,
+  "name": "Uncommon grimoire spells",
+  "kind": "rule",
+  "mechanics": "All Chapter 8 spells are uncommon: cannot be taken as automatic level-up picks; learned via questing/research/mentor. Software needs an 'uncommon' flag on every spell in the chapter.",
+  "references": [
+   "uncommon"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 6006,
+  "name": "HIGH MAGIC SPELLS",
+  "kind": "rule",
+  "mechanics": "Flavour intro for High Magic spells; mechanics live in Chapter 7 (no tradition/school, casting DC Hard +2, fumble +60).",
+  "references": [
+   "High Magic (Chapter 7)",
+   "ley lines",
+   "wild surges"
+  ],
+  "automation": "D",
+  "note": "Narrative only; rules are in Ch.7"
+ },
+ {
+  "line": 6030,
+  "name": "ACIDIC BURST",
+  "kind": "spell",
+  "pp": 4,
+  "traits": [
+   "ACID",
+   "INVOCATION",
+   "SAVE"
+  ],
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "area": "5-foot radius (centred on self)",
+  "save": "Basic Reflex",
+  "baseDamage": "1d6",
+  "damage": "2d6 acid",
+  "mechanics": "Basic Reflex save for all creatures within 5 ft of caster; 2d6 acid, base 1d6. No tradition line.",
+  "references": [
+   "basic saving throw"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 6044,
+  "name": "AIR BUBBLE",
+  "kind": "spell",
+  "pp": 2,
+  "traits": [
+   "AIR",
+   "TRANSLOCATION",
+   "UTILITY"
+  ],
+  "tradition": [
+   "arcane",
+   "divinity"
+  ],
+  "cast": "R",
+  "components": [
+   "verbal"
+  ],
+  "range": "60 feet",
+  "targets": "the triggering creature",
+  "duration": "1 minute",
+  "mechanics": "Reaction when a creature in range enters an unbreathable environment; target can breathe for 1 minute; ends early on return to breathable air.",
+  "references": [
+   "suffocating"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 6060,
+  "name": "ALTER CORPSE",
+  "kind": "spell",
+  "pp": 2,
+  "traits": [
+   "HIGHMAGIC",
+   "UTILITY"
+  ],
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "touch",
+  "targets": "1 corpse",
+  "mechanics": "Choose mode on cast: Decompose (Huge or smaller corpse to skeleton) or Restore (Medium or smaller skeleton gains flesh so it can be animated as zombie). Corpse state flag.",
+  "references": [
+   "High Magic",
+   "zombie",
+   "skeleton"
+  ],
+  "automation": "D",
+  "note": "Corpse state is narrative"
+ },
+ {
+  "line": 6078,
+  "name": "ANIMAL BINDING",
+  "kind": "spell",
+  "pp": 4,
+  "traits": [
+   "SAVE",
+   "SUMMONS",
+   "TRANSLOCATION"
+  ],
+  "tradition": [
+   "arcane",
+   "verdant"
+  ],
+  "cast": "10 minutes",
+  "components": [
+   "material",
+   "somatic",
+   "verbal"
+  ],
+  "range": "30 feet",
+  "duration": "Until dismissed or broken",
+  "save": "Will",
+  "outcomes": [
+   "Critical",
+   "Success",
+   "Failure",
+   "Fumble"
+  ],
+  "warps": [
+   {
+    "pp": 1,
+    "effect": "+1 creature level"
+   }
+  ],
+  "mechanics": "Summon animal of level <=1 (+1 per warp PP); creature's Will save decides hostile / free / minion / loyal minion (+2 circumstance). Minion counts against Control Levels.",
+  "references": [
+   "animal trait",
+   "minion",
+   "Control Levels",
+   "summoning circles",
+   "true names"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 6104,
+  "name": "ANIMATE MOUSTACHE",
+  "kind": "spell",
+  "pp": 2,
+  "traits": [
+   "ENCHANTMENT",
+   "SAVE"
+  ],
+  "tradition": [
+   "arcane"
+  ],
+  "cast": "2 AP",
+  "components": [
+   "somatic"
+  ],
+  "range": "30 feet",
+  "targets": "one moustache or eyebrow",
+  "duration": "1 minute",
+  "save": "Will",
+  "outcomes": [
+   "Failure"
+  ],
+  "mechanics": "Will save; on failure target gains 'Distracted' for 1 minute. Distracted is undefined.",
+  "references": [
+   "Distracted condition",
+   "Distracted (sidebar after L10667)"
+  ],
+  "automation": "B",
+  "note": "Distracted defined in sidebar after L10667 (-1 to all actions); module condition (SYS-11)"
+ },
+ {
+  "line": 6120,
+  "name": "ARCANE BASTION",
+  "kind": "spell",
+  "pp": 14,
+  "traits": [
+   "FORCE",
+   "UTILITY",
+   "WARDING"
+  ],
+  "tradition": [
+   "arcane"
+  ],
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "duration": "10 minutes",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "critical lowered a further step (max 3)"
+   }
+  ],
+  "mechanics": "Self resistance to all damage; first drop to 0 HP leaves caster at 1 HP and ends spell; a crit that grants dying/incapacitates is lowered one severity step and ends spell.",
+  "references": [
+   "resistance",
+   "dying",
+   "critical injury severity"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 6136,
+  "name": "ARCANE FEEDBACK",
+  "kind": "spell",
+  "pp": 14,
+  "traits": [
+   "FORCE",
+   "SAVE",
+   "WARDING"
+  ],
+  "tradition": [
+   "arcane"
+  ],
+  "cast": "R",
+  "components": [
+   "verbal"
+  ],
+  "range": "30 feet",
+  "targets": "triggering caster (implied)",
+  "save": "Will",
+  "baseDamage": "1d8",
+  "damage": "2d8/4d8/8d8 force",
+  "outcomes": [
+   "Critical",
+   "Success",
+   "Partial",
+   "Failure",
+   "Fumble"
+  ],
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "+1 critical severity step (max deadly)"
+   }
+  ],
+  "mechanics": "Reaction to enemy casting within 30 ft; Will save; force damage applied also as penalty to the triggering casting check; Minor/Serious Force critical on Failure/Fumble.",
+  "references": [
+   "Force critical hit table",
+   "casting check"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 6168,
+  "name": "ARCANE MYCELIUM",
+  "kind": "spell",
+  "pp": 6,
+  "traits": [
+   "ALTERATION",
+   "UTILITY"
+  ],
+  "tradition": [
+   "arcane",
+   "verdant"
+  ],
+  "cast": "2 AP",
+  "components": [
+   "focus",
+   "somatic",
+   "verbal"
+  ],
+  "range": "60 ft",
+  "area": "10-ft radius",
+  "duration": "1 minute",
+  "save": "Reflex",
+  "outcomes": [
+   "Success",
+   "Failure",
+   "Fumble"
+  ],
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "casting in area deals 2d6 essence (basic Fort)"
+   }
+  ],
+  "mechanics": "Region: difficult terrain, dim light; Reflex save on entering/starting turn; slowed 1/2 until start of next turn. Warp: casters in area take 2d6 essence basic Fort.",
+  "references": [
+   "slowed",
+   "difficult terrain",
+   "dim light"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 6196,
+  "name": "ARCANE POUCH",
+  "kind": "spell",
+  "pp": 2,
+  "traits": [
+   "TELEPORTATION",
+   "TRANSLOCATION",
+   "UTILITY"
+  ],
+  "tradition": [
+   "arcane"
+  ],
+  "cast": "2 AP",
+  "components": [
+   "focus",
+   "somatic",
+   "verbal"
+  ],
+  "range": "touch",
+  "targets": "one non-magical pouch",
+  "duration": "8 hours",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "duration until next daily preparation"
+   }
+  ],
+  "mechanics": "Pouch holds 50 lb, weighs 3 lb; +1 circumstance to Conceal an Object for contents; ends if pouch leaves possession or new pouch created.",
+  "references": [
+   "bag of holding",
+   "Conceal an Object"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 6216,
+  "name": "ARCHWAY OF ANTS",
+  "kind": "spell",
+  "pp": 4,
+  "traits": [
+   "TRANSLOCATION",
+   "UTILITY"
+  ],
+  "tradition": [
+   "verdant"
+  ],
+  "cast": "1 minute",
+  "components": [
+   "material",
+   "somatic",
+   "verbal"
+  ],
+  "range": "30 feet",
+  "area": "6 x 5-ft squares",
+  "duration": "10 minutes",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "+1 square"
+   }
+  ],
+  "mechanics": "Creates a fixed-shape structure (bridge/wall/ladder); load limit 10x caster's max encumbrance; DB 50, HP equal to caster's.",
+  "references": [
+   "encumbrance (weight allowance)"
+  ],
+  "automation": "C",
+  "note": "Structure placement and load are GM-adjudicated"
+ },
+ {
+  "line": 6234,
+  "name": "ARGENT MARK",
+  "kind": "spell",
+  "pp": 2,
+  "traits": [
+   "INSIGHT",
+   "UTILITY"
+  ],
+  "tradition": [
+   "all"
+  ],
+  "cast": "1 AP",
+  "components": [
+   "verbal"
+  ],
+  "range": "touch",
+  "targets": "one object or creature",
+  "duration": "1 week",
+  "warps": [
+   {
+    "pp": 1,
+    "effect": "1 month"
+   },
+   {
+    "pp": 2,
+    "effect": "1 year"
+   },
+   {
+    "pp": 4,
+    "effect": "permanent"
+   }
+  ],
+  "mechanics": "Caster always knows direction and distance to marked target on same plane. Duration tiers via warps.",
+  "references": [],
+  "automation": "D",
+  "note": "Tracking info is narrative"
+ },
+ {
+  "line": 6256,
+  "name": "ARGENT REVERSAL",
+  "kind": "spell",
+  "pp": 10,
+  "traits": [
+   "UTILITY",
+   "WARDING"
+  ],
+  "tradition": [
+   "arcane",
+   "ethereal"
+  ],
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "duration": "1 hour or until discharged",
+  "outcomes": [
+   "Critical",
+   "Success",
+   "Failure",
+   "Fumble",
+   "Blunder"
+  ],
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "+1 redirect before discharge (max 5)"
+   },
+   {
+    "pp": 2,
+    "effect": "absorb instead, regain half incoming PP"
+   }
+  ],
+  "mechanics": "Reaction on an aware spell/magic ability: Spellcraft vs caster's Spell Save DC; redirect to source or another target using your check/Save DC; self essence damage on fumble/blunder. Cap: incoming PP <= your max PP.",
+  "references": [
+   "Spellcraft",
+   "Spell Save DC"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 6292,
+  "name": "ARMY OF THE GRAVE",
+  "kind": "spell",
+  "pp": 20,
+  "traits": [
+   "EVIL",
+   "RITUAL",
+   "SOUL",
+   "UTILITY"
+  ],
+  "tradition": [
+   "arcane",
+   "divinity"
+  ],
+  "cast": "8 hours",
+  "components": [
+   "material",
+   "somatic",
+   "verbal",
+   "secondary casters"
+  ],
+  "area": "300-ft radius",
+  "duration": "varies (1 week / 1 month / permanent)",
+  "ritual": true,
+  "price": "one intact corpse per 2 PP (consumed)",
+  "outcomes": [
+   "Critical",
+   "Success",
+   "Partial",
+   "Failure",
+   "Fumble",
+   "Blunder"
+  ],
+  "warps": [
+   {
+    "pp": 4,
+    "effect": "undead count at half level for cap"
+   },
+   {
+    "pp": 6,
+    "effect": "permanent; site gains Evil trait, Shadescape taint"
+   }
+  ],
+  "mechanics": "Raise undead totalling levels <= PP spent; control per Control Levels; outcome sets duration and controlled share; failure: all casters 2d10/4d10/8d10 essence basic Fort.",
+  "references": [
+   "Control Levels",
+   "Study Target",
+   "Shadescape",
+   "Evil aligned trait",
+   "magic ritual rules"
+  ],
+  "automation": "C",
+  "note": "Undead selection and corpse supply are GM-driven"
+ },
+ {
+  "line": 6330,
+  "name": "BLOOD BIOGRAPHY",
+  "kind": "spell",
+  "pp": 6,
+  "traits": [
+   "INSIGHT",
+   "REVELATION",
+   "SAVE"
+  ],
+  "tradition": [
+   "all"
+  ],
+  "cast": "1 minute",
+  "components": [
+   "material",
+   "somatic",
+   "verbal"
+  ],
+  "range": "touch",
+  "save": "Will (living/undead only)",
+  "mechanics": "Reveals name, nature, how and when blood was shed. Living/undead blood source gets Will save; result not specified.",
+  "references": [],
+  "automation": "D",
+  "note": "Information delivered by GM"
+ },
+ {
+  "line": 6352,
+  "name": "BOUNCY BODY",
+  "kind": "spell",
+  "pp": 2,
+  "traits": [
+   "ALTERATION",
+   "UTILITY"
+  ],
+  "tradition": [
+   "arcane"
+  ],
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "touch",
+  "targets": "1 creature",
+  "duration": "10 minutes",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "duration 1 hour"
+   }
+  ],
+  "mechanics": "+2 circumstance to Escape and Grapple; falls treated 20 ft shorter; Acrobatics DC (distance+10) to bounce up half distance.",
+  "references": [
+   "Escape",
+   "Grapple",
+   "falling",
+   "Acrobatics"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 6370,
+  "name": "BRITTLESKIN",
+  "kind": "spell",
+  "pp": 0,
+  "traits": [
+   "CANTRIP",
+   "WARDING",
+   "UTILITY"
+  ],
+  "tradition": [
+   "verdant"
+  ],
+  "cast": "1 AP",
+  "components": [
+   "verbal"
+  ],
+  "duration": "1 round",
+  "save": "basic Fortitude (attacker)",
+  "damage": "1d4 piercing",
+  "casterLevelMods": "CL 4+: +1 DR, +1d4",
+  "mechanics": "Until start of next turn: +1 DR; melee Strike hitters take 1d4 piercing (basic Fort). Scales at CL 4.",
+  "references": [
+   "DR",
+   "Strike"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 6386,
+  "name": "BUBBLE BUFFET",
+  "kind": "spell",
+  "pp": 4,
+  "traits": [
+   "OLFACTORY",
+   "SAVE",
+   "SHADOW"
+  ],
+  "tradition": [
+   "arcane",
+   "ethereal"
+  ],
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "30 feet",
+  "area": "10-foot radius",
+  "duration": "1 minute",
+  "save": "Will",
+  "outcomes": [
+   "Critical",
+   "Success",
+   "Partial",
+   "Failure",
+   "Fumble"
+  ],
+  "warps": [
+   {
+    "pp": 4,
+    "effect": "duration 10 minutes"
+   }
+  ],
+  "mechanics": "On cast and each caster turn start, Will save in area: distracted (1 turn / duration), fixated, fixated + slowed 1.",
+  "references": [
+   "distracted",
+   "fixated",
+   "slowed",
+   "Distracted (sidebar after L10667)"
+  ],
+  "automation": "B",
+  "note": "Distracted defined in sidebar after L10667 (-1 to all actions); module condition (SYS-11)"
+ },
+ {
+  "line": 6416,
+  "name": "CALL OF THE ANCESTORS",
+  "kind": "spell",
+  "pp": 6,
+  "traits": [
+   "RITUAL",
+   "SOUL",
+   "UTILITY"
+  ],
+  "tradition": [
+   "divinity",
+   "ethereal"
+  ],
+  "cast": "1 hour",
+  "components": [
+   "material",
+   "verbal",
+   "secondary casters"
+  ],
+  "area": "30-ft radius",
+  "ritual": true,
+  "price": "ancestral token worth 200 gp (consumed)",
+  "outcomes": [
+   "Critical",
+   "Success",
+   "Partial",
+   "Failure",
+   "Fumble",
+   "Blunder"
+  ],
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "+1 question (max 10)"
+   }
+  ],
+  "mechanics": "Ask 3 questions; ritual result: advantage boon on Critical; failure 1d6/2d6/4d6 mental basic Fort to all casters; blunder adds possession.",
+  "references": [
+   "advantage",
+   "magic ritual rules",
+   "possession"
+  ],
+  "automation": "D",
+  "note": "Q&A narrative; only backlash damage automatable"
+ },
+ {
+  "line": 6446,
+  "name": "CHAOS SHIELD",
+  "kind": "spell",
+  "pp": 6,
+  "traits": [
+   "HIGHMAGIC",
+   "UTILITY",
+   "WARDING"
+  ],
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "area": "30-foot emanation",
+  "duration": "1 minute",
+  "sustained": true,
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "aura 60 ft"
+   }
+  ],
+  "mechanics": "Aura: allies resist wild surge backlash, roll twice on wild magic tables; wild magic area effects -2 DC; once/round spend 2 PP reaction to nullify a surge.",
+  "references": [
+   "Wild Surge table",
+   "Wild Magic Area",
+   "High Magic"
+  ],
+  "automation": "C",
+  "note": "'Better' surge result and backlash resistance need GM"
+ },
+ {
+  "line": 6468,
+  "name": "CHRONOWEAVE",
+  "kind": "spell",
+  "pp": 12,
+  "traits": [
+   "ALTERATION",
+   "HIGHMAGIC",
+   "UTILITY"
+  ],
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "area": "20-foot emanation",
+  "targets": "willing allies",
+  "duration": "1 minute",
+  "save": "Fortitude (warp only)",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "duration 10 minutes"
+   },
+   {
+    "pp": 2,
+    "effect": "enemies in radius Fort save: slowed 1 (failure) / 2 (fumble); then immune"
+   }
+  ],
+  "mechanics": "Caster and allies in emanation gain quickened (unrestricted extra AP not specified). Warp adds one-time Fort save for enemies.",
+  "references": [
+   "quickened",
+   "slowed",
+   "Haste"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 6486,
+  "name": "CONCORD OF STONE",
+  "kind": "spell",
+  "pp": 8,
+  "traits": [
+   "ALTERATION",
+   "EARTH",
+   "RITUAL",
+   "UTILITY"
+  ],
+  "tradition": [
+   "verdant"
+  ],
+  "cast": "4 hours",
+  "components": [
+   "material",
+   "verbal",
+   "secondary casters"
+  ],
+  "area": "120-ft radius around ritual site",
+  "duration": "1 month",
+  "ritual": true,
+  "price": "100 gp per PP (buried)",
+  "outcomes": [
+   "Critical",
+   "Partial",
+   "Failure",
+   "Blunder"
+  ],
+  "warps": [
+   {
+    "pp": 4,
+    "effect": "double radius"
+   },
+   {
+    "pp": 6,
+    "effect": "permanent"
+   }
+  ],
+  "mechanics": "Structures in zone gain DR 5; defending allies +2 circumstance DB. Critical DR 10/6 months; Partial DR 2/1 week; Failure 2d6 essence basic Fort; Blunder 8d6.",
+  "references": [
+   "DR",
+   "DB",
+   "magic ritual rules"
+  ],
+  "automation": "C",
+  "note": "Zone-wide structure DR is scene-level"
+ },
+ {
+  "line": 6516,
+  "name": "DARK WHISPERS",
+  "kind": "spell",
+  "pp": 4,
+  "traits": [
+   "AUDITORY",
+   "DARKNESS",
+   "SHADOW",
+   "UTILITY"
+  ],
+  "tradition": [
+   "divinity",
+   "ethereal"
+  ],
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "500 feet",
+  "targets": "1 creature",
+  "duration": "1 minute",
+  "warps": [
+   {
+    "pp": 1,
+    "effect": "+1 target"
+   },
+   {
+    "pp": 2,
+    "effect": "duration 10 minutes"
+   }
+  ],
+  "mechanics": "Two-way whispered communication through target's shadow; interceptable with DC 20 Perception; no line of effect needed after cast.",
+  "references": [
+   "Perception",
+   "line of effect"
+  ],
+  "automation": "D",
+  "note": "Communication effect"
+ },
+ {
+  "line": 6538,
+  "name": "DECOHERENCE",
+  "kind": "spell",
+  "pp": 0,
+  "traits": [
+   "CANTRIP",
+   "INSIGHT",
+   "UTILITY"
+  ],
+  "tradition": [
+   "arcane",
+   "ethereal"
+  ],
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "30 feet",
+  "targets": "1 unattended object or magical aura",
+  "casterLevelMods": "CL 4+: bonus +1",
+  "mechanics": "+1 circumstance (+2 at CL 4) to the next check to interact with, identify or suppress the targeted object/aura.",
+  "references": [],
+  "automation": "B"
+ },
+ {
+  "line": 6554,
+  "name": "DRAGON’S BREATH",
+  "kind": "spell",
+  "pp": 2,
+  "traits": [
+   "ELEMENTAL",
+   "SAVE",
+   "UNCOMMON"
+  ],
+  "tradition": [
+   "arcane",
+   "verdant"
+  ],
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "area": "30-ft line (acid/electricity) or 15-ft cone (cold/fire/poison)",
+  "save": "Basic Reflex",
+  "baseDamage": "1d6",
+  "damage": "2d6 chosen element",
+  "warps": [
+   {
+    "pp": 1,
+    "effect": "+1d6 damage"
+   },
+   {
+    "pp": 1,
+    "effect": "+10 ft line (max 120) or +5 ft cone (max 60)"
+   }
+  ],
+  "mechanics": "Element fixed when spell is learned; shape follows element. Scaling damage and area by warp.",
+  "references": [],
+  "automation": "A"
+ },
+ {
+  "line": 6582,
+  "name": "DREADMOTE",
+  "kind": "spell",
+  "pp": 0,
+  "traits": [
+   "ATTACK",
+   "CANTRIP",
+   "FEAR",
+   "SOUL"
+  ],
+  "tradition": [
+   "divinity",
+   "ethereal"
+  ],
+  "cast": "1 AP",
+  "components": [
+   "somatic"
+  ],
+  "range": "30 feet",
+  "targets": "1 creature",
+  "attack": true,
+  "damage": "1d4 essence",
+  "casterLevelMods": "CL 4+: +1d4",
+  "mechanics": "Spell attack; 1d4 essence on hit (+1d4 at CL 4).",
+  "references": [],
+  "automation": "A"
+ },
+ {
+  "line": 6598,
+  "name": "DREARLIGHT",
+  "kind": "spell",
+  "pp": 0,
+  "traits": [
+   "CANTRIP",
+   "SHADOW",
+   "UTILITY"
+  ],
+  "tradition": [
+   "arcane",
+   "ethereal"
+  ],
+  "cast": "1 AP",
+  "components": [
+   "verbal"
+  ],
+  "range": "20 feet",
+  "targets": "one object or 5-ft square",
+  "duration": "1 minute",
+  "casterLevelMods": "CL 4+: suppression threshold +2 PP",
+  "mechanics": "Dim light 10-ft radius; suppresses magical darkness of PP 2 or lower (PP 4 at CL 4).",
+  "references": [
+   "dim light / illumination",
+   "Darkness"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 6616,
+  "name": "EAOG BALLS",
+  "kind": "spell",
+  "pp": 18,
+  "traits": [
+   "ALTERATION",
+   "FORCE",
+   "SAVE"
+  ],
+  "tradition": [
+   "arcane",
+   "verdant"
+  ],
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "60 feet",
+  "targets": "1 creature",
+  "duration": "1 minute",
+  "sustained": true,
+  "save": "Fortitude",
+  "damage": "1d6/2d6/3d6 persistent force",
+  "outcomes": [
+   "Critical",
+   "Success",
+   "Failure",
+   "Fumble"
+  ],
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "+2d8 persistent coldfire each turn"
+   }
+  ],
+  "mechanics": "Fort save: halved speed / disadvantage on attacks / speed 0 + disadvantage skills / stunned 3 + immobilised + auto-fail Str/Dex checks; persistent force damage that only ends with spell; dispel at disadvantage.",
+  "references": [
+   "persistent damage",
+   "stunned",
+   "immobilised",
+   "disadvantage",
+   "dispel",
+   "coldfire"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 6646,
+  "name": "ELEMENTAL BINDING",
+  "kind": "spell",
+  "pp": 6,
+  "traits": [
+   "SAVE",
+   "SUMMONS",
+   "TRANSLOCATION"
+  ],
+  "tradition": [
+   "arcane",
+   "verdant"
+  ],
+  "cast": "10 minutes",
+  "components": [
+   "material",
+   "somatic",
+   "verbal"
+  ],
+  "range": "30 feet",
+  "duration": "Until dismissed or broken",
+  "save": "Will",
+  "outcomes": [
+   "Critical",
+   "Success",
+   "Failure",
+   "Fumble"
+  ],
+  "warps": [
+   {
+    "pp": 1,
+    "effect": "+1 creature level"
+   }
+  ],
+  "mechanics": "As Animal Binding; elemental of level <=2.",
+  "references": [
+   "elemental trait",
+   "minion",
+   "Control Levels"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 6672,
+  "name": "ELEMENTAL STRIKE",
+  "kind": "spell",
+  "pp": 2,
+  "traits": [
+   "ELEMENTAL",
+   "UNCOMMON"
+  ],
+  "tradition": [
+   "arcane",
+   "verdant"
+  ],
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "duration": "1 minute",
+  "save": "Basic Reflex",
+  "baseDamage": "1d6",
+  "damage": "1d6 + casting attribute, chosen element",
+  "warps": [
+   {
+    "pp": 4,
+    "effect": "+1d6 damage"
+   }
+  ],
+  "mechanics": "For 1 minute, may make 1 AP melee attack actions (trained weapon) resolved by target's basic Reflex instead of attack roll; element (acid/cold/electricity/fire) fixed when learned.",
+  "references": [
+   "Strike",
+   "multiple attack penalty (unstated)"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 6694,
+  "name": "ELDRITCH MANTLE",
+  "kind": "spell",
+  "pp": 10,
+  "traits": [
+   "FORCE",
+   "UTILITY",
+   "WARDING"
+  ],
+  "tradition": [
+   "arcane"
+  ],
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "duration": "1 minute",
+  "save": "basic Fortitude (attacker)",
+  "damage": "1d6 force",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "+1d6 force"
+   },
+   {
+    "pp": 2,
+    "effect": "duration 10 minutes"
+   },
+   {
+    "pp": 10,
+    "effect": "physical immunity instead"
+   }
+  ],
+  "mechanics": "Self physical resistance; melee weapon strikers take 1d6 force (basic Fort). Warp: physical immunity.",
+  "references": [
+   "physical resistance",
+   "immunity"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 6714,
+  "name": "ELEMENTAL CONVERGENCE",
+  "kind": "spell",
+  "pp": 14,
+  "traits": [
+   "ELEMENTAL",
+   "INVOCATION",
+   "RITUAL",
+   "UTILITY"
+  ],
+  "tradition": [
+   "arcane",
+   "verdant"
+  ],
+  "cast": "1 hour",
+  "components": [
+   "material",
+   "somatic",
+   "verbal"
+  ],
+  "area": "500-foot emanation",
+  "duration": "24 hours",
+  "ritual": true,
+  "price": "elemental offerings and an elemental altar",
+  "outcomes": [
+   "Critical",
+   "Failure",
+   "Fumble",
+   "Blunder"
+  ],
+  "warps": [
+   {
+    "pp": 4,
+    "effect": "1 mile emanation"
+   },
+   {
+    "pp": 4,
+    "effect": "duration 1 week"
+   }
+  ],
+  "mechanics": "Zone: every creature picks resistance (fire/cold/electricity/acid) and may add 1d6 (2d6 on Critical) secondary damage of that type to weapon/unarmed attacks; volatile weather; backlash 2d6/4d6/8d6 basic Reflex.",
+  "references": [
+   "resistance",
+   "secondary damage",
+   "magic ritual rules"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 6744,
+  "name": "ENTITY BINDING",
+  "kind": "spell",
+  "pp": 12,
+  "traits": [
+   "SAVE",
+   "SUMMONS",
+   "TRANSLOCATION"
+  ],
+  "tradition": [
+   "ethereal"
+  ],
+  "cast": "10 minutes",
+  "components": [
+   "material",
+   "somatic",
+   "verbal"
+  ],
+  "range": "30 feet",
+  "duration": "Until dismissed or broken",
+  "save": "Will",
+  "outcomes": [
+   "Critical",
+   "Success",
+   "Failure",
+   "Fumble"
+  ],
+  "warps": [
+   {
+    "pp": 1,
+    "effect": "+1 creature level"
+   }
+  ],
+  "mechanics": "As Animal Binding; aberration of level <=8.",
+  "references": [
+   "aberration trait",
+   "minion",
+   "Control Levels"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 6770,
+  "name": "ESSENCE REFORGING",
+  "kind": "spell",
+  "pp": 14,
+  "traits": [
+   "ALTERATION",
+   "HIGHMAGIC",
+   "RITUAL",
+   "UTILITY"
+  ],
+  "cast": "1 hour",
+  "targets": "varies",
+  "ritual": true,
+  "mechanics": "Choose: remove permanent curse/transformation (auto-counteract equal/lower PP or level), change race, or resurrect (as Resurrection). Fumble/blunder: caster and target take 1d8 force per target level.",
+  "references": [
+   "Resurrection",
+   "counteract",
+   "magic ritual rules"
+  ],
+  "automation": "C",
+  "note": "Race change and resurrection need GM/manual"
+ },
+ {
+  "line": 6788,
+  "name": "ETERNAL BINDING",
+  "kind": "spell",
+  "pp": 10,
+  "traits": [
+   "SAVE",
+   "SUMMONS",
+   "TRANSLOCATION"
+  ],
+  "tradition": [
+   "divinity"
+  ],
+  "cast": "10 minutes",
+  "components": [
+   "material",
+   "somatic",
+   "verbal"
+  ],
+  "range": "30 feet",
+  "duration": "Until dismissed or broken",
+  "save": "Will",
+  "outcomes": [
+   "Critical",
+   "Success",
+   "Failure",
+   "Fumble"
+  ],
+  "warps": [
+   {
+    "pp": 1,
+    "effect": "+1 creature level"
+   }
+  ],
+  "mechanics": "As Animal Binding; eternal of level <=6.",
+  "references": [
+   "eternal trait",
+   "minion",
+   "Control Levels"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 6814,
+  "name": "ETERNAL INVOCATION",
+  "kind": "spell",
+  "pp": 20,
+  "traits": [
+   "ALIGNED",
+   "ELEMENTAL",
+   "INVOCATION",
+   "RITUAL",
+   "UTILITY"
+  ],
+  "tradition": [
+   "divinity"
+  ],
+  "cast": "12 hours",
+  "components": [
+   "material",
+   "somatic",
+   "verbal"
+  ],
+  "area": "1 mile emanation",
+  "duration": "permanent until dispelled",
+  "ritual": true,
+  "price": "radiant gold or fade iron brazier, 10,000 gp alchemical fuel, holy/unholy water",
+  "mechanics": "Permanent flame zone: same-aligned creatures double HP/PP recovery, advantage on crafting, Spellcraft and saves vs opposed; opposed-aligned creatures get the inverse.",
+  "references": [
+   "aligned traits",
+   "advantage",
+   "disadvantage",
+   "PP recovery"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 6854,
+  "name": "FARSIGHT",
+  "kind": "spell",
+  "pp": 8,
+  "traits": [
+   "INSIGHT",
+   "RUNE",
+   "SAVE"
+  ],
+  "tradition": [
+   "all"
+  ],
+  "cast": "1 minute",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "duration": "10 minutes",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "duration 1 hour"
+   }
+  ],
+  "mechanics": "See details clearly up to 1 mile; obstructions still block.",
+  "references": [],
+  "automation": "D",
+  "note": "Vision range is narrative"
+ },
+ {
+  "line": 6870,
+  "name": "FELTWARP",
+  "kind": "spell",
+  "pp": 0,
+  "traits": [
+   "ALTERATION",
+   "CANTRIP",
+   "POLYMORPH",
+   "UTILITY"
+  ],
+  "tradition": [
+   "arcane",
+   "verdant"
+  ],
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "touch",
+  "targets": "one object of fabric, leather, or hide",
+  "duration": "1 hour",
+  "casterLevelMods": "CL 4+: duration +1 hour",
+  "mechanics": "Cosmetic changes to soft gear, or +1 item bonus to Sneak (Stealth) involving worn soft gear.",
+  "references": [
+   "Sneak (Stealth)"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 6888,
+  "name": "FEY BINDING",
+  "kind": "spell",
+  "pp": 6,
+  "traits": [
+   "SAVE",
+   "SUMMONS",
+   "TRANSLOCATION"
+  ],
+  "tradition": [
+   "ethereal",
+   "verdant"
+  ],
+  "cast": "10 minutes",
+  "components": [
+   "material",
+   "somatic",
+   "verbal"
+  ],
+  "range": "30 feet",
+  "duration": "Until dismissed or broken",
+  "save": "Will",
+  "outcomes": [
+   "Critical",
+   "Success",
+   "Failure",
+   "Fumble"
+  ],
+  "warps": [
+   {
+    "pp": 1,
+    "effect": "+1 creature level"
+   }
+  ],
+  "mechanics": "As Animal Binding; fey of level <=1.",
+  "references": [
+   "fey trait",
+   "minion",
+   "Control Levels"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 6914,
+  "name": "FLESH TO BLOSSOM",
+  "kind": "spell",
+  "pp": 10,
+  "traits": [
+   "ACID",
+   "ALTERATION",
+   "CURSE",
+   "POISON",
+   "SAVE"
+  ],
+  "tradition": [
+   "verdant"
+  ],
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "60 feet",
+  "targets": "1 creature",
+  "duration": "Sustained (1 minute)",
+  "sustained": true,
+  "save": "Fortitude",
+  "baseDamage": "1d12",
+  "damage": "1d12/2d12/4d12 acid or poison (chosen on cast)",
+  "outcomes": [
+   "Critical",
+   "Success",
+   "Failure",
+   "Fumble"
+  ],
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "+1 target within 30 ft of original"
+   }
+  ],
+  "mechanics": "Fort save each turn while sustained: damage, immobilised on Failure, petrified ('Plant Form') on Fumble until spell ends or Remove Curse.",
+  "references": [
+   "immobilised",
+   "petrified",
+   "Remove Curse",
+   "Plant Form"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 6944,
+  "name": "FRESHMARK",
+  "kind": "spell",
+  "pp": 0,
+  "traits": [
+   "ALTERATION",
+   "CANTRIP",
+   "UTILITY"
+  ],
+  "tradition": [
+   "all"
+  ],
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "touch",
+  "targets": "one object or 5-ft square",
+  "casterLevelMods": "CL 4+: one more object or area",
+  "mechanics": "Cosmetic cleaning/restoration.",
+  "references": [],
+  "automation": "D",
+  "note": "Cosmetic only"
+ },
+ {
+  "line": 6960,
+  "name": "GLYPH OF RETRIBUTION",
+  "kind": "spell",
+  "pp": 8,
+  "traits": [
+   "RUNE",
+   "SAVE",
+   "WARDING"
+  ],
+  "tradition": [
+   "arcane",
+   "divinity"
+  ],
+  "cast": "1 minute",
+  "components": [
+   "material",
+   "somatic",
+   "verbal"
+  ],
+  "duration": "10 minutes",
+  "save": "Basic Fortitude",
+  "baseDamage": "1d6",
+  "damage": "1d6 sonic + 1 per caster level (max +15)",
+  "warps": [
+   {
+    "pp": 4,
+    "effect": "duration 1 hour"
+   },
+   {
+    "pp": 4,
+    "effect": "choose acid/cold/electricity/fire per hit"
+   }
+  ],
+  "mechanics": "Self +2 status DB; melee hitters take 1d6 sonic + CL (max 15), basic Fort.",
+  "references": [
+   "DB",
+   "status bonus"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 6982,
+  "name": "HARMONIC RIFT",
+  "kind": "spell",
+  "pp": 12,
+  "traits": [
+   "SONIC",
+   "TELEPORTATION",
+   "TRANSLOCATION",
+   "UTILITY"
+  ],
+  "tradition": [
+   "arcane",
+   "ethereal"
+  ],
+  "cast": "2 AP",
+  "components": [
+   "somatic",
+   "verbal"
+  ],
+  "range": "500 feet",
+  "duration": "1 minute",
+  "save": "basic Fortitude",
+  "damage": "3d8 sonic",
+  "warps": [
+   {
+    "pp": 1,
+    "effect": "+1d8 sonic"
+   },
+   {
+    "pp": 2,
+    "effect": "duration 10 minutes"
+   }
+  ],
+  "mechanics": "Two linked portals within 500 ft; any creature may step through; enemies passing take 3d8 sonic (basic Fort).",
+  "references": [
+   "the Grey"
+  ],
+  "automation": "B"
+ },
+ {
+  "line": 7002,
+  "name": "INVOKE TRUE NAME",
+  "kind": "spell",
+  "pp": 0,
+  "traits": [
+   "CANTRIP",
+   "ENCHANTMENT",
+   "UTILITY"
+  ],
+  "tradition": [
+   "all"
+  ],
+  "cast": "1 AP",
+  "components": [
+   "verbal"
+  ],
+  "range": "30 feet",
+  "targets": "1 creature whose true name you know",
+  "duration": "until end of current turn",
+  "casterLevelMods": "CL 8+: penalty -4",
+  "mechanics": "Until end of turn: target flat-footed vs your spells, -2 circumstance to saves vs your spells; first spell damage this turn applies weakness (+50%).",
+  "references": [
+   "true names",
+   "flat-footed",
+   "weakness"
+  ],
+  "automation": "A"
+ },
+ {
+  "line": 7018,
+  "name": "LEYLINE ANCHOR",
+  "kind": "spell",
+  "pp": 10,
+  "traits": [
+   "FORCE",
+   "HIGHMAGIC",
+   "SAVE",
+   "UTILITY"
+  ],
+  "cast": "3 AP",
+  "components": [
+   "material",
+   "somatic",
+   "verbal"
+  ],
+  "range": "1 mile",
+  "targets": "1 leyline you are aware of",
+  "duration": "10 minutes",
+  "warps": [
+   {
+    "pp": 2,
+    "effect": "duration 1 hour"
+   },
+   {
+    "pp": 6,
+    "effect": "duration 24 hours"
+   }
+  ],
+  "mechanics": "Casters within 300 ft: +1 circumstance to Power Recovery (Meditation) and Spellcraft; high magic spells treated as 1 PP lower; others tapping must beat Power Manipulation vs your Spell Save DC +5 first.",
+  "references": [
+   "Tap Ley Line",
+   "Power Manipulation",
+   "Power Recovery (Meditation)",
+   "High Magic"
+  ],
+  "automation": "C",
+  "note": "'1 PP lower' and failed-tap outcome undefined"
+ }
+]

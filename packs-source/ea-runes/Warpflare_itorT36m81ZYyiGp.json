@@ -1,0 +1,58 @@
+{
+  "_id": "itorT36m81ZYyiGp",
+  "name": "Warpflare",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 4300,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Alteration, Invested, Rare",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 9,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "description": "<p><strong>WARPFLARE</strong> (ALTERATION, INVESTED, RARE)</p>\n<p><strong>Level</strong> 9; <strong>Price</strong> 4,300 gp; <strong>Usage</strong> any weapon</p>\n<p><em>The weapon’s edge fractures light and air, releasing unpredictable flares of warped magic that shimmer like oil on water.</em></p>\n<p>This rune twists the fabric of reality where the weapon strikes. On a successful hit, roll a d6:</p>\n<p>- 1–4: The strike deals normal damage.</p>\n<p>- 5: The strike deals 2d6 secondary force damage as reality buckles.</p>\n<p>- 6: The strike triggers wild magic (GM rolls on the Wild Surge table, treating the wielder as the source).</p>\n<p>When attacking within 30 feet of a ley line, add +1 to the roll (making Wild Magic more likely).</p>\n<p><em>Automated (0.14.0, TRG Prime 3.689.0):</em> On every hit a d6 is rolled (+1 within 30 feet of a ley line): 1–4 nothing more; 5: 2d6 secondary force damage; 6 or more: a wild surge with you as its source, area level 9 (the rune's level, Q205).</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eaWarpflare",
+        "tier": 1,
+        "on": [
+          "weapon"
+        ],
+        "automation": "declared"
+      }
+    },
+    "trg-eldritch-arts": {
+      "rune9b": "eaWarpflare"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.689.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!itorT36m81ZYyiGp"
+}

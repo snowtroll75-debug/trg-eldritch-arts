@@ -1,0 +1,58 @@
+{
+  "_id": "iV5jpUN5L65w2yGz",
+  "name": "Riftcleaver",
+  "img": "icons/svg/book.svg",
+  "type": "gear",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "price": 6000,
+    "equipped": false,
+    "invested": false,
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "traits": "Invested, Teleportation, Translocation",
+    "slot": "",
+    "uses": 0,
+    "itemSize": "medium",
+    "itemLevel": 10,
+    "heldHands": 0,
+    "formulae": "",
+    "spellbookContainer": false,
+    "description": "<p><strong>RIFTCLEAVER</strong> (INVESTED, TELEPORTATION, TRANSLOCATION)</p>\n<p><strong>Level</strong> 10; <strong>Price</strong> 6,000 gp; <strong>Usage</strong> any melee weapon; <strong>Activate</strong> Free (0 AP); <strong>Trigger</strong> once per round after a successful strike</p>\n<p><em>The weapon hums with planar instability, its edge cutting across the seams of reality.</em></p>\n<p>You may teleport 10 feet to a space you can see. If this places you adjacent to the target you just struck, you gain a +1-circumstance bonus to your next attack against that target before the end of your next turn.</p>\n<p><strong>Drawback</strong> On a fumble, the unstable magic backlashes, teleporting you 1d6 × 5 feet in a random direction (GM rolls secretly).</p>\n<p><em>Automated (0.14.0, TRG Prime 3.689.0):</em> Once per round after a hit you are offered a free teleport of up to 10 feet to a space you can see (the core's teleportation rule applies: a second teleport in a turn fails). Ending adjacent to the target gives +1 circumstance to your next attack against it before the end of your next turn. On a fumble you are teleported 1d6 × 5 feet in a random direction: the GM is shown the roll.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "trg-prime": {
+      "rune": {
+        "key": "eaRiftcleaver",
+        "tier": 1,
+        "on": [
+          "weapon"
+        ],
+        "automation": "declared"
+      }
+    },
+    "trg-eldritch-arts": {
+      "rune9b": "eaRiftcleaver"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14",
+    "systemId": "trg-prime",
+    "systemVersion": "3.689.0",
+    "createdTime": 1785600000000,
+    "modifiedTime": 1785600000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_key": "!items!iV5jpUN5L65w2yGz"
+}
