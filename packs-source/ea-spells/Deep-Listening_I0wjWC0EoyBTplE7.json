@@ -27,7 +27,6 @@
         "target": "self",
         "category": "tertiary",
         "detects": "creatures and objects in contact with the ground",
-        "rollWith": "Perception",
         "note": "(Tremorsense)"
       },
       {

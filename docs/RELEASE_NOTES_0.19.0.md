@@ -53,7 +53,7 @@ All twelve are EARTH spells and uncommon. The audit, `docs/ELDRITCH_ARTS_BLOCK12
 ## Checked
 
 - Every verify suite passes on TRG Prime 3.721.42, the book checks included, against v1.8.
-- **Mutation suites:** `mutate-block12` 48/48 and `mutate-book-extract` 24/24.
+- **Mutation suites:** `mutate-block12` 51/51 and `mutate-book-extract` 24/24.
 - **Not yet live-tested in Foundry.** Install and test it in the Test world on request.
 
 ## With TRG Prime 3.721.43 (R-0104)

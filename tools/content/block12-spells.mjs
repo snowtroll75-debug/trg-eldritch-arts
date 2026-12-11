@@ -141,7 +141,7 @@ const SPEC = {
   "DEEP LISTENING": {
     key: R.KEYS.deepListening, grade: "B", category: "utility", defence: "",
     effects: [
-      { kind: "sense", target: "self", category: "tertiary", detects: "creatures and objects in contact with the ground", rollWith: "Perception", note: R.DEEP_LISTENING_SENSE },
+      { kind: "sense", target: "self", category: "tertiary", detects: "creatures and objects in contact with the ground", note: R.DEEP_LISTENING_SENSE },
       note("You must touch the ground. It reveals no colour, inscriptions or creatures taking no physical actions, and does not see through solid material.")
     ],
     warpMods: [{ bonusValue: R.DEEP_LISTENING_STEP, maxTimes: R.DEEP_LISTENING_WARP_MAX }, { durationText: "1 hour", maxTimes: 1 }],

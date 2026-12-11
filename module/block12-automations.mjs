@@ -100,7 +100,7 @@ export async function resolveBoulderLance(actor, ctx, targets) {
     const target = ordered[i].token.actor;
     const hit = await h().basicSaveHit({ caster: actor, target, save: "reflex", dc, label: "Boulder Lance", amount: int(roll.total), type: R.BOULDER_TYPE, baseDamage: R.grownBase("1d6", ctx.warpMods?.baseDiceBonus) });
     if (R.avoided(hit?.degree)) { lines.push(line(`${esc(target.name)} avoids it completely; the stone flies on.`)); continue; }
-    lines.push(line(`${esc(target.name)} is struck: ${esc(hit?.line ?? "")} The stone falls.`));
+    lines.push(line(`${esc(target.name)} is struck: ${hit?.line ?? ""} The stone falls.`));
     stoppedAt = i;
     break;
   }
@@ -138,9 +138,7 @@ async function duneSave(actor, rec) {
   const rung = R.duneRung(degree);
   const lines = [line(`${esc(actor.name)} begins its turn in the churning ground: Reflex ${int(check?.outcome?.total)} against DC ${int(rec.dc)} — <strong>${esc(degree)}</strong>: it ${esc(rung.text)}.`)];
   if (rung.tags.length) {
-    const applied = await h().applyConditionTagsTo(actor, rung.tags.map((t) => ({ ...t })), { castId: rec.castId || null, endsAtTurnEndOf: { of: actor.uuid, castTurn: "" } });
-    const said = await h().formatAppliedTags?.(applied);
-    if (said) lines.push(line(said));
+    await h().applyConditionTagsTo(actor, rung.tags.map((t) => ({ ...t })), { castId: rec.castId || null, endsAtTurnEndOf: { of: actor.uuid, castTurn: "" } });
   }
   return card(actor, "Dune Current", lines);
 }
@@ -148,7 +146,7 @@ async function duneSave(actor, rec) {
 async function siltSave(actor, rec) {
   const formula = R.withDice(R.SILT_DICE, rec.damageDice);
   const hit = await h().basicSaveHit({ caster: sourceActor(rec.casterUuid), target: actor, save: "fortitude", dc: int(rec.dc), label: "Silt Vortex", formula, type: R.SILT_TYPE, baseDamage: R.grownBase(R.SILT_DICE, rec.baseDiceBonus) });
-  const lines = [line(`${esc(actor.name)} begins its turn in the vortex: ${esc(formula)} bludgeoning (basic Fortitude, DC ${int(rec.dc)}). ${esc(hit?.line ?? "")}`)];
+  const lines = [line(`${esc(actor.name)} begins its turn in the vortex: ${esc(formula)} bludgeoning (basic Fortitude, DC ${int(rec.dc)}). ${hit?.line ?? ""}`)];
   const push = R.siltPushFeet(hit?.degree);
   if (push) lines.push(line(`<strong>Pushed ${push} feet</strong> away from the vortex's centre — move the token.`));
   return card(actor, "Silt Vortex", lines);
@@ -202,9 +200,8 @@ async function repeatClutch(caster, held, castId) {
     lines.push(line("It breaks free: the spell ends."));
     return card(caster, "Graven Clutch", lines);
   }
-  const applied = await h().applyConditionTagsTo(target, rung.tags.map((t) => ({ ...t })), { castId, endsAtTurnEndOf: { of: target.uuid, castTurn: turnKeyNow() } });
-  const said = await h().formatAppliedTags?.(applied);
-  lines.push(line(`${rung.restrained ? "<strong>Immobilised</strong> (the book's \"restrained\", Q12-3)" : "<strong>Grabbed</strong>"} until the end of its next turn or until it Escapes.${said ? ` ${said}` : ""}`));
+  await h().applyConditionTagsTo(target, rung.tags.map((t) => ({ ...t })), { castId, endsAtTurnEndOf: { of: target.uuid, castTurn: turnKeyNow() } });
+  lines.push(line(`${rung.restrained ? "<strong>Immobilised</strong> (the book's \"restrained\", Q12-3)" : "<strong>Grabbed</strong>"} until the end of its next turn or until it Escapes.`));
   if (rung.dice) {
     const dice = R.withDice(rung.dice, held.mark.flags?.[MODULE_ID]?.[CLUTCH_FLAG] ?? "");
     const roll = await new Roll(dice).evaluate();
@@ -232,7 +229,7 @@ const dischargeUse = {
     const lines = [line(`The mantle discharges: <strong>${esc(formula)} = ${int(roll.total)} bludgeoning</strong>, basic Reflex at DC ${int(rec.dc)}, to every other creature within ${R.MANTLE_FEET} feet standing on the ground.`)];
     for (const t of caught) {
       const hit = await h().basicSaveHit({ caster: actor, target: t.actor, save: "reflex", dc: int(rec.dc), label: "Mantle of the Deep", amount: int(roll.total), type: "bludgeoning", baseDamage: R.grownBase("1d6", rec.baseDiceBonus) });
-      lines.push(line(`${esc(t.actor.name)}: ${esc(hit?.line ?? "")}`));
+      lines.push(line(String(hit?.line ?? esc(t.actor.name))));
       if (R.failed(hit?.degree)) {
         await h().applyConditionTagsTo(t.actor, [{ key: "prone" }]);
         lines.push(line(`${esc(t.actor.name)} falls <strong>prone</strong>.`));

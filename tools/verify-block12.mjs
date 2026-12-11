@@ -26,7 +26,7 @@ const SYSTEM_ROOT = path.resolve(process.env.TRG_PRIME_ROOT ?? path.resolve(ROOT
 const sys = (...p) => new URL(`file://${path.join(SYSTEM_ROOT, ...p)}`).href;
 const read = (...p) => fs.readFileSync(path.join(ROOT, ...p), "utf8");
 
-const EXPECTED_CHECKS = 196;
+const EXPECTED_CHECKS = 199;
 let checks = 0;
 const failures = [];
 function ok(label, condition, detail = "") { checks += 1; if (!condition) failures.push(`${label}${detail ? ` — ${detail}` : ""}`); }
@@ -46,7 +46,7 @@ let apLeft = 6;
 const helpers = {
   line: (t) => t,
   postCard: async (actor, title, lines) => { cards.push({ actor: actor?.name, title, lines }); },
-  basicSaveHit: async (args) => { calls.saves.push({ target: args.target?.name, dc: args.dc, amount: args.amount, formula: args.formula, save: args.save, label: args.label, type: args.type, base: args.baseDamage }); const degree = saveDegrees.length ? saveDegrees.shift() : "failure"; return { degree, line: `(${degree})`, taken: 1 }; },
+  basicSaveHit: async (args) => { calls.saves.push({ target: args.target?.name, dc: args.dc, amount: args.amount, formula: args.formula, save: args.save, label: args.label, type: args.type, base: args.baseDamage }); const degree = saveDegrees.length ? saveDegrees.shift() : "failure"; return { degree, line: `<strong>${degree}</strong>`, taken: 1 }; },
   rollCheck: async (cfg) => { calls.checks.push({ actor: cfg.actor?.name, subject: cfg.subject, dc: cfg.dc, saveSource: cfg.saveSource }); return { outcome: { degree: { key: checkDegree }, total: 15 } }; },
   applyConditionTagsTo: async (actor, tags, options = {}) => { calls.conditions.push({ actor: actor?.name, tags: tags.map((t) => t.key), options }); return tags; },
   formatAppliedTags: async () => "",
@@ -193,6 +193,7 @@ const spellDoc = (n) => ({ name: byName(n).name, flags: byName(n).flags, type: "
   equal("D Boulder Lance: nearest first; a Critical passes; the Partial stops it", calls.saves.map((s) => s.target), ["Near", "Mid"]);
   equal("D …one roll, the same amount for each, at the cast's DC, Reflex", calls.saves.map((s) => [s.amount, s.dc, s.save, s.type]), [[12, 18, "reflex", "bludgeoning"], [12, 18, "reflex", "bludgeoning"]]);
   ok("D …the card names the warped dice and who was spared", cards.at(-1)?.lines.join(" ").includes("3d6 + 1d6") && cards.at(-1)?.lines.join(" ").includes("Far"));
+  ok("D …the core's save line keeps its own markup, not escaped (0.19.0 live test)", cards.at(-1)?.lines.join(" ").includes("<strong>partial</strong>") && !cards.at(-1)?.lines.join(" ").includes("&lt;"));
   reset();
   globalThis.game.user.targets = new Set();
   await A.onSpellSettledB12({ actor: caster, spell: spellDoc("BOULDER LANCE"), cast: true, saveDC: 18, warpMods: {} });
@@ -268,6 +269,7 @@ const spellDoc = (n) => ({ name: byName(n).name, flags: byName(n).flags, type: "
   await A.onSpellSustainedB12({ actor: caster, castId, spellName: "Graven Clutch" });
   equal("D …Sustained: Fortitude at the cast's DC", calls.checks.map((c) => [c.actor, c.subject, c.dc]), [["Held", "fortitude", 16]]);
   equal("D …the old grab comes off, the new one laid, to the end of its next turn", [calls.deleted.map((d) => d.ids).flat(), calls.conditions.map((c) => [c.tags.join(), c.options.castId, c.options.endsAtTurnEndOf?.castTurn])], [["g1"], [["grabbed", castId, "2:cc"]]]);
+  ok("D …the repeat's card prints no stray \"undefined\" (0.19.0 live test)", !cards.some((c) => c.title === "Graven Clutch" && c.lines.join(" ").includes("undefined")));
   equal("D …a Failure deals 2d6 + its warp dice", [calls.damage.map((d) => [d.actor, d.type, d.amount]), rolled], [[["Held", "bludgeoning", 12]], ["2d6 + 1d6"]]);
   held.effects = [markFx, grabFx];
   await A.onSpellSustainedB12({ actor: caster, castId, spellName: "Graven Clutch" });
@@ -306,6 +308,7 @@ const spellDoc = (n) => ({ name: byName(n).name, flags: byName(n).flags, type: "
   equal("D …it costs 2 AP in combat", calls.ap, [4]);
   equal("D …once: the ability is removed and the record cleared", [caster.items.some((i) => i.id === "ab1"), Boolean(caster.flags[MOD]?.[A.MANTLE_FLAG])], [false, false]);
   ok("D …the card says 4d6 + 1d6", cards.at(-1)?.lines.join(" ").includes("4d6 + 1d6"));
+  ok("D …each creature's line is the core's, unescaped and not named twice (0.19.0 live test)", cards.at(-1)?.lines.includes("<strong>success</strong>") && !cards.at(-1)?.lines.join(" ").includes("&lt;"));
 }
 {
   reset();
