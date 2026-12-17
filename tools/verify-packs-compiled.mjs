@@ -30,6 +30,9 @@ const readDir = (dir) => (fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) =>
 
 for (const pack of manifest.packs) {
   const name = path.basename(pack.path);
+  // THE MANIFEST'S PATH IS THE PACK'S OWN (17 December 2026; the mutation suite found that a
+  // pack pointed at another's folder compared that folder with itself and passed).
+  if (name !== pack.name) failures.push(`${pack.name}: the manifest's path is ${pack.path}, not packs/${pack.name}`);
   const source = readDir(path.join(ROOT, "packs-source", name));
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), `ea-pack-${name}-`));
   try {
