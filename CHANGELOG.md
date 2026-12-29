@@ -1,6 +1,12 @@
 # Changelog
 
 
+## 0.19.8 — 29 December 2026: heritage portraits
+
+- **The 18 heritages have their own portraits** (Graham, 29 December 2026): Aeralis, Astryn, Caelari, Cinderblood, Dustscale, Galeborne, Glyphweave, Ironmuk, Nerathis, Sparktail, Stonevein, Tidemarked, Umbryth, Vel-tharis, Vir-ellian, Wisperfin, Wyrmdral and Zhal-vryn. They were the grey figure.
+- **So does the Heritage feat** Quiliesh. Every other feat keeps this book's hue.
+- A character who already has one takes the portrait when the GM opens the world on TRG Prime 3.721.129, or through Refresh Items on any version. Nothing else in any entry changed.
+
 ## 0.19.7 — 29 December 2026: archetype portraits
 
 - **The 23 archetypes have their own portraits** (Graham, 29 December 2026), on the feat that begins each: Angelic Pact, Birthrager, Blood of the Wyrm, Bloodmage, Demonic Pact, Draconic Pact, Elemental Pact, Eternal Vigil, Fatespinner, Ferromancer, Fey Pact, Grave Pact, Hex Weaver, High Mage, Leyline Weaver, Runeblade, Runebreaker, Shade Master, Spell Duellist, Spell Weaver, Spellwarden, Stormcaller and Void Pact.

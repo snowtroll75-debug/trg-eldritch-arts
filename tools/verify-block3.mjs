@@ -313,7 +313,7 @@ equal("E Raw Power, the specialist access, the Soulbound Familiar, Wild Power's 
   [[true], [true], [true], [["Wild Power", 1, ["ability"]]]]);
 ok("E Ley Line Connection's gate is now the bond's (one row from either)", JSON.stringify(await got.dc.leyLineConnection?.({ actor: { items: [ab("Ley Bond"), ab("Ley Line Connection")] }, highMagic: true, rollsCheck: true })) === JSON.stringify([{ label: "Ley Bond", value: -1 }]));
 {
-  // An earlier core takes the gate itself (0.19.7).
+  // An earlier core takes the gate itself (0.19.8).
   const { registerStandingDC } = await import(new URL("../module/casting-dc-rule.mjs", import.meta.url));
   const old = {};
   registerStandingDC({ registerSpellCheckGate: (n, f) => { old[n] = f; } }, "leyLineConnection", auto.leyBondGate, "m");

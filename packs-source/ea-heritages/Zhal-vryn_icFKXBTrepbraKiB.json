@@ -1,7 +1,7 @@
 {
   "_id": "icFKXBTrepbraKiB",
   "name": "Zhal-vryn",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/trg-eldritch-arts/assets/heritages/zhal-vryn.png",
   "type": "heritage",
   "system": {
     "source": "Eldritch Arts",

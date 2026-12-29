@@ -1,7 +1,7 @@
 {
   "_id": "Fk1ydB3pw04kTQ8Y",
   "name": "Vel-tharis",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/trg-eldritch-arts/assets/heritages/vel-tharis.png",
   "type": "heritage",
   "system": {
     "source": "Eldritch Arts",

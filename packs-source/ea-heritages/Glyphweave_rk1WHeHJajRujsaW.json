@@ -1,7 +1,7 @@
 {
   "_id": "rk1WHeHJajRujsaW",
   "name": "Glyphweave",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/trg-eldritch-arts/assets/heritages/glyphweave.png",
   "type": "heritage",
   "system": {
     "source": "Eldritch Arts",

@@ -1,7 +1,7 @@
 {
   "_id": "7wOT6Zm2VYwzibRE",
   "name": "Aeralis",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/trg-eldritch-arts/assets/heritages/aeralis.png",
   "type": "heritage",
   "system": {
     "source": "Eldritch Arts",

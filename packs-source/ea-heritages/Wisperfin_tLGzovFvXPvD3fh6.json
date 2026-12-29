@@ -1,7 +1,7 @@
 {
   "_id": "tLGzovFvXPvD3fh6",
   "name": "Wisperfin",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/trg-eldritch-arts/assets/heritages/wisperfin.png",
   "type": "heritage",
   "system": {
     "source": "Eldritch Arts",

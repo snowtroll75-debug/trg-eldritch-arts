@@ -1,7 +1,7 @@
 {
   "_id": "YmurmLhtQqPHEss5",
   "name": "Umbryth",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/trg-eldritch-arts/assets/heritages/umbryth.png",
   "type": "heritage",
   "system": {
     "source": "Eldritch Arts",

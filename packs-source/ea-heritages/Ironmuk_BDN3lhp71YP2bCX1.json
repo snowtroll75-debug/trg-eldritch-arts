@@ -1,7 +1,7 @@
 {
   "_id": "BDN3lhp71YP2bCX1",
   "name": "Ironmuk",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/trg-eldritch-arts/assets/heritages/ironmuk.png",
   "type": "heritage",
   "system": {
     "source": "Eldritch Arts",

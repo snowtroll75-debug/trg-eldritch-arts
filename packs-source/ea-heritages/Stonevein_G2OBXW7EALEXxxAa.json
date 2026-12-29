@@ -1,7 +1,7 @@
 {
   "_id": "G2OBXW7EALEXxxAa",
   "name": "Stonevein",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/trg-eldritch-arts/assets/heritages/stonevein.png",
   "type": "heritage",
   "system": {
     "source": "Eldritch Arts",

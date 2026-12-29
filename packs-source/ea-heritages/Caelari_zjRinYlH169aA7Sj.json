@@ -1,7 +1,7 @@
 {
   "_id": "zjRinYlH169aA7Sj",
   "name": "Caelari",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/trg-eldritch-arts/assets/heritages/caelari.png",
   "type": "heritage",
   "system": {
     "source": "Eldritch Arts",
