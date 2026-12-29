@@ -1,7 +1,7 @@
 {
   "_id": "KrADEb1D3OpBQIQR",
   "name": "Warlock",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-eldritch-arts/assets/class-portraits/warlock.png",
   "type": "class",
   "system": {
     "source": "Eldritch Arts",

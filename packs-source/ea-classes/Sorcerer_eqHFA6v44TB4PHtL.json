@@ -1,7 +1,7 @@
 {
   "_id": "eqHFA6v44TB4PHtL",
   "name": "Sorcerer",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-eldritch-arts/assets/class-portraits/sorcerer.png",
   "type": "class",
   "system": {
     "source": "Eldritch Arts",

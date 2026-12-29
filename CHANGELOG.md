@@ -1,6 +1,12 @@
 # Changelog
 
 
+## 0.19.5 — 29 December 2026: class portraits
+
+- **Archmage, Sorcerer, Spellblade, Warlock and Witch have their own portraits** (Graham, 29 December 2026), in the compendium and wherever the class is picked. They were a plain book.
+- Class abilities keep this book's own hue, as before.
+- A character already of one of these classes takes the portrait when the GM opens the world on TRG Prime 3.721.126, or through Refresh Items on any version. Nothing else in any entry changed.
+
 ## 0.19.4 — 29 December 2026: race portraits
 
 - **Aetherial, Emberkin, Nyrinn and Scaelyn have their own portraits** (Graham, 29 December 2026), in the compendium and wherever the race is picked. They were the grey figure.

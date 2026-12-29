@@ -109,7 +109,7 @@ const MUTATIONS = [
   { name: "the module still expects 3.676.1", file: SCRIPT, from: "export const REQUIRED_SYSTEM = \"3.694.0\";", to: "export const REQUIRED_SYSTEM = \"3.676.1\";" },
   { name: "the module still reminds the GM of Null Aura (the 0.1.x hook)", file: SCRIPT, from: "Hooks.on(\"deleteCombat\", (combat) => { onCombatDeleted(combat)", to: "Hooks.on(\"trgPrimeSpellCast\", (ctx) => onSpellCastB1(ctx));\nHooks.on(\"deleteCombat\", (combat) => { onCombatDeleted(combat)" },
   { name: "the weapons pack extends gear", file: C, from: "extends: \"weapons\", docs: WEAPONS", to: "extends: \"gear\", docs: WEAPONS" },
-  { name: "the manifest's version is below 0.2.0", file: MANIFEST, from: "\"version\": \"0.19.4\",", to: "\"version\": \"0.1.1\"," },
+  { name: "the manifest's version is below 0.2.0", file: MANIFEST, from: "\"version\": \"0.19.5\",", to: "\"version\": \"0.1.1\"," },
   { name: "the manifest accepts TRG Prime 3.676.1", file: MANIFEST, from: "\"minimum\": \"3.694.0\"", to: "\"minimum\": \"3.676.1\"" },
   { name: "0.1.1's defect: no pack folder", file: MANIFEST, from: "\"packFolders\": [", to: "\"packFoldersX\": [" },
   { name: "a pack is left out of the folder", file: MANIFEST, from: "        \"ea-weapons\",\n        \"ea-gear\",\n", to: "        \"ea-weapons\",\n" },

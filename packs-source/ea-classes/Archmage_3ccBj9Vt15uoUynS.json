@@ -1,7 +1,7 @@
 {
   "_id": "3ccBj9Vt15uoUynS",
   "name": "Archmage",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-eldritch-arts/assets/class-portraits/archmage.png",
   "type": "class",
   "system": {
     "source": "Eldritch Arts",
