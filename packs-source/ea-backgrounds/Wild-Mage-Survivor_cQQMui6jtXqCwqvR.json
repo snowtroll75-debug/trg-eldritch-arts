@@ -1,7 +1,7 @@
 {
   "_id": "cQQMui6jtXqCwqvR",
   "name": "Wild Mage Survivor",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-eldritch-arts/assets/backgrounds/wild-mage-survivor.png",
   "type": "background",
   "system": {
     "source": "Eldritch Arts",

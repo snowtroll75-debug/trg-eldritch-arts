@@ -147,7 +147,7 @@ ok("F …only for a character who owns Ley-Etched Symbol", /async function markL
 
 /* G — the module's own version ------------------------------------------ */
 const manifest = JSON.parse(read("module.json"));
-equal("G module.json: 0.13.0 on TRG Prime 3.688.0", [manifest.version, manifest.relationships?.systems?.[0]?.compatibility?.minimum], ["0.19.5", "3.694.0"]); // RE-PINNED 0.12.0
+equal("G module.json: 0.13.0 on TRG Prime 3.688.0", [manifest.version, manifest.relationships?.systems?.[0]?.compatibility?.minimum], ["0.19.6", "3.694.0"]); // RE-PINNED 0.12.0
 
 console.log(`verify-block6-lead: ${checks} checks, ${failures} failure(s).`);
 if (failures) process.exitCode = 1;

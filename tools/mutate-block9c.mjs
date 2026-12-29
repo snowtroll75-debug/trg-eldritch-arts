@@ -122,7 +122,7 @@ const MUTATIONS = [
   { name: "not registered", file: REG, from: "  registerBlock9c(api, moduleId);", to: "" },
   { name: "the module asks for 3.689.0", file: SCRIPT, from: "export const REQUIRED_SYSTEM = \"3.694.0\";", to: "export const REQUIRED_SYSTEM = \"3.689.0\";" },
   { name: "the manifest's minimum 3.689.0", file: MANIFEST, from: "\"minimum\": \"3.694.0\"", to: "\"minimum\": \"3.689.0\"" },
-  { name: "the version is not raised", file: MANIFEST, from: "\"version\": \"0.19.5\",", to: "\"version\": \"0.15.0\"," }
+  { name: "the version is not raised", file: MANIFEST, from: "\"version\": \"0.19.6\",", to: "\"version\": \"0.15.0\"," }
 ];
 
 const originals = new Map();

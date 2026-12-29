@@ -1,7 +1,7 @@
 {
   "_id": "63iiEkgHvQh4BkKT",
   "name": "Shadowed Seer",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-eldritch-arts/assets/backgrounds/shadowed-seer.png",
   "type": "background",
   "system": {
     "source": "Eldritch Arts",

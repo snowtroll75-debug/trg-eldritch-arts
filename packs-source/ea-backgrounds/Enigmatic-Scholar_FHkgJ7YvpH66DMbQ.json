@@ -1,7 +1,7 @@
 {
   "_id": "FHkgJ7YvpH66DMbQ",
   "name": "Enigmatic Scholar",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-eldritch-arts/assets/backgrounds/enigmatic-scholar.png",
   "type": "background",
   "system": {
     "source": "Eldritch Arts",

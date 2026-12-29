@@ -98,7 +98,7 @@ const MUTATIONS = [
   { name: "any rune's timer is stopped while Fatigued", file: A, from: "  const chronoTimer = Boolean(timer && timer.state === CHRONO_STATE());", to: "  const chronoTimer = Boolean(timer);" },
   { name: "a rested wielder's Chrono timer is stopped", file: A, from: "  if (!actor?.hasCondition?.(\"fatigued\")) return;\n  const { actsFor }", to: "  const { actsFor }" },
   { name: "the timer watcher not hooked", file: SCRIPT, from: "Hooks.on(\"createActiveEffect\", (effect) => { onChronoTimerCreatedB9b(effect)", to: "Hooks.on(\"createActiveEffectX\", (effect) => { onChronoTimerCreatedB9b(effect)" },
-  { name: "the version is not raised", file: MANIFEST, from: "\"version\": \"0.19.5\",", to: "\"version\": \"0.13.2\"," }
+  { name: "the version is not raised", file: MANIFEST, from: "\"version\": \"0.19.6\",", to: "\"version\": \"0.13.2\"," }
 ];
 
 const originals = new Map();

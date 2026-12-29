@@ -1016,7 +1016,7 @@ const msgText = () => messages.map((m) => m.content).join(" ");
   ok("F the card buttons and the socket are registered at ready", /Hooks\.once\("ready", \(\) => \{ registerBlock8bCards\(\); registerBlock8bSocket\(\); \}\);/.test(script));
   ok("F registration calls registerBlock8b", /registerBlock8b\(api, moduleId\);/.test(read("module", "registration.mjs")));
   const manifest = JSON.parse(read("module.json"));
-  equal("F the manifest: 0.15.0 on TRG Prime 3.690.0; the entry script asks for 3.690.0", [manifest.version, manifest.relationships.systems[0].compatibility.minimum, /REQUIRED_SYSTEM = "3\.694\.0"/.test(script), manifest.download.includes("v0.19.5")], ["0.19.5", "3.694.0", true, true]);
+  equal("F the manifest: 0.15.0 on TRG Prime 3.690.0; the entry script asks for 3.690.0", [manifest.version, manifest.relationships.systems[0].compatibility.minimum, /REQUIRED_SYSTEM = "3\.694\.0"/.test(script), manifest.download.includes("v0.19.6")], ["0.19.6", "3.694.0", true, true]);
   const packs = await import(new URL("./content/packs.mjs", import.meta.url));
   const spells = packs.PACKS.find((p) => p.name === "ea-spells").docs;
   equal("F the spells pack holds the 17 (142 in all, with Block 12's 12)", [C.SPELLS_B8B.every((s) => spells.includes(s)), spells.length], [true, 142]);

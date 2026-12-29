@@ -1,7 +1,7 @@
 {
   "_id": "EMQI90ORVykD7W6T",
   "name": "Ritualist Initiate",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-eldritch-arts/assets/backgrounds/ritualist-initiate.png",
   "type": "background",
   "system": {
     "source": "Eldritch Arts",
