@@ -40,6 +40,7 @@ import {
 import {
   suppressionGate, suppressionRemap, suppressionResonance, antimagicRefusal, antimagicSuppresses, chapter7Surcharge, resolveLeySenseDC
 } from "./block2-automations.mjs";
+import { registerStandingDC } from "./casting-dc-rule.mjs";
 import { AUTOMATIONS as BLOCK3_AUTOMATIONS, rawPowerRaise, specialistAccess, soulboundModifier, leyBondGate } from "./block3-automations.mjs";
 
 export const SOURCEBOOK = "Eldritch Arts";
@@ -134,7 +135,7 @@ export function registerContent(api, moduleId) {
     return action;
   }), moduleId);
   for (const [name, entry] of Object.entries(AUTOMATIONS)) api.registerFeatAutomation(name, entry, moduleId);
-  api.registerSpellCheckGate?.("nullAura", nullAuraGate, moduleId);
+  registerStandingDC(api, "nullAura", nullAuraGate, moduleId);
   api.registerCastSurcharge?.("zhalVryn", zhalVrynSurcharge, moduleId);
   api.registerReleasePath?.("lingualCasting", lingualCastingPath, moduleId);
 
@@ -150,7 +151,7 @@ export function registerContent(api, moduleId) {
   api.registerEffectSuppressor?.("antimagic", antimagicSuppresses, moduleId);
   api.registerCastSurcharge?.("chapter7", chapter7Surcharge, moduleId);
   // Ley Line Connection's −1, from 0.5.0 also the Archmage's Ley Bond (one bond: the two do not stack).
-  api.registerSpellCheckGate?.("leyLineConnection", leyBondGate, moduleId);
+  registerStandingDC(api, "leyLineConnection", leyBondGate, moduleId);
 
   // BLOCK 2b (0.4.0, on TRG Prime 3.679.0): rituals, summoning circles, true
   // names, Spell Trickery, Borrow Spell. NOT CLONED, as Block 2's: a DC is a function.

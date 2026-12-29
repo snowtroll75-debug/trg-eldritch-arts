@@ -1,6 +1,11 @@
 # Changelog
 
 
+## 0.19.3 — 29 December 2026: standing rules in the Casting DC
+
+- **Ley Bond, Ley Line Connection, High Mage's Focus and Null Aura move the Casting DC itself** on TRG Prime 3.721.114, so the box before the cast shows them (Graham, 29 December 2026). They were the same amount turned round on the roll, and still are on an earlier core. No result changes, and none reaches a spell attack, as before.
+- Resonant Defiance and Arcane Feedback are chosen after Cast is pressed and stay on the roll.
+
 ## 0.19.2 — 29 December 2026: its options on the Casting DC line
 
 - Spell Trickery (Masked Caster's too), Runic Overload and the Rod of the Binding Seal tell the Casting Conditions box what they do to the Casting DC, for the DC TRG Prime 3.721.113 shows there. The rules are unchanged, and it runs on TRG Prime 3.694.0 or later as before.

@@ -414,19 +414,19 @@ const it = (n) => ({ ...JSON.parse(JSON.stringify(F[n])), id: `id-${n}` });
 /* E — registration                                                    */
 /* ----------------------------------------------------------------- */
 {
-  const got = { autos: {}, prelude: [], mm: [], pay: [], res: [], remap: [], gates: [], pending: [], elig: [], steps: [] };
+  const got = { autos: {}, prelude: [], mm: [], pay: [], res: [], remap: [], gates: [], dc: [], pending: [], elig: [], steps: [] };
   const api = new Proxy({}, { get: (_, k) => ({
     registerFeatAutomation: (n, e) => { got.autos[n] = e; }, registerCastPrelude: (n, f) => got.prelude.push([n, f]), registerMetamagic: (n, s) => got.mm.push([n, s]),
     registerMetamagicPayment: (n, s) => got.pay.push([n, s]), registerResonanceModifier: (n, s) => got.res.push([n, s]), registerCastDegreeRemap: (n, f) => got.remap.push([n, f]),
-    registerSpellCheckGate: (n, f) => got.gates.push([n, f]), registerPendingCastStep: (n, f) => got.pending.push([n, f]), registerFeatEligibility: (n, f) => got.elig.push([n, f]), registerReactionStep: (n, f) => got.steps.push([n, f])
+    registerSpellCheckGate: (n, f) => got.gates.push([n, f]), registerCastingDCRule: (n, f) => got.dc.push([n, f]), registerPendingCastStep: (n, f) => got.pending.push([n, f]), registerFeatEligibility: (n, f) => got.elig.push([n, f]), registerReactionStep: (n, f) => got.steps.push([n, f])
   })[k] ?? (() => {}) });
   auto.registerBlock6C(api, MOD);
   equal("E the Uses, by the items' names", Object.keys(got.autos), ["Prepared Sigil", "Arcane Study", "Bespell Weapon", "Call Bonded Weapon", "Considered Attack", "High Mage’s Focus", "Magical Retribution", "Resonance Surge", "Spellblade’s Mark"]);
   ok("E …each a feat of this group with a use()", Object.keys(got.autos).every((n) => F[n] && typeof got.autos[n].use === "function"));
   equal("E the prelude, the metamagic, the payment", [got.prelude.map(([n, f]) => [n, f === auto.preparedSigilPrelude]), got.mm.map(([n, s]) => [n, s === auto.LEY_ETCHED_METAMAGIC || s === auto.RESONANCE_SURGE_METAMAGIC]), got.pay.map(([n, s]) => [n, s === auto.METAMAGIC_ADEPT_PAYMENT])], [[["preparedSigil", true]], [["leyEtchedSymbol", true], ["resonanceSurge", true]], [["metamagicAdept", true]]]);
   equal("E two Resonance modifiers (High Magic Resonance's roll, Resonance Surge's force), one remap", [got.res.map(([n, s]) => [n, typeof s.roll, typeof s.force]), got.remap.map(([n, f]) => [n, f === auto.highMagicResonanceRemap])], [[["highMagicResonance", "function", "undefined"], ["resonanceSurge", "undefined", "function"]], [["highMagicResonance", true]]]);
-  equal("E three gates, the pending step, three eligibilities, the reaction step", [got.gates.map(([n]) => n), got.pending.map(([n]) => n), got.elig.map(([n, f]) => [n, typeof f]), got.steps.map(([n]) => n)],
-    [["bondedInfusion", "highMagesFocus", "spellbladesMark"], ["magicalRetribution"], [["Arcane Study", "function"], ["High Magic Resonance", "function"], ["Resonance Surge", "function"]], [auto.RETRIBUTION_STEP]]);
+  equal("E two gates and High Mage’s Focus on the Casting DC, the pending step, three eligibilities, the reaction step", [[...got.gates, ...got.dc].map(([n]) => n), got.pending.map(([n]) => n), got.elig.map(([n, f]) => [n, typeof f]), got.steps.map(([n]) => n)],
+    [["bondedInfusion", "spellbladesMark", "highMagesFocus"], ["magicalRetribution"], [["Arcane Study", "function"], ["High Magic Resonance", "function"], ["Resonance Surge", "function"]], [auto.RETRIBUTION_STEP]]);
   ok("E the eligibility names are the items' names", got.elig.every(([n]) => F[n]));
   const src = fs.readFileSync(path.join(ROOT, "module", "block6c-automations.mjs"), "utf8");
   ok("E the hook handlers the lead wires are exported, each documented with its Hooks event", ["onSpellSettledB6C", "onDailyPreparationB6C", "onActorUpdatedB6C", "onItemUpdatedB6C", "onItemCreatedB6C", "onCombatDeletedB6C"].every((n) => typeof auto[n] === "function" && new RegExp(`Hooks\\.(on|once)\\("[A-Za-z]+"[^\\n]*\\n(?:[^\\n]*\\n){0,3}?export async function ${n}\\(`).test(src)));

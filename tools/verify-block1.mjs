@@ -419,7 +419,7 @@ api.resetModuleRegistry();
 const real = {
   registerSourcebook: api.registerSourcebook, registerRacialPP: api.registerRacialPP, registerFeatAccess: api.registerFeatAccess,
   registerTraits: api.registerTraits, registerWeaponTraitRule: api.registerWeaponTraitRule, registerSkillActions: api.queueSkillActions,
-  registerFeatAutomation: api.queueFeatAutomation, registerSpellCheckGate: api.registerSpellCheckGate,
+  registerFeatAutomation: api.queueFeatAutomation, registerSpellCheckGate: api.registerSpellCheckGate, registerCastingDCRule: api.registerCastingDCRule,
   registerCastSurcharge: api.registerCastSurcharge, registerReleasePath: api.registerReleasePath
 };
 reg.registerContent(real, "trg-eldritch-arts");
@@ -452,7 +452,7 @@ ok("D every item flagged for an automation has one", ALL.filter((d) => F(d).eaAu
 ok("D every automation has a hint and a use()", [...autos.values()].every((e) => typeof e.use === "function" && e.hint));
 equal("D Focus-traited abilities own their Focus use", B1.ABILITIES.filter((a) => /focus/i.test(a.system.traits)).map((a) => [a.name, autos.get(a.name.toLowerCase())?.ownsFocusUse]), [["Magic Drain", true], ["Vir-ellian Release", true]]);
 // Block 1's are registered first (Block 2's gates and surcharge follow; verify-block2).
-equal("D Block 1's gate, surcharge and release path, registered first", [api.registeredSpellCheckGates()[0] === auto.nullAuraGate, api.registeredCastSurcharges()[0] === auto.zhalVrynSurcharge, api.registeredReleasePaths().length], [true, true, 1]);
+equal("D Block 1's gate, surcharge and release path, registered first", [(api.registerCastingDCRule ? api.registeredCastingDCRules().length >= 1 && !api.registeredSpellCheckGates().includes(auto.nullAuraGate) : api.registeredSpellCheckGates()[0] === auto.nullAuraGate), api.registeredCastSurcharges()[0] === auto.zhalVrynSurcharge, api.registeredReleasePaths().length], [true, true, 1]);
 
 // The proficiency rule, through the system's own profile reader.
 const profileOf = (items) => prof.proficiencyProfile({ items, system: { identity: {} } });

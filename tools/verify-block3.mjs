@@ -299,6 +299,7 @@ const fakeApi = new Proxy({}, { get: (t, k) => {
   if (k === "registerFamiliarModifier") return (n, f) => got.familiar.push([n, f]);
   if (k === "registerPPGrant") return (n, s) => got.pp.push([n, s]);
   if (k === "registerSpellCheckGate") return (n, f) => { got.gates[n] = f; };
+  if (k === "registerCastingDCRule") return (n, f) => { (got.dc ??= {})[n] = f; };
   return () => {};
 } });
 reg.registerContent(fakeApi, "trg-eldritch-arts");
@@ -310,7 +311,14 @@ ok("E the seven Block 3 automations", Object.keys(auto.AUTOMATIONS).every((n) =>
 // Block 6 (0.9.0) adds Hex Weaver's and Bloodmage's hex access and Birthrager's BSB floor; verify-block6a holds them.
 equal("E Raw Power, the specialist access, the Soulbound Familiar, Wild Power's PP", [got.cap.filter((x) => x[0] !== "eaSummonersBrand" && x[0] !== "easummonersbrand").map((x) => x[1] === auto.rawPowerRaise), /* Block 9b (0.14.0): Summoner's Brand's, held by verify-block9b */ got.access.filter((x) => !["warlockHexes", "hexWeaver", "bloodmageHexes"].includes(x[0])).map((x) => x[1] === auto.specialistAccess), got.familiar.map((x) => x[1] === auto.soulboundModifier), got.pp.filter((x) => !["Natural Resilience", "Scaled Focus", "Birthrager"].includes(x[0])).map((x) => [x[0], x[1].perLevel, x[1].types])],
   [[true], [true], [true], [["Wild Power", 1, ["ability"]]]]);
-ok("E Ley Line Connection's gate is now the bond's (one row from either)", got.gates.leyLineConnection === auto.leyBondGate);
+ok("E Ley Line Connection's gate is now the bond's (one row from either)", JSON.stringify(await got.dc.leyLineConnection?.({ actor: { items: [ab("Ley Bond"), ab("Ley Line Connection")] }, highMagic: true, rollsCheck: true })) === JSON.stringify([{ label: "Ley Bond", value: -1 }]));
+{
+  // An earlier core takes the gate itself (0.19.3).
+  const { registerStandingDC } = await import(new URL("../module/casting-dc-rule.mjs", import.meta.url));
+  const old = {};
+  registerStandingDC({ registerSpellCheckGate: (n, f) => { old[n] = f; } }, "leyLineConnection", auto.leyBondGate, "m");
+  ok("E on an earlier core it is the gate, as before", old.leyLineConnection === auto.leyBondGate);
+}
 ok("E every automation names an item this module ships", Object.keys(auto.AUTOMATIONS).every((n) => [...B3.CLASS_ABILITIES, ...B3.BIRTHRIGHT_ABILITIES].some((d) => d.name === n)));
 
 /* ----------------------------------------------------------------- */

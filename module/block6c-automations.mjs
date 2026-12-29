@@ -35,6 +35,7 @@
  * `leyBenefits` (block2-automations.mjs) and Leyline Weaver's Tap and
  * Leyline Power.
  */
+import { registerStandingDC } from "./casting-dc-rule.mjs";
 import { MODULE_ID, SYSTEM_ID, effectData, expiryFor, forSeconds, ownEffects, combatFor } from "./effects-clock.mjs";
 import { norm, int, esc, h, line, card, warn, tokenOf, feetBetween } from "./block1-automations.mjs";
 import { spellIndex, actsFor, birthrightOf } from "./block3-automations.mjs";
@@ -1060,7 +1061,7 @@ export function registerBlock6C(api, moduleId) {
   api.registerResonanceModifier?.("resonanceSurge", RESONANCE_SURGE, moduleId);
   api.registerCastDegreeRemap?.("highMagicResonance", highMagicResonanceRemap, moduleId);
   api.registerSpellCheckGate?.("bondedInfusion", bondedInfusionGate, moduleId);
-  api.registerSpellCheckGate?.("highMagesFocus", highMagesFocusGate, moduleId);
+  registerStandingDC(api, "highMagesFocus", highMagesFocusGate, moduleId);
   api.registerSpellCheckGate?.("spellbladesMark", spellbladesMarkGate, moduleId);
   api.registerPendingCastStep?.("magicalRetribution", magicalRetributionStep, moduleId);
   api.registerFeatEligibility?.("Arcane Study", arcaneStudyBlock, moduleId);

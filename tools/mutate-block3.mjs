@@ -79,11 +79,11 @@ const MUTATIONS = [
   { name: "the familiar modifier is not registered", file: REG, from: "  api.registerFamiliarModifier?.(\"soulboundFamiliar\", soulboundModifier, moduleId);", to: "" },
   { name: "Wild Power's PP is not registered", file: REG, from: "  api.registerPPGrant?.(\"Wild Power\", { perLevel: 1, label: \"Wild Power (+1 PP per level)\", types: [\"ability\"] }, moduleId);", to: "" },
   { name: "the Sorcerer's wealth is the Archmage's", file: REG, from: "[\"Sorcerer\", 0, [\"Simple\"], [], []]", to: "[\"Sorcerer\", 1, [\"Simple\"], [], []]" },
-  { name: "Ley Bond's gate is Block 2's again", file: REG, from: "  api.registerSpellCheckGate?.(\"leyLineConnection\", leyBondGate, moduleId);", to: "  api.registerSpellCheckGate?.(\"leyLineConnection\", async () => null, moduleId);" },
+  { name: "Ley Bond's gate is Block 2's again", file: REG, from: "  registerStandingDC(api, \"leyLineConnection\", leyBondGate, moduleId);", to: "  registerStandingDC(api, \"leyLineConnection\", async () => null, moduleId);" },
   // H — hooks and versions
   { name: "the settled hook is not wired", file: SCRIPT, from: "Hooks.on(\"trgPrimeSpellSettled\", (ctx) => { onSpellSettledB3(ctx)", to: "Hooks.on(\"trgPrimeSpellSettledX\", (ctx) => { void (ctx)" },
   { name: "the system version is not required", file: SCRIPT, from: "export const REQUIRED_SYSTEM = \"3.694.0\";", to: "export const REQUIRED_SYSTEM = \"3.679.0\";" },
-  { name: "the module version is not raised", file: MANIFEST, from: "\"version\": \"0.19.2\"", to: "\"version\": \"0.4.0\"" },
+  { name: "the module version is not raised", file: MANIFEST, from: "\"version\": \"0.19.3\"", to: "\"version\": \"0.4.0\"" },
   // 0.5.1 — found in the live test of 0.5.0
   { name: "the severed bond's fatigue is a string tag again", file: A, from: "await h().applyConditionTagsTo(actor, [{ key: \"fatigued\", value: 2 }]);", to: "await h().applyConditionTagsTo(actor, [\"fatigued 2\"]);" },
   { name: "Hexes takes one a Use again", file: A, from: "    while (hexesHeld() < owed) {", to: "    if (hexesHeld() < owed) {" },
