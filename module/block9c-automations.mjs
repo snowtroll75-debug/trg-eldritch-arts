@@ -189,7 +189,7 @@ export const ROD_OPTIONS_9C = Object.freeze({
       freshCast(ctx.actor);
       if (!casts(ctx) || !R.isSummons(ctx.spell?.system?.traits)) return null;
       const rod = await usableRod(ctx.actor, "bindingSeal");
-      return rod && !otherRodRefusal(coreRods(ctx), rod) ? { label: `${rod.name}: casting DC −1 (1 PP from the rod)`, hint: `${int(rod.system?.uses)} PP held. Paid once the cast is settled.` } : null;
+      return rod && !otherRodRefusal(coreRods(ctx), rod) ? { label: `${rod.name}: casting DC −1 (1 PP from the rod)`, hint: `${int(rod.system?.uses)} PP held. Paid once the cast is settled.`, castingDC: -1 } : null;
     },
     async apply(ctx = {}) {
       const rod = heldRod(ctx.actor, "bindingSeal");

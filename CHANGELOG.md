@@ -1,6 +1,10 @@
 # Changelog
 
 
+## 0.19.2 — 29 December 2026: its options on the Casting DC line
+
+- Spell Trickery (Masked Caster's too), Runic Overload and the Rod of the Binding Seal tell the Casting Conditions box what they do to the Casting DC, for the DC TRG Prime 3.721.113 shows there. The rules are unchanged, and it runs on TRG Prime 3.694.0 or later as before.
+
 ## 0.19.1 — 29 December 2026: icons in violet
 
 Runs on TRG Prime 3.694.0 or later. TRG Prime 3.721.112 also gives them to the items characters already have.

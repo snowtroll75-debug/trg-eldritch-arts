@@ -455,7 +455,7 @@ export const trueNameOption = {
 
 export const spellTrickeryOption = {
   offer: ({ ritual, innate, itemCast } = {}) => (ritual || innate || itemCast ? null
-    : { label: "Spell Trickery (+2 to the casting DC)", hint: "observers identify it against your Deception DC" }),
+    : { label: "Spell Trickery (+2 to the casting DC)", hint: "observers identify it against your Deception DC", castingDC: 2 }),
   apply: ({ actor } = {}) => {
     const dc = int(actor?.system?.skills?.deception?.dc);
     return { castingDC: 2, label: "Spell Trickery", lines: [`<strong>Spell Trickery:</strong> anyone identifying this spell rolls Sense Motive or their tradition skill against ${esc(actor?.name)}'s Deception DC <strong>${dc}</strong> (the See Through Spell Trickery action, targeting ${esc(actor?.name)}).`] };

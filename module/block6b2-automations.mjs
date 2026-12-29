@@ -911,7 +911,7 @@ export const runicOverloadOption = {
     if (!ctx.stored) return null;
     const feat = ownedNamed(ctx.actor, "Runic Overload");
     if (!feat || usesLeft(feat) <= 0) return null;
-    return { label: "Runic Overload", hint: "Effective PP +2: 1d6 force per 2 PP to every creature it hits (basic Will), then the backlash on you (basic Fortitude). Focus." };
+    return { label: "Runic Overload", hint: "Effective PP +2: 1d6 force per 2 PP to every creature it hits (basic Will), then the backlash on you (basic Fortitude). Focus.", castingDC: Math.floor(1.5 * OVERLOAD_PP) };
   },
   // Q116: "counts 2 PP higher for every number that reads PP" — the numbers a
   // cast option can reach: the spell's Save DC (10 + PP + ability: +2) and its

@@ -249,7 +249,7 @@ export const maskedSpellTrickery = Object.freeze({
   offer: async (ctx = {}) => {
     const o = await spellTrickeryOption.offer(ctx);
     if (!o || !hasFeat(ctx.actor, FEATS.maskedCaster)) return o;
-    return { ...o, label: "Spell Trickery (+1 to the casting DC — Masked Caster)" };
+    return { ...o, label: "Spell Trickery (+1 to the casting DC — Masked Caster)", castingDC: 1 };
   },
   apply: async (ctx = {}) => {
     const o = await spellTrickeryOption.apply(ctx);
