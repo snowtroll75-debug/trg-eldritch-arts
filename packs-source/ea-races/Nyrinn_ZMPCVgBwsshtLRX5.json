@@ -1,7 +1,7 @@
 {
   "_id": "ZMPCVgBwsshtLRX5",
   "name": "Nyrinn",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/trg-eldritch-arts/assets/races/nyrinn.png",
   "type": "race",
   "system": {
     "source": "Eldritch Arts",

@@ -1,7 +1,7 @@
 {
   "_id": "OURaQWsIHWP6C0tO",
   "name": "Aetherial",
-  "img": "icons/svg/mystery-man.svg",
+  "img": "modules/trg-eldritch-arts/assets/races/aetherial.png",
   "type": "race",
   "system": {
     "source": "Eldritch Arts",

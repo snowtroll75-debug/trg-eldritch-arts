@@ -1,6 +1,11 @@
 # Changelog
 
 
+## 0.19.4 — 29 December 2026: race portraits
+
+- **Aetherial, Emberkin, Nyrinn and Scaelyn have their own portraits** (Graham, 29 December 2026), in the compendium and wherever the race is picked. They were the grey figure.
+- A character already of one of these races takes the portrait when the GM opens the world on TRG Prime 3.721.125, or through Refresh Items on any version. A picture you chose yourself is left alone when the world opens. Nothing else in any entry changed.
+
 ## 0.19.3 — 29 December 2026: standing rules in the Casting DC
 
 - **Ley Bond, Ley Line Connection, High Mage's Focus and Null Aura move the Casting DC itself** on TRG Prime 3.721.114, so the box before the cast shows them (Graham, 29 December 2026). They were the same amount turned round on the roll, and still are on an earlier core. No result changes, and none reaches a spell attack, as before.
