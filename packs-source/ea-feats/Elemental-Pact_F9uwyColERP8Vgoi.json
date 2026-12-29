@@ -1,7 +1,7 @@
 {
   "_id": "F9uwyColERP8Vgoi",
   "name": "Elemental Pact",
-  "img": "modules/trg-eldritch-arts/assets/feats/archetype.png",
+  "img": "modules/trg-eldritch-arts/assets/archetypes/elemental-pact.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

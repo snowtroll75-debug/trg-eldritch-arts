@@ -1,7 +1,7 @@
 {
   "_id": "L12rViDii2MFkKhE",
   "name": "Bloodmage",
-  "img": "modules/trg-eldritch-arts/assets/feats/archetype.png",
+  "img": "modules/trg-eldritch-arts/assets/archetypes/bloodmage.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

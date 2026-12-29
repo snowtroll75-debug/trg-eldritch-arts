@@ -1,7 +1,7 @@
 {
   "_id": "dQzJianb4LKchWBg",
   "name": "Ferromancer",
-  "img": "modules/trg-eldritch-arts/assets/feats/archetype.png",
+  "img": "modules/trg-eldritch-arts/assets/archetypes/ferromancer.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

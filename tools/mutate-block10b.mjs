@@ -42,7 +42,7 @@ const MUTATIONS = [
   { name: "every page title shown", file: B, from: "    title: { show: !opensWithHeading(p.lines), level: 1 },", to: "    title: { show: true, level: 1 }," },
   { name: "the design page's title hidden", file: B, from: "title: { show: true, level: 1 }, text: { format: 1, content: designPage() }", to: "title: { show: false, level: 1 }, text: { format: 1, content: designPage() }" },
   { name: "a heading not recognised by its # marks", file: B, from: "  return /^#{1,3}\\s*\\S/.test(first) ||", to: "  return false ||" },
-  { name: "the version not raised", file: MANIFEST, from: "\"version\": \"0.19.6\",", to: "\"version\": \"0.17.1\"," }
+  { name: "the version not raised", file: MANIFEST, from: "\"version\": \"0.19.7\",", to: "\"version\": \"0.17.1\"," }
 ];
 
 const originals = new Map();

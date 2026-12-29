@@ -1,7 +1,7 @@
 {
   "_id": "PV7uzscz27zr78fQ",
   "name": "High Mage",
-  "img": "modules/trg-eldritch-arts/assets/feats/archetype.png",
+  "img": "modules/trg-eldritch-arts/assets/archetypes/high-mage.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

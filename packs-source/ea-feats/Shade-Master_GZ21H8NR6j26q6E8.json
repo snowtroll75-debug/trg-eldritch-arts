@@ -1,7 +1,7 @@
 {
   "_id": "GZ21H8NR6j26q6E8",
   "name": "Shade Master",
-  "img": "modules/trg-eldritch-arts/assets/feats/archetype.png",
+  "img": "modules/trg-eldritch-arts/assets/archetypes/shade-master.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

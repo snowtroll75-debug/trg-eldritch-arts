@@ -1,6 +1,12 @@
 # Changelog
 
 
+## 0.19.7 — 29 December 2026: archetype portraits
+
+- **The 23 archetypes have their own portraits** (Graham, 29 December 2026), on the feat that begins each: Angelic Pact, Birthrager, Blood of the Wyrm, Bloodmage, Demonic Pact, Draconic Pact, Elemental Pact, Eternal Vigil, Fatespinner, Ferromancer, Fey Pact, Grave Pact, Hex Weaver, High Mage, Leyline Weaver, Runeblade, Runebreaker, Shade Master, Spell Duellist, Spell Weaver, Spellwarden, Stormcaller and Void Pact.
+- Every other feat keeps this book's hue, as before.
+- A character who already has one takes the portrait when the GM opens the world on TRG Prime 3.721.128, or through Refresh Items on any version. Nothing else in any entry changed.
+
 ## 0.19.6 — 29 December 2026: background portraits
 
 - **The 12 backgrounds have portraits** (Graham, 29 December 2026): Arcane Investigator, Arcane Wayfarer, Cabal Exile, Elemental Adept, Enigmatic Scholar, Leyline Tracker, Magical Artisan, Ritualist Initiate, Shadowed Seer, Spirit Binder, Voidborn Outsider and Wild Mage Survivor. They were a plain book. Magical Artisan had no picture supplied and shows Inner Tempest's Enigmatic Artisan (Graham: "use a similar token").

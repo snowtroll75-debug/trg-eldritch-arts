@@ -1,7 +1,7 @@
 {
   "_id": "GXUde8mP8621eCUu",
   "name": "Birthrager",
-  "img": "modules/trg-eldritch-arts/assets/feats/archetype.png",
+  "img": "modules/trg-eldritch-arts/assets/archetypes/birthrager.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",
