@@ -1,7 +1,7 @@
 {
   "_id": "JlAdlhu4cpNmSt1g",
   "name": "Prophetic Warning",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-eldritch-arts/assets/classes/wizard.png",
   "type": "spell",
   "system": {
     "tradition": "",

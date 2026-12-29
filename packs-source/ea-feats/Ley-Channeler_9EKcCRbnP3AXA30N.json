@@ -1,7 +1,7 @@
 {
   "_id": "9EKcCRbnP3AXA30N",
   "name": "Ley Channeler",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/general.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

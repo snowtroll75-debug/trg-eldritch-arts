@@ -1,7 +1,7 @@
 {
   "_id": "hIOF1ye87x1zd7eK",
   "name": "Resonant Ascendance",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/racial.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

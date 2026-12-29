@@ -1,7 +1,7 @@
 {
   "_id": "60O5Dl5GjDEdODVA",
   "name": "Dimensional Step",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-eldritch-arts/assets/classes/fighter.png",
   "type": "ability",
   "system": {
     "source": "Eldritch Arts",

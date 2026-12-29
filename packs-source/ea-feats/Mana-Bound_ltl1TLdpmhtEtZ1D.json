@@ -1,7 +1,7 @@
 {
   "_id": "ltl1TLdpmhtEtZ1D",
   "name": "Mana Bound",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/class.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

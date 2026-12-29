@@ -1,7 +1,7 @@
 {
   "_id": "2eFQhAeiPN9UJ9yj",
   "name": "Silt Vortex",
-  "img": "systems/trg-prime/assets/spells/invocation.svg",
+  "img": "modules/trg-eldritch-arts/assets/spells/invocation.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane, verdant",

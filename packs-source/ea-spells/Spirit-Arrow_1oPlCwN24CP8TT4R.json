@@ -1,7 +1,7 @@
 {
   "_id": "1oPlCwN24CP8TT4R",
   "name": "Spirit Arrow",
-  "img": "systems/trg-prime/assets/spells/shadow.svg",
+  "img": "modules/trg-eldritch-arts/assets/spells/shadow.svg",
   "type": "spell",
   "system": {
     "tradition": "ethereal, verdant",

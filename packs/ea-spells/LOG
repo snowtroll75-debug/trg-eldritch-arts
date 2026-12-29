@@ -1,3 +1,5 @@
-2026/12/11-23:52:41.494435 7f2279bff6c0 Recovering log #4
-2026/12/11-23:52:41.495626 7f2279bff6c0 Delete type=3 #2
-2026/12/11-23:52:41.495729 7f2279bff6c0 Delete type=0 #4
+2026/12/29-01:32:53.064256 7f699bfff6c0 Delete type=3 #1
+2026/12/29-01:32:53.072051 7f699a7fc6c0 Level-0 table #5: started
+2026/12/29-01:32:53.073864 7f699a7fc6c0 Level-0 table #5: 235845 bytes OK
+2026/12/29-01:32:53.073997 7f699a7fc6c0 Delete type=0 #3
+2026/12/29-01:32:53.074071 7f699a7fc6c0 Manual compaction at level-0 from '!items!0KB4L9BfZwKZPyyO' @ 72057594037927935 : 1 .. '!items!xMtU43pe01pUckYC' @ 0 : 0; will stop at (end)

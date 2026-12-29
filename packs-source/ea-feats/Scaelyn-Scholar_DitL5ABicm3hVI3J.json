@@ -1,7 +1,7 @@
 {
   "_id": "DitL5ABicm3hVI3J",
   "name": "Scaelyn Scholar",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/racial.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

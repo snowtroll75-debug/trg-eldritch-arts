@@ -1,7 +1,7 @@
 {
   "_id": "quHSst5pgOkrA0tz",
   "name": "The Whispered Sage",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-eldritch-arts/assets/classes/cleric.png",
   "type": "ability",
   "system": {
     "source": "Eldritch Arts",

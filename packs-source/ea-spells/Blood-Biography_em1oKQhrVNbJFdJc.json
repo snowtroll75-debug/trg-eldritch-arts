@@ -1,7 +1,7 @@
 {
   "_id": "em1oKQhrVNbJFdJc",
   "name": "Blood Biography",
-  "img": "systems/trg-prime/assets/spells/insight.svg",
+  "img": "modules/trg-eldritch-arts/assets/spells/insight.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane, divinity, ethereal, verdant",

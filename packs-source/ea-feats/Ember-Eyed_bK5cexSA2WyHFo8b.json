@@ -1,7 +1,7 @@
 {
   "_id": "bK5cexSA2WyHFo8b",
   "name": "Ember Eyed",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/racial.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

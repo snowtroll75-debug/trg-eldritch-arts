@@ -1,7 +1,7 @@
 {
   "_id": "rpCWuPS9iY1xXYf4",
   "name": "Metamagic Resonance",
-  "img": "systems/trg-prime/assets/spells/alteration.svg",
+  "img": "modules/trg-eldritch-arts/assets/spells/alteration.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane",

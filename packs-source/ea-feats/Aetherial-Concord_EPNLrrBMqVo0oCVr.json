@@ -1,7 +1,7 @@
 {
   "_id": "EPNLrrBMqVo0oCVr",
   "name": "Aetherial Concord",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/racial.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

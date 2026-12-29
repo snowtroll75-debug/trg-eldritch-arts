@@ -1,7 +1,7 @@
 {
   "_id": "VSE5lS6YOdYywyBk",
   "name": "Arcane Pouch",
-  "img": "systems/trg-prime/assets/spells/translocation.svg",
+  "img": "modules/trg-eldritch-arts/assets/spells/translocation.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane",

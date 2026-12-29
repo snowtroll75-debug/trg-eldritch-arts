@@ -1,7 +1,7 @@
 {
   "_id": "Y2nPaaNxpRJLQX1Q",
   "name": "Freshmark",
-  "img": "systems/trg-prime/assets/spells/alteration.svg",
+  "img": "modules/trg-eldritch-arts/assets/spells/alteration.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane, divinity, ethereal, verdant",

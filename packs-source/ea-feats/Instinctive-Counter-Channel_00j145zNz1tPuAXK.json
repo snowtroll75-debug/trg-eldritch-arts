@@ -1,7 +1,7 @@
 {
   "_id": "00j145zNz1tPuAXK",
   "name": "Instinctive Counter Channel",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/class.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

@@ -1,7 +1,7 @@
 {
   "_id": "5Di6ltbexgkAtttM",
   "name": "Mimic Spell",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-eldritch-arts/assets/classes/wizard.png",
   "type": "spell",
   "system": {
     "tradition": "",

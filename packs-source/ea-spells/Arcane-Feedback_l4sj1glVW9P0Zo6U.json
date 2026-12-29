@@ -1,7 +1,7 @@
 {
   "_id": "l4sj1glVW9P0Zo6U",
   "name": "Arcane Feedback",
-  "img": "systems/trg-prime/assets/spells/warding.svg",
+  "img": "modules/trg-eldritch-arts/assets/spells/warding.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane",

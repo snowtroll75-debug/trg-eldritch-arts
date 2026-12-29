@@ -1,7 +1,7 @@
 {
   "_id": "4hyOBwA16gB6WEHK",
   "name": "Forbidden Lore",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/class.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

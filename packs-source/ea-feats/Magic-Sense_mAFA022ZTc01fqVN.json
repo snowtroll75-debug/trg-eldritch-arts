@@ -1,7 +1,7 @@
 {
   "_id": "mAFA022ZTc01fqVN",
   "name": "Magic Sense",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/general.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

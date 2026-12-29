@@ -1,7 +1,7 @@
 {
   "_id": "bsDTpv3kU33xDfhR",
   "name": "Landwright",
-  "img": "systems/trg-prime/assets/spells/alteration.svg",
+  "img": "modules/trg-eldritch-arts/assets/spells/alteration.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane, verdant",

@@ -1,7 +1,7 @@
 {
   "_id": "vIs9v4jgLguCLGT8",
   "name": "Starseer’s Intuition",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/racial.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

@@ -1,7 +1,7 @@
 {
   "_id": "liCKAaR0EoZvC4wE",
   "name": "Draconic Claws",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/class.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

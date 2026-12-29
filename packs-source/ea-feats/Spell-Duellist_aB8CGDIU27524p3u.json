@@ -1,7 +1,7 @@
 {
   "_id": "aB8CGDIU27524p3u",
   "name": "Spell Duellist",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/archetype.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

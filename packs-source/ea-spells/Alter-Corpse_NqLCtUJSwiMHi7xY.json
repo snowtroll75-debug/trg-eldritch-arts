@@ -1,7 +1,7 @@
 {
   "_id": "NqLCtUJSwiMHi7xY",
   "name": "Alter Corpse",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-eldritch-arts/assets/classes/wizard.png",
   "type": "spell",
   "system": {
     "tradition": "",

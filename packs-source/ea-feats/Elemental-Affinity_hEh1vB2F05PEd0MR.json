@@ -1,7 +1,7 @@
 {
   "_id": "hEh1vB2F05PEd0MR",
   "name": "Elemental Affinity",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/general.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

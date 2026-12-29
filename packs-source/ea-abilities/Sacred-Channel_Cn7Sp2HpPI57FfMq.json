@@ -1,7 +1,7 @@
 {
   "_id": "Cn7Sp2HpPI57FfMq",
   "name": "Sacred Channel",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-eldritch-arts/assets/classes/fighter.png",
   "type": "ability",
   "system": {
     "source": "Eldritch Arts",

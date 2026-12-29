@@ -1,7 +1,7 @@
 {
   "_id": "VxkuFkAaTnjewaP7",
   "name": "Astral Crossing",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/racial.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

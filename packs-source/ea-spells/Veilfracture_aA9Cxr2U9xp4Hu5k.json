@@ -1,7 +1,7 @@
 {
   "_id": "aA9Cxr2U9xp4Hu5k",
   "name": "Veilfracture",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-eldritch-arts/assets/classes/wizard.png",
   "type": "spell",
   "system": {
     "tradition": "",

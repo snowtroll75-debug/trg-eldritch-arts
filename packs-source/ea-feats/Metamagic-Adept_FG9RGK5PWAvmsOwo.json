@@ -1,7 +1,7 @@
 {
   "_id": "FG9RGK5PWAvmsOwo",
   "name": "Metamagic Adept",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/class.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

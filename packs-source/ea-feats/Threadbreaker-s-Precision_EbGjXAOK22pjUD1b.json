@@ -1,7 +1,7 @@
 {
   "_id": "EbGjXAOK22pjUD1b",
   "name": "Threadbreaker’s Precision",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/racial.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

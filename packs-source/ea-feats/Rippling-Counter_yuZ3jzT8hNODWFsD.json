@@ -1,7 +1,7 @@
 {
   "_id": "yuZ3jzT8hNODWFsD",
   "name": "Rippling Counter",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/class.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

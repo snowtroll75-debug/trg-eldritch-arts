@@ -1,7 +1,7 @@
 {
   "_id": "K0MkXfgjWt4N5ZZR",
   "name": "Moonlight Precision",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/racial.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

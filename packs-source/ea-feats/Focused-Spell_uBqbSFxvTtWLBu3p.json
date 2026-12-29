@@ -1,7 +1,7 @@
 {
   "_id": "uBqbSFxvTtWLBu3p",
   "name": "Focused Spell",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/class.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

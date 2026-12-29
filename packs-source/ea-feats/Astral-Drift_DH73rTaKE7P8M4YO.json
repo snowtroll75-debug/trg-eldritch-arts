@@ -1,7 +1,7 @@
 {
   "_id": "DH73rTaKE7P8M4YO",
   "name": "Astral Drift",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/racial.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

@@ -1,7 +1,7 @@
 {
   "_id": "Ip5bwYQ2dUutGktE",
   "name": "Mantle of the Deep: Discharge",
-  "img": "icons/svg/aura.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/class.png",
   "type": "ability",
   "system": {
     "source": "Eldritch Arts",

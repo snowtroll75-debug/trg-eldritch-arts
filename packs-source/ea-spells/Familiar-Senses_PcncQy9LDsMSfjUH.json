@@ -1,7 +1,7 @@
 {
   "_id": "PcncQy9LDsMSfjUH",
   "name": "Familiar Senses",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-eldritch-arts/assets/classes/wizard.png",
   "type": "spell",
   "system": {
     "tradition": "",

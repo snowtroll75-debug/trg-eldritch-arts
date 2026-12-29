@@ -1,7 +1,7 @@
 {
   "_id": "jys7dYxcYuxbWXBt",
   "name": "Leyline Anchor",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-eldritch-arts/assets/classes/wizard.png",
   "type": "spell",
   "system": {
     "tradition": "",

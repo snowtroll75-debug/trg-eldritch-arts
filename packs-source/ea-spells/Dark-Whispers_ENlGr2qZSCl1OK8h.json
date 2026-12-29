@@ -1,7 +1,7 @@
 {
   "_id": "ENlGr2qZSCl1OK8h",
   "name": "Dark Whispers",
-  "img": "systems/trg-prime/assets/spells/shadow.svg",
+  "img": "modules/trg-eldritch-arts/assets/spells/shadow.svg",
   "type": "spell",
   "system": {
     "tradition": "divinity, ethereal",

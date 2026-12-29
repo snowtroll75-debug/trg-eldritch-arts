@@ -1,7 +1,7 @@
 {
   "_id": "j6008pUySwHvzM9n",
   "name": "Grasping Shadows",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/class.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

@@ -1,7 +1,7 @@
 {
   "_id": "Oohnih0xsvzXKGOJ",
   "name": "Mantle of Essence",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/racial.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

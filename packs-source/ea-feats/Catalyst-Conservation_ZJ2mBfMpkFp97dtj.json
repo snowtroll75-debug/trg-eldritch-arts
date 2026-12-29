@@ -1,7 +1,7 @@
 {
   "_id": "ZJ2mBfMpkFp97dtj",
   "name": "Catalyst Conservation",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/general.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

@@ -1,7 +1,7 @@
 {
   "_id": "Ae3N8hj40qx7f4T4",
   "name": "Natural Armour",
-  "img": "icons/svg/aura.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/racial.png",
   "type": "ability",
   "system": {
     "source": "Eldritch Arts",

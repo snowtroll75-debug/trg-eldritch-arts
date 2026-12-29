@@ -1,7 +1,7 @@
 {
   "_id": "W9fCuvU4s9UXHoPu",
   "name": "Arcane Mycelium",
-  "img": "systems/trg-prime/assets/spells/alteration.svg",
+  "img": "modules/trg-eldritch-arts/assets/spells/alteration.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane, verdant",

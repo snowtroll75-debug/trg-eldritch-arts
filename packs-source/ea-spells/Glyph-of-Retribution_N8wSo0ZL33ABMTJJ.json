@@ -1,7 +1,7 @@
 {
   "_id": "N8wSo0ZL33ABMTJJ",
   "name": "Glyph of Retribution",
-  "img": "systems/trg-prime/assets/spells/warding.svg",
+  "img": "modules/trg-eldritch-arts/assets/spells/warding.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane, divinity",

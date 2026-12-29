@@ -1,7 +1,7 @@
 {
   "_id": "WdE94W4UV2tsIJRP",
   "name": "Path of the Ethereal Strider",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-eldritch-arts/assets/classes/fighter.png",
   "type": "ability",
   "system": {
     "source": "Eldritch Arts",

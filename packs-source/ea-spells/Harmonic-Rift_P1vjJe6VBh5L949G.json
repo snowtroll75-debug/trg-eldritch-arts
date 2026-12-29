@@ -1,7 +1,7 @@
 {
   "_id": "P1vjJe6VBh5L949G",
   "name": "Harmonic Rift",
-  "img": "systems/trg-prime/assets/spells/translocation.svg",
+  "img": "modules/trg-eldritch-arts/assets/spells/translocation.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane, ethereal",

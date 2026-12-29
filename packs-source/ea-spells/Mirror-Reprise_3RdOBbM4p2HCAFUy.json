@@ -1,7 +1,7 @@
 {
   "_id": "3RdOBbM4p2HCAFUy",
   "name": "Mirror Reprise",
-  "img": "systems/trg-prime/assets/spells/shadow.svg",
+  "img": "modules/trg-eldritch-arts/assets/spells/shadow.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane",

@@ -1,7 +1,7 @@
 {
   "_id": "Rzq9MX2DsuYBebdJ",
   "name": "Army of the Grave",
-  "img": "systems/trg-prime/assets/spells/soul.svg",
+  "img": "modules/trg-eldritch-arts/assets/spells/soul.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane, divinity",

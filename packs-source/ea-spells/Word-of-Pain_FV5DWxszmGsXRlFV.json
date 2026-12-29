@@ -1,7 +1,7 @@
 {
   "_id": "FV5DWxszmGsXRlFV",
   "name": "Word of Pain",
-  "img": "systems/trg-prime/assets/spells/soul.svg",
+  "img": "modules/trg-eldritch-arts/assets/spells/soul.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane, ethereal",

@@ -1,7 +1,7 @@
 {
   "_id": "c1CSczih2SAC2mPX",
   "name": "Hex Mastery",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/class.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

@@ -1,7 +1,7 @@
 {
   "_id": "KPTh2WUaPpBjyCye",
   "name": "Storm Bolt",
-  "img": "systems/trg-prime/assets/spells/invocation.svg",
+  "img": "modules/trg-eldritch-arts/assets/spells/invocation.svg",
   "type": "spell",
   "system": {
     "tradition": "",

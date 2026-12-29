@@ -1,7 +1,7 @@
 {
   "_id": "NnX0vF2eduLjpA1A",
   "name": "Rite of Echoed Shadows",
-  "img": "systems/trg-prime/assets/spells/shadow.svg",
+  "img": "modules/trg-eldritch-arts/assets/spells/shadow.svg",
   "type": "spell",
   "system": {
     "tradition": "ethereal",

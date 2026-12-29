@@ -1,7 +1,7 @@
 {
   "_id": "9pnyznJodDFpNIwN",
   "name": "Spectral Aegis",
-  "img": "systems/trg-prime/assets/spells/warding.svg",
+  "img": "modules/trg-eldritch-arts/assets/spells/warding.svg",
   "type": "spell",
   "system": {
     "tradition": "divinity, ethereal",

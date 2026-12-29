@@ -1,7 +1,7 @@
 {
   "_id": "qHWEYjbHkDqlQNkX",
   "name": "Argent Reversal",
-  "img": "systems/trg-prime/assets/spells/warding.svg",
+  "img": "modules/trg-eldritch-arts/assets/spells/warding.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane, ethereal",

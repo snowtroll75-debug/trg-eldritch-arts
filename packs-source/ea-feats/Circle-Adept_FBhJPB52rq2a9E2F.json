@@ -1,7 +1,7 @@
 {
   "_id": "FBhJPB52rq2a9E2F",
   "name": "Circle Adept",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/general.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

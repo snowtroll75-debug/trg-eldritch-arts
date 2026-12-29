@@ -1,7 +1,7 @@
 {
   "_id": "lCHOz8CPECvRU8qt",
   "name": "Emberborn Fury",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/racial.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

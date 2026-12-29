@@ -1,7 +1,7 @@
 {
   "_id": "8765cXbtEFHZ7zrA",
   "name": "Traveller’s Charm",
-  "img": "systems/trg-prime/assets/spells/enchantment.svg",
+  "img": "modules/trg-eldritch-arts/assets/spells/enchantment.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane, verdant",

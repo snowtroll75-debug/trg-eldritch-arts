@@ -1,6 +1,13 @@
 # Changelog
 
 
+## 0.19.1 — 29 December 2026: icons in violet
+
+Runs on TRG Prime 3.694.0 or later. TRG Prime 3.721.112 also gives them to the items characters already have.
+
+- **Feats, spells and abilities show the core's own artwork in violet**, this book's hue, as Pillars of Faith's do in gold (Graham, 29 December 2026). The seventeen Feat Additions had it already; the other feats, the spells and the abilities now do too.
+- A class of this book borrows the core class picture nearest to it (`tools/content/art.mjs`). Nothing else in any entry changed.
+
 ## 0.19.0 — 11 December 2026 (book v1.8: the twelve earth spells)
 
 Runs on **TRG Prime 3.694.0** or later; verified on **3.721.42**. The Warp? dialog's "once only" and "(maximum …)" caps need 3.721.11. See `docs/RELEASE_NOTES_0.19.0.md` and `docs/ELDRITCH_ARTS_BLOCK12_AUDIT.md`.

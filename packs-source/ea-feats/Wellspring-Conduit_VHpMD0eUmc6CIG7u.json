@@ -1,7 +1,7 @@
 {
   "_id": "VHpMD0eUmc6CIG7u",
   "name": "Wellspring Conduit",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/class.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

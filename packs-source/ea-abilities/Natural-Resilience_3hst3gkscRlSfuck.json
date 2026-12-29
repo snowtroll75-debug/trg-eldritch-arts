@@ -1,7 +1,7 @@
 {
   "_id": "3hst3gkscRlSfuck",
   "name": "Natural Resilience",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-eldritch-arts/assets/classes/fighter.png",
   "type": "ability",
   "system": {
     "source": "Eldritch Arts",

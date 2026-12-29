@@ -1,7 +1,7 @@
 {
   "_id": "htnP5tpz6Y8V3LWN",
   "name": "Silence Unbound",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/racial.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

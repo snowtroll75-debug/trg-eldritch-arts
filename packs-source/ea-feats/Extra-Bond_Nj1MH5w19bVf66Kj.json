@@ -1,7 +1,7 @@
 {
   "_id": "Nj1MH5w19bVf66Kj",
   "name": "Extra Bond",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/class.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

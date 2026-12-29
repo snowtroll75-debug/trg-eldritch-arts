@@ -1,7 +1,7 @@
 {
   "_id": "t8wUKFwhE8y3JfwG",
   "name": "Catalyst Crafting",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/general.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

@@ -1,7 +1,7 @@
 {
   "_id": "QfKS4LeFK92FYI7w",
   "name": "Mend the Land",
-  "img": "systems/trg-prime/assets/spells/alteration.svg",
+  "img": "modules/trg-eldritch-arts/assets/spells/alteration.svg",
   "type": "spell",
   "system": {
     "tradition": "divinity, verdant",

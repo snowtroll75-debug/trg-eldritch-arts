@@ -1,7 +1,7 @@
 {
   "_id": "NnONhu3mL7NWLsIH",
   "name": "Xithra Spear",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/class.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

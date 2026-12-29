@@ -1,7 +1,7 @@
 {
   "_id": "hxfP5hifq75NCPSK",
   "name": "Absolute Denial",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/class.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

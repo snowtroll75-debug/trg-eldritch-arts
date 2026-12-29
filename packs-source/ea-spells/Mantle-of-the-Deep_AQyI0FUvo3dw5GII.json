@@ -1,7 +1,7 @@
 {
   "_id": "AQyI0FUvo3dw5GII",
   "name": "Mantle of the Deep",
-  "img": "systems/trg-prime/assets/spells/alteration.svg",
+  "img": "modules/trg-eldritch-arts/assets/spells/alteration.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane, verdant",

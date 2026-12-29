@@ -1,7 +1,7 @@
 {
   "_id": "OiWeSAkUFbb7oOcD",
   "name": "Storing Rune",
-  "img": "systems/trg-prime/assets/spells/warding.svg",
+  "img": "modules/trg-eldritch-arts/assets/spells/warding.svg",
   "type": "spell",
   "system": {
     "tradition": "",

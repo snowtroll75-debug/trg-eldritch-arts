@@ -1,7 +1,7 @@
 {
   "_id": "vuEOyIZBm4vsiEWq",
   "name": "Orb of Dusk",
-  "img": "systems/trg-prime/assets/spells/soul.svg",
+  "img": "modules/trg-eldritch-arts/assets/spells/soul.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane, ethereal",

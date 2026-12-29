@@ -1,7 +1,7 @@
 {
   "_id": "fHHc3VFPFLkeP74t",
   "name": "Vir-ellian Release",
-  "img": "icons/svg/aura.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/racial.png",
   "type": "ability",
   "system": {
     "source": "Eldritch Arts",

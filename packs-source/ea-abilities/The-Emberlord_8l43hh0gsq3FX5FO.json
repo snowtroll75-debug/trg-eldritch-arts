@@ -1,7 +1,7 @@
 {
   "_id": "8l43hh0gsq3FX5FO",
   "name": "The Emberlord",
-  "img": "icons/svg/book.svg",
+  "img": "modules/trg-eldritch-arts/assets/classes/cleric.png",
   "type": "ability",
   "system": {
     "source": "Eldritch Arts",

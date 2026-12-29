@@ -1,7 +1,7 @@
 {
   "_id": "FupzMZGXUsHO4D0l",
   "name": "Acidic Burst",
-  "img": "systems/trg-prime/assets/spells/invocation.svg",
+  "img": "modules/trg-eldritch-arts/assets/spells/invocation.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane, verdant",

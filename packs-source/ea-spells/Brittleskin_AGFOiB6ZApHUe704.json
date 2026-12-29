@@ -1,7 +1,7 @@
 {
   "_id": "AGFOiB6ZApHUe704",
   "name": "Brittleskin",
-  "img": "systems/trg-prime/assets/spells/warding.svg",
+  "img": "modules/trg-eldritch-arts/assets/spells/warding.svg",
   "type": "spell",
   "system": {
     "tradition": "verdant",

@@ -1,7 +1,7 @@
 {
   "_id": "K1Js4EFAAriwqCGE",
   "name": "Rite of Binding Oath",
-  "img": "systems/trg-prime/assets/spells/enchantment.svg",
+  "img": "modules/trg-eldritch-arts/assets/spells/enchantment.svg",
   "type": "spell",
   "system": {
     "tradition": "divinity, ethereal",

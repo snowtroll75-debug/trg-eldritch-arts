@@ -1,7 +1,7 @@
 {
   "_id": "SHiDeba9WdRXSZiN",
   "name": "Wanderer’s Sense",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/general.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

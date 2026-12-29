@@ -1,7 +1,7 @@
 {
   "_id": "5E53FchiLNEKTApw",
   "name": "Leyline Anchor",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/class.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

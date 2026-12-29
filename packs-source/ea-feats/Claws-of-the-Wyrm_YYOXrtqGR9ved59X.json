@@ -1,7 +1,7 @@
 {
   "_id": "YYOXrtqGR9ved59X",
   "name": "Claws of the Wyrm",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/racial.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

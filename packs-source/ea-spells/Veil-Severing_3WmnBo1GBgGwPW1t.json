@@ -1,7 +1,7 @@
 {
   "_id": "3WmnBo1GBgGwPW1t",
   "name": "Veil Severing",
-  "img": "systems/trg-prime/assets/spells/translocation.svg",
+  "img": "modules/trg-eldritch-arts/assets/spells/translocation.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane, ethereal",

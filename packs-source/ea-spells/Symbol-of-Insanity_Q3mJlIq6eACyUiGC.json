@@ -1,7 +1,7 @@
 {
   "_id": "Q3mJlIq6eACyUiGC",
   "name": "Symbol of Insanity",
-  "img": "systems/trg-prime/assets/spells/enchantment.svg",
+  "img": "modules/trg-eldritch-arts/assets/spells/enchantment.svg",
   "type": "spell",
   "system": {
     "tradition": "arcane, divinity",

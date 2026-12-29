@@ -1,7 +1,7 @@
 {
   "_id": "rPyRutNLloCFczTW",
   "name": "Whispers of the Void",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/racial.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

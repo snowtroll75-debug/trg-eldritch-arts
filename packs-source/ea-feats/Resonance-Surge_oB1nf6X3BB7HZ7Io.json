@@ -1,7 +1,7 @@
 {
   "_id": "oB1nf6X3BB7HZ7Io",
   "name": "Resonance Surge",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/class.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

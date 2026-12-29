@@ -1,7 +1,7 @@
 {
   "_id": "gapjhtWGtAO5sFh4",
   "name": "Symbiotic Witch",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/class.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

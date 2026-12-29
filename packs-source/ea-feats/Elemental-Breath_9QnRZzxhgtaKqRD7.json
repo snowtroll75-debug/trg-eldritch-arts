@@ -1,7 +1,7 @@
 {
   "_id": "9QnRZzxhgtaKqRD7",
   "name": "Elemental Breath",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/racial.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

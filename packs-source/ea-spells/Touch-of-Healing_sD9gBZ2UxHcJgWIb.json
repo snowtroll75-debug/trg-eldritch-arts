@@ -1,7 +1,7 @@
 {
   "_id": "sD9gBZ2UxHcJgWIb",
   "name": "Touch of Healing",
-  "img": "systems/trg-prime/assets/spells/soul.svg",
+  "img": "modules/trg-eldritch-arts/assets/spells/soul.svg",
   "type": "spell",
   "system": {
     "tradition": "",

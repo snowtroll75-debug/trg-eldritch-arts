@@ -1,7 +1,7 @@
 {
   "_id": "1HDqJhCr3u0HOTT4",
   "name": "Sanguine Channel",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/class.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",

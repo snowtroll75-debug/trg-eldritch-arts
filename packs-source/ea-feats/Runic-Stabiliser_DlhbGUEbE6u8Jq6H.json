@@ -1,7 +1,7 @@
 {
   "_id": "DlhbGUEbE6u8Jq6H",
   "name": "Runic Stabiliser",
-  "img": "icons/svg/upgrade.svg",
+  "img": "modules/trg-eldritch-arts/assets/feats/general.png",
   "type": "feat",
   "system": {
     "source": "Eldritch Arts",
