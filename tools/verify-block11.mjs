@@ -402,7 +402,7 @@ const upgradeEffect = (equipped) => ({ parent: { documentName: "Item", id: "p", 
 equal("J10 an armour upgrade counts only while equipped", [A.effectSuppressedB11(upgradeEffect(true)), A.effectSuppressedB11(upgradeEffect(false))], [false, true]);
 equal("J11 an ordinary familiar's items are not refused", A.onPreCreateItemB11({ type: "gear", parent: { flags: {}, getFlag: () => undefined, items: [] }, system: {} }), true);
 const manifest = JSON.parse(read("module.json"));
-equal("J12 the manifest is 0.19.8 (Block 12), verified on 3.721.42, minimum unchanged", [manifest.version, manifest.relationships.systems[0].compatibility.minimum, manifest.relationships.systems[0].compatibility.verified, manifest.download.includes("v0.19.8")], ["0.19.8", "3.694.0", "3.721.42", true]);
+equal("J12 the manifest is 0.19.9 (Block 12), verified on 3.721.42, minimum unchanged", [manifest.version, manifest.relationships.systems[0].compatibility.minimum, manifest.relationships.systems[0].compatibility.verified, manifest.download.includes("v0.19.9")], ["0.19.9", "3.694.0", "3.721.42", true]);
 ok("J13 the entry script wires Block 11's hooks", /onDailyPreparationB11|onSpellSettledB11/.test(read("scripts", "eldritch-arts.mjs")));
 ok("J14 the module ids of every pack are unchanged", ["ea-feats", "ea-abilities"].every((n) => manifest.packs.some((p) => p.name === n && p.path === `packs/${n}`)));
 

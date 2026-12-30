@@ -40,7 +40,7 @@ const MUTATIONS = [
   { name: "a feat's default image is an icon the core never uses", file: BLD, from: "flags = {}, effects = [], img = \"icons/svg/upgrade.svg\" }) {", to: "flags = {}, effects = [], img = \"icons/svg/feat-star.svg\" }) {" },
   { name: "a note effect's image is an icon the core never uses", file: BLD, from: "{ description, img: \"icons/svg/book.svg\" });", to: "{ description, img: \"icons/svg/tome.svg\" });" },
   { name: "every spell takes the fallback image (no school picture)", file: BLD, from: "  return school ? `systems/trg-prime/assets/spells/${school}.svg` : SPELL_FALLBACK_IMG;", to: "  return SPELL_FALLBACK_IMG;" },
-  { name: "the version is not raised", file: M, from: "\"version\": \"0.19.8\"", to: "\"version\": \"0.8.0\"" }
+  { name: "the version is not raised", file: M, from: "\"version\": \"0.19.9\"", to: "\"version\": \"0.8.0\"" }
 ];
 
 const originals = new Map();

@@ -352,7 +352,7 @@ const api = { registered: [], registerFeatAutomation(name, spec) { this.register
 A.registerBlock12(api, MOD);
 equal("E the Discharge's Use is registered by the ability's name", api.registered, [[R.MANTLE_DISCHARGE_ABILITY, "function"]]);
 const mj = JSON.parse(read("module.json"));
-equal("E module.json is 0.19.8", mj.version, "0.19.8");
+equal("E module.json is 0.19.9", mj.version, "0.19.9");
 
 console.log(`verify-block12: ${checks} checks, ${failures.length} failure(s).`);
 for (const f of failures) console.log(`  ✗ ${f}`);

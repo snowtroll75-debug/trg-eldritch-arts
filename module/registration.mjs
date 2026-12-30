@@ -7,6 +7,7 @@
  * Kept apart from the Foundry-side automations' hooks so the harness can
  * hand it a fake `api` and assert exactly what was registered.
  */
+import { registerContainers } from "./containers.mjs";
 import { registerBlock3b } from "./block3b-automations.mjs";
 import { registerBlock4 } from "./block4-automations.mjs";
 import { registerBlock5A } from "./block5a-automations.mjs";
@@ -231,4 +232,6 @@ export function registerContent(api, moduleId) {
   // BLOCK 12 (0.19.0): book v1.8's earth spells — Mantle of the Deep's Discharge.
   registerBlock12(api, moduleId);
   registerInfluenceFor(api, ["Dawnshield: Influence (GM)"], moduleId);
+  // What holds things (TRG Prime 3.721.132).
+  registerContainers(api, moduleId);
 }

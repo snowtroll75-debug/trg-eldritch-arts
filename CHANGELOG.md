@@ -1,6 +1,12 @@
 # Changelog
 
 
+## 0.19.9 — 30 December 2026: containers
+
+- **Four things now hold what the book says they hold:** Crystal Phials (Tiny consumables and gear), the Talisman Pouch (Tiny items), the Leyline Satchel (25 lb) and the Camel Pouch (one Small item that is not a weapon).
+- **Taking something from the Camel Pouch or the Talisman Pouch in combat costs 0 AP**, as printed. Putting something in is an Interact.
+- These need TRG Prime 3.721.132. On an older version they are plain gear, as before. No entry in any compendium changed.
+
 ## 0.19.8 — 29 December 2026: heritage portraits
 
 - **The 18 heritages have their own portraits** (Graham, 29 December 2026): Aeralis, Astryn, Caelari, Cinderblood, Dustscale, Galeborne, Glyphweave, Ironmuk, Nerathis, Sparktail, Stonevein, Tidemarked, Umbryth, Vel-tharis, Vir-ellian, Wisperfin, Wyrmdral and Zhal-vryn. They were the grey figure.
